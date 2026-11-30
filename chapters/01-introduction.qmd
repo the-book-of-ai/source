@@ -6,7 +6,7 @@
 
 ## What is AI?
 
-![IBM graphic asking Is AI Really Superintelligence? It introduces the topic of artificial intelligence and superintelligence.](assets/images/IBM_Is_AI_Really_Superintelligence.jpg)
+![IBM graphic asking Is AI Really Superintelligence? It introduces the topic of artificial intelligence and superintelligence.](/assets/images/IBM_Is_AI_Really_Superintelligence.jpg)
 
 
 

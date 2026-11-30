@@ -22,7 +22,7 @@
 
 | Need                                            | Where to go                                                                                         |
 |:------------------------------------------------|:----------------------------------------------------------------------------------------------------|
-| Understand models, harnesses, and system design | [Core Chapters](https://the-book-of-ai.github.io/source/chapter-structure.html)                     |
+| Understand models, harnesses, and system design | [Core Chapters](https://the-book-of-ai.github.io/source/appendices/chapter-structure.html)          |
 | Build a local-first stack step by step          | [Chapter 5 Labs](https://the-book-of-ai.github.io/source/chapters/05-building-a-working-stack.html) |
 | Look up terms and concepts                      | [Glossary](https://the-book-of-ai.github.io/source/appendices/glossary.html)                        |
 | Compare harnesses, CLI agents, and tools        | [AI Tools Catalog](https://the-book-of-ai.github.io/source/appendices/ai-tools.html)                |

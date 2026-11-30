@@ -10,6 +10,79 @@ graph TD
     Editor --> Workspace["Project: Agentic Stack"]
 ```
 
+
+
+## Server Instances: Choosing Your Ground in the Real World
+
+Before you jack an agent into the matrix, you need bare metal or a VPS you control. Desktop distros keep training wheels bolted on; server instances strip away the illusion and leave only the kernel, the package manager, and the shell.
+
+| Distribution             | Lineage     | Package Manager | Release Cadence    | Role in the Construct                                                              |
+|:-------------------------|:------------|:----------------|:-------------------|:-----------------------------------------------------------------------------------|
+| **Debian**               | Debian      | `apt`           | Stable (~2 yr)     | Baseline bare-metal host; quiet and predictable                                    |
+| **Ubuntu Server**        | Debian      | `apt`           | LTS (5 yr) / 6 mo  | Fastest path to CUDA and GPU drivers                                               |
+| **Tuxee**                | Debian      | `apt`           | Container / web UI | Lightweight server & agent construct; persistent browser terminal + file workspace |
+| **RHEL**                 | Red Hat     | `dnf`           | Long-term (10 yr)  | Hardened SELinux host for locked-down rigs                                         |
+| **Rocky Linux**          | Red Hat     | `dnf`           | Long-term (10 yr)  | 1:1 RHEL rebuild without gatekeepers                                               |
+| **AlmaLinux**            | Red Hat     | `dnf`           | Long-term (10 yr)  | Community-stewarded RHEL ABI mirror                                                |
+| **CentOS Stream**        | Red Hat     | `dnf`           | Rolling preview    | Midstream staging ground ahead of RHEL                                             |
+| **Fedora Server**        | Red Hat     | `dnf`           | Fast (~13 mo)      | Recent kernels for fresh GPU silicon                                               |
+| **Arch Linux**           | Arch        | `pacman` / AUR  | Rolling release    | Minimal base; total control for operators                                          |
+| **Omarchy**              | Arch        | `pacman` / AUR  | Rolling release    | Hyprland + Quickshell keyboard-driven operator cockpit                             |
+| **openSUSE Leap / SLES** | SUSE        | `zypper`        | Fixed / Long-term  | Btrfs snapshots and YaST rollback safety                                           |
+| **Alpine Linux**         | Independent | `apk`           | 6 mo (`musl` libc) | Minimalist image for sandboxed containers                                          |
+| **NixOS**                | Independent | `nix`           | 6 mo / Unstable    | Declarative, reproducible host builds                                              |
+
+: GNU/Linux server distributions mapped by lineage, package manager, cadence, and role in the construct. {#tbl-server-linux-distros}
+
+
+
+
+```{mermaid}
+%%| label: fig-server-linux-distros
+%%| fig-cap: "GNU/Linux server distributions mapped by lineage, package manager, cadence, and role in the construct."
+flowchart TB
+    subgraph DEB["Debian Lineage · apt"]
+        direction LR
+        D1["<b>Debian</b><br/>Stable (~2 yr)<br/><i>Baseline bare-metal host</i>"]
+        D2["<b>Ubuntu Server</b><br/>LTS (5 yr) / 6 mo<br/><i>Fastest path to CUDA & GPU drivers</i>"]
+        D3["<b>Tuxee</b><br/>Debian-based · apt<br/><i>Lightweight server & agent construct; browser terminal + files</i>"]
+    end
+
+    subgraph RH["Red Hat Lineage · dnf"]
+        direction LR
+        R1["<b>RHEL</b><br/>10 yr lifecycle<br/><i>Hardened SELinux host</i>"]
+        R2["<b>Rocky Linux</b><br/>10 yr lifecycle<br/><i>1:1 RHEL rebuild</i>"]
+        R3["<b>AlmaLinux</b><br/>10 yr lifecycle<br/><i>Community RHEL ABI mirror</i>"]
+        R4["<b>CentOS Stream</b><br/>Rolling preview<br/><i>Midstream ahead of RHEL</i>"]
+        R5["<b>Fedora Server</b><br/>~13 mo cycle<br/><i>Recent kernels for new GPUs</i>"]
+    end
+
+    subgraph ARCH["Arch Lineage · pacman / AUR"]
+        direction LR
+        AR1["<b>Arch Linux</b><br/>Rolling release<br/><i>Minimal base; total control for operators</i>"]
+        AR2["<b>Omarchy</b><br/>Arch + Hyprland / Quickshell<br/><i>Keyboard-driven operator cockpit</i>"]
+    end
+
+    subgraph IND["SUSE & Independent"]
+        direction LR
+        S1["<b>openSUSE Leap / SLES</b><br/>zypper · Fixed<br/><i>Btrfs snapshots & YaST rollback</i>"]
+        A1["<b>Alpine Linux</b><br/>apk · 6 mo (musl)<br/><i>Minimalist container sandboxes</i>"]
+        N1["<b>NixOS</b><br/>nix · Declarative<br/><i>Reproducible host builds</i>"]
+    end
+
+    DEB ~~~ RH ~~~ ARCH ~~~ IND
+
+    style DEB fill:#101010,stroke:#32343d,color:#e6e8ee
+    style RH fill:#101010,stroke:#32343d,color:#e6e8ee
+    style ARCH fill:#101010,stroke:#32343d,color:#e6e8ee
+    style IND fill:#101010,stroke:#32343d,color:#e6e8ee
+    classDef default fill:#1c1d21,stroke:#444854,color:#e6e8ee,stroke-width:1px
+
+```
+
+
 `{{< include chapters/blocks/labs/lab-0.1-linux-distribution-choices.qmd >}}`
+
 `{{< include chapters/blocks/labs/lab-0.2-vscode.qmd >}}`
+
 `{{< include chapters/blocks/labs/lab-0.3-runtime-isolation.qmd >}}`

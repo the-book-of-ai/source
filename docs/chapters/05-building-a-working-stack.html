@@ -451,18 +451,19 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#block-0-pre-flight" id="toc-block-0-pre-flight" class="nav-link active" data-scroll-target="#block-0-pre-flight"><span class="header-section-number">5.1</span> Block 0: Pre-Flight</a></li>
-  <li><a href="#block-1-models" id="toc-block-1-models" class="nav-link" data-scroll-target="#block-1-models"><span class="header-section-number">5.2</span> Block 1: Models</a></li>
-  <li><a href="#block-2-running-models" id="toc-block-2-running-models" class="nav-link" data-scroll-target="#block-2-running-models"><span class="header-section-number">5.3</span> Block 2: Running Models</a></li>
-  <li><a href="#block-3-agents-and-harnesses" id="toc-block-3-agents-and-harnesses" class="nav-link" data-scroll-target="#block-3-agents-and-harnesses"><span class="header-section-number">5.4</span> Block 3: Agents and Harnesses</a></li>
-  <li><a href="#block-4-orchestrating-the-swarm" id="toc-block-4-orchestrating-the-swarm" class="nav-link" data-scroll-target="#block-4-orchestrating-the-swarm"><span class="header-section-number">5.5</span> Block 4: Orchestrating the Swarm</a></li>
-  <li><a href="#block-5-utilities" id="toc-block-5-utilities" class="nav-link" data-scroll-target="#block-5-utilities"><span class="header-section-number">5.6</span> Block 5: Utilities</a></li>
-  <li><a href="#building-blocks" id="toc-building-blocks" class="nav-link" data-scroll-target="#building-blocks"><span class="header-section-number">5.7</span> Building Blocks</a></li>
-  <li><a href="#nvidia-working-stack" id="toc-nvidia-working-stack" class="nav-link" data-scroll-target="#nvidia-working-stack"><span class="header-section-number">5.8</span> NVIDIA Working Stack</a>
+  <li><a href="#server-instances-choosing-your-ground-in-the-real-world" id="toc-server-instances-choosing-your-ground-in-the-real-world" class="nav-link" data-scroll-target="#server-instances-choosing-your-ground-in-the-real-world"><span class="header-section-number">5.2</span> Server Instances: Choosing Your Ground in the Real World</a></li>
+  <li><a href="#block-1-models" id="toc-block-1-models" class="nav-link" data-scroll-target="#block-1-models"><span class="header-section-number">5.3</span> Block 1: Models</a></li>
+  <li><a href="#block-2-running-models" id="toc-block-2-running-models" class="nav-link" data-scroll-target="#block-2-running-models"><span class="header-section-number">5.4</span> Block 2: Running Models</a></li>
+  <li><a href="#block-3-agents-and-harnesses" id="toc-block-3-agents-and-harnesses" class="nav-link" data-scroll-target="#block-3-agents-and-harnesses"><span class="header-section-number">5.5</span> Block 3: Agents and Harnesses</a></li>
+  <li><a href="#block-4-orchestrating-the-swarm" id="toc-block-4-orchestrating-the-swarm" class="nav-link" data-scroll-target="#block-4-orchestrating-the-swarm"><span class="header-section-number">5.6</span> Block 4: Orchestrating the Swarm</a></li>
+  <li><a href="#block-5-utilities" id="toc-block-5-utilities" class="nav-link" data-scroll-target="#block-5-utilities"><span class="header-section-number">5.7</span> Block 5: Utilities</a></li>
+  <li><a href="#building-blocks" id="toc-building-blocks" class="nav-link" data-scroll-target="#building-blocks"><span class="header-section-number">5.8</span> Building Blocks</a></li>
+  <li><a href="#nvidia-working-stack" id="toc-nvidia-working-stack" class="nav-link" data-scroll-target="#nvidia-working-stack"><span class="header-section-number">5.9</span> NVIDIA Working Stack</a>
   <ul class="collapse">
-  <li><a href="#components" id="toc-components" class="nav-link" data-scroll-target="#components"><span class="header-section-number">5.8.1</span> Components</a></li>
+  <li><a href="#components" id="toc-components" class="nav-link" data-scroll-target="#components"><span class="header-section-number">5.9.1</span> Components</a></li>
   </ul></li>
-  <li><a href="#starting-points" id="toc-starting-points" class="nav-link" data-scroll-target="#starting-points"><span class="header-section-number">5.9</span> Starting points</a></li>
-  <li><a href="#practical-considerations" id="toc-practical-considerations" class="nav-link" data-scroll-target="#practical-considerations"><span class="header-section-number">5.10</span> Practical considerations</a></li>
+  <li><a href="#starting-points" id="toc-starting-points" class="nav-link" data-scroll-target="#starting-points"><span class="header-section-number">5.10</span> Starting points</a></li>
+  <li><a href="#practical-considerations" id="toc-practical-considerations" class="nav-link" data-scroll-target="#practical-considerations"><span class="header-section-number">5.11</span> Practical considerations</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/the-book-of-ai/source/edit/main/chapters/05-building-a-working-stack.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/the-book-of-ai/source/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -513,26 +514,207 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<p><code>{{&lt; include chapters/blocks/labs/lab-0.1-linux-distribution-choices.qmd &gt;}}</code> <code>{{&lt; include chapters/blocks/labs/lab-0.2-vscode.qmd &gt;}}</code> <code>{{&lt; include chapters/blocks/labs/lab-0.3-runtime-isolation.qmd &gt;}}</code></p>
 </section>
-<section id="block-1-models" class="level2" data-number="5.2">
-<h2 data-number="5.2" class="anchored" data-anchor-id="block-1-models"><span class="header-section-number">5.2</span> Block 1: Models</h2>
+<section id="server-instances-choosing-your-ground-in-the-real-world" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="server-instances-choosing-your-ground-in-the-real-world"><span class="header-section-number">5.2</span> Server Instances: Choosing Your Ground in the Real World</h2>
+<p>Before you jack an agent into the matrix, you need bare metal or a VPS you control. Desktop distros keep training wheels bolted on; server instances strip away the illusion and leave only the kernel, the package manager, and the shell.</p>
+<div id="tbl-server-linux-distros" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-server-linux-distros-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5.1: GNU/Linux server distributions mapped by lineage, package manager, cadence, and role in the construct.
+</figcaption>
+<div aria-describedby="tbl-server-linux-distros-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Distribution</th>
+<th style="text-align: left;">Lineage</th>
+<th style="text-align: left;">Package Manager</th>
+<th style="text-align: left;">Release Cadence</th>
+<th style="text-align: left;">Role in the Construct</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Debian</strong></td>
+<td style="text-align: left;">Debian</td>
+<td style="text-align: left;"><code>apt</code></td>
+<td style="text-align: left;">Stable (~2 yr)</td>
+<td style="text-align: left;">Baseline bare-metal host; quiet and predictable</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Ubuntu Server</strong></td>
+<td style="text-align: left;">Debian</td>
+<td style="text-align: left;"><code>apt</code></td>
+<td style="text-align: left;">LTS (5 yr) / 6 mo</td>
+<td style="text-align: left;">Fastest path to CUDA and GPU drivers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Tuxee</strong></td>
+<td style="text-align: left;">Debian</td>
+<td style="text-align: left;"><code>apt</code></td>
+<td style="text-align: left;">Container / web UI</td>
+<td style="text-align: left;">Lightweight server &amp; agent construct; persistent browser terminal + file workspace</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>RHEL</strong></td>
+<td style="text-align: left;">Red Hat</td>
+<td style="text-align: left;"><code>dnf</code></td>
+<td style="text-align: left;">Long-term (10 yr)</td>
+<td style="text-align: left;">Hardened SELinux host for locked-down rigs</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Rocky Linux</strong></td>
+<td style="text-align: left;">Red Hat</td>
+<td style="text-align: left;"><code>dnf</code></td>
+<td style="text-align: left;">Long-term (10 yr)</td>
+<td style="text-align: left;">1:1 RHEL rebuild without gatekeepers</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>AlmaLinux</strong></td>
+<td style="text-align: left;">Red Hat</td>
+<td style="text-align: left;"><code>dnf</code></td>
+<td style="text-align: left;">Long-term (10 yr)</td>
+<td style="text-align: left;">Community-stewarded RHEL ABI mirror</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>CentOS Stream</strong></td>
+<td style="text-align: left;">Red Hat</td>
+<td style="text-align: left;"><code>dnf</code></td>
+<td style="text-align: left;">Rolling preview</td>
+<td style="text-align: left;">Midstream staging ground ahead of RHEL</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Fedora Server</strong></td>
+<td style="text-align: left;">Red Hat</td>
+<td style="text-align: left;"><code>dnf</code></td>
+<td style="text-align: left;">Fast (~13 mo)</td>
+<td style="text-align: left;">Recent kernels for fresh GPU silicon</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Arch Linux</strong></td>
+<td style="text-align: left;">Arch</td>
+<td style="text-align: left;"><code>pacman</code> / AUR</td>
+<td style="text-align: left;">Rolling release</td>
+<td style="text-align: left;">Minimal base; total control for operators</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Omarchy</strong></td>
+<td style="text-align: left;">Arch</td>
+<td style="text-align: left;"><code>pacman</code> / AUR</td>
+<td style="text-align: left;">Rolling release</td>
+<td style="text-align: left;">Hyprland + Quickshell keyboard-driven operator cockpit</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>openSUSE Leap / SLES</strong></td>
+<td style="text-align: left;">SUSE</td>
+<td style="text-align: left;"><code>zypper</code></td>
+<td style="text-align: left;">Fixed / Long-term</td>
+<td style="text-align: left;">Btrfs snapshots and YaST rollback safety</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Alpine Linux</strong></td>
+<td style="text-align: left;">Independent</td>
+<td style="text-align: left;"><code>apk</code></td>
+<td style="text-align: left;">6 mo (<code>musl</code> libc)</td>
+<td style="text-align: left;">Minimalist image for sandboxed containers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>NixOS</strong></td>
+<td style="text-align: left;">Independent</td>
+<td style="text-align: left;"><code>nix</code></td>
+<td style="text-align: left;">6 mo / Unstable</td>
+<td style="text-align: left;">Declarative, reproducible host builds</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-server-linux-distros" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-server-linux-distros-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+
+<pre class="mermaid mermaid-js" data-label="fig-server-linux-distros">flowchart TB
+    subgraph DEB["Debian Lineage · apt"]
+        direction LR
+        D1["&lt;b&gt;Debian&lt;/b&gt;&lt;br/&gt;Stable (~2 yr)&lt;br/&gt;&lt;i&gt;Baseline bare-metal host&lt;/i&gt;"]
+        D2["&lt;b&gt;Ubuntu Server&lt;/b&gt;&lt;br/&gt;LTS (5 yr) / 6 mo&lt;br/&gt;&lt;i&gt;Fastest path to CUDA &amp; GPU drivers&lt;/i&gt;"]
+        D3["&lt;b&gt;Tuxee&lt;/b&gt;&lt;br/&gt;Debian-based · apt&lt;br/&gt;&lt;i&gt;Lightweight server &amp; agent construct; browser terminal + files&lt;/i&gt;"]
+    end
+
+    subgraph RH["Red Hat Lineage · dnf"]
+        direction LR
+        R1["&lt;b&gt;RHEL&lt;/b&gt;&lt;br/&gt;10 yr lifecycle&lt;br/&gt;&lt;i&gt;Hardened SELinux host&lt;/i&gt;"]
+        R2["&lt;b&gt;Rocky Linux&lt;/b&gt;&lt;br/&gt;10 yr lifecycle&lt;br/&gt;&lt;i&gt;1:1 RHEL rebuild&lt;/i&gt;"]
+        R3["&lt;b&gt;AlmaLinux&lt;/b&gt;&lt;br/&gt;10 yr lifecycle&lt;br/&gt;&lt;i&gt;Community RHEL ABI mirror&lt;/i&gt;"]
+        R4["&lt;b&gt;CentOS Stream&lt;/b&gt;&lt;br/&gt;Rolling preview&lt;br/&gt;&lt;i&gt;Midstream ahead of RHEL&lt;/i&gt;"]
+        R5["&lt;b&gt;Fedora Server&lt;/b&gt;&lt;br/&gt;~13 mo cycle&lt;br/&gt;&lt;i&gt;Recent kernels for new GPUs&lt;/i&gt;"]
+    end
+
+    subgraph ARCH["Arch Lineage · pacman / AUR"]
+        direction LR
+        AR1["&lt;b&gt;Arch Linux&lt;/b&gt;&lt;br/&gt;Rolling release&lt;br/&gt;&lt;i&gt;Minimal base; total control for operators&lt;/i&gt;"]
+        AR2["&lt;b&gt;Omarchy&lt;/b&gt;&lt;br/&gt;Arch + Hyprland / Quickshell&lt;br/&gt;&lt;i&gt;Keyboard-driven operator cockpit&lt;/i&gt;"]
+    end
+
+    subgraph IND["SUSE &amp; Independent"]
+        direction LR
+        S1["&lt;b&gt;openSUSE Leap / SLES&lt;/b&gt;&lt;br/&gt;zypper · Fixed&lt;br/&gt;&lt;i&gt;Btrfs snapshots &amp; YaST rollback&lt;/i&gt;"]
+        A1["&lt;b&gt;Alpine Linux&lt;/b&gt;&lt;br/&gt;apk · 6 mo (musl)&lt;br/&gt;&lt;i&gt;Minimalist container sandboxes&lt;/i&gt;"]
+        N1["&lt;b&gt;NixOS&lt;/b&gt;&lt;br/&gt;nix · Declarative&lt;br/&gt;&lt;i&gt;Reproducible host builds&lt;/i&gt;"]
+    end
+
+    DEB ~~~ RH ~~~ ARCH ~~~ IND
+
+    style DEB fill:#101010,stroke:#32343d,color:#e6e8ee
+    style RH fill:#101010,stroke:#32343d,color:#e6e8ee
+    style ARCH fill:#101010,stroke:#32343d,color:#e6e8ee
+    style IND fill:#101010,stroke:#32343d,color:#e6e8ee
+    classDef default fill:#1c1d21,stroke:#444854,color:#e6e8ee,stroke-width:1px
+
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-server-linux-distros-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.1: GNU/Linux server distributions mapped by lineage, package manager, cadence, and role in the construct.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p><code>{{&lt; include chapters/blocks/labs/lab-0.1-linux-distribution-choices.qmd &gt;}}</code></p>
+<p><code>{{&lt; include chapters/blocks/labs/lab-0.2-vscode.qmd &gt;}}</code></p>
+<p><code>{{&lt; include chapters/blocks/labs/lab-0.3-runtime-isolation.qmd &gt;}}</code></p>
 </section>
-<section id="block-2-running-models" class="level2" data-number="5.3">
-<h2 data-number="5.3" class="anchored" data-anchor-id="block-2-running-models"><span class="header-section-number">5.3</span> Block 2: Running Models</h2>
+<section id="block-1-models" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="block-1-models"><span class="header-section-number">5.3</span> Block 1: Models</h2>
 </section>
-<section id="block-3-agents-and-harnesses" class="level2" data-number="5.4">
-<h2 data-number="5.4" class="anchored" data-anchor-id="block-3-agents-and-harnesses"><span class="header-section-number">5.4</span> Block 3: Agents and Harnesses</h2>
+<section id="block-2-running-models" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="block-2-running-models"><span class="header-section-number">5.4</span> Block 2: Running Models</h2>
 </section>
-<section id="block-4-orchestrating-the-swarm" class="level2" data-number="5.5">
-<h2 data-number="5.5" class="anchored" data-anchor-id="block-4-orchestrating-the-swarm"><span class="header-section-number">5.5</span> Block 4: Orchestrating the Swarm</h2>
+<section id="block-3-agents-and-harnesses" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="block-3-agents-and-harnesses"><span class="header-section-number">5.5</span> Block 3: Agents and Harnesses</h2>
 </section>
-<section id="block-5-utilities" class="level2" data-number="5.6">
-<h2 data-number="5.6" class="anchored" data-anchor-id="block-5-utilities"><span class="header-section-number">5.6</span> Block 5: Utilities</h2>
+<section id="block-4-orchestrating-the-swarm" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="block-4-orchestrating-the-swarm"><span class="header-section-number">5.6</span> Block 4: Orchestrating the Swarm</h2>
+</section>
+<section id="block-5-utilities" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="block-5-utilities"><span class="header-section-number">5.7</span> Block 5: Utilities</h2>
 <p>Combine models, harnesses, tools, and operational safeguards into a stack that fits the work.</p>
 </section>
-<section id="building-blocks" class="level2" data-number="5.7">
-<h2 data-number="5.7" class="anchored" data-anchor-id="building-blocks"><span class="header-section-number">5.7</span> Building Blocks</h2>
+<section id="building-blocks" class="level2" data-number="5.8">
+<h2 data-number="5.8" class="anchored" data-anchor-id="building-blocks"><span class="header-section-number">5.8</span> Building Blocks</h2>
 <p>Will be made up of building blocks and microlabs. Each block will have a set of labs that can be completed in order to build a working stack.</p>
 <ul>
 <li>each block should be an include <code>{{&lt; include &gt;}}</code></li>
@@ -542,11 +724,11 @@ ul.task-list li input[type="checkbox"] {
 <p>Block 0: Pre-Flight Block 1: Introduction &amp; Fundamentals {Building Blocks} Block 2: Models Block 3: Running models {locally, hosted, cloud} Block 4: Agents and Harnesses Block 5: Orchastrating the swarm {Multi-Agent Systems} Block 6: Misc tools and utilities</p>
 <p>E.g. - microlabs - Lab 0.1: GNU/Linux distrubution choices - Lab 0.2: VS Code installation and configuration - Lab 0.2.1: Extension installation - Lab 0.2.2: Theme and settings</p>
 </section>
-<section id="nvidia-working-stack" class="level2" data-number="5.8">
-<h2 data-number="5.8" class="anchored" data-anchor-id="nvidia-working-stack"><span class="header-section-number">5.8</span> NVIDIA Working Stack</h2>
+<section id="nvidia-working-stack" class="level2" data-number="5.9">
+<h2 data-number="5.9" class="anchored" data-anchor-id="nvidia-working-stack"><span class="header-section-number">5.9</span> NVIDIA Working Stack</h2>
 <p>Describe the NVIDIA-based stack here.</p>
-<section id="components" class="level3" data-number="5.8.1">
-<h3 data-number="5.8.1" class="anchored" data-anchor-id="components"><span class="header-section-number">5.8.1</span> Components</h3>
+<section id="components" class="level3" data-number="5.9.1">
+<h3 data-number="5.9.1" class="anchored" data-anchor-id="components"><span class="header-section-number">5.9.1</span> Components</h3>
 <ul>
 <li>Model</li>
 <li>Inference runtime</li>
@@ -555,16 +737,16 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 </section>
-<section id="starting-points" class="level2" data-number="5.9">
-<h2 data-number="5.9" class="anchored" data-anchor-id="starting-points"><span class="header-section-number">5.9</span> Starting points</h2>
+<section id="starting-points" class="level2" data-number="5.10">
+<h2 data-number="5.10" class="anchored" data-anchor-id="starting-points"><span class="header-section-number">5.10</span> Starting points</h2>
 <ul>
 <li>A minimal personal agent stack can pair a local model such as Ollama or Jan with a harness, MCP tools, and memory.</li>
 <li>An always-on personal agent can combine a workspace such as Odysseus or Ajax with a messaging gateway such as OpenClaw or Hermes.</li>
 <li>A coding stack can combine OpenHands or OpenCode with repository context (DOX) and sandboxed execution.</li>
 </ul>
 </section>
-<section id="practical-considerations" class="level2" data-number="5.10">
-<h2 data-number="5.10" class="anchored" data-anchor-id="practical-considerations"><span class="header-section-number">5.10</span> Practical considerations</h2>
+<section id="practical-considerations" class="level2" data-number="5.11">
+<h2 data-number="5.11" class="anchored" data-anchor-id="practical-considerations"><span class="header-section-number">5.11</span> Practical considerations</h2>
 <ul>
 <li>Incorporate calibrated decision models such as Jev and RLCD for routing, gating, and confidence-based escalation.</li>
 <li>Define containment and permission models.</li>

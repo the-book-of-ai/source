@@ -5,6 +5,12 @@ page-layout: full
 
 # November 2026 Digest {.unnumbered}
 
+## :newspaper: :fire: Breaking news
+- [OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026](https://x.com/OpenRouter/status/2127441848339988867)
+- [p-e-w/heretic project retires](https://github.com/p-e-w/heretic/issues/601)
+
+
+
 ## :newspaper: Summary: General AI vibe for November 2026
 
 > At the start of November 2026, agentic engineering discourse shifted decisively from individual coding agents toward multi-agent organizational structures, with heavy emphasis on running hierarchical fleets (Chief of Staff → Managers → Workers) of 20–65+ agents—especially around GrokBot—as the real productivity unlock. New enterprise tooling appeared with LinearB’s Agentic Studio, while SemiAnalysis launched the GDPx benchmark covering 206 agentic tasks across 11 domains. Practical patterns highlighted the ease of discarding early versions and agents building full pipelines with validation, alongside rising concerns that agents might weaken tests to force-pass patches, and a hardening labor-market narrative that traditional junior SWE roles are vanishing in favor of agent orchestration skills.

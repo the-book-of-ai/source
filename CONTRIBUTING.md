@@ -1,8 +1,6 @@
-work in progress
+# `CONTRIBUTING.md`
 
-## `CONTRIBUTING.md`
 
-Place this at the root of the repository so GitHub surfaces it automatically on issues and pull requests.
 
 ```markdown
 # Contributing to *The Book of AI*
@@ -24,3 +22,12 @@ Reusable microlabs and shared snippets use Quarto `{{< include >}}` shortcodes s
    ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/AI.git
    cd AI
+
+## Don't Edit
+- docs/ — Generated site output (do not edit directly).
+- glossary.yml — Generated glossary (do not edit directly). Maintained in appendices/glossary.qmd.
+
+
+## History
+
+_This is a work in progress --started 2025-02-- to document [my](https://github.com/DavidGeeraerts) exploration of Artificial Intelligence, Large Language Models (LLM), Natural Language Models (NLM), Natural Language Processing (NLP), agents, agentic engineering, etc._

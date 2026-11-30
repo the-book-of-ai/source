@@ -1,4 +1,3 @@
-
 # How the Book Is Organized {.unnumbered}
 
 *The Book of AI* is a practical guide to agentic engineering: understanding the parts of an AI system, choosing them deliberately, and assembling them into useful, controllable stacks. It is written for engineers and technical practitioners who want more than a catalog of products or model rankings.

@@ -18,45 +18,35 @@
 
 ## Objective
 
-*The Book of AI* is a practical, signal-over-noise manual for agentic engineering and local LLM sovereignty. It combines durable architecture chapters with living references:
+Be the Oracle of AI, specifically for agentic engineering, providing the knowledge to create a toolkit for LLM sovereignty.
 
-| Need                                            | Where to go                                                                                         |
-|:------------------------------------------------|:----------------------------------------------------------------------------------------------------|
-| Understand models, harnesses, and system design | [Core Chapters](https://the-book-of-ai.github.io/source/appendices/chapter-structure.html)          |
-| Build a local-first stack step by step          | [Chapter 5 Labs](https://the-book-of-ai.github.io/source/chapters/05-building-a-working-stack.html) |
-| Look up terms and concepts                      | [Glossary](https://the-book-of-ai.github.io/source/appendices/glossary.html)                        |
-| Compare harnesses, CLI agents, and tools        | [AI Tools Catalog](https://the-book-of-ai.github.io/source/appendices/ai-tools.html)                |
-| Catch up on recent shifts in the landscape      | [Monthly Digest](https://the-book-of-ai.github.io/source/digest/digest_index.html)                  |
+## Start Here (What's Ready Now)
+
+| If you want to...                                               | Go to                                                                                                  |
+|:----------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------|
+| View a curated list of Youtube videos about agentic engineering | [YouTube Feed](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/)                            |
+| Look up terms and concepts                                      | [Glossary](https://the-book-of-ai.github.io/source/appendices/glossary.html)                           |
+| Catch up on recent shifts in the landscape                      | [Monthly Digest](https://the-book-of-ai.github.io/source/digest/digest_index.html)                     |
+| Chapter 3: Running a Model {rough draft}                        | [Chapter 3: Running a Model](https://the-book-of-ai.github.io/source/chapters/03-running-a-model.html) |
 
 ## :construction: _This book is currently under heavy construction._ :construction:
 
-This book is currently in a state of being a scrapbook.
-Mostly made up of placeholders and notes.
-That said, the foundation for the book is there, and it's slowly evolving. Still a pupa.
-One day, it will go through metamorphosis and become something spectacular!
+Still a pupa. One day, it will go through metamorphosis and become something spectacular!
+The framework is there, but the content is still being written. The book is a work in progress, and many chapters are still in the early stages of development. Some chapters are just outlines, while others are rough drafts or under review. The goal is to provide a comprehensive resource for understanding and navigating the rapidly evolving landscape of AI and agentic engineering.
 
 ### :fountain_pen: _Laying the foundation._ :fountain_pen:
 
 :book: [Read The Book of AI online](https://the-book-of-ai.github.io/source)
 
 - :books: [Chapter Overview](https://the-book-of-ai.github.io/source/appendices/chapter-structure.html)
-
-## Start Here (What's Ready Now)
-
-- :calendar: [Monthly digest catalog](https://the-book-of-ai.github.io/source/digest/digest_index.html) — dated snapshots of current tools and ideas.
-- :tv: [Daily YouTube digest](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/) — curated videos about agentic engineering.
-- :green_book: [Chapter 02: Models](https://the-book-of-ai.github.io/source/chapters/02-models.html) — _Status: Draft_
-- :orange_book: [Chapter 7: Resources](https://the-book-of-ai.github.io/source/chapters/07-resources.html) — _Status: Draft_
-- :green_book: [Glossary](https://the-book-of-ai.github.io/source/appendices/glossary.html) — _Status: Draft_
-- :green_book: [Prompt Engineering Notes](https://the-book-of-ai.github.io/source/appendices/prompt-engineering-notes.html) — _Status: Review_
-
+- 
 ---
 
 ## :snail: Book Progress
 
 ### Current Focus
 
-- Working on agent workflows.
+- Working on agent workflow for YouTube transcripts that will also feed the search function in [Youtube Feed Dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/).
 
 ### Status chart
 

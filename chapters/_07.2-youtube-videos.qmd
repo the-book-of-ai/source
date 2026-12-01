@@ -1,21 +1,18 @@
-<!--
-One video per line: publication date, title linked to https://www.youtube.com/watch?v= plus the video id, channel, and the same id in backticks.
-Write a square bracket in a title with a backslash before it. Channel feeds stay in _07.1-youtube-xml-feeds.qmd.
--->
+---
 
-Individual videos where a channel feed is the wrong fit.
+title: "YouTube Videos"
+subtitle: "Individual videos where a channel feed is the wrong fit."
+date: last-modified
+date-format: ISO
+abstract: "One video per line: publication date, title linked to https://www.youtube.com/watch?v= plus the video id, channel, and the same id in backticks. Write a square bracket in a title with a backslash before it. Channel feeds stay in _07.1-youtube-xml-feeds.qmd."
 
-- 2026-11-07 [The Local AI Hardware Mistake Almost Everyone Makes](https://www.youtube.com/watch?v=F7qf5Mibgu4) — Kai — `F7qf5Mibgu4`
-- 2026-11-05 [Are Vector Databases Still Needed? RAG, AI Agents & Search](https://www.youtube.com/watch?v=rXFV1ivDe6c) — IBM Technology — `rXFV1ivDe6c`
-- 2026-11-03 [Deepseek Just Drops a Claude Code Rival (Super Agent)](https://www.youtube.com/watch?v=hwRu-ehkzCw) — Kai — `hwRu-ehkzCw`
-- 2026-11-02 [What’s the Best AI Model Your GPU Can Actually Run?16GB to 1TB  VRam](https://www.youtube.com/watch?v=kTmUbRVsamo) — Kai — `kTmUbRVsamo`
+---
+
+(Sorted by Publication Date ↓)
+
 - 2026-11-02 [NVIDIA Just Built an Ollama Killer](https://www.youtube.com/watch?v=QrQruGQscrA) — Bruno Vega — `QrQruGQscrA`
-- 2026-10-30 [Bytes Is This The End of Token?](https://www.youtube.com/watch?v=PfR4S3Zzdoo) — Kai — `PfR4S3Zzdoo`
-- 2026-10-29 [What Is Quantization? How AI Models Get Smaller & Faster](https://www.youtube.com/watch?v=mmns33BsBcY) — IBM Technology — `mmns33BsBcY`
 - 2026-10-29 [You're Using AI Skills Wrong (I Was Too)](https://www.youtube.com/watch?v=TpYBwkhy9JY) — Chris Titus Tech — `TpYBwkhy9JY`
-- 2026-10-26 [Agentic Engineering: 5 Terms Every AI Developer Should Know](https://www.youtube.com/watch?v=SIZsFGvtClM) — IBM Technology — `SIZsFGvtClM`
 - 2026-10-22 [Top 5 AI Building Blocks Every Engineer Should Know](https://www.youtube.com/watch?v=Dddv7P_k60o) — ByteByteGo — `Dddv7P_k60o`
-- 2026-10-19 [Is the Agent Harness Dead? — Jediah Katz, SpaceXAI](https://www.youtube.com/watch?v=7Y4sbZgBdnc) — AI Engineer — `7Y4sbZgBdnc`
 - 2026-10-19 [Your Local AI Model Isn’t as Safe as You Think](https://www.youtube.com/watch?v=7S3kCU1tXcA) — Cloud Codes — `7S3kCU1tXcA`
 - 2026-10-11 [Stanford CS146S: How always-on agents work](https://www.youtube.com/watch?v=L1OBRtfPS34) — leerob — `L1OBRtfPS34`
 - 2026-09-21 [Why I couldn't build Jev at OpenAI — Diogo Almeida, TypeSafe Co-founder & CEO](https://www.youtube.com/watch?v=cFx9Z3ZXca0) — Latent Space — `cFx9Z3ZXca0`
@@ -24,18 +21,10 @@ Individual videos where a channel feed is the wrong fit.
 - 2026-03-26 [AI Whistleblower: We Are Being Gaslit By AI Companies, They’re Hiding The Truth! - Karen Hao](https://www.youtube.com/watch?v=Cn8HBj8QAbk) — The Diary Of A CEO — `Cn8HBj8QAbk`
 - 2025-06-11 [Agentic AI Engineering: Complete 4-Hour Workshop feat. MCP, CrewAI and OpenAI Agents SDK](https://www.youtube.com/watch?v=LSk5KaEGVk4) — Jon Krohn — `LSk5KaEGVk4`
 - 2025-04-28 [AMD's $243 Billion AI Disaster...What Happened?](https://www.youtube.com/watch?v=SDIq26_DVLk) — Logically Answered — `SDIq26_DVLk`
-- 2025-04022 [What is CUDA? - Computerphile](https://www.youtube.com/watch?v=K9anz4aB0S0) — Computerphile — `K9anz4aB0S0`
+- 2025-04-02 [What is CUDA? - Computerphile](https://www.youtube.com/watch?v=K9anz4aB0S0) — Computerphile — `K9anz4aB0S0`
 - 2025-03-05 [What Is the Most Popular Open-Source AI Stack?](https://www.youtube.com/watch?v=hFURlsMwU7c) — ByteByteGo — `hFURlsMwU7c`
 - 2025-02-05 [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) — Andrej Karpathy — `7xTGNNLPyMI`
 - 2025-02-02 [DeepSeek, China, OpenAI, NVIDIA, xAI, TSMC, Stargate, and AI Megaclusters | Lex Fridman Podcast #459](https://www.youtube.com/watch?v=_1f-o0nqpEI) — Lex Fridman — `_1f-o0nqpEI`
 - 2025-01-29 [DeepSeek vs. Open AI - The State of AI w/ Emad Mostaque & Salim Ismail | EP #146](https://www.youtube.com/watch?v=lY8Ja00PCQM) — Peter H. Diamandis — `lY8Ja00PCQM`
 - 2024-11-11 [Dario Amodei: Anthropic CEO on Claude, AGI & the Future of AI & Humanity | Lex Fridman Podcast #452](https://www.youtube.com/watch?v=ugvHCXCOmm4) — Lex Fridman — `ugvHCXCOmm4`
-- 2024-09-09 [RAG vs. Fine Tuning](https://www.youtube.com/watch?v=00Q0G84kq3M) — IBM Technology — `00Q0G84kq3M`
-- 2023-08-23 [What is Retrieval-Augmented Generation (RAG)?](https://www.youtube.com/watch?v=T-D1OfcDW1M) — IBM Technology — `T-D1OfcDW1M`
 - 2018-07-30 [Deep Learning State of the Art (2020)](https://www.youtube.com/watch?v=0VH1Lim8gL8) — Lex Fridman — `0VH1Lim8gL8`
-
-**Playlists and channels.** These entries are not single videos.
-
-- 2026-03-00 [Hugging Face: Agentic Evals Workshop Playlist](https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5)
-- 2024-04-01 [3Blue1Brown: Neural networks Playlist](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&si=xFClf3TeCbAQkgok)
-- 0000-00-00 [Channel: StatQuest with Josh Starmer](https://www.youtube.com/@statquest)

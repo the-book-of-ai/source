@@ -38,10 +38,6 @@ prioritise independent writers, technical depth, open-model communities, and low
 
 {{< include _07.1-youtube-xml-feeds.qmd >}}
 
-
-## YouTube Videos
-(Sorted by Publication Date ↓)
-
 {{< include _07.2-youtube-videos.qmd >}}
 
 ## Articles

@@ -22,6 +22,14 @@ Every other channel keeps all of its non-Short videos and past live streams.
 Existing catalog rows are left as they are, including the sample row.
 New rows use the same keys, in the same order, with null transcript and summary.
 
+One-off videos are listed in chapters/_07.2-youtube-videos.qmd. Each video
+line is a date, a title linked to the watch URL, a channel, and the same id
+in backticks. An id that is not already in the catalog is appended. The title
+comes from that line. Transcript and summary stay null unless those files
+already exist. Existing rows are not rewritten. A line that starts like a
+one-off video but does not match the pattern stops the run before any fetch,
+and video-id.json is left unchanged.
+
 Each run refetches the Videos and Live tabs so later uploads and aired
 premieres show up. Pass --use-cache to reuse the last successful playlist
 download; a cached file that recorded an error is fetched again. A saved IBM
@@ -47,11 +55,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CACHE = Path.home() / ".cache" / "ai-book-youtube-catalog"
 CHANNEL_QMD = ROOT / "chapters" / "_07.1-youtube-xml-feeds.qmd"
+ONE_OFF_QMD = ROOT / "chapters" / "_07.2-youtube-videos.qmd"
 CATALOG_PATH = ROOT / "sources" / "youtube" / "video-id.json"
 IBM_CHANNEL_ID = "UCKWaEZ-_VweaEx1j62do_vQ"
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 CHANNEL_LINK = re.compile(
     r"\[([^\]]+)\]\(https://www\.youtube\.com/feeds/videos\.xml\?channel_id=([A-Za-z0-9_-]+)\)"
+)
+ONE_OFF_LINE = re.compile(
+    r"^- (?P<date>\S+)\s+"
+    r"\[(?P<title>[^\]]+)\]"
+    r"\(https://www\.youtube\.com/watch\?v=(?P<video_id>[A-Za-z0-9_-]{11})\)"
+    " \u2014 (?P<channel>.+?) \u2014 "
+    r"`(?P<video_id_tail>[A-Za-z0-9_-]{11})`\s*$"
+)
+ONE_OFF_START = re.compile(
+    r"^- \S+\s+\[.*\]\(https://www\.youtube\.com/watch\?v="
 )
 PLAYER_CLIENTS = (None, "web", "android", "ios", "tv", "mweb")
 USER_AGENT = (
@@ -213,6 +232,43 @@ def read_channels(path: Path) -> list[tuple[str, str]]:
     found = CHANNEL_LINK.findall(path.read_text())
     if len(found) < 5:
         raise SystemExit(f"expected channel links in {path}, found {len(found)}")
+    return found
+
+
+def saved_asset(video_id: str, kind: str) -> str | None:
+    if kind == "transcript":
+        rel = f"sources/youtube/videos/transcripts/transcript_{video_id}.md"
+    elif kind == "summary":
+        rel = f"sources/youtube/videos/{video_id}.md"
+    else:
+        raise ValueError(kind)
+    return rel if (ROOT / rel).is_file() else None
+
+
+def read_one_off_videos(path: Path) -> list[dict]:
+    """Parse one-off video lines. Other lines, including playlists, are ignored."""
+    if not path.is_file():
+        raise SystemExit(f"missing one-off video list: {path}")
+    found = []
+    for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+        if not ONE_OFF_START.match(line):
+            continue
+        match = ONE_OFF_LINE.match(line)
+        if not match:
+            raise SystemExit(f"one-off video line {line_no} in {path} does not match the pattern")
+        video_id = match.group("video_id")
+        if video_id != match.group("video_id_tail") or not ID_RE.match(video_id):
+            raise SystemExit(f"one-off video id mismatch on line {line_no} in {path}")
+        found.append(
+            {
+                "video_id": video_id,
+                "title": match.group("title"),
+                "url": f"https://www.youtube.com/watch?v={video_id}",
+            }
+        )
+    ids = [item["video_id"] for item in found]
+    if len(ids) != len(set(ids)):
+        raise SystemExit(f"duplicate one-off video id in {path}")
     return found
 
 
@@ -465,6 +521,7 @@ def main() -> int:
     )
     args = parser.parse_args()
     self_check()
+    one_offs = read_one_off_videos(ONE_OFF_QMD)
 
     cache = prepare_cache(args.cache_dir)
     desc_cache = prepare_cache(cache / "descriptions")
@@ -479,6 +536,23 @@ def main() -> int:
     report_channels = []
     new_entries: list[dict] = []
     seen = set(known)
+    one_off_added = 0
+    for item in one_offs:
+        video_id = item["video_id"]
+        if video_id in known:
+            continue
+        new_entries.append(
+            {
+                "video_id": video_id,
+                "title": item["title"],
+                "url": item["url"],
+                "transcript": saved_asset(video_id, "transcript"),
+                "summary": saved_asset(video_id, "summary"),
+            }
+        )
+        known.add(video_id)
+        seen.add(video_id)
+        one_off_added += 1
     ibm_excluded: list[dict] = []
     ibm_ambiguous: list[dict] = []
     failures: list[str] = []
@@ -626,6 +700,7 @@ def main() -> int:
         "catalog_before": len(catalog),
         "catalog_after": len(merged),
         "added": len(new_entries),
+        "one_off_added": one_off_added,
         "bytes": len(text.encode()),
         "channels": report_channels,
         "ibm_ambiguous": ibm_ambiguous,
@@ -636,7 +711,7 @@ def main() -> int:
         "dry_run": args.dry_run,
     }
     write_cache_text(cache / "report.json", json.dumps(report, indent=2, ensure_ascii=False))
-    summary = {k: report[k] for k in ("catalog_before", "catalog_after", "added", "bytes", "failures")}
+    summary = {k: report[k] for k in ("catalog_before", "catalog_after", "added", "one_off_added", "bytes", "failures")}
     print(json.dumps(summary, indent=2))
     if failures:
         print(

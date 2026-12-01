@@ -24,11 +24,12 @@ New rows use the same keys, in the same order, with null transcript and summary.
 
 One-off videos are listed in chapters/_07.2-youtube-videos.qmd. Each video
 line is a date, a title linked to the watch URL, a channel, and the same id
-in backticks. An id that is not already in the catalog is appended. The title
-comes from that line. Transcript and summary stay null unless those files
-already exist. Existing rows are not rewritten. A line that starts like a
-one-off video but does not match the pattern stops the run before any fetch,
-and video-id.json is left unchanged.
+in backticks. A square bracket in a title is written with a backslash before
+it. An id that is not already in the catalog is appended. The title comes
+from that line, with Markdown escapes removed. Transcript and summary stay
+null unless those files already exist. Existing rows are not rewritten. A
+line that starts like a one-off video but does not match the pattern stops
+the run before any fetch, and video-id.json is left unchanged.
 
 Each run refetches the Videos and Live tabs so later uploads and aired
 premieres show up. Pass --use-cache to reuse the last successful playlist
@@ -64,7 +65,7 @@ CHANNEL_LINK = re.compile(
 )
 ONE_OFF_LINE = re.compile(
     r"^- (?P<date>\S+)\s+"
-    r"\[(?P<title>[^\]]+)\]"
+    r"\[(?P<title>(?:\\[\[\]]|[^\[\]])+)\]"
     r"\(https://www\.youtube\.com/watch\?v=(?P<video_id>[A-Za-z0-9_-]{11})\)"
     " \u2014 (?P<channel>.+?) \u2014 "
     r"`(?P<video_id_tail>[A-Za-z0-9_-]{11})`\s*$"
@@ -245,6 +246,10 @@ def saved_asset(video_id: str, kind: str) -> str | None:
     return rel if (ROOT / rel).is_file() else None
 
 
+def unescape_markdown(text: str) -> str:
+    return re.sub(r"\\(.)", r"\1", text)
+
+
 def read_one_off_videos(path: Path) -> list[dict]:
     """Parse one-off video lines. Other lines, including playlists, are ignored."""
     if not path.is_file():
@@ -262,7 +267,7 @@ def read_one_off_videos(path: Path) -> list[dict]:
         found.append(
             {
                 "video_id": video_id,
-                "title": match.group("title"),
+                "title": unescape_markdown(match.group("title")),
                 "url": f"https://www.youtube.com/watch?v={video_id}",
             }
         )

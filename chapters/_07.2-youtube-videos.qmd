@@ -1,6 +1,9 @@
-One-off videos. Add a video here when a channel feed is the wrong fit. Channel feeds stay in `_07.1-youtube-xml-feeds.qmd`.
+<!--
+One video per line: publication date, title linked to https://www.youtube.com/watch?v= plus the video id, channel, and the same id in backticks.
+Write a square bracket in a title with a backslash before it. Channel feeds stay in _07.1-youtube-xml-feeds.qmd.
+-->
 
-One video per line: publication date, title linked to `https://www.youtube.com/watch?v=` plus the video id, channel, and the same id in backticks.
+Individual videos where a channel feed is the wrong fit.
 
 - 2026-11-07 [The Local AI Hardware Mistake Almost Everyone Makes](https://www.youtube.com/watch?v=F7qf5Mibgu4) — Kai — `F7qf5Mibgu4`
 - 2026-11-05 [Are Vector Databases Still Needed? RAG, AI Agents & Search](https://www.youtube.com/watch?v=rXFV1ivDe6c) — IBM Technology — `rXFV1ivDe6c`

@@ -517,9 +517,12 @@ same id repeated in backticks:
 - DATE [Title](https://www.youtube.com/watch?v=VIDEO_ID) — Channel — `VIDEO_ID`
 ```
 
-`scripts/sync_youtube_catalog.py` reads those lines and appends a
-`video-id.json` row when the id is missing. It does not change a row that
-already exists. Playlists and channel links in that file are not videos.
+Escape `[` and `]` in a title as `\[` and `\]`. The sync script stores the
+title with those escapes removed. `scripts/sync_youtube_catalog.py` reads
+those lines and appends a `video-id.json` row when the id is missing. It does
+not change a row that already exists. Playlists and channel links in that
+file are not videos. The visible intro in the partial is for readers. Keep
+the line format in the HTML comment there, or here.
 
 ## Workflow
 

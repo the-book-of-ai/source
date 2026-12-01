@@ -1,4 +1,4 @@
-const sourcePath = "appendices/Glossary.qmd";
+const sourcePath = "appendices/glossary.qmd";
 const outputPath = "appendices/glossary.yml";
 const source = Deno.readTextFileSync(sourcePath);
 const lines = source.replace(/\r\n/g, "\n").split("\n");

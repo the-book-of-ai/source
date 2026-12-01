@@ -506,6 +506,24 @@ methods tried and the UTC time. Leave the spoken text unwritten. Retry from
 step 1 on a later run. This is the expected state for a live stream before
 the VOD exists, and for a new upload whose automatic captions are not up yet.
 
+## One-off videos in the book
+
+Channel feeds are `chapters/_07.1-youtube-xml-feeds.qmd`. A single video that
+should not add a channel goes in `chapters/_07.2-youtube-videos.qmd`. One
+video per line, with the title linked to the watch URL, the channel, and the
+same id repeated in backticks:
+
+```text
+- DATE [Title](https://www.youtube.com/watch?v=VIDEO_ID) — Channel — `VIDEO_ID`
+```
+
+Escape `[` and `]` in a title as `\[` and `\]`. The sync script stores the
+title with those escapes removed. `scripts/sync_youtube_catalog.py` reads
+those lines and appends a `video-id.json` row when the id is missing. It does
+not change a row that already exists. Playlists and channel links in that
+file are not videos. The visible intro in the partial is for readers. Keep
+the line format in the HTML comment there, or here.
+
 ## Workflow
 
 1. Read `AGENTS.md`, `sources/youtube/template_youtube.md`,

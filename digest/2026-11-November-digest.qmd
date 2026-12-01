@@ -28,6 +28,11 @@ page-layout: full
 > It is a general-purpose variant of the proprietary model that powers Ricursive’s AI chip design platform. The company is a full-stack lab focused on recursive self-improvement by co-optimizing AI models and the hardware that runs them. It was founded by Anna Goldie (CEO) and Azalia Mirhoseini (CTO), the researchers behind Google’s AlphaChip reinforcement-learning system for chip floorplanning (used in multiple generations of Google TPUs).
 
 
+### [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) -- [Hugging Face](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+> is an open-weight model from Thinking Machines Lab, released on November 20, 2026, under the Apache 2.0 license. It takes text and images in and gives text out. It is a 26.4B mixture-of-experts model with only about 3.4B parameters active per token, and its middle layers are looped to get more depth from the same weights. It supports up to 1M tokens of context, the native checkpoint is about 20GB, and it runs in Ollama, llama.cpp/Unsloth GGUF, vLLM, and SGLang.
+> X is very bullish on it. The pitch is Qwen-27B-level smarts at a fraction of the compute, on mid-range GPUs. [Artificial Analysis](https://artificialanalysis.ai/articles/inkling-2-mini) independently scored it 20, which ties Qwen3.8-27B, and found it about 6x cheaper and 4x faster per task at hosted prices. That is the strongest third-party evidence so far.
+
+
 ### [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)
 > is a framework for building and deploying multi-agent systems with a focus on natural language processing and reinforcement learning. It provides tools for training, evaluating, and deploying agents in various environments, enabling developers to create complex agentic applications that can interact with humans and other agents effectively.
 > NemoClaw supplies the opinionated, repeatable way to put them together with models, routing, policies, and operational controls so you can move from “interesting prototype” to “governed, specialized, always-on agent” without reinventing the packaging and security each time.

@@ -247,7 +247,8 @@ def saved_asset(video_id: str, kind: str) -> str | None:
 
 
 def unescape_markdown(text: str) -> str:
-    return re.sub(r"\\(.)", r"\1", text)
+    """Drop a backslash only before CommonMark punctuation. \\Users stays."""
+    return re.sub(r"""\\([]!"#$%&'()*+,\-./:;<=>?@[\\^_`{|}~])""", r"\1", text)
 
 
 def read_one_off_videos(path: Path) -> list[dict]:

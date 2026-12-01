@@ -8,8 +8,23 @@ page-layout: full
 ## :newspaper: :fire: Breaking news
 - [OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026](https://x.com/OpenRouter/status/2127441848339988867)
 - [p-e-w/heretic project retires](https://github.com/p-e-w/heretic/issues/601)
-
-
+- [Nvidia's Jensen Huang resigns as CEO, with CFO Colette Kress as interim CEO](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx), Nov 12
+- [Nvidia's board reinstates Huang as CEO](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/), Nov 23, while an independent investigation continues
+- [Anthropic IPOs at $83 a share on Nasdaq as ANT](https://www.anthropic.com/news/anthropic-prices-initial-public-offering), Nov 18–19, raising about $91.6B plus a $26B private placement from the chip and cloud giants
+- [OpenAI releases GPT-6.2 Astra and Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/), Nov 17
+- [Anthropic releases Claude Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2), Nov 9
+- [Google makes Gemini 4 Carbon generally available](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/), Nov 10, followed by [Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) and [Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+- [Dario Amodei delays Anthropic's next pretraining run to January for security and alignment](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), Nov 30
+- [OpenAI is reportedly valued at $1.25T after an $11B tranche](https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation), Nov 6, though this is reported and not confirmed by OpenAI
+- [Moonshot opens the weights of Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), Nov 4, a 2.8T MoE under Moonshot's own license
+- [Thinking Machines opens the weights of Inkling 2 Small](https://thinkingmachines.ai/news/inkling-2-small/), Nov 12, under Apache 2.0, with [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) following on Nov 20
+- [Alibaba releases Qwen4-Max](https://www.alibabagroup.com/en-US/document-2060139246777270272), Nov 16, API-only for now
+- [OpenAI releases GPT-6 Cyber for authorized vulnerability research](https://openai.com/index/introducing-gpt-6-cyber/), Nov 5, which it says found 81 high-severity Firefox bugs
+- [AMD completes its acquisition of World Labs, and Fei-Fei Li becomes AMD's chief scientist](https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/), Nov 16
+- [Palo Alto Networks agrees to buy Applied Compute for $4.5B](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise), Nov 18
+- [Amazon buys Decart's AI optimization tech and team](https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization), Nov 23, reportedly for about $7.5B
+- [Australia plans mandatory frontier AI safety rules and a new regulator](https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections), Nov 10
+- [LangChain raises a $300M Series C at a $3B valuation](https://www.langchain.com/blog/series-c), Nov 13
 
 ## :newspaper: Summary: General AI vibe for November 2026
 

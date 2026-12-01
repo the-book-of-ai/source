@@ -1438,6 +1438,9 @@ While diplomacy is crucial in certain applications like customer service, it's e
 As AI becomes more integrated into daily life, addressing sycophancy is vital for maintaining trust and ensuring AI serves as a reliable tool. By understanding the roots of sycophantic behavior in AI and implementing ethical design practices, we can foster systems
 that are both agreeable and truthful, enhancing their utility and user satisfaction.
 
+### System 1 model
+> is a non-generative decision model that answers typed questions about an input instead of writing text. You give it a state (text, JSON, an email, sometimes images) and a set of questions, such as choice, score (a level on a rubric), or noul (a yes/no probability), and it returns a calibrated probability for every allowed answer in a single forward pass. The calling code branches on those numbers. The name borrows Daniel Kahneman's System 1 (fast, intuitive judgment), in contrast to the slow, step-by-step reasoning of generative LLMs. System 1 models are typically used as cheap, fast, deterministic gates inside agent loops, for example to judge whether a tool call is risky, triage a message, or decide whether something belongs in memory. The category appeared in September–October 2026 with TypeSafe AI's Jev, followed by Cloudflare's open-weights Clef (27B, built on Qwen3.8) and Clef-flash (9B), released under Apache 2.0. See also: Agent loop, Guardrails.
+
 --- 
 
 ## T

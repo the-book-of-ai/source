@@ -517,8 +517,9 @@ same id repeated in backticks:
 - DATE [Title](https://www.youtube.com/watch?v=VIDEO_ID) — Channel — `VIDEO_ID`
 ```
 
-Escape `[` and `]` in a title as `\[` and `\]`. The sync script stores the
-title with those escapes removed. `scripts/sync_youtube_catalog.py` reads
+Escape `[` and `]` in a title as `\[` and `\]`. The sync script removes a
+backslash only before Markdown punctuation, so a backslash before a letter
+stays. `scripts/sync_youtube_catalog.py` reads
 those lines and appends a `video-id.json` row when the id is missing. It does
 not change a row that already exists. Playlists and channel links in that
 file are not videos. The visible intro in the partial is for readers. Keep

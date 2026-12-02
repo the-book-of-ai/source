@@ -1,0 +1,61 @@
+---
+page-layout: full
+---
+
+
+# December 2026 Digest {.unnumbered}
+
+## :newspaper: :fire: Breaking news
+- [Amazon releases Ergo, a 1.1T-parameter open-weights MoE model for coding and agents](https://www.aboutamazon.com/amazon-ergo), Dec 1
+- [NVIDIA unveils the Nemotron 4 open model family, with Nemotron 4 Super due in early 2027](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries), Dec 1
+- [OpenAI launches GPT-6.2 Cyber in early access on the API, Codex and Amazon Bedrock](https://x.com/OpenAI/status/2127922309256388620), Dec 1
+- [Anthropic brings redesigned Claude Projects, with one coordinator conversation running parallel threads, to Team and Enterprise in beta](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise), Dec 1
+- [NVIDIA and SpaceX announce Kyber Galaxy, a Vera Rubin NVL72 platform for orbital data centers](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex), Dec 1
+- [Google updates Antigravity's terms to allow calling the AGY harness from other harnesses](https://x.com/_mohansolo/status/2127598572006744189), Dec 1
+
+## :toolbox: Agentic Engineering Tools
+
+### [garrytan/gstack](https://github.com/garrytan/gstack)
+> is a skill pack for Claude Code, Codex, and other coding agents that runs planning pushback, diff review, browser QA, and a destructive-command guard in the session, then opens a pull request whose body records the checks it ran. It publishes comparisons against the same model without those skills and removes skills that do not measure better.
+
+### [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
+> is a Python tutorial that assembles a small Claude Code-style harness around one tool-use loop, adding on-demand skills, context compaction, subagents, a task graph, worktrees, permissions, and hooks. The lessons keep the decision in the model and use the code as the environment that model acts in.
+
+### [tt-a1i/archify](https://github.com/tt-a1i/archify)
+> is an agent skill for Claude Code, Codex, Cursor, and similar harnesses that turns a description or a repository into one HTML file: an interactive diagram, a one-page answer, an architecture diagnosis, or a pull-request walkthrough with a video export. When the source is a repository, claims can be pinned to a commit so the diagram can be checked against the code.
+
+### [storytold/craft-anything](https://github.com/storytold/craft-anything)
+> is an early-alpha Rust application that inspects a website, desktop program, or game, has a coding agent build a new project from that inspection, and scores the build against the original until the gaps shrink. The same engine is exposed as about 320 CLI commands and MCP tools, and a clean-room mode refuses to read the target's source.
+
+### [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
+> is a CLI and agent skill that records what a program returns, prints, and writes, then has a coding agent port that unit to Rust and switches callers over only after a gate matches the recording. It covers TypeScript, JavaScript, Python, Go, and several other languages, and a recording can include outgoing HTTP, mail, and database dumps.
+
+### [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
+> is Anthropic's GitHub Action for running Claude Code on pull requests and issues: it answers mentions, applies requested edits, or runs a prompt you supply. The job runs on your own GitHub runner and can call Anthropic, Amazon Bedrock, Google Vertex AI, or Microsoft Foundry.
+
+### [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent)
+> is the community-maintained open-source pull-request reviewer that began as Qodo's PR-Agent, kept separate from Qodo's current review product. It posts describe, review, and free-form ask comments from a GitHub Action, a local CLI, or a webhook, on GitHub, GitLab, Bitbucket, Azure DevOps, and Gitea.
+
+### [get-bb/bb](https://github.com/get-bb/bb)
+> is an agentic IDE, still in active development, that you drive from a desktop app, a local web UI, a CLI, or an HTTP API, using a model CLI you have already authenticated. Work sits in threads you can watch, steer, or hand to another agent, and the application is built so it can operate and change itself.
+
+### [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm)
+> is a Rust sandbox fleet for agent workloads that holds far more sandboxes on one machine than could stay running, by freezing idle ones and snapshotting them to disk, then waking them when traffic arrives. One binary is the master, the node, and the web console, and each node runs gVisor containers or Firecracker microVMs.
+
+### [docker/docker-agent](https://github.com/docker/docker-agent)
+> is Docker's agent builder and runtime, shipped as a CLI plugin and defined entirely in YAML. Agents delegate to one another, call built-in tools or any MCP server, use a cloud model or Docker Model Runner, and can be pushed to an OCI registry and run from there.
+
+### [disler/claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery)
+> is a worked example of Claude Code hooks across session, prompt, tool, permission, subagent, and compaction events, including handlers that block dangerous shell commands and add context before a turn. It also wires subagents into a small validation loop. The repository was last updated in March 2026.
+
+### [dzhng/skills](https://github.com/dzhng/skills)
+> is a skill library for long unattended coding runs: map the remaining unknowns, slice a spec into pieces that can be checked on their own, let the agent implement, and return a ledger of decisions the spec left open. The files install into Claude Code, Codex, Cursor, and other skill-compatible harnesses.
+
+### [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)
+> is a detection pack for security teams watching agent-driven intrusion tools, with hunts and rules in KQL, Sigma, Suricata, Zeek, and YARA, plus a STIX indicator feed. Behavior rules target agent activity across frameworks, and each framework folder comes from a review of that project's source and public reporting.
+
+### [podman-container-tools/podman](https://github.com/podman-container-tools/podman)
+> is a tool for managing OCI containers, images, volumes, and pods on Linux, and on Mac and Windows through a Podman-managed virtual machine. It has no manager daemon, and it can run containers as an ordinary user so the container holds no privileges that user lacks, with resource isolation around the container or pod. That daemonless, rootless isolation is what makes it a fit sandbox for a coding agent.
+
+### [podman-container-tools/buildah](https://github.com/podman-container-tools/buildah)
+> is a command-line tool for building OCI and Docker images from a working container or from a Dockerfile, without root privileges and without a daemon. It follows a fork-exec model, and Podman uses its Go API when building images. Those rootless, daemonless builds are the image side of sandboxing a coding agent.

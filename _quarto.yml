@@ -77,6 +77,7 @@ book:
     - appendices/chapter-structure.qmd
     - part: "Digests"
     - digest/digest_index.qmd
+    - digest/2026-12-December-digest.qmd
     - digest/2026-11-November-digest.qmd
     - digest/2026-10-October-digest.qmd
     - part: "Notes"

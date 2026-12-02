@@ -27,4 +27,5 @@ abstract: "One video per line: publication date, title linked to https://www.you
 - 2025-02-02 [DeepSeek, China, OpenAI, NVIDIA, xAI, TSMC, Stargate, and AI Megaclusters | Lex Fridman Podcast #459](https://www.youtube.com/watch?v=_1f-o0nqpEI) — Lex Fridman — `_1f-o0nqpEI`
 - 2025-01-29 [DeepSeek vs. Open AI - The State of AI w/ Emad Mostaque & Salim Ismail | EP #146](https://www.youtube.com/watch?v=lY8Ja00PCQM) — Peter H. Diamandis — `lY8Ja00PCQM`
 - 2024-11-11 [Dario Amodei: Anthropic CEO on Claude, AGI & the Future of AI & Humanity | Lex Fridman Podcast #452](https://www.youtube.com/watch?v=ugvHCXCOmm4) — Lex Fridman — `ugvHCXCOmm4`
+- 2021-11-02 [HTC Job Execution with HTCondor](https://www.youtube.com/watch?v=jClTSf6DHZU) — OSG — `jClTSf6DHZU`
 - 2018-07-30 [Deep Learning State of the Art (2020)](https://www.youtube.com/watch?v=0VH1Lim8gL8) — Lex Fridman — `0VH1Lim8gL8`

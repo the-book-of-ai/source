@@ -77,9 +77,9 @@ Sections
   - Llama / Muse (Meta)
   - Qwen (Alibaba)
 - System One / Decision Models
- - [JEV (TypeSafe AI)](https://docs.typesafe.ai/models)
- - [Clef (Cloudflare)](https://cloudflare.com/)
- - [Clairic] (Cloudflare)](https://cloudflare.com/)
+  - [JEV (TypeSafe AI)](https://docs.typesafe.ai/models)
+  - [Clef (Cloudflare)](https://cloudflare.com/)
+  - [Clairic (Cloudflare)](https://cloudflare.com/)
 
 
 ## Model families and access

@@ -54,8 +54,8 @@ page-layout: full
 ### [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)
 > is a detection pack for security teams watching agent-driven intrusion tools, with hunts and rules in KQL, Sigma, Suricata, Zeek, and YARA, plus a STIX indicator feed. Behavior rules target agent activity across frameworks, and each framework folder comes from a review of that project's source and public reporting.
 
-### [containers/podman](https://github.com/containers/podman)
+### [podman-container-tools/podman](https://github.com/podman-container-tools/podman)
 > is a tool for managing OCI containers, images, volumes, and pods on Linux, and on Mac and Windows through a Podman-managed virtual machine. It has no manager daemon, and it can run containers as an ordinary user so the container holds no privileges that user lacks, with resource isolation around the container or pod. That daemonless, rootless isolation is what makes it a fit sandbox for a coding agent.
 
-### [containers/buildah](https://github.com/containers/buildah)
+### [podman-container-tools/buildah](https://github.com/podman-container-tools/buildah)
 > is a command-line tool for building OCI and Docker images from a working container or from a Dockerfile, without root privileges and without a daemon. It follows a fork-exec model, and Podman uses its Go API when building images. Those rootless, daemonless builds are the image side of sandboxing a coding agent.

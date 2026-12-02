@@ -1,0 +1,14 @@
+---
+page-layout: full
+---
+
+
+# December 2026 Digest {.unnumbered}
+
+## :newspaper: :fire: Breaking news
+- [Amazon releases Ergo, a 1.1T-parameter open-weights MoE model for coding and agents](https://www.aboutamazon.com/amazon-ergo), Dec 1
+- [NVIDIA unveils the Nemotron 4 open model family, with Nemotron 4 Super due in early 2027](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries), Dec 1
+- [OpenAI launches GPT-6.2 Cyber in early access on the API, Codex and Amazon Bedrock](https://x.com/OpenAI/status/2127922309256388620), Dec 1
+- [Anthropic brings redesigned Claude Projects, with one coordinator conversation running parallel threads, to Team and Enterprise in beta](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise), Dec 1
+- [NVIDIA and SpaceX announce Kyber Galaxy, a Vera Rubin NVL72 platform for orbital data centers](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex), Dec 1
+- [Google updates Antigravity's terms to allow calling the AGY harness from other harnesses](https://x.com/_mohansolo/status/2127598572006744189), Dec 1

@@ -6,6 +6,12 @@
 - [Anthropic brings redesigned Claude Projects, with one coordinator conversation running parallel threads, to Team and Enterprise in beta](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise), Dec 1
 - [NVIDIA and SpaceX announce Kyber Galaxy, a Vera Rubin NVL72 platform for orbital data centers](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex), Dec 1
 - [Google updates Antigravity's terms to allow calling the AGY harness from other harnesses](https://x.com/_mohansolo/status/2127598572006744189), Dec 1
+- [Z.ai releases GLM-5.4, its first flagship model built on a looped-layer Loop Transformer design, with a 1M-token context](https://x.com/Zai_org/status/2127978422441767192), Dec 1
+- [Ai2 releases MolmoWeb 2, fully open visual web agents (4B, 9B, 27B) trained with RL on live websites](https://x.com/allen_ai/status/2128163475713106245), Dec 2
+- [Google releases the Gemini 4 Live and Gemini 4 Live Translate real-time audio models in the Gemini API](https://x.com/GoogleDeepMind/status/2128176059686248660), Dec 2
+- [Jeff Dean's Discovery Loop raises a $1.2B seed round to automate science and engineering](https://x.com/JeffDean/status/2128148742809497633), Dec 2
+- [AWS AI Factories brings Claude and OpenAI models into customers' own data centers through Amazon Bedrock](https://x.com/OpenAI/status/2128193948124619259), Dec 2
+- [OpenAI and SpaceX agree to keep OpenAI models, including Astra, in Grok Build (formerly Cursor)](https://x.com/OpenAI/status/2128275305320399293), Dec 2
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -53,3 +59,33 @@
 
 ### [podman-container-tools/buildah](https://github.com/podman-container-tools/buildah)
 > is a command-line tool for building OCI and Docker images from a working container or from a Dockerfile, without root privileges and without a daemon. It follows a fork-exec model, and Podman uses its Go API when building images. Those rootless, daemonless builds are the image side of sandboxing a coding agent.
+
+### [morluto/rea](https://github.com/morluto/rea)
+> is an MCP server, CLI, and agent skill that lets a coding agent inspect a local application or binary and return evidence about how a feature works. It covers native binaries, JavaScript and Electron apps, .NET assemblies, and websites, and the analysis runs on the machine. Setup registers the server with the agent and can use an existing Hopper, Ghidra, IDA, or Kuna installation for native work.
+
+### [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
+> is Anthropic's open-source set of role-based plugins for Claude Cowork, also installable in Claude Code. Each of the 11 plugins bundles skills, slash commands, and MCP connectors for a job function such as sales, support, product, legal, or finance, and the files are markdown and JSON so a team can swap tools and add its own process.
+
+### [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
+> is Vercel's official collection of Agent Skills for coding agents, covering project cost and performance audits, React and Next.js guidance, docs review, and deploying to Vercel. The skills follow the agentskills.io format, and each change on main publishes a discovery index with one artifact per skill.
+
+### [cursor/plugins](https://github.com/cursor/plugins)
+> is Cursor's official plugin specification and marketplace repository: each plugin is a directory with a manifest, and the root lists them all. Official plugins cover agent workflows such as orchestrating cloud agents, iterative loops, pull-request review, and continual learning, alongside many third-party MCP integrations.
+
+### [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
+> is Jane Street's public export of the agent skills it uses internally, currently a single skill. The socratic-tutor skill turns an agent into a strict personal tutor that teaches one topic with a diagnostic, a leveled skill map, one question at a time, spaced review, and a final assessment.
+
+### [ai-timon/timon](https://github.com/ai-timon/timon)
+> is a desktop agent workstation that runs a team of agents on your machine using the CLI subscriptions you already have, such as Claude Code, Codex, or Copilot. An orchestrator splits work into tasks for a coder, a cross-model reviewer, and a merger, each in its own git worktree, and the agents ask before they push, publish, or delete anything.
+
+### [google-gemini/demolab](https://github.com/google-gemini/demolab)
+> is a library of Agent Skills from the Gemini team for coding agents. Its deep-research skill runs parallel subagents that search, check primary sources, and write a cited report, and the repo also includes a Gemini-tuned frontend design skill. The README reports that, in the authors' blind evaluations with Gemini 4, judges preferred deep-research output more than 90% of the time.
+
+### [cloudflare/agent-skills-discovery-rfc](https://github.com/cloudflare/agent-skills-discovery-rfc)
+> is a draft RFC (version 0.2.0, last updated March 12, 2026) for discovering Agent Skills at a predictable `/.well-known/agent-skills/` URL, following RFC 8615. An index.json lists each skill's name, description, artifact URL, and SHA-256 digest so an agent can find what an organization publishes without prior configuration.
+
+### [vulnex/vaso](https://github.com/vulnex/vaso)
+> is an agent-agnostic static security scanner for AI agent deployments, skills, and MCP servers. The README says it runs 380 checks across 27 agents plus MCP configs, and that it never executes the code it scans. Results can go to the terminal or to SARIF, and a GitHub Action can fail a job on findings.
+
+### [google-deepmind/onetwo](https://github.com/google-deepmind/onetwo)
+> is a Python library from Google DeepMind for building and evaluating LLM agents and RAG workflows. It offers a model-agnostic API, tool use including sandboxed Python, composable stateful agents, and helpers that build a document index and evaluate retrieval strategies, including agentic retrieval over MCP. The README notes this is not an official Google product.

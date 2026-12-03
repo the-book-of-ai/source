@@ -26,6 +26,12 @@ Sections
 - Image-generation models, including text-to-image and image-to-image systems
 - Decision or “System One” models, including calibrated-decision approaches
 
+### Open-source principles and sources
+
+[OpenWALDO](https://openwaldo.org) organizes AI openness around Weights, Artifacts, Licenses, Data, and
+Origin. Independent blogs, technical writing, research papers, and historical
+milestones provide context for following the field.
+
 ## AI Model Types
 
 - Large Language Models (LLM)
@@ -251,3 +257,6 @@ is an open-source, community-maintained database and API that standardizes techn
 - [SNAP - Stanford Large Network Dataset Collection](https://snap.stanford.edu/data/)
 - [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu/)
 - [USA Data Gov](https://data.gov/)
+
+### Abliteration and refusal-removal techniques 
+- Heretic and related model-modification tools

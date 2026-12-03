@@ -7,7 +7,7 @@
 
 ![IBM graphic asking Is AI Really Superintelligence? It introduces the topic of artificial intelligence and superintelligence.](/assets/images/IBM_Is_AI_Really_Superintelligence.jpg)
 
-
+{{< video https://youtu.be/0MvcuIrects?si=F-udYvz_CKCboj_O title="Is AI Really Superintelligence? ANI, AGI & ASI Explained" >}}
 
 ## From Chatbots to Agentic Engineering
 

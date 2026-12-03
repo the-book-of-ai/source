@@ -1,8 +1,11 @@
 ---
 page-layout: full
-date: last-modified
-date-format: iso
 ---
+
+::: {.callout-warning}
+This book is in rough draft status.
+:::
+
 
 # Main Page {.unnumbered}
 

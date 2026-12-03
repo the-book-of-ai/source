@@ -471,7 +471,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#licensing.-the-difference-between-open-weights-and-fully-open-models-like-olmo-plus-apache-style-licenses-versus-custom-ones-like-llamas." id="toc-licensing.-the-difference-between-open-weights-and-fully-open-models-like-olmo-plus-apache-style-licenses-versus-custom-ones-like-llamas." class="nav-link" data-scroll-target="#licensing.-the-difference-between-open-weights-and-fully-open-models-like-olmo-plus-apache-style-licenses-versus-custom-ones-like-llamas."><span class="header-section-number">1.6</span> Licensing. The difference between open weights and fully open models like Olmo, plus Apache-style licenses versus custom ones like Llama’s.</a></li>
   <li><a href="#fine-tuning-and-distillation.-lora-and-when-adapting-a-model-beats-prompting-it." id="toc-fine-tuning-and-distillation.-lora-and-when-adapting-a-model-beats-prompting-it." class="nav-link" data-scroll-target="#fine-tuning-and-distillation.-lora-and-when-adapting-a-model-beats-prompting-it."><span class="header-section-number">1.7</span> Fine-tuning and distillation. LoRA and when adapting a model beats prompting it.</a></li>
   <li><a href="#model-lifecycle.-versioning-deprecations-and-pinning-a-model-version-so-an-agent-behaves-the-same-over-time." id="toc-model-lifecycle.-versioning-deprecations-and-pinning-a-model-version-so-an-agent-behaves-the-same-over-time." class="nav-link" data-scroll-target="#model-lifecycle.-versioning-deprecations-and-pinning-a-model-version-so-an-agent-behaves-the-same-over-time."><span class="header-section-number">1.8</span> Model lifecycle. Versioning, deprecations, and pinning a model version so an agent behaves the same over time.</a></li>
-  <li><a href="#types-of-ai-models" id="toc-types-of-ai-models" class="nav-link" data-scroll-target="#types-of-ai-models"><span class="header-section-number">1.9</span> Types of AI Models</a></li>
+  <li><a href="#types-of-ai-models" id="toc-types-of-ai-models" class="nav-link" data-scroll-target="#types-of-ai-models"><span class="header-section-number">1.9</span> Types of AI Models</a>
+  <ul class="collapse">
+  <li><a href="#open-source-principles-and-sources" id="toc-open-source-principles-and-sources" class="nav-link" data-scroll-target="#open-source-principles-and-sources"><span class="header-section-number">1.9.1</span> Open-source principles and sources</a></li>
+  </ul></li>
   <li><a href="#ai-model-types" id="toc-ai-model-types" class="nav-link" data-scroll-target="#ai-model-types"><span class="header-section-number">1.10</span> AI Model Types</a></li>
   <li><a href="#model-families-and-access" id="toc-model-families-and-access" class="nav-link" data-scroll-target="#model-families-and-access"><span class="header-section-number">1.11</span> Model families and access</a></li>
   <li><a href="#evaluation-and-training-data" id="toc-evaluation-and-training-data" class="nav-link" data-scroll-target="#evaluation-and-training-data"><span class="header-section-number">1.12</span> Evaluation and training data</a></li>
@@ -490,6 +493,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#pretraining-corpora" id="toc-pretraining-corpora" class="nav-link" data-scroll-target="#pretraining-corpora"><span class="header-section-number">1.16.1</span> Pretraining Corpora</a></li>
   <li><a href="#post-training-and-agent-datasets" id="toc-post-training-and-agent-datasets" class="nav-link" data-scroll-target="#post-training-and-agent-datasets"><span class="header-section-number">1.16.2</span> Post-Training and Agent Datasets</a></li>
   <li><a href="#general-dataset-sources" id="toc-general-dataset-sources" class="nav-link" data-scroll-target="#general-dataset-sources"><span class="header-section-number">1.16.3</span> General Dataset Sources</a></li>
+  <li><a href="#abliteration-and-refusal-removal-techniques" id="toc-abliteration-and-refusal-removal-techniques" class="nav-link" data-scroll-target="#abliteration-and-refusal-removal-techniques"><span class="header-section-number">1.16.4</span> Abliteration and refusal-removal techniques</a></li>
   </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/the-book-of-ai/source/edit/main/chapters/02-models.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/the-book-of-ai/source/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -556,6 +560,10 @@ ul.task-list li input[type="checkbox"] {
 <li>Image-generation models, including text-to-image and image-to-image systems</li>
 <li>Decision or “System One” models, including calibrated-decision approaches</li>
 </ul>
+<section id="open-source-principles-and-sources" class="level3" data-number="1.9.1">
+<h3 data-number="1.9.1" class="anchored" data-anchor-id="open-source-principles-and-sources"><span class="header-section-number">1.9.1</span> Open-source principles and sources</h3>
+<p><a href="https://openwaldo.org">OpenWALDO</a> organizes AI openness around Weights, Artifacts, Licenses, Data, and Origin. Independent blogs, technical writing, research papers, and historical milestones provide context for following the field.</p>
+</section>
 </section>
 <section id="ai-model-types" class="level2" data-number="1.10">
 <h2 data-number="1.10" class="anchored" data-anchor-id="ai-model-types"><span class="header-section-number">1.10</span> AI Model Types</h2>
@@ -940,6 +948,12 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://snap.stanford.edu/data/">SNAP - Stanford Large Network Dataset Collection</a></li>
 <li><a href="https://archive.ics.uci.edu/">UC Irvine Machine Learning Repository</a></li>
 <li><a href="https://data.gov/">USA Data Gov</a></li>
+</ul>
+</section>
+<section id="abliteration-and-refusal-removal-techniques" class="level3" data-number="1.16.4">
+<h3 data-number="1.16.4" class="anchored" data-anchor-id="abliteration-and-refusal-removal-techniques"><span class="header-section-number">1.16.4</span> Abliteration and refusal-removal techniques</h3>
+<ul>
+<li>Heretic and related model-modification tools</li>
 </ul>
 
 
@@ -1487,8 +1501,8 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Inspired by the entire AI community</p>
-</div>   
+      &nbsp;
+    </div>   
     <div class="nav-footer-center">
       &nbsp;
     <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/the-book-of-ai/source/edit/main/chapters/02-models.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/the-book-of-ai/source/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>

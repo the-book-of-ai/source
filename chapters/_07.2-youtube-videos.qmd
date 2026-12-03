@@ -10,6 +10,7 @@ abstract: "One video per line: publication date, title linked to https://www.you
 
 (Sorted by Publication Date ↓)
 
+- 2026-12-01 [Someone Just Unlocked NVIDIA’s GPUs on Linux](https://www.youtube.com/watch?v=8ughEQWZmUc) — SavvyNik — `8ughEQWZmUc`
 - 2026-11-02 [NVIDIA Just Built an Ollama Killer](https://www.youtube.com/watch?v=QrQruGQscrA) — Bruno Vega — `QrQruGQscrA`
 - 2026-10-29 [You're Using AI Skills Wrong (I Was Too)](https://www.youtube.com/watch?v=TpYBwkhy9JY) — Chris Titus Tech — `TpYBwkhy9JY`
 - 2026-10-22 [Top 5 AI Building Blocks Every Engineer Should Know](https://www.youtube.com/watch?v=Dddv7P_k60o) — ByteByteGo — `Dddv7P_k60o`

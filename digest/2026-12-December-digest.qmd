@@ -12,6 +12,12 @@ page-layout: full
 - [Anthropic brings redesigned Claude Projects, with one coordinator conversation running parallel threads, to Team and Enterprise in beta](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise), Dec 1
 - [NVIDIA and SpaceX announce Kyber Galaxy, a Vera Rubin NVL72 platform for orbital data centers](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex), Dec 1
 - [Google updates Antigravity's terms to allow calling the AGY harness from other harnesses](https://x.com/_mohansolo/status/2127598572006744189), Dec 1
+- [Z.ai releases GLM-5.4, its first flagship model built on a looped-layer Loop Transformer design, with a 1M-token context](https://x.com/Zai_org/status/2127978422441767192), Dec 1
+- [Ai2 releases MolmoWeb 2, fully open visual web agents (4B, 9B, 27B) trained with RL on live websites](https://x.com/allen_ai/status/2128163475713106245), Dec 2
+- [Google releases the Gemini 4 Live and Gemini 4 Live Translate real-time audio models in the Gemini API](https://x.com/GoogleDeepMind/status/2128176059686248660), Dec 2
+- [Jeff Dean's Discovery Loop raises a $1.2B seed round to automate science and engineering](https://x.com/JeffDean/status/2128148742809497633), Dec 2
+- [AWS AI Factories brings Claude and OpenAI models into customers' own data centers through Amazon Bedrock](https://x.com/OpenAI/status/2128193948124619259), Dec 2
+- [OpenAI and SpaceX agree to keep OpenAI models, including Astra, in Grok Build (formerly Cursor)](https://x.com/OpenAI/status/2128275305320399293), Dec 2
 
 ## :toolbox: Agentic Engineering Tools
 

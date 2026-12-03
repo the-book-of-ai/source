@@ -87,7 +87,8 @@ pull request against `the-book-of-ai/source`. Never push to `main`.
     `references.bib`. Message: `Add YouTube source: VIDEO_ID (Title)`.
     Check `git status` so no VTT, audio, or render output slips in.
 13. **Open the PR.** Push `youtube/VIDEO_ID` and open a PR against `main`
-    titled `Add YouTube source: Title (VIDEO_ID)`. The body lists:
+    titled `Add YouTube source: Title (VIDEO_ID)`. Apply the existing
+    `video` label to that pull request. The body lists:
     - the watch URL, the channel, and the upload date
     - the transcript `method` and `caption_source`, or `null` with the
       methods tried and the UTC time

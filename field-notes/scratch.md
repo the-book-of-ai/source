@@ -14,7 +14,7 @@ Inside your `DavidGeeraerts/AI` repository, you will create a `blocks/` director
 AI/
 ├── _quarto.yml
 ├── chapters/
-│   ├── 01-introduction.qmd
+│   ├── 00-introduction.qmd
 │   └── 05-building-a-working-stack.qmd    <-- The Master File
 ├── blocks/
 │   ├── ch05_block_0_preflight.qmd

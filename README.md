@@ -10,6 +10,8 @@
 
 ---
 
+> “As AI continues to spread through your lives, you will find that controlling the models you use gradually transforms from an issue of Free Speech into an issue of Free Thought. AI will be the lens through which you see the world, not just a tool for getting things done. The fight for the ability to shape that lens yourself is nothing less than the fight for the humanity in you.” ~Philipp Emanuel Weidmann (p-e-w)
+
 > "GPU sovereignty is the new second amendment" ~DHH
 
 > "Not all benchmarks lie, but all liars benchmark"
@@ -18,7 +20,7 @@
 
 ## Objective
 
-Be the Oracle of AI, specifically for agentic engineering, providing the knowledge to create a toolkit for LLM sovereignty.
+***Be the Oracle of AI, specifically for agentic engineering, providing the knowledge to create a toolkit for LLM sovereignty.***
 
 ## Start Here (What's Ready Now)
 
@@ -39,7 +41,11 @@ The framework is there, but the content is still being written. The book is a wo
 :book: [Read The Book of AI online](https://the-book-of-ai.github.io/source)
 
 - :books: [Chapter Overview](https://the-book-of-ai.github.io/source/appendices/chapter-structure.html)
-- 
+
+#### Notes
+
+*Currently PDF & EPUB are disabled as render output to keep updates fast.*
+
 ---
 
 ## :snail: Book Progress
@@ -47,6 +53,10 @@ The framework is there, but the content is still being written. The book is a wo
 ### Current Focus
 
 - Working on agent workflow for YouTube transcripts that will also feed the search function in [Youtube Feed Dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/).
+- Still working on the structure of the book. It feels close to having a solid foundation.
+  - use of includes
+  - use of callouts
+  - use of mermaid diagrams
 
 ### Status chart
 
@@ -59,8 +69,8 @@ The framework is there, but the content is still being written. The book is a wo
 | Chapter 4                         | Agents and Harnesses     | draft    | :red_circle:    |
 | Chapter 5                         | Building a working stack | notes    | :red_circle:    |
 | Chapter 7                         | Resources                | review   | :red_circle:    |
-| Appendix-Glossary                 | Glossary                 | revising | :green_circle:  |
-| Appendix-AI-Tools                 | AI-Tools                 | draft    | :green_circle:  |
+| Appendix-Glossary                 | Glossary                 | revising | :yellow_circle: |
+| Appendix-AI-Tools                 | AI-Tools                 | draft    | :yellow_circle: |
 | Appendix-Prompt Engineering Notes | Prompt Engineering Notes | final    | :red_circle:    |
 | Appendix-Digest Catalog           | Digest Catalog           | draft    | :red_circle:    |
 | Appendix-Bibliography             | Bibliography             | draft    | :yellow_circle: |

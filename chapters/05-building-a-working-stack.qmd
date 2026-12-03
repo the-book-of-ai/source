@@ -1,7 +1,3 @@
----
-
----
-
 # Building an Agentic Engineering Working Stack
 
 

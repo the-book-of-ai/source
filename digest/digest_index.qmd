@@ -3,17 +3,11 @@
 ## :date: Checked daily
 
 - [X List for Agentic Engineering](https://x.com/i/lists/2113733734537)
-- [YouTube Feed for Agentic Engineering](https://github.com/DavidGeeraerts/youtube-feed-dashboard-ai)
-
-## :calendar: Checked weekly
-
-- [Youtube](https://www.youtube.com)
-
+- [YouTube Feed for Agentic Engineering](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai)
 
 ## :spiral_calendar: Checked monthly
 
 - [Best of Agent Harness](https://ryanalberts.github.io/best-of-Agent-Harnesses/)
-
 
 ## Digest Catalog
 

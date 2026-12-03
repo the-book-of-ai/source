@@ -1,11 +1,6 @@
----
-title: Top 10 Coding LLMs
-page-layout: full
-date: last-modified
-date-format: iso
----
+::: {.callout-tip collapse="true"}
 
-# Top Coding Agents: AA Coding Agent Index v2.1
+## Top Coding Agents: AA Coding Agent Index v2.1
 
 | Rank | Configuration    | Model (effort)                        | AA Index | FrontierCode 2.0 | FC Rank | Terminal-Bench 4.1 | SWE-Atlas QnA |
 |------|------------------|---------------------------------------|----------|------------------|---------|--------------------|---------------|
@@ -26,3 +21,5 @@ date-format: iso
 | 15   | Antigravity CLI  | Gemini 4 Hydrogen (xhigh)             | 52.3     | 37               | 12      | 60                 | 60            |
 
 Sources: [AA Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents) component scores (whole numbers, Nov 25, 2026); one-decimal Index values from the [Nov 19 snapshot](https://myaidaily.net/coding-agents/). FC Rank is among these 15 rows.
+
+:::

@@ -1,9 +1,3 @@
----
-
-
-
----
-
 # Miscellaneous Tools and Supporting Infrastructure
 
 Useful supporting tools improve understanding, model selection, and day-to-day

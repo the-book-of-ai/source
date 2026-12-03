@@ -55,8 +55,8 @@ website:
         menu:
           - text: "00 - Index"
             href: "index.qmd"
-          - text: "01 - Introduction"
-            href: "chapters/01-introduction.qmd"
+          - text: "00 - Introduction"
+            href: "chapapters/00-introduction.qmd"
           - text: "02 - Models"
             href: "chapters/02-models.qmd"
           - text: "03 - Running a Model"

@@ -1,4 +1,7 @@
-# How the Book Is Organized {.unnumbered}
+::: {.callout-tip collapse="true"}
+
+
+## How the Book Is Organized
 
 *The Book of AI* is a practical guide to agentic engineering: understanding the parts of an AI system, choosing them deliberately, and assembling them into useful, controllable stacks. It is written for engineers and technical practitioners who want more than a catalog of products or model rankings.
 
@@ -42,7 +45,7 @@ AI/
 ├── ieee.csl
 ├── scratch.md                  # Working notes
 ├── chapters/
-│   ├── 01-introduction.qmd
+│   ├── 00-introduction.qmd
 │   ├── 02-models.qmd
 │   ├── 03-running-a-model.qmd
 │   ├── 04-agents-and-harnesses.qmd
@@ -116,3 +119,4 @@ claims.yml
                        │
                        └── chapters/04-agents-and-harnesses.qmd
 ```
+:::

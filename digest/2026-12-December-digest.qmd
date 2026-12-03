@@ -1,10 +1,4 @@
----
-page-layout: full
----
-
-
 # December 2026 Digest {.unnumbered}
-
 ## :newspaper: :fire: Breaking news
 - [Amazon releases Ergo, a 1.1T-parameter open-weights MoE model for coding and agents](https://www.aboutamazon.com/amazon-ergo), Dec 1
 - [NVIDIA unveils the Nemotron 4 open model family, with Nemotron 4 Super due in early 2027](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries), Dec 1

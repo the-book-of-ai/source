@@ -1,7 +1,3 @@
----
-
----
-
 # Agents and Harnesses
 
 - **An agent** is the autonomous actor — the thing that reasons, plans, uses tools, remembers, and pursues goals over multiple steps.
@@ -59,7 +55,7 @@ several of those coding harnesses at once.
 
 ## Agentic development environments
 
-An [{{< glossary "(ADE) Agentic Development Environment" popup="hover" >}}](https://davidgeeraerts.github.io/AI/appendices/glossary.html#ade-agentic-development-environment) runs, supervises, and orchestrates several coding agents in parallel. Claude Code, Codex, and OpenCode stay the agents. The ADE gives each task a session, often its own git worktree, and a terminal or desktop pane where you watch it. [{{< glossary "Agent orchestration" popup="hover" >}}](https://davidgeeraerts.github.io/AI/appendices/glossary.html#agent-orchestration) here means that supervision. It is the same category of app, not an agent SDK and not the editor you type in.
+An [{{< glossary "(ADE) Agentic Development Environment" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#ade-agentic-development-environment) runs, supervises, and orchestrates several coding agents in parallel. Claude Code, Codex, and OpenCode stay the agents. The ADE gives each task a session, often its own git worktree, and a terminal or desktop pane where you watch it. [{{< glossary "Agent orchestration" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#agent-orchestration) here means that supervision. It is the same category of app, not an agent SDK and not the editor you type in.
 
 [SpyNEL](https://github.com/agent0ai/spynel), already named below, drives Codex, Claude Code, and other harnesses from one chat (and from Telegram or WhatsApp). Its README does not describe per-task worktrees, so it is not a row in this table.
 

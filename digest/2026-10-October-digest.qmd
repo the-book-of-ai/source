@@ -1,7 +1,3 @@
----
-page-layout: full
----
-
 # October 2026 Digest {.unnumbered}
 
 ## :newspaper: Summary: General AI vibe for October 2026

@@ -1,3 +1,4 @@
+::: {.callout-tip collapse="true"}
 ## NVIDIA Working Stack
 
 Describe the NVIDIA-based stack here.
@@ -8,3 +9,5 @@ Describe the NVIDIA-based stack here.
 - Inference runtime
 - Agent harness
 - Security and governance
+
+:::

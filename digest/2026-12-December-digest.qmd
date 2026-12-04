@@ -132,3 +132,12 @@
 
 ### [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
 > is AWS's official toolkit of MCP servers, skills, and plugins that help coding agents build, deploy, and manage applications on AWS. It works with Claude Code, Codex, Cursor, Devin, Kiro, and the AWS CLI.
+
+### [juanfont/headscale](https://github.com/juanfont/headscale)
+> is an open-source, self-hosted implementation of the Tailscale control server. It coordinates one tailnet by exchanging WireGuard public keys, assigning node addresses, and applying access policy, so the network can run without Tailscale's hosted control plane. A self-hosted tailnet gives distributed access to infrastructure such as local models.
+
+### [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
+> is a clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs. It is built as a drop-in replacement for NVIDIA's proprietary kernel driver while working with unmodified NVIDIA userspace, including CUDA and llama.cpp.
+
+### [Osmantic/ODS](https://github.com/Osmantic/ODS)
+> is a one-command installer and control plane that turns a PC, Mac, or Linux box into a private local AI server. It detects the GPU, picks a model for the hardware, and starts a pre-wired stack for local inference, chat, and agents, including an agent policy engine that audits and governs autonomous tool calls.

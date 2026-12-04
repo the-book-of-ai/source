@@ -3702,5 +3702,24 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "exa-labs/exa-mcp-server",
+    "url": "https://github.com/exa-labs/exa-mcp-server",
+    "description": "Exa MCP for web search and web crawling!",
+    "stars": 5298,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2024-11-27",
+    "date_found": "2026-12-04",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Exa's official MCP server, connecting agents to Exa for web search, page fetching, and multi-step research. Hosted endpoint: https://mcp.exa.ai/mcp. Default tools are web_search_exa (search and return clean content) and web_fetch_exa (read URLs as markdown). Optional tools are agent_run (Exa Agent: multi-step research, list-building, enrichment, structured output) and web_search_advanced_exa (filters, domains, dates, highlights, summaries, subpage crawling). The repo also ships agent skills (search and exa-agent) and is packaged as an Agent Plugin, with official installs for Claude and for Codex/ChatGPT. Site submitted by David: https://exa.ai/. Relevant to agentic engineering as a search and page-reading tool for agents, in the same role as firecrawl/firecrawl-mcp-server (#248).",
+    "novel": "A hosted search index built for agents. Search can return highlights, excerpts chosen to keep the text passed to a model small, and one API covers both low-latency search and deeper research with citations. The homepage says Exa 3.0 leads agentic-search benchmarks BrowseComp, DSQA, and WideSearch against Perplexity, Brave, and Parallel; those comparisons are Exa's own published figures.",
+    "strength": "Official MCP server from Exa, MIT, TypeScript, about 5.3k stars and 417 forks, created 2024-11-27, pushed 2026-12-02. Works with Cursor, Claude, Codex/ChatGPT, Grok Build, Gemini CLI, and other MCP clients. Search and fetch can be tried without an API key, at a free rate limit. Caveats: the index and APIs are a hosted commercial service; keyless MCP access is rate-limited and the docs say it needs an IPv4 connection directly to https://mcp.exa.ai/mcp; Exa Agent requires OAuth or an API key and is billed; no GitHub releases or tags.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/289",
+    "labels": [
+      "repository"
+    ]
   }
 ]

@@ -86,7 +86,7 @@ At its core, Agentic AI is a type of AI that’s all about autonomy. This means 
 
 > is a fundamental algorithm in the training of artificial neural networks. It is used to update the weights of the network in order to minimize the error between the predicted output and the actual output. Backpropagation works by calculating the gradient of the loss function with respect to each weight in the network, and then using this gradient to update the weights in the direction that reduces the error. This process is repeated iteratively until the network converges to a set of weights that minimize the error.
 
-### Bagging
+### [Bagging](https://grokipedia.com/page/Bootstrap_aggregating)
 > is an ensemble learning technique that combines multiple models to improve predictive performance. Bagging, short for bootstrap aggregating, involves training each model on a random subset of the training data with replacement. The final prediction is made by aggregating the predictions of all models, such as taking the average for regression tasks or voting for classification tasks. Bagging helps reduce [overfitting](#overfitting) and improve the stability and accuracy of the model.
 
 ### [Bayesian Optimization](https://grokipedia.com/page/Bayesian_optimization)
@@ -98,7 +98,7 @@ At its core, Agentic AI is a type of AI that’s all about autonomy. This means 
 ### (BERT) [Bidirectional Encoder Representations from Transformers](https://grokipedia.com/page/BERT_(language_model))
 > is a pre-trained language model developed by Google that uses a transformer architecture to learn bidirectional representations of text. BERT is trained on a large corpus of text data using unsupervised learning, allowing it to capture deep contextual relationships between words and phrases. BERT has been widely adopted in natural language processing tasks, such as question answering, text classification, and named entity recognition, due to its ability to generate high-quality contextual embeddings.
 
-### (BitFit) Bias-Term Fine-Tuning
+### (BitFit) [Bias-Term Fine-Tuning](https://grokipedia.com/page/BitFit)
 > freezes every weight matrix and trains only the bias terms, plus the task head when there is one. On a BERT-scale model that is a small slice of the parameters, often under a tenth of a percent, and inference cost does not change because nothing new is added. Many recent decoder models are built without bias terms, so BitFit has nothing to train unless the architecture actually has them. See also: [LoRA](#lora-low-rank-adaptation), [Fine-tuning](#fine-tuning).
 
 ### (BM25) [Best Matching 25](https://grokipedia.com/page/Okapi_BM25)
@@ -736,7 +736,7 @@ Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs), which
 ### Federated Tuning
 > fine-tunes a shared model when the examples cannot be pooled. Each client runs its update on local data, and a server aggregates those updates — often the [LoRA](#lora-low-rank-adaptation) or [adapter](#adapter-tuning) deltas — into the next shared copy. It is [federated learning](#federated-learning) used as the fine-tuning procedure. See also: [Federated Learning](#federated-learning), [Fine-tuning](#fine-tuning).
 
-### Fine-tuning
+### [Fine-tuning](https://grokipedia.com/page/Fine-tuning_(deep_learning))
 > is a technique used in transfer learning to adapt a pre-trained model to a specific task or dataset. Fine-tuning involves updating the parameters of the pre-trained model by training it on new data related to the target task. This process allows the model to leverage the knowledge learned from the pre-training phase and improve its performance on the new task.
 
 ### [Foundation model](https://grokipedia.com/page/Foundation_model)
@@ -811,7 +811,7 @@ gradient, aiming to minimize the cost function.
 >  refers to instances where the model generates information that is not based on the input data or real-world facts. Essentially, the AI "makes up" details or provides incorrect information confidently. This can happen for various reasons, such as limitations in the training data, the model's architecture, or the way it processes and interprets information.
 > Hallucinations can be problematic, especially in applications where accuracy is crucial, like medical diagnosis or legal advice. Researchers are continuously working on improving AI models to reduce the occurrence of hallucinations and ensure more reliable outputs.
 
-### Harness
+### [Harness](https://grokipedia.com/page/Agent_harness)
 > is the runtime and scaffolding around a language model that turns it into a working agent. It manages the agent loop, system prompts, tool execution, permissions, retries, state, memory, stopping rules, and outputs. The model provides intelligence; the harness provides the chassis that makes that intelligence reliable and controllable.
 
 **The harness determines:**
@@ -844,10 +844,10 @@ A good harness (Hermes, OpenClaw, goose, etc.) dramatically changes what kind of
 
 ## I
 
-### Idempotency
+### [Idempotency](https://grokipedia.com/page/Idempotence)
 > is the property of an operation whose intended effect is the same when it is repeated as when it is performed once. It matters when an agent retries a tool call after a timeout: an idempotent operation, or an idempotency key supported by the service, can help prevent duplicate effects such as repeated payments.
 
-### ik_llama.cpp
+### [ik_llama.cpp](https://grokipedia.com/page/ik_llamacpp)
 > is a [llama.cpp](https://github.com/ggml-org/llama.cpp) fork ([ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)) with newer quantization types and faster CPU and hybrid CPU/GPU inference. Its fully functional compute backends are CPU and CUDA.
 
 ### [Inference](https://grokipedia.com/page/Inference)
@@ -925,7 +925,7 @@ _Summary based on [What Is a KV Cache?](https://decagon.ai/glossary/what-is-a-kv
 ### [Learning Rate](https://grokipedia.com/page/Learning_rate)
 > is a hyperparameter in machine learning that controls the step size or rate at which the model's parameters are updated during training. The learning rate determines how quickly the model learns from the training data and adjusts its parameters to minimize the loss function. Setting an appropriate learning rate is crucial for training stable and accurate machine learning models.
 
-### Least privilege
+### [Least privilege](https://grokipedia.com/page/Principle_of_least_privilege)
 > is the practice of granting an agent and its tools only the access needed for their tasks, for only as long as needed. For example, an agent that only inspects a repository can use read-only access rather than permission to modify files or deploy changes.
 
 ### Lightweight Models
@@ -1139,7 +1139,7 @@ Key Features of Mixture of Experts (MoE) Models:
 
 ## O
 
-### Observability
+### [Observability](https://grokipedia.com/page/Observability_(software))
 > is the ability to understand a system's behavior from evidence such as logs, traces, and metrics. For agents, this can include tool calls and results, errors, timing, and resource use, helping operators diagnose failures and review actions. Recorded data should be handled with appropriate privacy and access controls.
 
 ### [Ollama](https://grokipedia.com/page/Ollama)
@@ -1170,7 +1170,7 @@ Key Features of Mixture of Experts (MoE) Models:
 
 ## P
 
-### P-Tuning
+### [P-Tuning](https://grokipedia.com/page/P-Tuning)
 > trains continuous prompt embeddings while the model weights stay frozen. The embeddings may sit anywhere in the input, including between stretches of real text, and a small prompt encoder (an LSTM or a short MLP in the original setup) produces them so the optimization stays stable. P-Tuning v2 places a continuous prompt at every transformer layer, which brings it close to [prefix tuning](#prefix-tuning) and extends the idea from generation to natural-language understanding. See also: [Soft Prompts](#soft-prompts), [Prefix Tuning](#prefix-tuning).
 
 ### Pickle (broken)
@@ -1197,7 +1197,7 @@ Key Features of Mixture of Experts (MoE) Models:
 1. Increased computational complexity: Since PReLU involves a learnable parameter (α), it introduces additional parameters that need to be optimized during training, potentially increasing computational complexity and memory requirements.
 2. Training instability: In some cases, the optimization of α during training might lead to unstable learning dynamics or slow convergence.
 
-### Prompt injection
+### [Prompt injection](https://grokipedia.com/page/prompt-injection)
 > is an attempt to influence an AI system's behavior through instructions embedded in input, such as a user message, retrieved document, web page, or tool result. In an agent workflow, such content may try to redirect the agent or induce unauthorized tool use. Treating external content as data rather than trusted instructions and enforcing permissions outside the model help reduce the risk.
 
 ### [Prompt Engineering](https://grokipedia.com/page/Prompt_engineering)
@@ -1318,7 +1318,7 @@ mechanisms, and reversible attention.
 ### ReAct
 > (Reason + Act) is a prompting and control pattern in which the model interleaves explicit reasoning steps with actions (tool calls). The typical cycle is Thought → Action → Observation, repeated until the goal is reached. It is one of the foundational patterns underlying modern agent loops.
 
-### (RSI) Recursive Self-Improvement
+### (RSI) [Recursive Self-Improvement](https://grokipedia.com/page/Recursive_self-improvement)
 > is a process in which an AI system helps improve its own capabilities, for example by proposing and testing changes to its software, training methods, or model design. The improved system can then contribute to further improvements. A faster or runaway cycle is a hypothetical possibility, not an automatic result; progress depends on evaluation, resources, and human or system oversight.
 
 ### (ReLU) Rectified Linear Unit
@@ -1332,7 +1332,7 @@ mechanisms, and reversible attention.
 ### (RL) [Reinforcement Learning](https://grokipedia.com/page/Reinforcement_learning)
 > is a machine learning paradigm that involves training agents to make sequential decisions in an environment to maximize a reward signal. Reinforcement learning models learn through trial and error, exploring different actions and learning from the feedback received from the environment. Reinforcement learning is used in applications such as game playing, robotics, and autonomous systems.
 
-### (RLAIF) Reinforcement learning from AI feedback
+### (RLAIF) [Reinforcement learning from AI feedback](https://grokipedia.com/page/Reinforcement_Learning_from_AI_Feedback)
 > follows the [RLHF](#rlhf-reinforcement-learning-from-human-feedback) loop — sample answers, fit a reward from ranked pairs, optimize the policy — with the rankings written by a model. The judge can be prompted with a rubric or a written constitution; [Constitutional AI](#constitutional-ai) is the version that trains harmlessness this way. The judge's errors become the training signal, so the rubric and the judge model are part of the method. See also: [RLHF](#rlhf-reinforcement-learning-from-human-feedback), [DPO](#dpo-direct-preference-optimization).
 
 ### RLCD ([Reinforcement Learning for Calibrated Decisions](https://grokipedia.com/page/Reinforcement_Learning_for_Calibrated_Decision-Making))
@@ -1396,7 +1396,7 @@ improvement and innovation. However, this race also raises important questions a
 
 ## S
 
-### Sandbox
+### [Sandbox](https://grokipedia.com/page/Sandbox_(computer_security))
 > is an isolated execution environment that limits what code or tools can access or affect. Depending on its configuration, it can restrict filesystem access, network access, and privileges. A sandbox reduces exposure but is not a guarantee of safety; its boundaries and permissions still need to be checked.
 
 ### [Singularity](https://singularity-hpc.readthedocs.io/)
@@ -1603,13 +1603,13 @@ that are both agreeable and truthful, enhancing their utility and user satisfact
    An extension of TF-IDF that incorporates document length normalization and term frequency saturation, making it more robust for retrieval tasks.
 
 
-### Tool calling
+### [Tool calling](https://grokipedia.com/page/tool-calling-ai)
 > is the process by which a model requests an operation using a tool's defined interface and arguments. The surrounding harness decides whether to execute the request, runs the tool if permitted, and can return the result or error to the model for its next step.
 
 ### Tokenization
 > is the process of breaking down text data into smaller units called tokens. Tokens can be words, subwords, or characters, depending on the tokenization strategy used. Tokenization is a crucial step in natural language processing tasks, such as text classification, named entity recognition, and machine translation.
 
-### Trust boundary
+### [Trust boundary](https://grokipedia.com/page/Trust_boundary)
 > is a boundary between components or sources with different levels of authority or access. In an agent workflow, a retrieved page or tool result may contain useful data without being authorized to change the agent's instructions or permissions. Crossing the boundary safely requires validation and enforcement by the surrounding system.
 
 ### [Transfer Learning](https://grokipedia.com/page/Transfer_learning)

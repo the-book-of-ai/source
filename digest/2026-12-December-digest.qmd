@@ -12,6 +12,13 @@
 - [Jeff Dean's Discovery Loop raises a $1.2B seed round to automate science and engineering](https://x.com/JeffDean/status/2128148742809497633), Dec 2
 - [AWS AI Factories brings Claude and OpenAI models into customers' own data centers through Amazon Bedrock](https://x.com/OpenAI/status/2128193948124619259), Dec 2
 - [OpenAI and SpaceX agree to keep OpenAI models, including Astra, in Grok Build (formerly Cursor)](https://x.com/OpenAI/status/2128275305320399293), Dec 2
+- [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back U.S. guidance urging a fast move to post-quantum cryptography](https://x.com/Cloudflare/status/2128331729010115041), Dec 2
+- [OpenBMB releases MiniCPM5-15B-A2.5B, an open MoE model for on-device agents](https://x.com/OpenBMB/status/2128481966773452987), Dec 3
+- [Baseten raises a $3B Series G at a $30B valuation](https://x.com/baseten/status/2128523893447250426), Dec 3
+- [Google DeepMind releases MedGemma 2, a multimodal open health model built on Gemma 4](https://x.com/GoogleDeepMind/status/2128536778009108496), Dec 3
+- [Cognition raises over $3B at a $78B valuation](https://x.com/cognition/status/2128555235354292489), Dec 3
+- [Anthropic's Terraform provider enters public beta, managing Claude Managed Agents, workspaces and members as code](https://x.com/ClaudeDevs/status/2128621163396088106), Dec 3
+- [Alibaba releases Qwen4-35B-A3B, an Apache 2.0 open-weight multimodal MoE (3B active) with a native 1M-token context](https://x.com/Alibaba_Qwen/status/2128672205282435077), Dec 3
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -89,3 +96,39 @@
 
 ### [google-deepmind/onetwo](https://github.com/google-deepmind/onetwo)
 > is a Python library from Google DeepMind for building and evaluating LLM agents and RAG workflows. It offers a model-agnostic API, tool use including sandboxed Python, composable stateful agents, and helpers that build a document index and evaluate retrieval strategies, including agentic retrieval over MCP. The README notes this is not an official Google product.
+
+### [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)
+> is an automation hub that lets command-line agents such as Claude Code and Codex pick up background work from events like cron jobs, GitHub issues, and error reports, and follow it through without someone watching the terminal. When the agent is unsure, it sends a decision card to a chat app and resumes the same session after the human answers.
+
+### [xerj-org/xerj](https://github.com/xerj-org/xerj)
+> is an AI-native search engine and MCP server shipped as one Rust binary that indexes code, docs, logs, and other data for agents. It turns a question into a small query program over stored facts and returns quoted spans, or UNKNOWN when the data cannot support an answer and CONFLICT when facts disagree. It runs offline without embeddings or a GPU.
+
+### [relai-ai/agent-eval-loop](https://github.com/relai-ai/agent-eval-loop)
+> is RELAI's tool for building evaluations of AI agents from traces, code, and coding sessions, then measuring whether a model, instruction file, or skill improves the agent. For coding agents it can build evals from a team's merged pull requests, and it checks that an eval accepts correct solutions and rejects wrong ones before the eval is frozen.
+
+### [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon)
+> is an open-source memory layer for AI coding agents, written in Go. It captures session history across Claude Code, Cursor, Codex, and other harnesses, and turns useful workflows, corrections, and debugging patterns into knowledge later agents can reuse, including agents running in a different harness.
+
+### [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)
+> is Anthropic's official Python SDK for building agents on the Claude Code harness, formerly the Claude Code SDK. It exposes an async query iterator and a client that use Claude Code's tools, with tool allowlists, permission modes, hooks, and custom in-process MCP tools.
+
+### [anthropics/claude-agent-sdk-typescript](https://github.com/anthropics/claude-agent-sdk-typescript)
+> is Anthropic's official TypeScript SDK for the Claude Agent SDK, for building agents that understand codebases, edit files, run commands, and carry out multi-step workflows with Claude Code's capabilities. The repository is the public home for the npm package and the migration guide from the Claude Code SDK.
+
+### [xai-org/grok-build-plugin-cc](https://github.com/xai-org/grok-build-plugin-cc)
+> is a Claude Code plugin from xAI that delegates read-only review of local git state, critique, rescue tasks, and session transfer to the Grok Build CLI. The plugin tracks each run's status and result and can stop it.
+
+### [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)
+> is the official tool for inspecting and testing Model Context Protocol servers. One package provides a web UI, a scriptable CLI for automation and CI, a terminal UI, and an experimental CLI that keeps a named connection open.
+
+### [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)
+> is Firecrawl's official MCP server for giving agents web search, scraping, crawling, and page interaction. It can also search indexes of developer sources, government sources, and scientific papers through Firecrawl's data providers.
+
+### [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master)
+> is a task-management system for AI-driven development that plugs into Cursor, Claude Code, and other editors through an MCP server or CLI. It turns a product requirements document into structured tasks with dependencies, and it can drive an agent through that task list.
+
+### [ccusage/ccusage](https://github.com/ccusage/ccusage)
+> is a local tool that reads coding-agent CLI logs and reports token usage and cost by day, week, month, and session. It started with Claude Code and now covers Codex, OpenCode, Gemini CLI, GitHub Copilot CLI, and many other agent CLIs, with no proxy or API key.
+
+### [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
+> is AWS's official toolkit of MCP servers, skills, and plugins that help coding agents build, deploy, and manage applications on AWS. It works with Claude Code, Codex, Cursor, Devin, Kiro, and the AWS CLI.

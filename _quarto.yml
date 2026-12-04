@@ -45,6 +45,7 @@ format:
   # pdf: default  # disable for now
 
 book:
+  doi: 10.5281/zenodo.24838274
   version: 0.0.0
   title: "The Book of AI"
   subtitle: "Mapping the Artificial Intelligence landscape"

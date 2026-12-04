@@ -9,8 +9,8 @@ let inFrontMatter = lines[0]?.trim() === "---";
 
 function cleanInlineMarkdown(text: string): string {
   return text
-    .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/!\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)/g, "$1")
+    .replace(/\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)/g, "$1")
     .replace(/(`+)(.*?)\1/g, "$2")
     .replace(/(\*\*|__)(.*?)\1/g, "$2")
     .replace(/(\*|_)(.*?)\1/g, "$2")
@@ -74,6 +74,15 @@ if (glossary.size === 0) {
   throw new Error(`No glossary entries found in ${sourcePath}`);
 }
 
+const termCount = glossary.size;
+// The glossary extension looks up lowercase keys while iterating over the YAML map.
+for (const [term, definitions] of [...glossary.entries()]) {
+  const lowercaseTerm = term.replace(/[A-Z]/g, (letter) => letter.toLowerCase());
+  if (!glossary.has(lowercaseTerm)) {
+    glossary.set(lowercaseTerm, definitions);
+  }
+}
+
 const yaml = [...glossary.entries()]
   .map(([term, definitions]) => {
     const definition = definitions.join(" ");
@@ -92,8 +101,8 @@ try {
 }
 
 if (existing === yaml) {
-  console.log(`Glossary unchanged (${glossary.size} entries) in ${outputPath}`);
+  console.log(`Glossary unchanged (${termCount} entries) in ${outputPath}`);
 } else {
   Deno.writeTextFileSync(outputPath, yaml);
-  console.log(`Generated ${glossary.size} glossary entries in ${outputPath}`);
+  console.log(`Generated ${termCount} glossary entries in ${outputPath}`);
 }

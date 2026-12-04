@@ -19,7 +19,7 @@
 - [Microsoft Copilot](https://copilot.microsoft.com/)
 - [Mistral](https://chat.mistral.ai/)
 - [OpenAI](https://openai.com/) - [ChatGPT](https://chatgpt.com/)
-- [OpenRouter](https://openrouter.ai/) - Open-source API gateway for LLMs
+- [OpenRouter](https://openrouter.ai/) - Open-source API gateway for [{{< glossary "(LLM) Large Language Models" display="LLMs" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#llm-large-language-models)
 - [Perplexity](https://www.perplexity.ai/)
 - [Poe](https://poe.com/) (Multi-model selection)
 - [Qwen](https://chat.qwen.ai/) (Alibaba)
@@ -42,7 +42,7 @@
 - [Hugging Face TGI](https://github.com/huggingface/text-generation-inference) — Text Generation Inference server for production serving
 
 #### General-Purpose / Local Inference
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) — Core C/C++ inference engine (GGUF, CPU + GPU, maximum control). For MoE models, `--n-cpu-moe N` keeps the expert weights of the first N layers in system RAM, and `-ot` / `--override-tensor` is the same placement as a tensor pattern. With the rest of the model offloaded, attention and shared layers stay on the GPU. That split is what lets a 100B-class MoE such as gpt-oss-120b run on a 12–24 GB GPU when the machine has plenty of RAM: `llama-server -hf ggml-org/gpt-oss-120b-GGUF --jinja --n-cpu-moe 32`.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) — Core C/C++ [{{< glossary "Inference" display="inference" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#inference) engine ([{{< glossary "GGUF (GGML Universal File)" display="GGUF" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#gguf-ggml-universal-file), CPU + GPU, maximum control). For [{{< glossary "(MoE) Mixture of Experts" display="MoE" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#moe-mixture-of-experts) models, `--n-cpu-moe N` keeps the expert weights of the first N layers in system RAM, and `-ot` / `--override-tensor` is the same placement as a tensor pattern. With the rest of the model offloaded, attention and shared layers stay on the GPU. That split is what lets a 100B-class MoE such as gpt-oss-120b run on a 12–24 GB GPU when the machine has plenty of RAM: `llama-server -hf ggml-org/gpt-oss-120b-GGUF --jinja --n-cpu-moe 32`.
 - [Hugging Face Transformers](https://github.com/huggingface/transformers) — Reference Python library; runs almost any model, slower but universal
 - [MLX / mlx-lm](https://github.com/ml-explore/mlx-lm) — Apple's framework for fast native inference on Apple Silicon
 - [TensorFold](https://github.com/ashhart/TensorFold) — A high-performance native inference engine written in Zig. Similar to llama.cpp, it bypasses Python entirely to run Metal (Apple Silicon), CUDA (NVIDIA), and Vulkan kernels directly on the hardware.
@@ -63,9 +63,9 @@
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) — Easy single-binary runner with built-in UI
 - [Jan](https://jan.ai/) — Fully open-source run models locally, with cloud integration, MCP support. desktop app (privacy-focused)
 - [LM Studio](https://lmstudio.ai/) — Polished desktop GUI
-- [textgen](https://github.com/oobabooga/textgen) — Open-source, offline desktop app with multiple backends, OpenAI/Anthropic-compatible API, tool-calling + MCP, and LoRA training
+- [textgen](https://github.com/oobabooga/textgen) — Open-source, offline desktop app with multiple backends, OpenAI/Anthropic-compatible API, [{{< glossary "Tool calling" display="tool-calling" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#tool-calling) + [{{< glossary "(MCP) Model Context Protocol" display="MCP" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#mcp-model-context-protocol), and [{{< glossary "(LoRA) Low-Rank Adaptation" display="LoRA" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#lora-low-rank-adaptation) training
 - [Strata](https://github.com/niko1221/strata) — operates as a fully integrated desktop application and runner. It automatically handles downloading its supported models, sets up smaller draft models for speculative decoding to boost generation speed, and exposes an OpenAI/Anthropic-compatible API on localhost:8080 alongside its own built-in web UI.
-- [TensorFold](https://github.com/ashhart/TensorFold) — acts as a standalone runner via a single, zero-dependency Zig binary. It handles checkpoint loading, tokenization, and speculative decoding internally. It also natively spins up an OpenAI-compatible server, allowing it to drop immediately into existing web UIs and downstream workflows.
+- [TensorFold](https://github.com/ashhart/TensorFold) — acts as a standalone runner via a single, zero-dependency Zig binary. It handles checkpoint loading, [{{< glossary "Tokenization" display="tokenization" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#tokenization), and speculative decoding internally. It also natively spins up an OpenAI-compatible server, allowing it to drop immediately into existing web UIs and downstream workflows.
 - [hipfire](https://github.com/warpfront/hipfire) — provides a curated model list and an OpenAI-compatible HTTP daemon.
 
 
@@ -171,7 +171,7 @@ _Both expose OpenAI-compatible APIs, so most agents and tools can talk to either
 - **KoboldCpp** and **vLLM** support additional local and high-throughput
   serving setups.
 
-Model management includes downloading and selecting models, quantization,
+Model management includes downloading and selecting models, [{{< glossary "Quantization" display="quantization" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#quantization),
 Modelfiles, and custom system prompts. Hardware, memory requirements, and
 trade-offs vary by model and runner.
 
@@ -200,7 +200,7 @@ Unlike traditional hyperscalers (AWS, Microsoft Azure, Google Cloud), which offe
 **Notable examples** (as of late 2026): [CoreWeave](https://www.coreweave.com/), [Nebius](https://nebius.com/), [Lambda](https://www.lambdalabs.com/), [Crusoe](https://www.crusoe.com/), and a growing long tail of regional and specialized operators.
 
 **Why it matters in the agentic / practical AI landscape**  
-NeoClouds address the compute bottleneck that constrains both frontier model development and self-hosted or production agent systems. They expand the set of places you can actually rent serious GPU capacity outside the major hyperscalers.
+[{{< glossary "NeoClouds" display="NeoClouds" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#neoclouds) address the compute bottleneck that constrains both [{{< glossary "Frontier Model" display="frontier model" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#frontier-model) development and self-hosted or production agent systems. They expand the set of places you can actually rent serious GPU capacity outside the major hyperscalers.
 
 
 
@@ -219,22 +219,22 @@ Here is an overview of the main known classes of LLM exploits and attack surface
 
 #### 1. Prompt Injection (still #1)
 - **Direct**: Attacker writes instructions that override the system prompt or safety rules.
-- **Indirect / context injection**: Malicious instructions are planted in external content the model later processes (emails, documents, web pages, RAG results, tool outputs, memory, etc.). Real-world examples include zero-click data exfiltration (e.g., EchoLeak against Microsoft 365 Copilot) and tool/agent hijacking.
+- **Indirect / context injection**: Malicious instructions are planted in external content the model later processes (emails, documents, web pages, [{{< glossary "(RAG) Retrieval-Augmented Generation" display="RAG" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#rag-retrieval-augmented-generation) results, tool outputs, [{{< glossary "Agent memory and state" display="memory" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#agent-memory-and-state), etc.). Real-world examples include zero-click data exfiltration (e.g., EchoLeak against Microsoft 365 Copilot) and tool/agent hijacking.
 - Variants include jailbreaks (role-play, encoding, multi-turn persuasion) aimed at bypassing safety training.
 
 #### 2. Sensitive Information Disclosure / Data Leakage
-Models or applications can leak training data, system prompts, user conversation history, credentials, or proprietary information through responses, logs, embeddings, or tool calls. Techniques include membership inference, training-data extraction, and system-prompt extraction.
+Models or applications can leak training data, system prompts, user conversation history, credentials, or proprietary information through responses, logs, [{{< glossary "Embedding" display="embeddings" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#embedding), or tool calls. Techniques include membership inference, training-data extraction, and system-prompt extraction.
 
 #### 3. Excessive Agency / Tool & Agent Abuse
 When an LLM can call tools, browse, write code, send messages, or control systems, injected instructions can make it perform unauthorized actions (file access, API calls, privilege escalation, lateral movement). This risk rose sharply in rankings with the spread of agentic systems.
 
 #### 4. Supply-Chain Attacks
 - Malicious models or weights (including the pickle / “broken pickle” / Sleepy Pickle family we discussed earlier).
-- Poisoned packages, MCP servers, plugins, or fine-tuning artifacts.
+- Poisoned packages, MCP servers, plugins, or [{{< glossary "Fine-tuning" display="fine-tuning" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#fine-tuning) artifacts.
 - Compromised model hubs or distribution channels.
 
 #### 5. Data & Model Poisoning / Backdoors
-Attackers influence training, fine-tuning, or retrieval data so the model behaves normally most of the time but activates harmful behavior under a trigger (sleeper agents, backdoored code generation, biased outputs, etc.).
+Attackers influence training, fine-tuning, or retrieval data so the model behaves normally most of the time but activates harmful behavior under a trigger ([{{< glossary "Sleeper Agent" display="sleeper agents" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#sleeper-agent), backdoored code generation, biased outputs, etc.).
 
 #### 6. Unbounded Consumption / Resource Abuse
 Attacks that force excessive token generation, repeated inference, or expensive tool use, driving up cost or causing denial-of-service. Also includes model-extraction / distillation attacks that steal capability by querying the target model.
@@ -259,7 +259,7 @@ Model output is treated as trusted and fed into browsers, shells, databases, or 
 - **Infrastructure / serving vulnerabilities** — flaws in inference servers, gateways (e.g., LiteLLM-style issues), or serialization formats beyond pickle.
 
 #### Practical note
-Most real-world incidents combine several of the above (e.g., indirect prompt injection → excessive agency → data exfiltration). Open-weight models have repeatedly shown higher susceptibility to certain cyber-relevant payload chains than the strongest closed models, though both remain targets.
+Most real-world incidents combine several of the above (e.g., indirect [{{< glossary "Prompt injection" display="prompt injection" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#prompt-injection) → excessive agency → data exfiltration). [{{< glossary "(OW) Open Weights" display="Open-weight" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#ow-open-weights) models have repeatedly shown higher susceptibility to certain cyber-relevant payload chains than the strongest closed models, though both remain targets.
 
 The landscape evolves quickly; the dominant practical risks in production systems right now center on **prompt/context injection**, **agent tool abuse**, and **supply-chain model/package poisoning**. Defenses typically involve layered controls: input/output filtering, least-privilege tooling, provenance checks, retrieval isolation, and continuous red-teaming rather than relying on any single technique.
 
@@ -282,20 +282,20 @@ A backdoored or triggerable model (or a poisoned chat template) is only as dange
 
 ### Key attack surfaces that expand “reach”
 
-- **Model file + chat template** — Weights are data, but GGUF templates (Jinja) and metadata can embed hidden instructions or, in rare cases, enable code execution if the runner is unsandboxed.
+- **Model file + chat template** — Weights are data, but GGUF templates ([{{< glossary "Jinja (or Jinja2)" display="Jinja" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#jinja-or-jinja2)) and metadata can embed hidden instructions or, in rare cases, enable code execution if the runner is unsandboxed.
 - **Runner / inference server** — Bugs or misconfigurations in Ollama, LM Studio, llama.cpp, etc., can leak memory, environment variables, or allow unauthorized control.
 - **Network binding** — Binding to `0.0.0.0` (or leaving the port unauthenticated) turns a local server into a public one. Exposed, unauthenticated instances are routinely scanned and abused.
 - **Tool / agent permissions** — Shell access, file write, or unrestricted network is the difference between a chat bot and a remote-code-execution surface.
 
 ### Practical containment principles
 
-1. **Minimize reach by default** — Prefer pure chat. Grant tools only when necessary and under least privilege.
+1. **Minimize reach by default** — Prefer pure chat. Grant tools only when necessary and under [{{< glossary "Least privilege" display="least privilege" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#least-privilege).
 2. **Keep the server on loopback** (`127.0.0.1`). For remote access use an authenticated tunnel (e.g., Tailscale) or a reverse proxy with authentication — never expose the raw inference port.
 3. **Keep the runner updated** and enable any available authentication features.
 4. **Treat model files as untrusted input** — Prefer reputable sources, verify provenance where possible, and consider scanning templates.
 5. **Separate secrets from the model’s working environment** — Do not give the process access to credentials it does not need.
 
-**Bottom line:** Local inference removes the cloud provider from the trust boundary, but it transfers the entire security responsibility to you. The model is only as private and safe as the smallest set of resources you allow it to reach.
+**Bottom line:** Local inference removes the cloud provider from the [{{< glossary "Trust boundary" display="trust boundary" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#trust-boundary), but it transfers the entire security responsibility to you. The model is only as private and safe as the smallest set of resources you allow it to reach.
 
 
 
@@ -310,7 +310,7 @@ Security is enforced in the environment rather than inside the model or agent co
 - **Safe operation of agent fleets**: Unified policy enforcement for open or closed models and various harnesses at scale.
 
 ### Main Components
-- **Agent Sandboxes**: Isolated environments with no direct network access, privilege restrictions, file limits, and kernel-level system-call filtering. Requests are brokered through a secured channel.
+- **[{{< glossary "Sandbox" display="Agent Sandboxes" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#sandbox)**: Isolated environments with no direct network access, privilege restrictions, file limits, and kernel-level system-call filtering. Requests are brokered through a secured channel.
 - **Policy Prover**: Formal verification engine that checks policies stay within allowed boundaries and evaluates network rules for risk.
 - **Gateway**: Control plane that authenticates users, manages sandbox lifecycles, delivers policies/credentials, and brokers access.
 - **Supervisor**: Runtime overseer outside the sandbox that evaluates network requests against policy (at binary, destination, method, and path levels), supplies credentials only when allowed, applies live policy updates, and logs every decision.

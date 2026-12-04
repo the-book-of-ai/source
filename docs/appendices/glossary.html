@@ -651,7 +651,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="bagging" class="level3" data-number="A.2.2">
-<h3 data-number="A.2.2" class="anchored" data-anchor-id="bagging"><span class="header-section-number">A.2.2</span> Bagging</h3>
+<h3 data-number="A.2.2" class="anchored" data-anchor-id="bagging"><span class="header-section-number">A.2.2</span> <a href="https://grokipedia.com/page/Bootstrap_aggregating">Bagging</a></h3>
 <blockquote class="blockquote">
 <p>is an ensemble learning technique that combines multiple models to improve predictive performance. Bagging, short for bootstrap aggregating, involves training each model on a random subset of the training data with replacement. The final prediction is made by aggregating the predictions of all models, such as taking the average for regression tasks or voting for classification tasks. Bagging helps reduce <a href="#overfitting">overfitting</a> and improve the stability and accuracy of the model.</p>
 </blockquote>
@@ -675,7 +675,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="bitfit-bias-term-fine-tuning" class="level3" data-number="A.2.6">
-<h3 data-number="A.2.6" class="anchored" data-anchor-id="bitfit-bias-term-fine-tuning"><span class="header-section-number">A.2.6</span> (BitFit) Bias-Term Fine-Tuning</h3>
+<h3 data-number="A.2.6" class="anchored" data-anchor-id="bitfit-bias-term-fine-tuning"><span class="header-section-number">A.2.6</span> (BitFit) <a href="https://grokipedia.com/page/BitFit">Bias-Term Fine-Tuning</a></h3>
 <blockquote class="blockquote">
 <p>freezes every weight matrix and trains only the bias terms, plus the task head when there is one. On a BERT-scale model that is a small slice of the parameters, often under a tenth of a percent, and inference cost does not change because nothing new is added. Many recent decoder models are built without bias terms, so BitFit has nothing to train unless the architecture actually has them. See also: <a href="#lora-low-rank-adaptation">LoRA</a>, <a href="#fine-tuning">Fine-tuning</a>.</p>
 </blockquote>
@@ -1282,7 +1282,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="fine-tuning" class="level3" data-number="A.6.7">
-<h3 data-number="A.6.7" class="anchored" data-anchor-id="fine-tuning"><span class="header-section-number">A.6.7</span> Fine-tuning</h3>
+<h3 data-number="A.6.7" class="anchored" data-anchor-id="fine-tuning"><span class="header-section-number">A.6.7</span> <a href="https://grokipedia.com/page/Fine-tuning_(deep_learning)">Fine-tuning</a></h3>
 <blockquote class="blockquote">
 <p>is a technique used in transfer learning to adapt a pre-trained model to a specific task or dataset. Fine-tuning involves updating the parameters of the pre-trained model by training it on new data related to the target task. This process allows the model to leverage the knowledge learned from the pre-training phase and improve its performance on the new task.</p>
 </blockquote>
@@ -1383,7 +1383,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="harness" class="level3" data-number="A.8.2">
-<h3 data-number="A.8.2" class="anchored" data-anchor-id="harness"><span class="header-section-number">A.8.2</span> Harness</h3>
+<h3 data-number="A.8.2" class="anchored" data-anchor-id="harness"><span class="header-section-number">A.8.2</span> <a href="https://grokipedia.com/page/Agent_harness">Harness</a></h3>
 <blockquote class="blockquote">
 <p>is the runtime and scaffolding around a language model that turns it into a working agent. It manages the agent loop, system prompts, tool execution, permissions, retries, state, memory, stopping rules, and outputs. The model provides intelligence; the harness provides the chassis that makes that intelligence reliable and controllable.</p>
 </blockquote>
@@ -1422,13 +1422,13 @@ ul.task-list li input[type="checkbox"] {
 <section id="i" class="level2" data-number="A.9">
 <h2 data-number="A.9" class="anchored" data-anchor-id="i"><span class="header-section-number">A.9</span> I</h2>
 <section id="idempotency" class="level3" data-number="A.9.1">
-<h3 data-number="A.9.1" class="anchored" data-anchor-id="idempotency"><span class="header-section-number">A.9.1</span> Idempotency</h3>
+<h3 data-number="A.9.1" class="anchored" data-anchor-id="idempotency"><span class="header-section-number">A.9.1</span> <a href="https://grokipedia.com/page/Idempotence">Idempotency</a></h3>
 <blockquote class="blockquote">
 <p>is the property of an operation whose intended effect is the same when it is repeated as when it is performed once. It matters when an agent retries a tool call after a timeout: an idempotent operation, or an idempotency key supported by the service, can help prevent duplicate effects such as repeated payments.</p>
 </blockquote>
 </section>
 <section id="ik_llama.cpp" class="level3" data-number="A.9.2">
-<h3 data-number="A.9.2" class="anchored" data-anchor-id="ik_llama.cpp"><span class="header-section-number">A.9.2</span> ik_llama.cpp</h3>
+<h3 data-number="A.9.2" class="anchored" data-anchor-id="ik_llama.cpp"><span class="header-section-number">A.9.2</span> <a href="https://grokipedia.com/page/ik_llamacpp">ik_llama.cpp</a></h3>
 <blockquote class="blockquote">
 <p>is a <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> fork (<a href="https://github.com/ikawrakow/ik_llama.cpp">ikawrakow/ik_llama.cpp</a>) with newer quantization types and faster CPU and hybrid CPU/GPU inference. Its fully functional compute backends are CPU and CUDA.</p>
 </blockquote>
@@ -1551,7 +1551,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="least-privilege" class="level3" data-number="A.12.3">
-<h3 data-number="A.12.3" class="anchored" data-anchor-id="least-privilege"><span class="header-section-number">A.12.3</span> Least privilege</h3>
+<h3 data-number="A.12.3" class="anchored" data-anchor-id="least-privilege"><span class="header-section-number">A.12.3</span> <a href="https://grokipedia.com/page/Principle_of_least_privilege">Least privilege</a></h3>
 <blockquote class="blockquote">
 <p>is the practice of granting an agent and its tools only the access needed for their tasks, for only as long as needed. For example, an agent that only inspects a repository can use read-only access rather than permission to modify files or deploy changes.</p>
 </blockquote>
@@ -1865,7 +1865,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="o" class="level2" data-number="A.15">
 <h2 data-number="A.15" class="anchored" data-anchor-id="o"><span class="header-section-number">A.15</span> O</h2>
 <section id="observability" class="level3" data-number="A.15.1">
-<h3 data-number="A.15.1" class="anchored" data-anchor-id="observability"><span class="header-section-number">A.15.1</span> Observability</h3>
+<h3 data-number="A.15.1" class="anchored" data-anchor-id="observability"><span class="header-section-number">A.15.1</span> <a href="https://grokipedia.com/page/Observability_(software)">Observability</a></h3>
 <blockquote class="blockquote">
 <p>is the ability to understand a system’s behavior from evidence such as logs, traces, and metrics. For agents, this can include tool calls and results, errors, timing, and resource use, helping operators diagnose failures and review actions. Recorded data should be handled with appropriate privacy and access controls.</p>
 </blockquote>
@@ -1923,7 +1923,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="p" class="level2" data-number="A.16">
 <h2 data-number="A.16" class="anchored" data-anchor-id="p"><span class="header-section-number">A.16</span> P</h2>
 <section id="p-tuning" class="level3" data-number="A.16.1">
-<h3 data-number="A.16.1" class="anchored" data-anchor-id="p-tuning"><span class="header-section-number">A.16.1</span> P-Tuning</h3>
+<h3 data-number="A.16.1" class="anchored" data-anchor-id="p-tuning"><span class="header-section-number">A.16.1</span> <a href="https://grokipedia.com/page/P-Tuning">P-Tuning</a></h3>
 <blockquote class="blockquote">
 <p>trains continuous prompt embeddings while the model weights stay frozen. The embeddings may sit anywhere in the input, including between stretches of real text, and a small prompt encoder (an LSTM or a short MLP in the original setup) produces them so the optimization stays stable. P-Tuning v2 places a continuous prompt at every transformer layer, which brings it close to <a href="#prefix-tuning">prefix tuning</a> and extends the idea from generation to natural-language understanding. See also: <a href="#soft-prompts">Soft Prompts</a>, <a href="#prefix-tuning">Prefix Tuning</a>.</p>
 </blockquote>
@@ -1968,7 +1968,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </section>
 <section id="prompt-injection" class="level3" data-number="A.16.6">
-<h3 data-number="A.16.6" class="anchored" data-anchor-id="prompt-injection"><span class="header-section-number">A.16.6</span> Prompt injection</h3>
+<h3 data-number="A.16.6" class="anchored" data-anchor-id="prompt-injection"><span class="header-section-number">A.16.6</span> <a href="https://grokipedia.com/page/prompt-injection">Prompt injection</a></h3>
 <blockquote class="blockquote">
 <p>is an attempt to influence an AI system’s behavior through instructions embedded in input, such as a user message, retrieved document, web page, or tool result. In an agent workflow, such content may try to redirect the agent or induce unauthorized tool use. Treating external content as data rather than trusted instructions and enforcing permissions outside the model help reduce the risk.</p>
 </blockquote>
@@ -2141,7 +2141,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="rsi-recursive-self-improvement" class="level3" data-number="A.18.5">
-<h3 data-number="A.18.5" class="anchored" data-anchor-id="rsi-recursive-self-improvement"><span class="header-section-number">A.18.5</span> (RSI) Recursive Self-Improvement</h3>
+<h3 data-number="A.18.5" class="anchored" data-anchor-id="rsi-recursive-self-improvement"><span class="header-section-number">A.18.5</span> (RSI) <a href="https://grokipedia.com/page/Recursive_self-improvement">Recursive Self-Improvement</a></h3>
 <blockquote class="blockquote">
 <p>is a process in which an AI system helps improve its own capabilities, for example by proposing and testing changes to its software, training methods, or model design. The improved system can then contribute to further improvements. A faster or runaway cycle is a hypothetical possibility, not an automatic result; progress depends on evaluation, resources, and human or system oversight.</p>
 </blockquote>
@@ -2159,7 +2159,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="rlaif-reinforcement-learning-from-ai-feedback" class="level3" data-number="A.18.8">
-<h3 data-number="A.18.8" class="anchored" data-anchor-id="rlaif-reinforcement-learning-from-ai-feedback"><span class="header-section-number">A.18.8</span> (RLAIF) Reinforcement learning from AI feedback</h3>
+<h3 data-number="A.18.8" class="anchored" data-anchor-id="rlaif-reinforcement-learning-from-ai-feedback"><span class="header-section-number">A.18.8</span> (RLAIF) <a href="https://grokipedia.com/page/Reinforcement_Learning_from_AI_Feedback">Reinforcement learning from AI feedback</a></h3>
 <blockquote class="blockquote">
 <p>follows the <a href="#rlhf-reinforcement-learning-from-human-feedback">RLHF</a> loop — sample answers, fit a reward from ranked pairs, optimize the policy — with the rankings written by a model. The judge can be prompted with a rubric or a written constitution; <a href="#constitutional-ai">Constitutional AI</a> is the version that trains harmlessness this way. The judge’s errors become the training signal, so the rubric and the judge model are part of the method. See also: <a href="#rlhf-reinforcement-learning-from-human-feedback">RLHF</a>, <a href="#dpo-direct-preference-optimization">DPO</a>.</p>
 </blockquote>
@@ -2259,7 +2259,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="s" class="level2" data-number="A.19">
 <h2 data-number="A.19" class="anchored" data-anchor-id="s"><span class="header-section-number">A.19</span> S</h2>
 <section id="sandbox" class="level3" data-number="A.19.1">
-<h3 data-number="A.19.1" class="anchored" data-anchor-id="sandbox"><span class="header-section-number">A.19.1</span> Sandbox</h3>
+<h3 data-number="A.19.1" class="anchored" data-anchor-id="sandbox"><span class="header-section-number">A.19.1</span> <a href="https://grokipedia.com/page/Sandbox_(computer_security)">Sandbox</a></h3>
 <blockquote class="blockquote">
 <p>is an isolated execution environment that limits what code or tools can access or affect. Depending on its configuration, it can restrict filesystem access, network access, and privileges. A sandbox reduces exposure but is not a guarantee of safety; its boundaries and permissions still need to be checked.</p>
 </blockquote>
@@ -2528,7 +2528,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </section>
 <section id="tool-calling" class="level3" data-number="A.20.2">
-<h3 data-number="A.20.2" class="anchored" data-anchor-id="tool-calling"><span class="header-section-number">A.20.2</span> Tool calling</h3>
+<h3 data-number="A.20.2" class="anchored" data-anchor-id="tool-calling"><span class="header-section-number">A.20.2</span> <a href="https://grokipedia.com/page/tool-calling-ai">Tool calling</a></h3>
 <blockquote class="blockquote">
 <p>is the process by which a model requests an operation using a tool’s defined interface and arguments. The surrounding harness decides whether to execute the request, runs the tool if permitted, and can return the result or error to the model for its next step.</p>
 </blockquote>
@@ -2540,7 +2540,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </section>
 <section id="trust-boundary" class="level3" data-number="A.20.4">
-<h3 data-number="A.20.4" class="anchored" data-anchor-id="trust-boundary"><span class="header-section-number">A.20.4</span> Trust boundary</h3>
+<h3 data-number="A.20.4" class="anchored" data-anchor-id="trust-boundary"><span class="header-section-number">A.20.4</span> <a href="https://grokipedia.com/page/Trust_boundary">Trust boundary</a></h3>
 <blockquote class="blockquote">
 <p>is a boundary between components or sources with different levels of authority or access. In an agent workflow, a retrieved page or tool result may contain useful data without being authorized to change the agent’s instructions or permissions. Crossing the boundary safely requires validation and enforcement by the surrounding system.</p>
 </blockquote>

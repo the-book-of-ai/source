@@ -2,6 +2,8 @@
 <img src="/assets/images/Book-Cover-Banner.jpg" alt="The Book of AI Banner"/>
 </div>
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24838274.svg)](https://doi.org/10.5281/zenodo.24838274)
+
 # The Book of AI
 
 ## Mapping the Artificial Intelligence landscape for agentic engineering.
@@ -52,11 +54,12 @@ The framework is there, but the content is still being written. The book is a wo
 
 ### Current Focus
 
-- Working on agent workflow for YouTube transcripts that will also feed the search function in [Youtube Feed Dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/).
+- [ ] Glossary with Grokipedia.
 - Still working on the structure of the book. It feels close to having a solid foundation.
   - use of includes
   - use of callouts
   - use of mermaid diagrams
+- [X] Working on agent workflow for YouTube transcripts that will also feed the search function in [Youtube Feed Dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/).
 
 ### Status chart
 
@@ -69,7 +72,7 @@ The framework is there, but the content is still being written. The book is a wo
 | Chapter 4                         | Agents and Harnesses     | draft    | :red_circle:    |
 | Chapter 5                         | Building a working stack | notes    | :red_circle:    |
 | Chapter 7                         | Resources                | review   | :red_circle:    |
-| Appendix-Glossary                 | Glossary                 | revising | :yellow_circle: |
+| Appendix-Glossary                 | Glossary                 | revising | :green_circle:  |
 | Appendix-AI-Tools                 | AI-Tools                 | draft    | :yellow_circle: |
 | Appendix-Prompt Engineering Notes | Prompt Engineering Notes | final    | :red_circle:    |
 | Appendix-Digest Catalog           | Digest Catalog           | draft    | :red_circle:    |

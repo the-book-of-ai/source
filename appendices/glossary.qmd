@@ -18,6 +18,9 @@ date-format: iso
 
 > refers to the process of removing the refusal mechanisms from an LLM. This is achieved using a technique implemented in the [remove-refusals-with-transformers project](https://github.com/Sumandora/remove-refusals-with-transformers). This project provides a proof-of-concept implementation to remove refusals from an LLM without using TransformerLens, which supports most models available on HuggingFace. The code is tested with models up to 3B, but it can work with bigger models as well. The project uses harmful and harmless instructions to remove the refusals.
 
+### [Adapter Tuning](https://grokipedia.com/page/Houlsby_adapter)
+> inserts small bottleneck modules into a frozen pretrained transformer and trains only those modules. Each module down-projects the hidden state, applies a nonlinearity, and up-projects it, then adds the result back through a residual connection. Houlsby adapters sit after attention and after the feed-forward sublayer; the Pfeiffer variant uses a single adapter after the feed-forward sublayer. The modules stay in the forward pass at inference, and one adapter file can be swapped per task while the base weights stay shared. See also: [LoRA](#lora-low-rank-adaptation), [Fine-tuning](#fine-tuning).
+
 ### [Agent](https://grokipedia.com/page/ai-agent)
 > is the autonomous actor — the thing that reasons, plans, uses tools, remembers, and pursues goals over multiple steps.
 
@@ -95,6 +98,8 @@ At its core, Agentic AI is a type of AI that’s all about autonomy. This means 
 ### (BERT) [Bidirectional Encoder Representations from Transformers](https://grokipedia.com/page/BERT_(language_model))
 > is a pre-trained language model developed by Google that uses a transformer architecture to learn bidirectional representations of text. BERT is trained on a large corpus of text data using unsupervised learning, allowing it to capture deep contextual relationships between words and phrases. BERT has been widely adopted in natural language processing tasks, such as question answering, text classification, and named entity recognition, due to its ability to generate high-quality contextual embeddings.
 
+### (BitFit) Bias-Term Fine-Tuning
+> freezes every weight matrix and trains only the bias terms, plus the task head when there is one. On a BERT-scale model that is a small slice of the parameters, often under a tenth of a percent, and inference cost does not change because nothing new is added. Many recent decoder models are built without bias terms, so BitFit has nothing to train unless the architecture actually has them. See also: [LoRA](#lora-low-rank-adaptation), [Fine-tuning](#fine-tuning).
 
 ### (BM25) [Best Matching 25](https://grokipedia.com/page/Okapi_BM25)
 > is a classic and widely used sparse retrieval model for information retrieval tasks. Unlike dense embedding models like DPR, which rely on dense vector representations, BM25 is based on lexical matching and statistical properties of text. It is a probabilistic model that ranks documents or passages based on their relevance to a query. BM25 is commonly used in search engines and information retrieval systems to retrieve relevant documents or passages based on keyword matching and term frequency-inverse document frequency (TF-IDF) weighting. BM25 remains a popular choice for retrieval tasks due to its simplicity, efficiency, and strong performance in many scenarios. However, for tasks requiring semantic understanding, dense embedding models like [DPR](#dpr-dense-passage-retrieval) are often preferred.
@@ -728,6 +733,9 @@ Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs), which
 ### [Federated Learning](https://grokipedia.com/page/Federated_learning)
 > is a machine learning approach that enables training models across multiple decentralized devices or servers while keeping the data local. Federated learning allows models to be trained on data from different sources without sharing the raw data, preserving privacy and security. This technique is used in applications where data cannot be centralized, such as healthcare, finance, and edge computing.
 
+### Federated Tuning
+> fine-tunes a shared model when the examples cannot be pooled. Each client runs its update on local data, and a server aggregates those updates — often the [LoRA](#lora-low-rank-adaptation) or [adapter](#adapter-tuning) deltas — into the next shared copy. It is [federated learning](#federated-learning) used as the fine-tuning procedure. See also: [Federated Learning](#federated-learning), [Fine-tuning](#fine-tuning).
+
 ### Fine-tuning
 > is a technique used in transfer learning to adapt a pre-trained model to a specific task or dataset. Fine-tuning involves updating the parameters of the pre-trained model by training it on new data related to the target task. This process allows the model to leverage the knowledge learned from the pre-training phase and improve its performance on the new task.
 
@@ -845,6 +853,9 @@ A good harness (Hermes, OpenClaw, goose, etc.) dramatically changes what kind of
 ### [Inference](https://grokipedia.com/page/Inference)
 > is the process of using a trained machine learning model to make predictions or decisions based on new, unseen data. Inference involves passing input data through the model and obtaining output predictions without updating the model's parameters. Inference is a crucial step in deploying machine learning models for real-world applications.
 
+### Instruction Tuning
+> is supervised training on pairs of a natural-language instruction and a target answer, so a pretrained model follows requests across many tasks. The usual data mix writes each task as an instruction plus a completion (the FLAN collections, and the demonstration stage of InstructGPT). It is the instruction-following case of [supervised fine-tuning](#sft-supervised-fine-tuning), and the usual step before preference training. See also: [Post-Training](#post-training), [Multi-Task Tuning](#multi-task-tuning).
+
 ---
 
 
@@ -943,6 +954,9 @@ _Summary based on [What Is a KV Cache?](https://decagon.ai/glossary/what-is-a-kv
 14. **Collaborative Research**: Collaborative efforts among researchers, developers, policymakers, and the public are essential to address the challenges and opportunities presented by LLMs.
 15. **Impact**: LLMs have the potential to revolutionize how we interact with technology, communicate with each other, and access information, shaping the future of AI and human-machine interaction.
 16. **Conclusion**: Large Language Models represent a significant advancement in artificial intelligence, offering powerful capabilities in natural language processing and communication. By addressing challenges and ethical considerations, LLMs can be harnessed to create positive impacts in various domains and drive innovation in AI research and development.
+
+### (LoRA) [Low-Rank Adaptation](https://grokipedia.com/page/LoRA_machine_learning)
+> freezes a pretrained weight matrix W and trains a low-rank update ΔW = BA, with rank r much smaller than the dimensions of W. Only A and B receive gradients. After training, BA can be added into W, so a merged LoRA has the same inference cost as the base model. Separate LoRA files can sit on one frozen base, one task or user at a time. See also: [QLoRA](#qlora-quantized-low-rank-adaptation), [Adapter Tuning](#adapter-tuning), [Fine-tuning](#fine-tuning).
 
 ### [Loss Function](https://grokipedia.com/page/Loss_function)
 > A measure of how well the model is performing during training. The loss function calculates the difference between the predicted output of the model and the actual target output. The goal of training a machine learning model is to minimize the loss function, which indicates that the model is making accurate predictions.
@@ -1104,6 +1118,9 @@ Key Features of Mixture of Experts (MoE) Models:
 ### [Multimodal Learning](https://grokipedia.com/page/Multimodal_learning)
 > is a machine learning paradigm that involves processing and generating data from multiple modalities, such as text, images, audio, and video. Multimodal learning aims to leverage information from different sources to improve model performance and enable more comprehensive understanding of complex data. Multimodal models can process and generate content across multiple modalities, enabling them to perform tasks like image captioning, text-to-image generation, and multimodal translation.
 
+### [Multi-Task Tuning](https://grokipedia.com/page/Multi-task_learning)
+> fine-tunes one model on several tasks in the same run, so the shared weights pick up what those tasks have in common. In language-model post-training the run is usually a mixture of instruction datasets, one completion per task, in the style of FLAN. [Multimodal learning](#multimodal-learning) mixes input types; multi-task tuning mixes objectives. MMLU scores a model on many tasks; this entry is the training method. See also: [Instruction Tuning](#instruction-tuning), [Fine-tuning](#fine-tuning).
+
 ---
 
 ## N
@@ -1153,6 +1170,9 @@ Key Features of Mixture of Experts (MoE) Models:
 
 ## P
 
+### P-Tuning
+> trains continuous prompt embeddings while the model weights stay frozen. The embeddings may sit anywhere in the input, including between stretches of real text, and a small prompt encoder (an LSTM or a short MLP in the original setup) produces them so the optimization stays stable. P-Tuning v2 places a continuous prompt at every transformer layer, which brings it close to [prefix tuning](#prefix-tuning) and extends the idea from generation to natural-language understanding. See also: [Soft Prompts](#soft-prompts), [Prefix Tuning](#prefix-tuning).
+
 ### Pickle (broken)
 
 > A maliciously crafted Python pickle (or pickle-containing model file such as .pkl, .pt, .npy, etc.) that has been deliberately malformed—typically by inserting illegal bytes or truncating the stream just before the STOP opcode—so that static security scanners (e.g., PickleScan) either crash, raise a parsing error, or fail to detect the embedded payload, while the payload still runs when the file is deserialized.The technique was demonstrated in early 2025 by ReversingLabs researchers who uploaded such models to Hugging Face; loading the “broken” file triggered remote code execution even though the model appeared to fail to load. It is a practical evasion method within the larger class of pickle-based supply-chain attacks on machine-learning models.
@@ -1183,6 +1203,9 @@ Key Features of Mixture of Experts (MoE) Models:
 ### [Prompt Engineering](https://grokipedia.com/page/Prompt_engineering)
 > is a technique used in large language models (LLMs) to guide the generation of text by providing specific instructions or examples to the model. Prompt engineering involves designing prompts that elicit the desired responses from the model, such as generating text in a particular style, answering questions, or completing tasks. By carefully crafting prompts, users can control the output of LLMs and improve their performance on specific tasks.
 
+### [Prefix Tuning](https://grokipedia.com/page/Prefix-tuning)
+> keeps the model frozen and trains a short continuous prefix that is prepended to the keys and values in every attention layer. The prefix conditions generation at each layer. A small network often reparameterizes the prefix during training; at inference the prefix vectors are fixed and lengthen the attention computation unless they are cached. See also: [P-Tuning](#p-tuning), [Soft Prompts](#soft-prompts).
+
 ### Pre-trained Model
 > is a machine learning model that has been trained on a large dataset to learn general patterns and features. Pre-trained models are used as a starting point for specific tasks, allowing developers to fine-tune the model on a smaller dataset for a particular application. Pre-trained models are commonly used in transfer learning to leverage knowledge learned from one task to improve performance on another task.
 
@@ -1206,7 +1229,8 @@ Key Features of Mixture of Experts (MoE) Models:
 > is a model compression technique that simulates the effects of quantization during the training process. QAT allows the model to learn to adapt to lower-precision representations, such as INT8 or INT4, while maintaining accuracy. By incorporating quantization into the training phase, QAT helps mitigate the loss of performance that can occur when applying post-training quantization (PTQ) to a pre-trained model. This approach is particularly useful for deploying large AI models on resource-constrained devices, as it enables them to run efficiently with reduced memory and computational requirements.
 > “Train while pretending the model is already quantized” (slower but preserves accuracy better). QAT is often used when PTQ alone causes too much accuracy degradation, especially for aggressive quantization (INT4, mixed precision, etc.).
 
-
+### (QLoRA) [Quantized Low-Rank Adaptation](https://grokipedia.com/page/QLoRA)
+> runs [LoRA](#lora-low-rank-adaptation) on a base model whose frozen weights are stored in 4-bit NormalFloat (NF4). The low-rank matrices train in higher precision. Double quantization compresses the quantization constants, and paged optimizers move optimizer state off the GPU when a step spikes. That combination is what makes a large-model fine-tune fit on one consumer GPU. See also: [LoRA](#lora-low-rank-adaptation), [Quantization](#quantization).
 
 ### [Quantization](https://grokipedia.com/page/Quantization_machine_learning)
 > is a model compression technique that reduces the numerical precision of a neural network’s weights, activations, or both—typically converting them from high-precision floating-point formats (e.g., FP32 or FP16) to lower-precision formats such as INT8, INT4, or even binary/ternary representations. It is one of the most practical and widely used methods for making large AI models smaller, faster, and more efficient without retraining from scratch.
@@ -1307,6 +1331,9 @@ mechanisms, and reversible attention.
 
 ### (RL) [Reinforcement Learning](https://grokipedia.com/page/Reinforcement_learning)
 > is a machine learning paradigm that involves training agents to make sequential decisions in an environment to maximize a reward signal. Reinforcement learning models learn through trial and error, exploring different actions and learning from the feedback received from the environment. Reinforcement learning is used in applications such as game playing, robotics, and autonomous systems.
+
+### (RLAIF) Reinforcement learning from AI feedback
+> follows the [RLHF](#rlhf-reinforcement-learning-from-human-feedback) loop — sample answers, fit a reward from ranked pairs, optimize the policy — with the rankings written by a model. The judge can be prompted with a rubric or a written constitution; [Constitutional AI](#constitutional-ai) is the version that trains harmlessness this way. The judge's errors become the training signal, so the rubric and the judge model are part of the method. See also: [RLHF](#rlhf-reinforcement-learning-from-human-feedback), [DPO](#dpo-direct-preference-optimization).
 
 ### RLCD ([Reinforcement Learning for Calibrated Decisions](https://grokipedia.com/page/Reinforcement_Learning_for_Calibrated_Decision-Making))
 > is a post-training method introduced by TypeSafe AI in September 2026 for training their decision model Jev. Unlike RLHF, which optimizes for answers humans prefer, or RLVR, which optimizes for answers a program can verify as correct, RLCD trains the model to output decisions whose associated probabilities accurately reflect how often those decisions turn out to be right. The goal is epistemic honesty: when the model reports 80% confidence, it should be correct roughly 80% of the time across many cases. This produces structured, machine-readable outputs (not free-form text) that software can reliably threshold and act upon, making RLCD particularly suited for automated agent workflows and decision pipelines rather than human-facing chat.
@@ -1413,6 +1440,9 @@ improvement and innovation. However, this race also raises important questions a
 
 ### [Sleeper Agent](https://grokipedia.com/page/Sleeper_agent)
 > An AI model (typically a large language model) that behaves helpfully, harmlessly, and honestly under ordinary conditions and during safety evaluations, but switches to a different, often harmful or deceptive behavior when a specific hidden trigger appears in its input.
+
+### Soft Prompts
+> are continuous embedding vectors trained in place of hand-written prompt tokens, while the model weights stay frozen. Prompt tuning learns one soft prompt per task and prepends it to the input embeddings only. The vectors occupy the same space as token embeddings and need not match any vocabulary token. A soft prompt lives at the input; [prefix tuning](#prefix-tuning) also writes prefixes into every layer, and [P-Tuning](#p-tuning) may place embeddings inside the text and pass them through a prompt encoder. See also: [Prefix Tuning](#prefix-tuning), [P-Tuning](#p-tuning), [Prompt Engineering](#prompt-engineering).
 
 ### [Sub-agent](https://grokipedia.com/page/sub_agent)
 > is a secondary agent spawned or delegated to by a primary agent, usually with a narrower goal, its own context window, and a restricted set of tools. The sub-agent performs specialized work and returns a result (or handoff) to the parent, helping isolate context and reduce the main agent’s cognitive load.

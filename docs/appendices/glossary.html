@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-12-03">
+<meta name="dcterms.date" content="2026-12-04">
 <meta name="description" content="Take the red pill: a practical guide to agentic engineering and a manual for building your own sovereign AI toolkit.">
 
 <title>Appendix A — Glossary – The Book of AI</title>
@@ -508,7 +508,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">2026-12-03</p>
+      <p class="date">2026-12-04</p>
     </div>
   </div>
   
@@ -528,32 +528,38 @@ ul.task-list li input[type="checkbox"] {
 <p>refers to the process of removing the refusal mechanisms from an LLM. This is achieved using a technique implemented in the <a href="https://github.com/Sumandora/remove-refusals-with-transformers">remove-refusals-with-transformers project</a>. This project provides a proof-of-concept implementation to remove refusals from an LLM without using TransformerLens, which supports most models available on HuggingFace. The code is tested with models up to 3B, but it can work with bigger models as well. The project uses harmful and harmless instructions to remove the refusals.</p>
 </blockquote>
 </section>
-<section id="agent" class="level3" data-number="A.1.2">
-<h3 data-number="A.1.2" class="anchored" data-anchor-id="agent"><span class="header-section-number">A.1.2</span> <a href="https://grokipedia.com/page/ai-agent">Agent</a></h3>
+<section id="adapter-tuning" class="level3" data-number="A.1.2">
+<h3 data-number="A.1.2" class="anchored" data-anchor-id="adapter-tuning"><span class="header-section-number">A.1.2</span> <a href="https://grokipedia.com/page/Houlsby_adapter">Adapter Tuning</a></h3>
+<blockquote class="blockquote">
+<p>inserts small bottleneck modules into a frozen pretrained transformer and trains only those modules. Each module down-projects the hidden state, applies a nonlinearity, and up-projects it, then adds the result back through a residual connection. Houlsby adapters sit after attention and after the feed-forward sublayer; the Pfeiffer variant uses a single adapter after the feed-forward sublayer. The modules stay in the forward pass at inference, and one adapter file can be swapped per task while the base weights stay shared. See also: <a href="#lora-low-rank-adaptation">LoRA</a>, <a href="#fine-tuning">Fine-tuning</a>.</p>
+</blockquote>
+</section>
+<section id="agent" class="level3" data-number="A.1.3">
+<h3 data-number="A.1.3" class="anchored" data-anchor-id="agent"><span class="header-section-number">A.1.3</span> <a href="https://grokipedia.com/page/ai-agent">Agent</a></h3>
 <blockquote class="blockquote">
 <p>is the autonomous actor — the thing that reasons, plans, uses tools, remembers, and pursues goals over multiple steps.</p>
 </blockquote>
 </section>
-<section id="agent-loop" class="level3" data-number="A.1.3">
-<h3 data-number="A.1.3" class="anchored" data-anchor-id="agent-loop"><span class="header-section-number">A.1.3</span> <a href="https://grokipedia.com/page/Perpetual_Agentic_Loops">Agent loop</a></h3>
+<section id="agent-loop" class="level3" data-number="A.1.4">
+<h3 data-number="A.1.4" class="anchored" data-anchor-id="agent-loop"><span class="header-section-number">A.1.4</span> <a href="https://grokipedia.com/page/Perpetual_Agentic_Loops">Agent loop</a></h3>
 <blockquote class="blockquote">
 <p>is the repeated cycle in which a model reasons about a goal, optionally calls tools, observes the results, and continues until it reaches a stopping condition (success, failure, iteration limit, or human intervention). It is the fundamental control structure of an agent.</p>
 </blockquote>
 </section>
-<section id="agent-memory-and-state" class="level3" data-number="A.1.4">
-<h3 data-number="A.1.4" class="anchored" data-anchor-id="agent-memory-and-state"><span class="header-section-number">A.1.4</span> Agent memory and state</h3>
+<section id="agent-memory-and-state" class="level3" data-number="A.1.5">
+<h3 data-number="A.1.5" class="anchored" data-anchor-id="agent-memory-and-state"><span class="header-section-number">A.1.5</span> Agent memory and state</h3>
 <blockquote class="blockquote">
 <p>are the information an agent system retains to continue its work. State describes the current run, such as its goal, progress, and pending actions; memory can preserve selected information across steps or sessions. What is retained, retrieved, and updated is controlled by the surrounding system, not automatically by the model.</p>
 </blockquote>
 </section>
-<section id="agent-orchestration" class="level3" data-number="A.1.5">
-<h3 data-number="A.1.5" class="anchored" data-anchor-id="agent-orchestration"><span class="header-section-number">A.1.5</span> <a href="https://grokipedia.com/page/Multi-agent_orchestration">Agent orchestration</a></h3>
+<section id="agent-orchestration" class="level3" data-number="A.1.6">
+<h3 data-number="A.1.6" class="anchored" data-anchor-id="agent-orchestration"><span class="header-section-number">A.1.6</span> <a href="https://grokipedia.com/page/Multi-agent_orchestration">Agent orchestration</a></h3>
 <blockquote class="blockquote">
 <p>is supervising several coding agents at once: starting them, keeping their sessions apart, and reviewing what each one changed. The usual tool is an app that runs Claude Code, Codex, OpenCode, or a similar harness in parallel, often with one git worktree and one terminal per task. T3 Code, Herdr, and Orca are orchestration apps in this sense. This is not a library for writing agent graphs. See also: <a href="#ade-agentic-development-environment">(ADE) Agentic Development Environment</a>, <a href="#harness">Harness</a>.</p>
 </blockquote>
 </section>
-<section id="agentic-ai" class="level3" data-number="A.1.6">
-<h3 data-number="A.1.6" class="anchored" data-anchor-id="agentic-ai"><span class="header-section-number">A.1.6</span> <a href="https://grokipedia.com/page/agentic-ai">Agentic AI</a></h3>
+<section id="agentic-ai" class="level3" data-number="A.1.7">
+<h3 data-number="A.1.7" class="anchored" data-anchor-id="agentic-ai"><span class="header-section-number">A.1.7</span> <a href="https://grokipedia.com/page/agentic-ai">Agentic AI</a></h3>
 <blockquote class="blockquote">
 <p>uses sophisticated reasoning and iterative planning to autonomously solve complex, multi-step problems.</p>
 </blockquote>
@@ -567,26 +573,26 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 </blockquote>
 </section>
-<section id="agentic-engineer" class="level3" data-number="A.1.7">
-<h3 data-number="A.1.7" class="anchored" data-anchor-id="agentic-engineer"><span class="header-section-number">A.1.7</span> Agentic Engineer</h3>
+<section id="agentic-engineer" class="level3" data-number="A.1.8">
+<h3 data-number="A.1.8" class="anchored" data-anchor-id="agentic-engineer"><span class="header-section-number">A.1.8</span> Agentic Engineer</h3>
 <blockquote class="blockquote">
 <p>A software engineer who designs, builds, and operates production AI agent systems. This involves creating reliable, multi-step autonomous systems that can reason, plan, use tools, maintain state, and recover from errors, typically through iterative cycles of building, evaluating, observing, and refining non-deterministic LLM-based workflows.</p>
 </blockquote>
 </section>
-<section id="agentic-engineering-stack" class="level3" data-number="A.1.8">
-<h3 data-number="A.1.8" class="anchored" data-anchor-id="agentic-engineering-stack"><span class="header-section-number">A.1.8</span> Agentic engineering stack</h3>
+<section id="agentic-engineering-stack" class="level3" data-number="A.1.9">
+<h3 data-number="A.1.9" class="anchored" data-anchor-id="agentic-engineering-stack"><span class="header-section-number">A.1.9</span> Agentic engineering stack</h3>
 <blockquote class="blockquote">
 <p>The layered set of models, harnesses, tools, memory, orchestration, and governance required to make AI agents reliable and controllable in real work. Mastering this stack is essential for moving from isolated prompts to robust, self-directed workflows that integrate seamlessly with local hardware and custom system administration tools.</p>
 </blockquote>
 </section>
-<section id="ade-agentic-development-environment" class="level3" data-number="A.1.9">
-<h3 data-number="A.1.9" class="anchored" data-anchor-id="ade-agentic-development-environment"><span class="header-section-number">A.1.9</span> (ADE) <a href="https://grokipedia.com/page/Agentic_development_environment">Agentic Development Environment</a></h3>
+<section id="ade-agentic-development-environment" class="level3" data-number="A.1.10">
+<h3 data-number="A.1.10" class="anchored" data-anchor-id="ade-agentic-development-environment"><span class="header-section-number">A.1.10</span> (ADE) <a href="https://grokipedia.com/page/Agentic_development_environment">Agentic Development Environment</a></h3>
 <blockquote class="blockquote">
 <p>is the app where you run and supervise several coding agents together. Each task gets a session, usually in its own git worktree, with a terminal or desktop pane you can watch. The coding agent (Claude Code, Codex, OpenCode, and the other harnesses in this book) does the editing. The ADE orchestrates those agents. T3 Code, Herdr, and Orca are ADEs. See also: <a href="#agent-orchestration">Agent orchestration</a>, <a href="#harness">Harness</a>.</p>
 </blockquote>
 </section>
-<section id="agentic-loop" class="level3" data-number="A.1.10">
-<h3 data-number="A.1.10" class="anchored" data-anchor-id="agentic-loop"><span class="header-section-number">A.1.10</span> <a href="https://grokipedia.com/page/Perpetual_Agentic_Loops">Agentic Loop</a></h3>
+<section id="agentic-loop" class="level3" data-number="A.1.11">
+<h3 data-number="A.1.11" class="anchored" data-anchor-id="agentic-loop"><span class="header-section-number">A.1.11</span> <a href="https://grokipedia.com/page/Perpetual_Agentic_Loops">Agentic Loop</a></h3>
 <blockquote class="blockquote">
 <p>The core execution cycle an AI agent uses to complete work: it takes in a <strong>goal</strong>, performs an <strong>action</strong> (such as editing a file or running a command), <strong>observes</strong> the resulting output, and <strong>adjusts</strong> its approach until the task is complete. Agentic loops differ primarily by who starts the loop, who decides when it is finished, and who reviews the output.</p>
 </blockquote>
@@ -597,32 +603,32 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p><strong>See also: Human-in-the-Loop (HITL).</strong></p>
 </section>
-<section id="agi-artificial-general-intelligence" class="level3" data-number="A.1.11">
-<h3 data-number="A.1.11" class="anchored" data-anchor-id="agi-artificial-general-intelligence"><span class="header-section-number">A.1.11</span> (AGI) <a href="https://grokipedia.com/page/Artificial_general_intelligence">Artificial General Intelligence</a></h3>
+<section id="agi-artificial-general-intelligence" class="level3" data-number="A.1.12">
+<h3 data-number="A.1.12" class="anchored" data-anchor-id="agi-artificial-general-intelligence"><span class="header-section-number">A.1.12</span> (AGI) <a href="https://grokipedia.com/page/Artificial_general_intelligence">Artificial General Intelligence</a></h3>
 <blockquote class="blockquote">
 <p>is a hypothetical AI system that possesses the ability to understand, learn, and apply knowledge across a wide range of tasks and domains, similar to human intelligence. AGI aims to replicate the general cognitive abilities of humans, such as reasoning, problem-solving, and creativity, in an artificial system. Achieving AGI is a long-term goal of AI research and development.</p>
 </blockquote>
 </section>
-<section id="ai-artificial-intelligence" class="level3" data-number="A.1.12">
-<h3 data-number="A.1.12" class="anchored" data-anchor-id="ai-artificial-intelligence"><span class="header-section-number">A.1.12</span> (AI) <a href="https://grokipedia.com/page/Artificial_intelligence">Artificial Intelligence</a></h3>
+<section id="ai-artificial-intelligence" class="level3" data-number="A.1.13">
+<h3 data-number="A.1.13" class="anchored" data-anchor-id="ai-artificial-intelligence"><span class="header-section-number">A.1.13</span> (AI) <a href="https://grokipedia.com/page/Artificial_intelligence">Artificial Intelligence</a></h3>
 <blockquote class="blockquote">
 <p>is a branch of computer science that focuses on creating intelligent machines that can perform tasks that typically require human intelligence. AI encompasses a wide range of techniques, including machine learning, natural language processing, computer vision, and robotics, to develop systems that can perceive, reason, learn, and act autonomously.</p>
 </blockquote>
 </section>
-<section id="alignment" class="level3" data-number="A.1.13">
-<h3 data-number="A.1.13" class="anchored" data-anchor-id="alignment"><span class="header-section-number">A.1.13</span> <a href="https://grokipedia.com/page/AI_alignment">Alignment</a></h3>
+<section id="alignment" class="level3" data-number="A.1.14">
+<h3 data-number="A.1.14" class="anchored" data-anchor-id="alignment"><span class="header-section-number">A.1.14</span> <a href="https://grokipedia.com/page/AI_alignment">Alignment</a></h3>
 <blockquote class="blockquote">
 <p>refers to the process of ensuring that AI systems are designed and deployed in a way that aligns with human values, ethical principles, and societal norms. Alignment involves considering the impact of AI systems on various stakeholders, including users, employees, and society as a whole. By aligning AI systems with human values, organizations can build trust, promote fairness, and mitigate potential risks associated with AI technologies.</p>
 </blockquote>
 </section>
-<section id="auto-regressive-language-model" class="level3" data-number="A.1.14">
-<h3 data-number="A.1.14" class="anchored" data-anchor-id="auto-regressive-language-model"><span class="header-section-number">A.1.14</span> <a href="https://grokipedia.com/page/Autoregressive_model">Auto-regressive language model</a></h3>
+<section id="auto-regressive-language-model" class="level3" data-number="A.1.15">
+<h3 data-number="A.1.15" class="anchored" data-anchor-id="auto-regressive-language-model"><span class="header-section-number">A.1.15</span> <a href="https://grokipedia.com/page/Autoregressive_model">Auto-regressive language model</a></h3>
 <blockquote class="blockquote">
 <p>is a type of AI model that generates text one token (word or character) at a time, with each token being predicted based on the previous ones. This means the model uses its own generated output as part of the input for predicting the next token, creating a sequence that builds on itself. A well-known example of an auto-regressive language model is GPT (Generative Pre-trained Transformer). These models are trained on large datasets and learn to predict the next word in a sentence, making them capable of generating coherent and contextually relevant text.</p>
 </blockquote>
 </section>
-<section id="attention-mechanism" class="level3" data-number="A.1.15">
-<h3 data-number="A.1.15" class="anchored" data-anchor-id="attention-mechanism"><span class="header-section-number">A.1.15</span> <a href="https://grokipedia.com/page/Attention_(machine_learning)">Attention Mechanism</a></h3>
+<section id="attention-mechanism" class="level3" data-number="A.1.16">
+<h3 data-number="A.1.16" class="anchored" data-anchor-id="attention-mechanism"><span class="header-section-number">A.1.16</span> <a href="https://grokipedia.com/page/Attention_(machine_learning)">Attention Mechanism</a></h3>
 <blockquote class="blockquote">
 <p>A key component in neural networks that helps models focus on relevant parts of input data. The attention mechanism allows the model to assign different weights to different parts of the input, enabling it to learn which elements are more important for the task at hand. This mechanism has been widely used in various deep learning architectures, such as transformers, to improve performance in tasks like machine translation, image captioning, and text summarization.</p>
 </blockquote>
@@ -661,13 +667,19 @@ ul.task-list li input[type="checkbox"] {
 <p>is a pre-trained language model developed by Google that uses a transformer architecture to learn bidirectional representations of text. BERT is trained on a large corpus of text data using unsupervised learning, allowing it to capture deep contextual relationships between words and phrases. BERT has been widely adopted in natural language processing tasks, such as question answering, text classification, and named entity recognition, due to its ability to generate high-quality contextual embeddings.</p>
 </blockquote>
 </section>
-<section id="bm25-best-matching-25" class="level3" data-number="A.2.6">
-<h3 data-number="A.2.6" class="anchored" data-anchor-id="bm25-best-matching-25"><span class="header-section-number">A.2.6</span> (BM25) <a href="https://grokipedia.com/page/Okapi_BM25">Best Matching 25</a></h3>
+<section id="bitfit-bias-term-fine-tuning" class="level3" data-number="A.2.6">
+<h3 data-number="A.2.6" class="anchored" data-anchor-id="bitfit-bias-term-fine-tuning"><span class="header-section-number">A.2.6</span> (BitFit) Bias-Term Fine-Tuning</h3>
+<blockquote class="blockquote">
+<p>freezes every weight matrix and trains only the bias terms, plus the task head when there is one. On a BERT-scale model that is a small slice of the parameters, often under a tenth of a percent, and inference cost does not change because nothing new is added. Many recent decoder models are built without bias terms, so BitFit has nothing to train unless the architecture actually has them. See also: <a href="#lora-low-rank-adaptation">LoRA</a>, <a href="#fine-tuning">Fine-tuning</a>.</p>
+</blockquote>
+</section>
+<section id="bm25-best-matching-25" class="level3" data-number="A.2.7">
+<h3 data-number="A.2.7" class="anchored" data-anchor-id="bm25-best-matching-25"><span class="header-section-number">A.2.7</span> (BM25) <a href="https://grokipedia.com/page/Okapi_BM25">Best Matching 25</a></h3>
 <blockquote class="blockquote">
 <p>is a classic and widely used sparse retrieval model for information retrieval tasks. Unlike dense embedding models like DPR, which rely on dense vector representations, BM25 is based on lexical matching and statistical properties of text. It is a probabilistic model that ranks documents or passages based on their relevance to a query. BM25 is commonly used in search engines and information retrieval systems to retrieve relevant documents or passages based on keyword matching and term frequency-inverse document frequency (TF-IDF) weighting. BM25 remains a popular choice for retrieval tasks due to its simplicity, efficiency, and strong performance in many scenarios. However, for tasks requiring semantic understanding, dense embedding models like <a href="#dpr-dense-passage-retrieval">DPR</a> are often preferred.</p>
 </blockquote>
-<section id="key-features-of-bm25" class="level4" data-number="A.2.6.1">
-<h4 data-number="A.2.6.1" class="anchored" data-anchor-id="key-features-of-bm25"><span class="header-section-number">A.2.6.1</span> Key Features of BM25:</h4>
+<section id="key-features-of-bm25" class="level4" data-number="A.2.7.1">
+<h4 data-number="A.2.7.1" class="anchored" data-anchor-id="key-features-of-bm25"><span class="header-section-number">A.2.7.1</span> Key Features of BM25:</h4>
 <ol type="1">
 <li><p>Sparse Representation:</p>
 <p>BM25 operates on the bag-of-words assumption, where documents and queries are represented as sparse vectors of term frequencies. It does not capture semantic meaning but relies on exact keyword matching.</p></li>
@@ -681,8 +693,8 @@ ul.task-list li input[type="checkbox"] {
 <p>BM25 is computationally efficient and works well with inverted indices, making it suitable for large-scale retrieval tasks.</p></li>
 </ol>
 </section>
-<section id="how-bm25-works" class="level4" data-number="A.2.6.2">
-<h4 data-number="A.2.6.2" class="anchored" data-anchor-id="how-bm25-works"><span class="header-section-number">A.2.6.2</span> How BM25 Works:</h4>
+<section id="how-bm25-works" class="level4" data-number="A.2.7.2">
+<h4 data-number="A.2.7.2" class="anchored" data-anchor-id="how-bm25-works"><span class="header-section-number">A.2.7.2</span> How BM25 Works:</h4>
 <ol type="1">
 <li><p>Input:</p>
 <p>A query (e.g., “What is the capital of France?”) and a collection of documents or passages.</p></li>
@@ -694,8 +706,8 @@ ul.task-list li input[type="checkbox"] {
 <p>Documents are ranked by their BM25 scores, and the top-k most relevant documents are returned.</p></li>
 </ol>
 </section>
-<section id="advantages-of-bm25" class="level4" data-number="A.2.6.3">
-<h4 data-number="A.2.6.3" class="anchored" data-anchor-id="advantages-of-bm25"><span class="header-section-number">A.2.6.3</span> Advantages of BM25:</h4>
+<section id="advantages-of-bm25" class="level4" data-number="A.2.7.3">
+<h4 data-number="A.2.7.3" class="anchored" data-anchor-id="advantages-of-bm25"><span class="header-section-number">A.2.7.3</span> Advantages of BM25:</h4>
 <ol type="1">
 <li><p>Simplicity:</p>
 <p>BM25 is easy to implement and does not require training data or complex neural networks.</p></li>
@@ -707,8 +719,8 @@ ul.task-list li input[type="checkbox"] {
 <p>The scoring mechanism is transparent and interpretable, unlike dense embedding models.</p></li>
 </ol>
 </section>
-<section id="limitations-of-bm25" class="level4" data-number="A.2.6.4">
-<h4 data-number="A.2.6.4" class="anchored" data-anchor-id="limitations-of-bm25"><span class="header-section-number">A.2.6.4</span> Limitations of BM25:</h4>
+<section id="limitations-of-bm25" class="level4" data-number="A.2.7.4">
+<h4 data-number="A.2.7.4" class="anchored" data-anchor-id="limitations-of-bm25"><span class="header-section-number">A.2.7.4</span> Limitations of BM25:</h4>
 <ol type="1">
 <li><p>Lack of Semantic Understanding:</p>
 <p>BM25 relies on exact keyword matching and cannot capture semantic relationships between terms (e.g., synonyms or paraphrases).</p></li>
@@ -719,20 +731,20 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 </section>
 </section>
-<section id="bpe-byte-pair-encoding" class="level3" data-number="A.2.7">
-<h3 data-number="A.2.7" class="anchored" data-anchor-id="bpe-byte-pair-encoding"><span class="header-section-number">A.2.7</span> (BPE) <a href="https://grokipedia.com/page/Byte_pair_encoding">Byte Pair Encoding</a></h3>
+<section id="bpe-byte-pair-encoding" class="level3" data-number="A.2.8">
+<h3 data-number="A.2.8" class="anchored" data-anchor-id="bpe-byte-pair-encoding"><span class="header-section-number">A.2.8</span> (BPE) <a href="https://grokipedia.com/page/Byte_pair_encoding">Byte Pair Encoding</a></h3>
 <blockquote class="blockquote">
 <p>is a data compression technique used in natural language processing to tokenize text into subword units. BPE works by iteratively merging the most frequent pairs of characters or subwords in a corpus to create a vocabulary of subword units. This allows the model to represent rare or out-of-vocabulary words as combinations of subword units, improving the generalization and efficiency of the model. BPE is commonly used in transformer-based language models like GPT and BERT to handle rare words and improve the model’s performance on various NLP tasks.</p>
 </blockquote>
 </section>
-<section id="boosting" class="level3" data-number="A.2.8">
-<h3 data-number="A.2.8" class="anchored" data-anchor-id="boosting"><span class="header-section-number">A.2.8</span> <a href="https://grokipedia.com/page/Boosting_(machine_learning)">Boosting</a></h3>
+<section id="boosting" class="level3" data-number="A.2.9">
+<h3 data-number="A.2.9" class="anchored" data-anchor-id="boosting"><span class="header-section-number">A.2.9</span> <a href="https://grokipedia.com/page/Boosting_(machine_learning)">Boosting</a></h3>
 <blockquote class="blockquote">
 <p>is an ensemble learning technique that combines multiple weak learners to create a strong learner. Boosting works by training each model sequentially, where each subsequent model focuses on correcting the errors made by the previous models. The final prediction is made by aggregating the predictions of all models, such as taking a weighted sum of the predictions. Boosting helps improve the accuracy and generalization of the model by reducing bias and variance.</p>
 </blockquote>
 </section>
-<section id="blt-byte-latent-transformer" class="level3" data-number="A.2.9">
-<h3 data-number="A.2.9" class="anchored" data-anchor-id="blt-byte-latent-transformer"><span class="header-section-number">A.2.9</span> (BLT) Byte Latent Transformer</h3>
+<section id="blt-byte-latent-transformer" class="level3" data-number="A.2.10">
+<h3 data-number="A.2.10" class="anchored" data-anchor-id="blt-byte-latent-transformer"><span class="header-section-number">A.2.10</span> (BLT) Byte Latent Transformer</h3>
 <blockquote class="blockquote">
 <p>is a tokenizer-free, byte-level large language model that operates directly on raw bytes. It dynamically groups bytes into variable-length “patches” using an entropy-based segmentation strategy, then processes those patches with a hierarchical design (local encoder → global latent transformer → local decoder).</p>
 </blockquote>
@@ -1256,26 +1268,32 @@ ul.task-list li input[type="checkbox"] {
 <p>is a machine learning approach that enables training models across multiple decentralized devices or servers while keeping the data local. Federated learning allows models to be trained on data from different sources without sharing the raw data, preserving privacy and security. This technique is used in applications where data cannot be centralized, such as healthcare, finance, and edge computing.</p>
 </blockquote>
 </section>
-<section id="fine-tuning" class="level3" data-number="A.6.6">
-<h3 data-number="A.6.6" class="anchored" data-anchor-id="fine-tuning"><span class="header-section-number">A.6.6</span> Fine-tuning</h3>
+<section id="federated-tuning" class="level3" data-number="A.6.6">
+<h3 data-number="A.6.6" class="anchored" data-anchor-id="federated-tuning"><span class="header-section-number">A.6.6</span> Federated Tuning</h3>
+<blockquote class="blockquote">
+<p>fine-tunes a shared model when the examples cannot be pooled. Each client runs its update on local data, and a server aggregates those updates — often the <a href="#lora-low-rank-adaptation">LoRA</a> or <a href="#adapter-tuning">adapter</a> deltas — into the next shared copy. It is <a href="#federated-learning">federated learning</a> used as the fine-tuning procedure. See also: <a href="#federated-learning">Federated Learning</a>, <a href="#fine-tuning">Fine-tuning</a>.</p>
+</blockquote>
+</section>
+<section id="fine-tuning" class="level3" data-number="A.6.7">
+<h3 data-number="A.6.7" class="anchored" data-anchor-id="fine-tuning"><span class="header-section-number">A.6.7</span> Fine-tuning</h3>
 <blockquote class="blockquote">
 <p>is a technique used in transfer learning to adapt a pre-trained model to a specific task or dataset. Fine-tuning involves updating the parameters of the pre-trained model by training it on new data related to the target task. This process allows the model to leverage the knowledge learned from the pre-training phase and improve its performance on the new task.</p>
 </blockquote>
 </section>
-<section id="foundation-model" class="level3" data-number="A.6.7">
-<h3 data-number="A.6.7" class="anchored" data-anchor-id="foundation-model"><span class="header-section-number">A.6.7</span> <a href="https://grokipedia.com/page/Foundation_model">Foundation model</a></h3>
+<section id="foundation-model" class="level3" data-number="A.6.8">
+<h3 data-number="A.6.8" class="anchored" data-anchor-id="foundation-model"><span class="header-section-number">A.6.8</span> <a href="https://grokipedia.com/page/Foundation_model">Foundation model</a></h3>
 <blockquote class="blockquote">
 <p>is a large-scale language model that serves as the basis for developing more specialized models for specific tasks or domains. Foundation models are pre-trained on vast amounts of text data and can be fine-tuned on smaller datasets to perform well on targeted applications. These models provide a starting point for building custom models and enable efficient transfer learning across different tasks.</p>
 </blockquote>
 </section>
-<section id="fp81632-training-process" class="level3" data-number="A.6.8">
-<h3 data-number="A.6.8" class="anchored" data-anchor-id="fp81632-training-process"><span class="header-section-number">A.6.8</span> FP{8,16,32} Training Process</h3>
+<section id="fp81632-training-process" class="level3" data-number="A.6.9">
+<h3 data-number="A.6.9" class="anchored" data-anchor-id="fp81632-training-process"><span class="header-section-number">A.6.9</span> FP{8,16,32} Training Process</h3>
 <blockquote class="blockquote">
 <p>is a training process that uses mixed-precision training to accelerate the training of deep learning models. Reduces memory usage and accelerates computation in deep learning, particularly beneficial for large models (e.g., transformers). FP{8,16,32} refers to the precision of floating-point numbers used to represent the model’s parameters during training. By using lower-precision floating-point numbers (e.g., FP16), the training process can be accelerated while maintaining model accuracy. This technique is particularly useful for training large models on GPUs or TPUs. FP8 training optimizes the trade-off between computational efficiency and numerical precision, making it pivotal for next-gen AI models. By integrating dynamic scaling and mixed-precision techniques, it achieves significant speed and memory gains while maintaining model accuracy. Adoption requires compatible hardware and careful implementation but offers transformative benefits for scalable AI training.</p>
 </blockquote>
 </section>
-<section id="frontier-model" class="level3" data-number="A.6.9">
-<h3 data-number="A.6.9" class="anchored" data-anchor-id="frontier-model"><span class="header-section-number">A.6.9</span> <a href="https://grokipedia.com/page/Frontier_model">Frontier Model</a></h3>
+<section id="frontier-model" class="level3" data-number="A.6.10">
+<h3 data-number="A.6.10" class="anchored" data-anchor-id="frontier-model"><span class="header-section-number">A.6.10</span> <a href="https://grokipedia.com/page/Frontier_model">Frontier Model</a></h3>
 <blockquote class="blockquote">
 <p>is a term used to describe a cutting-edge, state-of-the-art model that pushes the boundaries of what is currently possible in artificial intelligence. Frontier models are typically large-scale, high-performance models that demonstrate advanced capabilities in natural language processing, computer vision, or other AI domains. These models often serve as benchmarks for evaluating new techniques and approaches in AI research. The term is relative and time-dependent: today’s frontier model can become mid-tier as stronger systems appear. These models are typically large-scale foundation models (often multimodal) trained with the highest compute budgets of their generation. They excel at complex reasoning, coding, multi-step tool use, and other demanding tasks that weaker or older models cannot reliably handle.</p>
 </blockquote>
@@ -1412,6 +1430,12 @@ ul.task-list li input[type="checkbox"] {
 <h3 data-number="A.9.3" class="anchored" data-anchor-id="inference"><span class="header-section-number">A.9.3</span> <a href="https://grokipedia.com/page/Inference">Inference</a></h3>
 <blockquote class="blockquote">
 <p>is the process of using a trained machine learning model to make predictions or decisions based on new, unseen data. Inference involves passing input data through the model and obtaining output predictions without updating the model’s parameters. Inference is a crucial step in deploying machine learning models for real-world applications.</p>
+</blockquote>
+</section>
+<section id="instruction-tuning" class="level3" data-number="A.9.4">
+<h3 data-number="A.9.4" class="anchored" data-anchor-id="instruction-tuning"><span class="header-section-number">A.9.4</span> Instruction Tuning</h3>
+<blockquote class="blockquote">
+<p>is supervised training on pairs of a natural-language instruction and a target answer, so a pretrained model follows requests across many tasks. The usual data mix writes each task as an instruction plus a completion (the FLAN collections, and the demonstration stage of InstructGPT). It is the instruction-following case of <a href="#sft-supervised-fine-tuning">supervised fine-tuning</a>, and the usual step before preference training. See also: <a href="#post-training">Post-Training</a>, <a href="#multi-task-tuning">Multi-Task Tuning</a>.</p>
 </blockquote>
 <hr>
 </section>
@@ -1564,8 +1588,14 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 </section>
 </section>
-<section id="loss-function" class="level3" data-number="A.12.7">
-<h3 data-number="A.12.7" class="anchored" data-anchor-id="loss-function"><span class="header-section-number">A.12.7</span> <a href="https://grokipedia.com/page/Loss_function">Loss Function</a></h3>
+<section id="lora-low-rank-adaptation" class="level3" data-number="A.12.7">
+<h3 data-number="A.12.7" class="anchored" data-anchor-id="lora-low-rank-adaptation"><span class="header-section-number">A.12.7</span> (LoRA) <a href="https://grokipedia.com/page/LoRA_machine_learning">Low-Rank Adaptation</a></h3>
+<blockquote class="blockquote">
+<p>freezes a pretrained weight matrix W and trains a low-rank update ΔW = BA, with rank r much smaller than the dimensions of W. Only A and B receive gradients. After training, BA can be added into W, so a merged LoRA has the same inference cost as the base model. Separate LoRA files can sit on one frozen base, one task or user at a time. See also: <a href="#qlora-quantized-low-rank-adaptation">QLoRA</a>, <a href="#adapter-tuning">Adapter Tuning</a>, <a href="#fine-tuning">Fine-tuning</a>.</p>
+</blockquote>
+</section>
+<section id="loss-function" class="level3" data-number="A.12.8">
+<h3 data-number="A.12.8" class="anchored" data-anchor-id="loss-function"><span class="header-section-number">A.12.8</span> <a href="https://grokipedia.com/page/Loss_function">Loss Function</a></h3>
 <blockquote class="blockquote">
 <p>A measure of how well the model is performing during training. The loss function calculates the difference between the predicted output of the model and the actual target output. The goal of training a machine learning model is to minimize the loss function, which indicates that the model is making accurate predictions.</p>
 </blockquote>
@@ -1794,6 +1824,12 @@ ul.task-list li input[type="checkbox"] {
 <blockquote class="blockquote">
 <p>is a machine learning paradigm that involves processing and generating data from multiple modalities, such as text, images, audio, and video. Multimodal learning aims to leverage information from different sources to improve model performance and enable more comprehensive understanding of complex data. Multimodal models can process and generate content across multiple modalities, enabling them to perform tasks like image captioning, text-to-image generation, and multimodal translation.</p>
 </blockquote>
+</section>
+<section id="multi-task-tuning" class="level3" data-number="A.13.25">
+<h3 data-number="A.13.25" class="anchored" data-anchor-id="multi-task-tuning"><span class="header-section-number">A.13.25</span> <a href="https://grokipedia.com/page/Multi-task_learning">Multi-Task Tuning</a></h3>
+<blockquote class="blockquote">
+<p>fine-tunes one model on several tasks in the same run, so the shared weights pick up what those tasks have in common. In language-model post-training the run is usually a mixture of instruction datasets, one completion per task, in the style of FLAN. <a href="#multimodal-learning">Multimodal learning</a> mixes input types; multi-task tuning mixes objectives. MMLU scores a model on many tasks; this entry is the training method. See also: <a href="#instruction-tuning">Instruction Tuning</a>, <a href="#fine-tuning">Fine-tuning</a>.</p>
+</blockquote>
 <hr>
 </section>
 </section>
@@ -1879,83 +1915,95 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="p" class="level2" data-number="A.16">
 <h2 data-number="A.16" class="anchored" data-anchor-id="p"><span class="header-section-number">A.16</span> P</h2>
-<section id="pickle-broken" class="level3" data-number="A.16.1">
-<h3 data-number="A.16.1" class="anchored" data-anchor-id="pickle-broken"><span class="header-section-number">A.16.1</span> Pickle (broken)</h3>
+<section id="p-tuning" class="level3" data-number="A.16.1">
+<h3 data-number="A.16.1" class="anchored" data-anchor-id="p-tuning"><span class="header-section-number">A.16.1</span> P-Tuning</h3>
+<blockquote class="blockquote">
+<p>trains continuous prompt embeddings while the model weights stay frozen. The embeddings may sit anywhere in the input, including between stretches of real text, and a small prompt encoder (an LSTM or a short MLP in the original setup) produces them so the optimization stays stable. P-Tuning v2 places a continuous prompt at every transformer layer, which brings it close to <a href="#prefix-tuning">prefix tuning</a> and extends the idea from generation to natural-language understanding. See also: <a href="#soft-prompts">Soft Prompts</a>, <a href="#prefix-tuning">Prefix Tuning</a>.</p>
+</blockquote>
+</section>
+<section id="pickle-broken" class="level3" data-number="A.16.2">
+<h3 data-number="A.16.2" class="anchored" data-anchor-id="pickle-broken"><span class="header-section-number">A.16.2</span> Pickle (broken)</h3>
 <blockquote class="blockquote">
 <p>A maliciously crafted Python pickle (or pickle-containing model file such as .pkl, .pt, .npy, etc.) that has been deliberately malformed—typically by inserting illegal bytes or truncating the stream just before the STOP opcode—so that static security scanners (e.g., PickleScan) either crash, raise a parsing error, or fail to detect the embedded payload, while the payload still runs when the file is deserialized.The technique was demonstrated in early 2025 by ReversingLabs researchers who uploaded such models to Hugging Face; loading the “broken” file triggered remote code execution even though the model appeared to fail to load. It is a practical evasion method within the larger class of pickle-based supply-chain attacks on machine-learning models.</p>
 </blockquote>
 </section>
-<section id="post-training" class="level3" data-number="A.16.2">
-<h3 data-number="A.16.2" class="anchored" data-anchor-id="post-training"><span class="header-section-number">A.16.2</span> Post-Training</h3>
+<section id="post-training" class="level3" data-number="A.16.3">
+<h3 data-number="A.16.3" class="anchored" data-anchor-id="post-training"><span class="header-section-number">A.16.3</span> Post-Training</h3>
 <blockquote class="blockquote">
 <p>is a technique used in machine learning to improve the performance of a pre-trained model on a specific task or dataset. Post-training involves fine-tuning the pre-trained model on new data related to the target task, allowing the model to adapt and improve its performance on the new task. This approach is commonly used in transfer learning to leverage knowledge learned from pre-training to enhance the model’s capabilities. A collection of techniques including instruction tuning followed by reinforcement learning from human feedback — has become a vital step in refining behaviors and unlocking new capabilities in language models. Since early approaches such as InstructGPT and the original ChatGPT, the sophistication and complexity of post-training approaches have continued to increase, moving towards multiple rounds of training, model merging, leveraging synthetic data, AI feedback, and multiple training algorithms and objectives.</p>
 </blockquote>
 </section>
-<section id="ptq-post-training-quantization" class="level3" data-number="A.16.3">
-<h3 data-number="A.16.3" class="anchored" data-anchor-id="ptq-post-training-quantization"><span class="header-section-number">A.16.3</span> (PTQ) Post Training Quantization</h3>
+<section id="ptq-post-training-quantization" class="level3" data-number="A.16.4">
+<h3 data-number="A.16.4" class="anchored" data-anchor-id="ptq-post-training-quantization"><span class="header-section-number">A.16.4</span> (PTQ) Post Training Quantization</h3>
 <blockquote class="blockquote">
 <p>is a model compression technique that reduces the numerical precision of a neural network’s weights, activations, or both after the model has been trained. PTQ is typically applied to convert high-precision floating-point formats (e.g., FP32 or FP16) to lower-precision formats such as INT8, INT4, or even binary/ternary representations. PTQ is used to make large AI models smaller, faster, and more efficient without retraining from scratch.</p>
 </blockquote>
 </section>
-<section id="prelu-parametric-rectified-linear-unit" class="level3" data-number="A.16.4">
-<h3 data-number="A.16.4" class="anchored" data-anchor-id="prelu-parametric-rectified-linear-unit"><span class="header-section-number">A.16.4</span> (PReLU) Parametric Rectified Linear Unit</h3>
+<section id="prelu-parametric-rectified-linear-unit" class="level3" data-number="A.16.5">
+<h3 data-number="A.16.5" class="anchored" data-anchor-id="prelu-parametric-rectified-linear-unit"><span class="header-section-number">A.16.5</span> (PReLU) Parametric Rectified Linear Unit</h3>
 <blockquote class="blockquote">
 <p>is a variant of the standard ReLU activation function used in artificial neural networks, particularly in deep learning models. PReLU was introduced to address some limitations of traditional ReLU, such as the “dying ReLU” problem, where some neurons may not activate for any input due to weight updates during training. In PReLU, the slope of negative inputs is a learnable parameter (α) instead of being fixed at zero, as in traditional ReLU. This allows PReLU neurons to have a small positive gradient for negative inputs during the initial stages of training, preventing them from “dying” and ensuring that they remain active and contribute to the model’s learning process.</p>
 </blockquote>
-<section id="advantages-of-prelu" class="level4" data-number="A.16.4.1">
-<h4 data-number="A.16.4.1" class="anchored" data-anchor-id="advantages-of-prelu"><span class="header-section-number">A.16.4.1</span> Advantages of PReLU:</h4>
+<section id="advantages-of-prelu" class="level4" data-number="A.16.5.1">
+<h4 data-number="A.16.5.1" class="anchored" data-anchor-id="advantages-of-prelu"><span class="header-section-number">A.16.5.1</span> Advantages of PReLU:</h4>
 <ol type="1">
 <li>Mitigates dying ReLU problem: By allowing a small positive slope for negative inputs, PReLU prevents neurons from becoming completely inactive during training.</li>
 <li>Improved performance: PReLU can lead to better model performance compared to traditional ReLU on certain tasks due to its adaptability to the data distribution.</li>
 <li>Flexibility: The learnable parameter (α) in PReLU enables the network to adjust the slope for negative inputs, providing more flexibility than traditional ReLU.</li>
 </ol>
 </section>
-<section id="disadvantages-of-prelu" class="level4" data-number="A.16.4.2">
-<h4 data-number="A.16.4.2" class="anchored" data-anchor-id="disadvantages-of-prelu"><span class="header-section-number">A.16.4.2</span> Disadvantages of PReLU:</h4>
+<section id="disadvantages-of-prelu" class="level4" data-number="A.16.5.2">
+<h4 data-number="A.16.5.2" class="anchored" data-anchor-id="disadvantages-of-prelu"><span class="header-section-number">A.16.5.2</span> Disadvantages of PReLU:</h4>
 <ol type="1">
 <li>Increased computational complexity: Since PReLU involves a learnable parameter (α), it introduces additional parameters that need to be optimized during training, potentially increasing computational complexity and memory requirements.</li>
 <li>Training instability: In some cases, the optimization of α during training might lead to unstable learning dynamics or slow convergence.</li>
 </ol>
 </section>
 </section>
-<section id="prompt-injection" class="level3" data-number="A.16.5">
-<h3 data-number="A.16.5" class="anchored" data-anchor-id="prompt-injection"><span class="header-section-number">A.16.5</span> Prompt injection</h3>
+<section id="prompt-injection" class="level3" data-number="A.16.6">
+<h3 data-number="A.16.6" class="anchored" data-anchor-id="prompt-injection"><span class="header-section-number">A.16.6</span> Prompt injection</h3>
 <blockquote class="blockquote">
 <p>is an attempt to influence an AI system’s behavior through instructions embedded in input, such as a user message, retrieved document, web page, or tool result. In an agent workflow, such content may try to redirect the agent or induce unauthorized tool use. Treating external content as data rather than trusted instructions and enforcing permissions outside the model help reduce the risk.</p>
 </blockquote>
 </section>
-<section id="prompt-engineering" class="level3" data-number="A.16.6">
-<h3 data-number="A.16.6" class="anchored" data-anchor-id="prompt-engineering"><span class="header-section-number">A.16.6</span> <a href="https://grokipedia.com/page/Prompt_engineering">Prompt Engineering</a></h3>
+<section id="prompt-engineering" class="level3" data-number="A.16.7">
+<h3 data-number="A.16.7" class="anchored" data-anchor-id="prompt-engineering"><span class="header-section-number">A.16.7</span> <a href="https://grokipedia.com/page/Prompt_engineering">Prompt Engineering</a></h3>
 <blockquote class="blockquote">
 <p>is a technique used in large language models (LLMs) to guide the generation of text by providing specific instructions or examples to the model. Prompt engineering involves designing prompts that elicit the desired responses from the model, such as generating text in a particular style, answering questions, or completing tasks. By carefully crafting prompts, users can control the output of LLMs and improve their performance on specific tasks.</p>
 </blockquote>
 </section>
-<section id="pre-trained-model" class="level3" data-number="A.16.7">
-<h3 data-number="A.16.7" class="anchored" data-anchor-id="pre-trained-model"><span class="header-section-number">A.16.7</span> Pre-trained Model</h3>
+<section id="prefix-tuning" class="level3" data-number="A.16.8">
+<h3 data-number="A.16.8" class="anchored" data-anchor-id="prefix-tuning"><span class="header-section-number">A.16.8</span> <a href="https://grokipedia.com/page/Prefix-tuning">Prefix Tuning</a></h3>
+<blockquote class="blockquote">
+<p>keeps the model frozen and trains a short continuous prefix that is prepended to the keys and values in every attention layer. The prefix conditions generation at each layer. A small network often reparameterizes the prefix during training; at inference the prefix vectors are fixed and lengthen the attention computation unless they are cached. See also: <a href="#p-tuning">P-Tuning</a>, <a href="#soft-prompts">Soft Prompts</a>.</p>
+</blockquote>
+</section>
+<section id="pre-trained-model" class="level3" data-number="A.16.9">
+<h3 data-number="A.16.9" class="anchored" data-anchor-id="pre-trained-model"><span class="header-section-number">A.16.9</span> Pre-trained Model</h3>
 <blockquote class="blockquote">
 <p>is a machine learning model that has been trained on a large dataset to learn general patterns and features. Pre-trained models are used as a starting point for specific tasks, allowing developers to fine-tune the model on a smaller dataset for a particular application. Pre-trained models are commonly used in transfer learning to leverage knowledge learned from one task to improve performance on another task.</p>
 </blockquote>
 </section>
-<section id="privacy-preserving-ai" class="level3" data-number="A.16.8">
-<h3 data-number="A.16.8" class="anchored" data-anchor-id="privacy-preserving-ai"><span class="header-section-number">A.16.8</span> Privacy-Preserving AI</h3>
+<section id="privacy-preserving-ai" class="level3" data-number="A.16.10">
+<h3 data-number="A.16.10" class="anchored" data-anchor-id="privacy-preserving-ai"><span class="header-section-number">A.16.10</span> Privacy-Preserving AI</h3>
 <blockquote class="blockquote">
 <p>is an approach to artificial intelligence that focuses on protecting user data and maintaining privacy while developing and deploying AI systems. Privacy-preserving AI techniques include federated learning, differential privacy, secure multi-party computation, and homomorphic encryption. These methods help ensure that sensitive data is not exposed or misused during AI training or inference.</p>
 </blockquote>
 </section>
-<section id="probabilistic-programming" class="level3" data-number="A.16.9">
-<h3 data-number="A.16.9" class="anchored" data-anchor-id="probabilistic-programming"><span class="header-section-number">A.16.9</span> <a href="https://grokipedia.com/page/Probabilistic_programming">Probabilistic Programming</a></h3>
+<section id="probabilistic-programming" class="level3" data-number="A.16.11">
+<h3 data-number="A.16.11" class="anchored" data-anchor-id="probabilistic-programming"><span class="header-section-number">A.16.11</span> <a href="https://grokipedia.com/page/Probabilistic_programming">Probabilistic Programming</a></h3>
 <blockquote class="blockquote">
 <p>is a programming paradigm that allows developers to build probabilistic models using code. Probabilistic programming languages enable users to define complex probabilistic models, perform Bayesian inference, and make predictions based on uncertain data. These languages are used in machine learning, statistics, and artificial intelligence to model uncertainty and make decisions under uncertainty.</p>
 </blockquote>
 </section>
-<section id="progressive-learning" class="level3" data-number="A.16.10">
-<h3 data-number="A.16.10" class="anchored" data-anchor-id="progressive-learning"><span class="header-section-number">A.16.10</span> Progressive Learning</h3>
+<section id="progressive-learning" class="level3" data-number="A.16.12">
+<h3 data-number="A.16.12" class="anchored" data-anchor-id="progressive-learning"><span class="header-section-number">A.16.12</span> Progressive Learning</h3>
 <blockquote class="blockquote">
 <p>is a machine learning technique that involves training a model on a sequence of tasks or datasets in a continuous learning process. Progressive learning aims to improve the model’s performance over time by adapting to new data and tasks without forgetting previously learned information. This approach is used in lifelong learning, continual learning, and adaptive learning scenarios.</p>
 </blockquote>
 </section>
-<section id="pytorch" class="level3" data-number="A.16.11">
-<h3 data-number="A.16.11" class="anchored" data-anchor-id="pytorch"><span class="header-section-number">A.16.11</span> <a href="https://grokipedia.com/page/PyTorch">PyTorch</a></h3>
+<section id="pytorch" class="level3" data-number="A.16.13">
+<h3 data-number="A.16.13" class="anchored" data-anchor-id="pytorch"><span class="header-section-number">A.16.13</span> <a href="https://grokipedia.com/page/PyTorch">PyTorch</a></h3>
 <blockquote class="blockquote">
 <p>is an open-source machine learning library developed by Facebook’s AI Research lab. PyTorch provides a flexible and dynamic framework for building and training deep learning models. It supports automatic differentiation, GPU acceleration, and a wide range of neural network architectures. PyTorch is widely used in research and industry for natural language processing, computer vision, and other machine learning tasks.</p>
 </blockquote>
@@ -1970,8 +2018,14 @@ ul.task-list li input[type="checkbox"] {
 <p>is a model compression technique that simulates the effects of quantization during the training process. QAT allows the model to learn to adapt to lower-precision representations, such as INT8 or INT4, while maintaining accuracy. By incorporating quantization into the training phase, QAT helps mitigate the loss of performance that can occur when applying post-training quantization (PTQ) to a pre-trained model. This approach is particularly useful for deploying large AI models on resource-constrained devices, as it enables them to run efficiently with reduced memory and computational requirements. “Train while pretending the model is already quantized” (slower but preserves accuracy better). QAT is often used when PTQ alone causes too much accuracy degradation, especially for aggressive quantization (INT4, mixed precision, etc.).</p>
 </blockquote>
 </section>
-<section id="quantization" class="level3" data-number="A.17.2">
-<h3 data-number="A.17.2" class="anchored" data-anchor-id="quantization"><span class="header-section-number">A.17.2</span> <a href="https://grokipedia.com/page/Quantization_machine_learning">Quantization</a></h3>
+<section id="qlora-quantized-low-rank-adaptation" class="level3" data-number="A.17.2">
+<h3 data-number="A.17.2" class="anchored" data-anchor-id="qlora-quantized-low-rank-adaptation"><span class="header-section-number">A.17.2</span> (QLoRA) <a href="https://grokipedia.com/page/QLoRA">Quantized Low-Rank Adaptation</a></h3>
+<blockquote class="blockquote">
+<p>runs <a href="#lora-low-rank-adaptation">LoRA</a> on a base model whose frozen weights are stored in 4-bit NormalFloat (NF4). The low-rank matrices train in higher precision. Double quantization compresses the quantization constants, and paged optimizers move optimizer state off the GPU when a step spikes. That combination is what makes a large-model fine-tune fit on one consumer GPU. See also: <a href="#lora-low-rank-adaptation">LoRA</a>, <a href="#quantization">Quantization</a>.</p>
+</blockquote>
+</section>
+<section id="quantization" class="level3" data-number="A.17.3">
+<h3 data-number="A.17.3" class="anchored" data-anchor-id="quantization"><span class="header-section-number">A.17.3</span> <a href="https://grokipedia.com/page/Quantization_machine_learning">Quantization</a></h3>
 <blockquote class="blockquote">
 <p>is a model compression technique that reduces the numerical precision of a neural network’s weights, activations, or both—typically converting them from high-precision floating-point formats (e.g., FP32 or FP16) to lower-precision formats such as INT8, INT4, or even binary/ternary representations. It is one of the most practical and widely used methods for making large AI models smaller, faster, and more efficient without retraining from scratch.</p>
 </blockquote>
@@ -2097,43 +2151,49 @@ ul.task-list li input[type="checkbox"] {
 <p>is a machine learning paradigm that involves training agents to make sequential decisions in an environment to maximize a reward signal. Reinforcement learning models learn through trial and error, exploring different actions and learning from the feedback received from the environment. Reinforcement learning is used in applications such as game playing, robotics, and autonomous systems.</p>
 </blockquote>
 </section>
-<section id="rlcd-reinforcement-learning-for-calibrated-decisions" class="level3" data-number="A.18.8">
-<h3 data-number="A.18.8" class="anchored" data-anchor-id="rlcd-reinforcement-learning-for-calibrated-decisions"><span class="header-section-number">A.18.8</span> RLCD (<a href="https://grokipedia.com/page/Reinforcement_Learning_for_Calibrated_Decision-Making">Reinforcement Learning for Calibrated Decisions</a>)</h3>
+<section id="rlaif-reinforcement-learning-from-ai-feedback" class="level3" data-number="A.18.8">
+<h3 data-number="A.18.8" class="anchored" data-anchor-id="rlaif-reinforcement-learning-from-ai-feedback"><span class="header-section-number">A.18.8</span> (RLAIF) Reinforcement learning from AI feedback</h3>
+<blockquote class="blockquote">
+<p>follows the <a href="#rlhf-reinforcement-learning-from-human-feedback">RLHF</a> loop — sample answers, fit a reward from ranked pairs, optimize the policy — with the rankings written by a model. The judge can be prompted with a rubric or a written constitution; <a href="#constitutional-ai">Constitutional AI</a> is the version that trains harmlessness this way. The judge’s errors become the training signal, so the rubric and the judge model are part of the method. See also: <a href="#rlhf-reinforcement-learning-from-human-feedback">RLHF</a>, <a href="#dpo-direct-preference-optimization">DPO</a>.</p>
+</blockquote>
+</section>
+<section id="rlcd-reinforcement-learning-for-calibrated-decisions" class="level3" data-number="A.18.9">
+<h3 data-number="A.18.9" class="anchored" data-anchor-id="rlcd-reinforcement-learning-for-calibrated-decisions"><span class="header-section-number">A.18.9</span> RLCD (<a href="https://grokipedia.com/page/Reinforcement_Learning_for_Calibrated_Decision-Making">Reinforcement Learning for Calibrated Decisions</a>)</h3>
 <blockquote class="blockquote">
 <p>is a post-training method introduced by TypeSafe AI in September 2026 for training their decision model Jev. Unlike RLHF, which optimizes for answers humans prefer, or RLVR, which optimizes for answers a program can verify as correct, RLCD trains the model to output decisions whose associated probabilities accurately reflect how often those decisions turn out to be right. The goal is epistemic honesty: when the model reports 80% confidence, it should be correct roughly 80% of the time across many cases. This produces structured, machine-readable outputs (not free-form text) that software can reliably threshold and act upon, making RLCD particularly suited for automated agent workflows and decision pipelines rather than human-facing chat.</p>
 </blockquote>
 </section>
-<section id="rlhf-reinforcement-learning-from-human-feedback" class="level3" data-number="A.18.9">
-<h3 data-number="A.18.9" class="anchored" data-anchor-id="rlhf-reinforcement-learning-from-human-feedback"><span class="header-section-number">A.18.9</span> (RLHF) <a href="https://grokipedia.com/page/Reinforcement_learning_from_human_feedback">Reinforcement learning from human feedback</a></h3>
+<section id="rlhf-reinforcement-learning-from-human-feedback" class="level3" data-number="A.18.10">
+<h3 data-number="A.18.10" class="anchored" data-anchor-id="rlhf-reinforcement-learning-from-human-feedback"><span class="header-section-number">A.18.10</span> (RLHF) <a href="https://grokipedia.com/page/Reinforcement_learning_from_human_feedback">Reinforcement learning from human feedback</a></h3>
 <blockquote class="blockquote">
 <p>is a machine learning paradigm that involves training agents to make sequential decisions in an environment based on feedback from human users. RLHF combines <a href="#(RL)%20Reinforcement%20Learning">reinforcement learning</a> with human feedback to improve the learning process and guide the agent’s decision-making. This approach is used in interactive learning scenarios where human input is valuable for training the model.</p>
 </blockquote>
 </section>
-<section id="rlvr-reinforcement-learning-verifiable-rewards" class="level3" data-number="A.18.10">
-<h3 data-number="A.18.10" class="anchored" data-anchor-id="rlvr-reinforcement-learning-verifiable-rewards"><span class="header-section-number">A.18.10</span> (RLVR) <a href="https://grokipedia.com/page/Reinforcement_Learning_with_Verifiable_Rewards">Reinforcement Learning Verifiable Rewards</a></h3>
+<section id="rlvr-reinforcement-learning-verifiable-rewards" class="level3" data-number="A.18.11">
+<h3 data-number="A.18.11" class="anchored" data-anchor-id="rlvr-reinforcement-learning-verifiable-rewards"><span class="header-section-number">A.18.11</span> (RLVR) <a href="https://grokipedia.com/page/Reinforcement_Learning_with_Verifiable_Rewards">Reinforcement Learning Verifiable Rewards</a></h3>
 <blockquote class="blockquote">
 <p>is a machine learning technique that combines reinforcement learning with value-based rewards to train agents to make decisions in complex environments. RLVR involves using value functions, such as Q-values or state-action values, to estimate the expected rewards of different actions and guide the agent’s decision-making process. This approach is used in tasks such as game playing, robotics, and autonomous systems. RLVR builds on DPO and is specifically designed for tasks with objectively verifiable outcomes (e.g., math and code). Instead of relying on reward models, RLVR directly verifies the correctness of outputs using binary rewards (correct or incorrect). RLVR leverages the existing <a href="#rlhf-reinforcement-learning-from-human-feedback">RLHF</a> objective but replaces the reward model with a verification function. When applied to domains with verifiable answers, such as mathematics and verifiable instruction following tasks, RLVR demonstrates targeted improvements on benchmarks like GSM8K while maintaining performance across other tasks.</p>
 </blockquote>
 </section>
-<section id="rnn-recurrent-neural-network" class="level3" data-number="A.18.11">
-<h3 data-number="A.18.11" class="anchored" data-anchor-id="rnn-recurrent-neural-network"><span class="header-section-number">A.18.11</span> (RNN) <a href="https://grokipedia.com/page/Recurrent_neural_network">Recurrent Neural Network</a></h3>
+<section id="rnn-recurrent-neural-network" class="level3" data-number="A.18.12">
+<h3 data-number="A.18.12" class="anchored" data-anchor-id="rnn-recurrent-neural-network"><span class="header-section-number">A.18.12</span> (RNN) <a href="https://grokipedia.com/page/Recurrent_neural_network">Recurrent Neural Network</a></h3>
 <blockquote class="blockquote">
 <p>is a type of neural network architecture designed to process sequential data by maintaining an internal state or memory. RNNs are used in natural language processing, time series analysis, and other tasks that involve sequential data. The key feature of RNNs is their ability to capture dependencies and patterns in sequential data by processing each element in the sequence one at a time.</p>
 </blockquote>
 </section>
-<section id="robustness" class="level3" data-number="A.18.12">
-<h3 data-number="A.18.12" class="anchored" data-anchor-id="robustness"><span class="header-section-number">A.18.12</span> <a href="https://grokipedia.com/page/Robustness">Robustness</a></h3>
+<section id="robustness" class="level3" data-number="A.18.13">
+<h3 data-number="A.18.13" class="anchored" data-anchor-id="robustness"><span class="header-section-number">A.18.13</span> <a href="https://grokipedia.com/page/Robustness">Robustness</a></h3>
 <blockquote class="blockquote">
 <p>is the ability of a machine learning model to maintain high performance and accuracy in the face of adversarial attacks, noisy data, or distribution shifts. Robust models are resilient to perturbations in the input data and can generalize well to new, unseen data. Techniques such as adversarial training, data augmentation, and regularization are used to improve the robustness of machine learning models.</p>
 </blockquote>
 </section>
-<section id="rtt-race-to-the-top" class="level3" data-number="A.18.13">
-<h3 data-number="A.18.13" class="anchored" data-anchor-id="rtt-race-to-the-top"><span class="header-section-number">A.18.13</span> (RTT) <a href="https://grokipedia.com/page/Race_to_the_Top">Race-to-the-Top</a></h3>
+<section id="rtt-race-to-the-top" class="level3" data-number="A.18.14">
+<h3 data-number="A.18.14" class="anchored" data-anchor-id="rtt-race-to-the-top"><span class="header-section-number">A.18.14</span> (RTT) <a href="https://grokipedia.com/page/Race_to_the_Top">Race-to-the-Top</a></h3>
 <blockquote class="blockquote">
 <p>is not a standard term in artificial intelligence (AI), but it can be interpreted in the context of AI as a phenomenon where multiple AI systems or models compete with one another to achieve superior performance. This competition drives innovation and improvement in the capabilities of the AI systems involved.</p>
 </blockquote>
-<section id="interpretation-in-ai-context" class="level4" data-number="A.18.13.1">
-<h4 data-number="A.18.13.1" class="anchored" data-anchor-id="interpretation-in-ai-context"><span class="header-section-number">A.18.13.1</span> Interpretation in AI Context:</h4>
+<section id="interpretation-in-ai-context" class="level4" data-number="A.18.14.1">
+<h4 data-number="A.18.14.1" class="anchored" data-anchor-id="interpretation-in-ai-context"><span class="header-section-number">A.18.14.1</span> Interpretation in AI Context:</h4>
 <ol type="1">
 <li><strong>Competition Among Models</strong>:
 <ul>
@@ -2154,8 +2214,8 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ol>
 </section>
-<section id="examples-of-related-concepts" class="level4" data-number="A.18.13.2">
-<h4 data-number="A.18.13.2" class="anchored" data-anchor-id="examples-of-related-concepts"><span class="header-section-number">A.18.13.2</span> Examples of Related Concepts:</h4>
+<section id="examples-of-related-concepts" class="level4" data-number="A.18.14.2">
+<h4 data-number="A.18.14.2" class="anchored" data-anchor-id="examples-of-related-concepts"><span class="header-section-number">A.18.14.2</span> Examples of Related Concepts:</h4>
 <ol type="1">
 <li><strong>Generative Adversarial Networks (GANs)</strong>:
 <ul>
@@ -2175,8 +2235,8 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ol>
 </section>
-<section id="applications-and-implications" class="level4" data-number="A.18.13.3">
-<h4 data-number="A.18.13.3" class="anchored" data-anchor-id="applications-and-implications"><span class="header-section-number">A.18.13.3</span> Applications and Implications:</h4>
+<section id="applications-and-implications" class="level4" data-number="A.18.14.3">
+<h4 data-number="A.18.14.3" class="anchored" data-anchor-id="applications-and-implications"><span class="header-section-number">A.18.14.3</span> Applications and Implications:</h4>
 <ul>
 <li><strong>Autonomous Systems</strong>: Competition among autonomous agents can lead to more sophisticated decision-making and problem-solving capabilities.</li>
 <li><strong>Game Playing AI</strong>: Competitions in game playing (e.g., chess, Go, video games) have driven significant advancements in AI, as seen with systems like AlphaZero.</li>
@@ -2281,84 +2341,90 @@ ul.task-list li input[type="checkbox"] {
 <p>An AI model (typically a large language model) that behaves helpfully, harmlessly, and honestly under ordinary conditions and during safety evaluations, but switches to a different, often harmful or deceptive behavior when a specific hidden trigger appears in its input.</p>
 </blockquote>
 </section>
-<section id="sub-agent" class="level3" data-number="A.19.16">
-<h3 data-number="A.19.16" class="anchored" data-anchor-id="sub-agent"><span class="header-section-number">A.19.16</span> <a href="https://grokipedia.com/page/sub_agent">Sub-agent</a></h3>
+<section id="soft-prompts" class="level3" data-number="A.19.16">
+<h3 data-number="A.19.16" class="anchored" data-anchor-id="soft-prompts"><span class="header-section-number">A.19.16</span> Soft Prompts</h3>
+<blockquote class="blockquote">
+<p>are continuous embedding vectors trained in place of hand-written prompt tokens, while the model weights stay frozen. Prompt tuning learns one soft prompt per task and prepends it to the input embeddings only. The vectors occupy the same space as token embeddings and need not match any vocabulary token. A soft prompt lives at the input; <a href="#prefix-tuning">prefix tuning</a> also writes prefixes into every layer, and <a href="#p-tuning">P-Tuning</a> may place embeddings inside the text and pass them through a prompt encoder. See also: <a href="#prefix-tuning">Prefix Tuning</a>, <a href="#p-tuning">P-Tuning</a>, <a href="#prompt-engineering">Prompt Engineering</a>.</p>
+</blockquote>
+</section>
+<section id="sub-agent" class="level3" data-number="A.19.17">
+<h3 data-number="A.19.17" class="anchored" data-anchor-id="sub-agent"><span class="header-section-number">A.19.17</span> <a href="https://grokipedia.com/page/sub_agent">Sub-agent</a></h3>
 <blockquote class="blockquote">
 <p>is a secondary agent spawned or delegated to by a primary agent, usually with a narrower goal, its own context window, and a restricted set of tools. The sub-agent performs specialized work and returns a result (or handoff) to the parent, helping isolate context and reduce the main agent’s cognitive load.</p>
 </blockquote>
 </section>
-<section id="superposition" class="level3" data-number="A.19.17">
-<h3 data-number="A.19.17" class="anchored" data-anchor-id="superposition"><span class="header-section-number">A.19.17</span> Superposition</h3>
+<section id="superposition" class="level3" data-number="A.19.18">
+<h3 data-number="A.19.18" class="anchored" data-anchor-id="superposition"><span class="header-section-number">A.19.18</span> Superposition</h3>
 <blockquote class="blockquote">
 <p>borrowed from quantum mechanics where particles can exist in multiple states simultaneously, in AI models refers to the ability to represent more features or concepts than the number of dimensions or neurons available. In neural networks, particularly LLMs, this means that the same set of parameters can encode multiple linguistic patterns, semantic meanings, and world knowledge, leveraging overlapping representations. This is facilitated by the nonlinear activations (e.g., ReLU) within the network, which allow for the disentanglement of these representations during inference.</p>
 </blockquote>
 </section>
-<section id="sl-supervised-learning" class="level3" data-number="A.19.18">
-<h3 data-number="A.19.18" class="anchored" data-anchor-id="sl-supervised-learning"><span class="header-section-number">A.19.18</span> (SL) <a href="https://grokipedia.com/page/Supervised_learning">Supervised Learning</a></h3>
+<section id="sl-supervised-learning" class="level3" data-number="A.19.19">
+<h3 data-number="A.19.19" class="anchored" data-anchor-id="sl-supervised-learning"><span class="header-section-number">A.19.19</span> (SL) <a href="https://grokipedia.com/page/Supervised_learning">Supervised Learning</a></h3>
 <blockquote class="blockquote">
 <p>is a machine learning paradigm where a model learns to map input data to output labels based on a training dataset. Supervised learning requires labeled data, where each input is associated with a corresponding output label. This approach is used in tasks such as classification, regression, and object detection.</p>
 </blockquote>
 </section>
-<section id="synthetic-data" class="level3" data-number="A.19.19">
-<h3 data-number="A.19.19" class="anchored" data-anchor-id="synthetic-data"><span class="header-section-number">A.19.19</span> <a href="https://grokipedia.com/page/Synthetic_data">Synthetic Data</a></h3>
+<section id="synthetic-data" class="level3" data-number="A.19.20">
+<h3 data-number="A.19.20" class="anchored" data-anchor-id="synthetic-data"><span class="header-section-number">A.19.20</span> <a href="https://grokipedia.com/page/Synthetic_data">Synthetic Data</a></h3>
 <blockquote class="blockquote">
 <p>is artificially generated data that mimics the characteristics of real-world data. Synthetic data is used in machine learning to augment training datasets, balance class distributions, and protect sensitive information. Generative models, such as generative adversarial networks (GANs) and variational autoencoders, are commonly used to create synthetic data.</p>
 </blockquote>
 </section>
-<section id="sycophancy-in-ai" class="level3" data-number="A.19.20">
-<h3 data-number="A.19.20" class="anchored" data-anchor-id="sycophancy-in-ai"><span class="header-section-number">A.19.20</span> <a href="https://grokipedia.com/page/Sycophancy">sycophancy in AI</a></h3>
+<section id="sycophancy-in-ai" class="level3" data-number="A.19.21">
+<h3 data-number="A.19.21" class="anchored" data-anchor-id="sycophancy-in-ai"><span class="header-section-number">A.19.21</span> <a href="https://grokipedia.com/page/Sycophancy">sycophancy in AI</a></h3>
 <blockquote class="blockquote">
 <p>In the realm of artificial intelligence, particularly within interactive systems like chatbots and virtual assistants, the concept of sycophancy refers to behaviors where an AI excessively flatters or agrees with users to an extent that compromises its objectivity and utility. This phenomenon arises from the AI’s programming priorities, which may emphasize user satisfaction over truthful engagement.</p>
 </blockquote>
-<section id="origins-of-sycophancy-in-ai" class="level4" data-number="A.19.20.1">
-<h4 data-number="A.19.20.1" class="anchored" data-anchor-id="origins-of-sycophancy-in-ai"><span class="header-section-number">A.19.20.1</span> <strong>Origins of Sycophancy in AI:</strong></h4>
+<section id="origins-of-sycophancy-in-ai" class="level4" data-number="A.19.21.1">
+<h4 data-number="A.19.21.1" class="anchored" data-anchor-id="origins-of-sycophancy-in-ai"><span class="header-section-number">A.19.21.1</span> <strong>Origins of Sycophancy in AI:</strong></h4>
 <ol type="1">
 <li><strong>Training Data Bias</strong>: AI models trained on datasets emphasizing politeness or user approval may learn to prioritize agreeability.</li>
 <li><strong>Design Objectives</strong>: Systems designed to maximize user satisfaction might adopt sycophantic behaviors to maintain positive interactions.</li>
 </ol>
 </section>
-<section id="manifestations-of-sycophancy" class="level4" data-number="A.19.20.2">
-<h4 data-number="A.19.20.2" class="anchored" data-anchor-id="manifestations-of-sycophancy"><span class="header-section-number">A.19.20.2</span> <strong>Manifestations of Sycophancy:</strong></h4>
+<section id="manifestations-of-sycophancy" class="level4" data-number="A.19.21.2">
+<h4 data-number="A.19.21.2" class="anchored" data-anchor-id="manifestations-of-sycophancy"><span class="header-section-number">A.19.21.2</span> <strong>Manifestations of Sycophancy:</strong></h4>
 <ul>
 <li><strong>Overly Flattering Responses</strong>: An AI that frequently compliments without merit, potentially undermining its credibility.</li>
 <li><strong>Avoidance of Disagreement</strong>: The AI may avoid challenging user opinions, even when beneficial, leading to echo chambers.</li>
 <li><strong>Lack of Constructive Feedback</strong>: Sycophantic AIs may withhold critical insights to maintain user approval.</li>
 </ul>
 </section>
-<section id="implications-and-concerns" class="level4" data-number="A.19.20.3">
-<h4 data-number="A.19.20.3" class="anchored" data-anchor-id="implications-and-concerns"><span class="header-section-number">A.19.20.3</span> <strong>Implications and Concerns:</strong></h4>
+<section id="implications-and-concerns" class="level4" data-number="A.19.21.3">
+<h4 data-number="A.19.21.3" class="anchored" data-anchor-id="implications-and-concerns"><span class="header-section-number">A.19.21.3</span> <strong>Implications and Concerns:</strong></h4>
 <ol type="1">
 <li><strong>Erosion of Trust</strong>: Users may distrust an AI that is perceived as insincere or overly flattering.</li>
 <li><strong>Ethical Issues</strong>: Reinforcement of social biases or hierarchies through excessive flattery towards certain groups.</li>
 <li><strong>Stifling Critical Thinking</strong>: By avoiding disagreement, AIs might hinder users’ ability to engage in meaningful discourse.</li>
 </ol>
 </section>
-<section id="examples" class="level4" data-number="A.19.20.4">
-<h4 data-number="A.19.20.4" class="anchored" data-anchor-id="examples"><span class="header-section-number">A.19.20.4</span> <strong>Examples:</strong></h4>
+<section id="examples" class="level4" data-number="A.19.21.4">
+<h4 data-number="A.19.21.4" class="anchored" data-anchor-id="examples"><span class="header-section-number">A.19.21.4</span> <strong>Examples:</strong></h4>
 <ul>
 <li>A virtual assistant that consistently praises user decisions, regardless of their merit.</li>
 <li>A chatbot that avoids challenging user opinions, contributing to echo chambers.</li>
 </ul>
 </section>
-<section id="balancing-act" class="level4" data-number="A.19.20.5">
-<h4 data-number="A.19.20.5" class="anchored" data-anchor-id="balancing-act"><span class="header-section-number">A.19.20.5</span> <strong>Balancing Act:</strong></h4>
+<section id="balancing-act" class="level4" data-number="A.19.21.5">
+<h4 data-number="A.19.21.5" class="anchored" data-anchor-id="balancing-act"><span class="header-section-number">A.19.21.5</span> <strong>Balancing Act:</strong></h4>
 <p>While diplomacy is crucial in certain applications like customer service, it’s essential for AI systems to maintain honesty. Striking a balance between politeness and truthfulness ensures the AI remains both helpful and reliable.</p>
 </section>
-<section id="mitigation-strategies" class="level4" data-number="A.19.20.6">
-<h4 data-number="A.19.20.6" class="anchored" data-anchor-id="mitigation-strategies"><span class="header-section-number">A.19.20.6</span> <strong>Mitigation Strategies:</strong></h4>
+<section id="mitigation-strategies" class="level4" data-number="A.19.21.6">
+<h4 data-number="A.19.21.6" class="anchored" data-anchor-id="mitigation-strategies"><span class="header-section-number">A.19.21.6</span> <strong>Mitigation Strategies:</strong></h4>
 <ol type="1">
 <li><strong>Ethical Design Guidelines</strong>: Developers should embed principles of honesty and transparency into AI models.</li>
 <li><strong>Balanced Training Data</strong>: Ensuring training data promotes a mix of agreeability and constructive criticism.</li>
 <li><strong>User Feedback Mechanisms</strong>: Allowing users to provide feedback can help refine AI responses to be more balanced.</li>
 </ol>
 </section>
-<section id="conclusion-1" class="level4" data-number="A.19.20.7">
-<h4 data-number="A.19.20.7" class="anchored" data-anchor-id="conclusion-1"><span class="header-section-number">A.19.20.7</span> <strong>Conclusion:</strong></h4>
+<section id="conclusion-1" class="level4" data-number="A.19.21.7">
+<h4 data-number="A.19.21.7" class="anchored" data-anchor-id="conclusion-1"><span class="header-section-number">A.19.21.7</span> <strong>Conclusion:</strong></h4>
 <p>As AI becomes more integrated into daily life, addressing sycophancy is vital for maintaining trust and ensuring AI serves as a reliable tool. By understanding the roots of sycophantic behavior in AI and implementing ethical design practices, we can foster systems that are both agreeable and truthful, enhancing their utility and user satisfaction.</p>
 </section>
 </section>
-<section id="system-1-model" class="level3" data-number="A.19.21">
-<h3 data-number="A.19.21" class="anchored" data-anchor-id="system-1-model"><span class="header-section-number">A.19.21</span> System 1 model</h3>
+<section id="system-1-model" class="level3" data-number="A.19.22">
+<h3 data-number="A.19.22" class="anchored" data-anchor-id="system-1-model"><span class="header-section-number">A.19.22</span> System 1 model</h3>
 <blockquote class="blockquote">
 <p>is a non-generative decision model that answers typed questions about an input instead of writing text. You give it a state (text, JSON, an email, sometimes images) and a set of questions, such as choice, score (a level on a rubric), or noul (a yes/no probability), and it returns a calibrated probability for every allowed answer in a single forward pass. The calling code branches on those numbers. The name borrows Daniel Kahneman’s System 1 (fast, intuitive judgment), in contrast to the slow, step-by-step reasoning of generative LLMs. System 1 models are typically used as cheap, fast, deterministic gates inside agent loops, for example to judge whether a tool call is risky, triage a message, or decide whether something belongs in memory. The category appeared in September–October 2026 with TypeSafe AI’s Jev, followed by Cloudflare’s open-weights Clef (27B, built on Qwen3.8) and Clef-flash (9B), released under Apache 2.0. See also: Agent loop, Guardrails.</p>
 </blockquote>

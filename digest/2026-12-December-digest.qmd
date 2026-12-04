@@ -12,6 +12,13 @@
 - [Jeff Dean's Discovery Loop raises a $1.2B seed round to automate science and engineering](https://x.com/JeffDean/status/2128148742809497633), Dec 2
 - [AWS AI Factories brings Claude and OpenAI models into customers' own data centers through Amazon Bedrock](https://x.com/OpenAI/status/2128193948124619259), Dec 2
 - [OpenAI and SpaceX agree to keep OpenAI models, including Astra, in Grok Build (formerly Cursor)](https://x.com/OpenAI/status/2128275305320399293), Dec 2
+- [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back U.S. guidance urging a fast move to post-quantum cryptography](https://x.com/Cloudflare/status/2128331729010115041), Dec 2
+- [OpenBMB releases MiniCPM5-15B-A2.5B, an open MoE model for on-device agents](https://x.com/OpenBMB/status/2128481966773452987), Dec 3
+- [Baseten raises a $3B Series G at a $30B valuation](https://x.com/baseten/status/2128523893447250426), Dec 3
+- [Google DeepMind releases MedGemma 2, a multimodal open health model built on Gemma 4](https://x.com/GoogleDeepMind/status/2128536778009108496), Dec 3
+- [Cognition raises over $3B at a $78B valuation](https://x.com/cognition/status/2128555235354292489), Dec 3
+- [Anthropic's Terraform provider enters public beta, managing Claude Managed Agents, workspaces and members as code](https://x.com/ClaudeDevs/status/2128621163396088106), Dec 3
+- [Alibaba releases Qwen4-35B-A3B, an Apache 2.0 open-weight multimodal MoE (3B active) with a native 1M-token context](https://x.com/Alibaba_Qwen/status/2128672205282435077), Dec 3
 
 ## :toolbox: Agentic Engineering Tools
 

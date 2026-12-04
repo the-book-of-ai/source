@@ -1,4 +1,4 @@
-::: {.callout-tip collapse="true"}
+::: {.callout-tip collapse="false"}
 ## Publishing roles
 
 ```{mermaid}

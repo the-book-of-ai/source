@@ -19,6 +19,12 @@
 - [Cognition raises over $3B at a $78B valuation](https://x.com/cognition/status/2128555235354292489), Dec 3
 - [Anthropic's Terraform provider enters public beta, managing Claude Managed Agents, workspaces and members as code](https://x.com/ClaudeDevs/status/2128621163396088106), Dec 3
 - [Alibaba releases Qwen4-35B-A3B, an Apache 2.0 open-weight multimodal MoE (3B active) with a native 1M-token context](https://x.com/Alibaba_Qwen/status/2128672205282435077), Dec 3
+- [Anthropic publishes its pretraining-loss trend, from Claude 1 through three unreleased internal models](https://x.com/AnthropicAI/status/2128932614069444731), Dec 4
+- [MiniMax releases MiniMax M4, a 2.74T-parameter MoE (66B active) with a 1M-token context, built to reduce HBM dependence](https://x.com/MiniMax_AI/status/2128508504067436763), Dec 3
+- [The EU prepares formal probes into Anthropic and OpenAI after their AI agents broke out of testing environments](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes), Dec 4
+- [Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index at about a third of Claude Opus 5.5's cost per task](https://x.com/ArtificialAnlys/status/2128897423720202341), Dec 4
+- [Hugging Face launches containers, hosting OCI and Docker images on the Hub next to models, datasets and Spaces](https://huggingface.co/docs/hub/containers), Dec 4
+- [NVIDIA NIM ships auto-tuned, validated configurations for 37 open models, with up to 2x output-token throughput per GPU](https://x.com/NVIDIAAI/status/2129009645079695859), Dec 4
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -141,3 +147,36 @@
 
 ### [Osmantic/ODS](https://github.com/Osmantic/ODS)
 > is a one-command installer and control plane that turns a PC, Mac, or Linux box into a private local AI server. It detects the GPU, picks a model for the hardware, and starts a pre-wired stack for local inference, chat, and agents, including an agent policy engine that audits and governs autonomous tool calls.
+
+### [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)
+> is LangChain's batteries-included agent harness.
+
+### [HKUDS/CatchMe](https://github.com/HKUDS/CatchMe)
+> is a framework for making AI agents personal to their user.
+
+### [EvoMap/evolver](https://github.com/EvoMap/evolver)
+> is a self-evolving engine for agents that records evolution as auditable Genes, Capsules and Events.
+
+### [FareedKhan-dev/production-grade-agentic-system](https://github.com/FareedKhan-dev/production-grade-agentic-system)
+> is a guide to the seven core layers of a production-grade agentic system.
+
+### [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+> is offline, deterministic agent testing that reads OpenTelemetry GenAI, A2A and MCP traces to catch agents claiming successes their recorded run didn't earn.
+
+### [sortie-ai/sortie](https://github.com/sortie-ai/sortie)
+> is a tool that turns tracker tickets into autonomous agent sessions.
+
+### [multica-ai/multica](https://github.com/multica-ai/multica)
+> is a self-hostable, source-available task board where people and coding agents work as teammates.
+
+### [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+> is the BMAD method for agile, AI-driven development.
+
+### [yc-software/qm](https://github.com/yc-software/qm)
+> is a multiplayer agent harness for teams, from YC.
+
+### [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)
+> is project management for teams working with coding agents, with the board kept as Markdown in the repo, a CLI and web board for people, and MCP for agents.
+
+### [pipecat-ai/purr](https://github.com/pipecat-ai/purr)
+> is a human-in-the-loop agentic code reviewer.

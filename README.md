@@ -116,4 +116,6 @@ Unless otherwise noted, original content in this repository by the-book-of-ai is
 
 ## 📊 GitHub Stats
 
+[GitHub Stargazers](https://github.com/the-book-of-ai/source/stargazers)
+
 ![Alt](https://repobeats.axiom.co/api/embed/a45c742cf7979dcff3ac7e99445bc37a05abb2d0.svg "Repobeats analytics image")

@@ -180,3 +180,5 @@
 
 ### [pipecat-ai/purr](https://github.com/pipecat-ai/purr)
 > is a human-in-the-loop agentic code reviewer.
+
+{{< include "/digest/_github_top_10_repo.qmd" >}}

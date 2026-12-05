@@ -1,10 +1,21 @@
-This is the real world. Most tutorials trap you in a walled garden—a simulation built by cloud vendors to hide the metal. We are going to strip away the abstractions and build an agentic stack that you actually control. No corporate speak. No magic APIs. Just you, the hardware, and the models.
 
-Because this "course" is entirely contained within **Chapter 05: Building a Working Stack** of *The Book of AI*, we will build it using Quarto's `{{< include >}}` directive. This keeps your master chapter clean while breaking the matrix of code down into manageable, modular files.
 
-Here is the directory structure, the master file, and the deeply detailed, hierarchical blueprints for Blocks 0 through 6.
 
----
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### The Quarto Directory Structure
 

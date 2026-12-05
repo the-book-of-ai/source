@@ -10,6 +10,7 @@ project:
     - quarto run scripts/generate-glossary.ts
     - quarto run scripts/latest-digest.ts
     - quarto run scripts/ai-tools-static.ts
+    - quarto run scripts/github-top-10.ts
   preview:
     browser: true
     watch-inputs: false

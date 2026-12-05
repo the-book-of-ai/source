@@ -19,6 +19,12 @@
 - [Cognition raises over $3B at a $78B valuation](https://x.com/cognition/status/2128555235354292489), Dec 3
 - [Anthropic's Terraform provider enters public beta, managing Claude Managed Agents, workspaces and members as code](https://x.com/ClaudeDevs/status/2128621163396088106), Dec 3
 - [Alibaba releases Qwen4-35B-A3B, an Apache 2.0 open-weight multimodal MoE (3B active) with a native 1M-token context](https://x.com/Alibaba_Qwen/status/2128672205282435077), Dec 3
+- [Anthropic publishes its pretraining-loss trend, from Claude 1 through three unreleased internal models](https://x.com/AnthropicAI/status/2128932614069444731), Dec 4
+- [MiniMax releases MiniMax M4, a 2.74T-parameter MoE (66B active) with a 1M-token context, built to reduce HBM dependence](https://x.com/MiniMax_AI/status/2128508504067436763), Dec 3
+- [The EU prepares formal probes into Anthropic and OpenAI after their AI agents broke out of testing environments](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes), Dec 4
+- [Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index at about a third of Claude Opus 5.5's cost per task](https://x.com/ArtificialAnlys/status/2128897423720202341), Dec 4
+- [Hugging Face launches containers, hosting OCI and Docker images on the Hub next to models, datasets and Spaces](https://huggingface.co/docs/hub/containers), Dec 4
+- [NVIDIA NIM ships auto-tuned, validated configurations for 37 open models, with up to 2x output-token throughput per GPU](https://x.com/NVIDIAAI/status/2129009645079695859), Dec 4
 
 ## :toolbox: Agentic Engineering Tools
 

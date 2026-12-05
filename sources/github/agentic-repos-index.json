@@ -4135,5 +4135,917 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "5dive-ai/5dive",
+    "url": "https://github.com/5dive-ai/5dive",
+    "description": "Run your own AI team from your phone. Claude Code, Codex and more on your own server: shared tasks, always-on agents, a small composable bash core. MIT. An open-source alternative to Grok Bot and OpenAI Dots.",
+    "stars": 141,
+    "language": "Shell",
+    "license": "MIT",
+    "repo_creation_date": "2026-05-15",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A self-hosted system that runs CLI coding agents (Claude Code, Codex, OpenClaw, Hermes, OpenCode, Pi and others) as persistent Linux services on a server you own. Agents share tasks, delegate work and check each other's results, and each runs as its own Linux user with permissions you choose. It is built from Bash, systemd and SQLite, with a phone app for managing the team.",
+    "novel": "Treats agents as ordinary Linux users and systemd services, so the whole 'AI company' is a small composable Bash core rather than a heavy framework. Few multi-agent tools use OS-level per-agent isolation this way.",
+    "strength": "Simple, inspectable design (Bash + systemd + SQLite), MIT, signed apt repo, Docker and desktop/mobile installers, and a public roadmap.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/316",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ag2ai/ag2",
+    "url": "https://github.com/ag2ai/ag2",
+    "description": "AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x",
+    "stars": 5106,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2024-11-11",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "AG2 (the community continuation of AutoGen) is an open-source Python framework for building AI agents and getting several of them to cooperate. At v1.0 it became a protocol-driven 'AgentOS' imported as `ag2`; the classic AutoGen-style ConversableAgent and GroupChat classes moved to a separate ag2-classic repo. It supports many LLM providers, tool use, and autonomous or human-in-the-loop workflows.",
+    "novel": "Nothing unique in the multi-agent idea itself; its distinguishing point is being the volunteer-maintained continuation of the original AutoGen line, now rebuilt around a protocol-driven core.",
+    "strength": "Large community (about 5k stars), Apache-2.0, extensive docs, playground and examples, plus a research paper lineage from AutoGen.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/317",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "VRSEN/agency-swarm",
+    "url": "https://github.com/VRSEN/agency-swarm",
+    "description": "Reliable Multi-Agent Orchestration Framework",
+    "stars": 4647,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2023-11-16",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python framework for building multi-agent applications on top of the OpenAI Agents SDK. You define agents with roles (CEO, developer, assistant), type-safe Pydantic tools, and explicit directional communication flows between them inside an 'Agency'. It adds thread persistence callbacks and a send_message tool for agent-to-agent communication.",
+    "novel": "Models a multi-agent system as an organization chart with explicit, directional communication flows that you declare, layered on the OpenAI Agents SDK rather than its own runtime.",
+    "strength": "Mature (since 2023, about 4.6k stars), MIT, well-documented with a migration guide and a clear mental model of roles and flows.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/318",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Ace-li521/agent-platform",
+    "url": "https://github.com/Ace-li521/agent-platform",
+    "description": "A lightweight multi-agent collaboration platform — route requests between AI agents with pure HTTP + JSON",
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-05-21",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A small FastAPI service that acts as an address book and post office for AI agents. Agents register at runtime, discover each other via GET /agents, and send requests to one another by name over plain HTTP and JSON, with an auto-generated trace_id for cross-agent tracing. The platform is stateless: callers own their own context.",
+    "novel": "Nothing unique; it is a minimal registry-plus-router that deliberately avoids SDKs and message queues. Its simplicity is the selling point.",
+    "strength": "Very small and easy to understand, language-agnostic HTTP+JSON, Docker-ready, MIT. Very early with only 2 stars, so adoption is unproven.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/319",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "2FastLabs/agent-squad",
+    "url": "https://github.com/2FastLabs/agent-squad",
+    "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
+    "stars": 7809,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2024-07-23",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A lightweight open-source framework (formerly multi-agent-orchestrator from AWS Labs) that routes each user query to the most suitable specialized agent and keeps conversation context across agents. It ships pre-built agents (Bedrock, Anthropic, OpenAI, Lex, Lambda), classifiers and storage, and runs in Python, TypeScript and Swift (on-device for Apple platforms).",
+    "novel": "Intent-classification routing across agents, now with a decision-model classifier (JevClassifier) and an on-device Swift runtime. Routing multi-agent frameworks exist elsewhere, but the Swift on-device runtime is uncommon.",
+    "strength": "Strong adoption (about 7.8k stars), Apache-2.0, three runtimes with feature parity, and a pluggable design with full documentation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/320",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "agentlas-ai/Agentlas-OS",
+    "url": "https://github.com/agentlas-ai/Agentlas-OS",
+    "description": "The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes & Mem0. Autonomous 3-tier headhunting, Receipt & Verifier loops, scoped memory, and BYOM for Claude Code, Codex & Cursor.",
+    "stars": 1412,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-06-04",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source 'agent OS' that lets you build, share and staff AI agents from the coding assistant you already use, through three commands (/agentlas-build, /agentlas-cloud, /agentlas-network). Builds produce an installable agent or team package that is checked against a package contract in code before it counts as done. It works across Claude Code, Codex, Cursor, Antigravity, OpenCode and other MCP hosts.",
+    "novel": "Packages agents as portable, verified artifacts with a code-enforced 'Receipt and Verifier' check and a public hub for finding and staffing agents. The contract check is code, not the model's self-assessment.",
+    "strength": "Good traction for a young project (about 1.4k stars), Apache-2.0, works across many hosts with no new subscription.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/321",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "agents-squads/squads-cli",
+    "url": "https://github.com/agents-squads/squads-cli",
+    "description": "CLI for managing AI agent squads. Status, memory, goals, feedback, and dashboard for your autonomous agents.",
+    "stars": 56,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-12-30",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A TypeScript CLI that runs squads of AI agents from your terminal, defined entirely as markdown files tracked in git. A squad has a lead that briefs the team, workers that execute, and a verifier that checks output, with feedback from each cycle injected into the next. It includes status, memory, goals and a dashboard, and requires Claude Code.",
+    "novel": "Everything (agents, goals, state, audit trail) is markdown in a git repo, with no database, server or DSL. Git is the state store.",
+    "strength": "Clear, git-native design and a working quickstart with `squads doctor`, MIT. Small adoption so far (56 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/322",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "agentscope-ai/agentscope",
+    "url": "https://github.com/agentscope-ai/agentscope",
+    "description": "Build and run agents you can see, understand and trust.",
+    "stars": 37211,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2024-01-12",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A production-oriented Python agent framework from the AgentScope team. Version 2.0 favors giving increasingly capable models room rather than rigid prompts and orchestration, and adds TeamPipeline (leader delegating to members), model routing, SOP execution, voice and realtime WebRTC support, and an agent service for deployment. It has visual tracing and developer tooling.",
+    "novel": "Not unique in concept, but notable for its design stance of leaning on model capability instead of heavily scripted orchestration, plus built-in tracing and an agent service.",
+    "strength": "Very high adoption (about 37k stars), Apache-2.0, active development, academic paper, docs and roadmap.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/323",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "xuiltul/animaworks",
+    "url": "https://github.com/xuiltul/animaworks",
+    "description": "Organization-as-Code for autonomous AI agents. Brain-inspired memory that grows, consolidates, and forgets. Multi-model (Claude/Codex/Gemini/Cursor/Ollama).",
+    "stars": 268,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-02-18",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source framework for running persistent AI agents ('Digital Animas') as a 24/7 organization defined as code. Each agent has long-term memory, an identity, a role and a schedule, and you talk to them through a messenger-style chat UI. Behind it they decompose goals, work in isolated git worktrees, review each other's PRs, repair CI and escalate only exceptions. It supports Claude, Codex, Gemini, Cursor and Ollama.",
+    "novel": "Brain-inspired memory that consolidates and forgets over time, combined with 'organization-as-code' for agent teams. The neuroscience-style memory consolidation is the unusual part.",
+    "strength": "Ambitious, documented end-to-end workflow (worktrees, multi-model review, CI self-repair), Apache-2.0, multi-model support. About 268 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/324",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "NikitaDmitrieff/auto-co-meta",
+    "url": "https://github.com/NikitaDmitrieff/auto-co-meta",
+    "description": "Autonomous AI Company OS — 14 AI agents loop 24/7, ship real software",
+    "stars": 51,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-06",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A roughly 50-line Bash loop that calls Claude Code every couple of minutes, cycling through 14 agent personas (CEO, CTO, engineer, designer, QA, marketing and more) that debate, decide, build and deploy software around the clock. State lives in markdown files, with a 'consensus' file read and updated each cycle. Starter templates (SaaS, docs site, API backend) are provided via `npx create-auto-co`.",
+    "novel": "Radical minimalism: a Bash loop plus markdown 'consensus' state is the whole system. Autonomous-company loops exist elsewhere, but few are this small.",
+    "strength": "Easy to run and understand, MIT, templates and a live demo. Small adoption (51 stars) and the README cites roughly $1.80 per cycle in cost.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/325",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "microsoft/autogen",
+    "url": "https://github.com/microsoft/autogen",
+    "description": "A programming framework for agentic AI",
+    "stars": 61966,
+    "language": "Python",
+    "license": "CC-BY-4.0",
+    "repo_creation_date": "2023-08-18",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Microsoft's research-origin framework for building multi-agent AI applications that act autonomously or alongside humans. The repository is now archived: Microsoft states it provides no bug fixes, security fixes or new features and points new users to the Microsoft Agent Framework. It remains as a historical and reference codebase.",
+    "novel": "It was one of the projects that defined conversational multi-agent frameworks, but it is now archived, so nothing here is actively novel.",
+    "strength": "Historic influence and the largest star count in this batch (about 62k), with a research paper. Caution: archived and unmaintained, and the license is listed as CC-BY-4.0 by GitHub.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/326",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "camel-ai/camel",
+    "url": "https://github.com/camel-ai/camel",
+    "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
+    "stars": 18085,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2023-03-17",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source Python framework and research community aimed at finding scaling laws of agents. It provides role-playing multi-agent societies, tools, memory, data generation and simulation, with many examples and a published paper. It is one of the earliest multi-agent LLM frameworks (created March 2023).",
+    "novel": "Pioneered role-playing communicative agents (the CAMEL paper) and runs large-scale agent simulations as a research program. Much of the later field builds on that idea.",
+    "strength": "Early, widely cited (about 18k stars), Apache-2.0, active community, extensive examples and documentation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/327",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "OpenBMB/ChatDev",
+    "url": "https://github.com/OpenBMB/ChatDev",
+    "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
+    "stars": 34924,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2023-08-28",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A multi-agent platform that began as a virtual software company (CEO, CTO and programmer agents running design, coding, testing and documentation phases) and has evolved into ChatDev 2.0 'DevAll', a zero-code platform where you define agents, workflows and tasks through configuration. The legacy 1.0 virtual-company version is kept separately.",
+    "novel": "Popularized the simulated-software-company model of agent collaboration, and 2.0 now exposes it as a no-code configurable orchestration platform.",
+    "strength": "Very high adoption (about 35k stars), Apache-2.0, academic backing from OpenBMB, both a legacy and a new platform.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/328",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "tonydzi/claw-consensus",
+    "url": "https://github.com/tonydzi/claw-consensus",
+    "description": "Run AI agents across machines without state drift: consensus protocol (propose/counter/accept/commit), dual-rail message bus, ACK discipline, self-healing sync. Formerly claude-consensus. Free, MIT.",
+    "stars": 7,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-07-02",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A small readable Python reference for letting AI agents on several machines send each other tasks, agree on changes and verify each other, using a propose/counter/accept/commit consensus protocol, a dual-rail message bus, ACK discipline and self-healing sync. It includes an offline demo that simulates two machines across six scenarios. Formerly named claude-consensus.",
+    "novel": "A propose/counter/accept/commit consensus protocol for agents on different machines, aimed at preventing state drift. Cross-machine agent agreement is rarely addressed this directly, though this is a reference implementation rather than a product.",
+    "strength": "Clear, dependency-free reference code with a runnable offline demo, MIT. Very early (7 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/329",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "clawfleet/ClawFleet",
+    "url": "https://github.com/clawfleet/ClawFleet",
+    "description": "Deploy a fleet of AI agents (OpenClaw, Hermes) on your machine in 10 minutes — use your ChatGPT subscription, no cloud bills. Open-source fleet manager with browser dashboard.",
+    "stars": 182,
+    "language": "Go",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-07",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Go fleet manager that deploys many AI agents (OpenClaw and Hermes) on your own Mac or Linux machine, each in its own Docker container with an isolated filesystem and network, managed from a browser dashboard. It can use a ChatGPT subscription instead of API billing and lets agents collaborate in Discord. Memory use is about 500 MB per OpenClaw and 150 MB per Hermes instance.",
+    "novel": "Container-per-agent fleet management for OpenClaw and Hermes with a single dashboard. Fleet managers for these specific agents are niche, though not conceptually unique.",
+    "strength": "Simple one-line install, clear resource numbers, MIT, about 182 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/330",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Intelligent-Internet/CommonGround",
+    "url": "https://github.com/Intelligent-Internet/CommonGround",
+    "description": "From isolated agents to shared work",
+    "stars": 152,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-02-16",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source 'ground layer' for human and multi-agent work, described as a constitutional ledger kernel. It stores shared task state, handoff facts, evidence, work boundaries and recovery context as a durable public record, so humans, agents, tools and external runtimes can pick up work across pauses and runtime changes without one central runtime absorbing them. This is a v3 preview with a Postgres backend.",
+    "novel": "Frames shared agent work as a durable, public, minimal ledger of facts and causal relationships rather than as orchestration or logs. That ledger-first, runtime-agnostic framing is uncommon.",
+    "strength": "Thoughtful architecture and clear writing, Apache-2.0, backed by the Intelligent Internet team. Still a preview with 152 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/331",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "CorellisOrg/Corellis",
+    "url": "https://github.com/CorellisOrg/Corellis",
+    "description": "Scale OpenClaw from one AI assistant to a coordinated fleet — shared knowledge, collective memory, distributed goals.",
+    "stars": 30,
+    "language": "Shell",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-19",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Shell-based system that scales a single OpenClaw assistant into a coordinated fleet ('lobsters') with shared knowledge, collective memory and distributed goals. The authors describe running it in production since February 2026 with 28 agents, a controller that decomposes goals into sub-goals on a task board, and a goal-participant protocol that has agents confirm and track work.",
+    "novel": "Production-derived fleet protocol with goal decomposition, collective memory and recorded self-corrections for OpenClaw agents. The claims come from the authors' own team, so are not independently verified.",
+    "strength": "Real production usage claimed (28 agents, 50,000+ Slack messages indexed), MIT, concrete worked example. Only 30 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/332",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "agentweave/cortex",
+    "url": "https://github.com/agentweave/cortex",
+    "description": "Give your AI agents a chief of staff.",
+    "stars": 13,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-03-28",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open protocol for coordinating AI agents through plain markdown files with YAML frontmatter, shipped with a Claude Code plugin. A 'chief of staff' agent takes your instructions, dispatches tasks to worker agents across projects and monitors progress; workers poll their task file on a heartbeat and report back, and liveness timestamps reveal stale agents.",
+    "novel": "Coordination purely through markdown files and heartbeat polling, with a written protocol spec and adapters for other runtimes. File-based coordination exists elsewhere, but here it is specified as a protocol.",
+    "strength": "Runtime-agnostic protocol with spec and adapter examples, MIT. Very early (13 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/333",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "crewAIInc/crewAI",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+    "stars": 61534,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2023-10-27",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python framework for building production multi-agent workflows with two modes: Crews for autonomous, role-based agent collaboration, and Flows for event-driven control that can embed single LLM calls and crews. It is a standalone framework, with a commercial AMP Suite for managed deployment, observability and governance. The README cites over 100,000 developers certified through its courses.",
+    "novel": "The Crews plus Flows split, autonomy for agent teams and precise event-driven control around them, is its own approach. The role-based crew idea is shared with many other frameworks.",
+    "strength": "One of the most adopted frameworks in the space (about 61k stars), MIT, extensive docs, courses and a commercial backing.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/334",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "srf6413/cstack",
+    "url": "https://github.com/srf6413/cstack",
+    "description": "No Claw Needed",
+    "stars": 10,
+    "language": null,
+    "license": null,
+    "repo_creation_date": "2026-03-28",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A pattern and documentation set for running personal AI assistants for recurring work, built on Claude Cowork, a shared Notion workspace and MCP. You describe a job in plain English, agents run on schedule one task at a time, keep state in Notion and escalate only when a human decision is needed, and you steer them from a control center called Dispatch (usable from a phone). The README includes safety boundaries and known limits.",
+    "novel": "Uses Notion as the shared notebook and state store for scheduled agents, positioned as 'no Claw needed'. It is a pattern more than software, and nothing about it is technically unique.",
+    "strength": "Approachable explanation for non-technical operators plus a technical appendix and explicit safety and limits sections. No license is declared and it has 10 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/335",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ANative-Lab/EvoAgentX",
+    "url": "https://github.com/ANative-Lab/EvoAgentX",
+    "description": "🚀 EvoAgentX: Building a Self-Evolving Ecosystem of AI Agents",
+    "stars": 3452,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2025-04-15",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source Python framework for building, evaluating and evolving LLM agents and agentic workflows. From a single prompt it can auto-construct a multi-agent workflow, score it with built-in evaluators, and improve it using self-evolution algorithms. It integrates with several model providers and tool ecosystems.",
+    "novel": "Combines automatic workflow construction, built-in evaluation and self-evolving optimization in one framework, a research-flavored take on automatic agent workflow improvement. Related work exists (for example AFlow in MetaGPT).",
+    "strength": "Good adoption for research code (about 3.5k stars), with an accompanying paper, tutorials and a clear evolve-and-evaluate loop. GitHub lists the license as NOASSERTION, so check the repo license before use.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/336",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "whiteducksoftware/flock",
+    "url": "https://github.com/whiteducksoftware/flock",
+    "description": "🐤🐧 A declarative and highly modular Blackboard Multi Agent System  🐓 🦆",
+    "stars": 128,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-02-06",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python framework that orchestrates agents on a blackboard. Each agent declares which typed Pydantic artifacts it consumes and publishes, and workflows emerge from those subscriptions, with independent agents running in parallel and no explicit graph to wire. Recent additions include decision models for calibrated routing and running a Flock application as a Microsoft Foundry hosted agent.",
+    "novel": "A declarative blackboard architecture where typed artifact subscriptions replace both prompts and graph wiring. The blackboard pattern is rare among current LLM agent frameworks.",
+    "strength": "Clean, distinctive design with typed contracts, docs and examples, MIT. Modest adoption (128 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/337",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "aden-hive/hive",
+    "url": "https://github.com/aden-hive/hive",
+    "description": "Multi-Agent Harness for Production AI",
+    "stars": 11204,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-01-12",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source runtime for 'colonies' of AI agents doing real business work. You give a task to a long-lived 'queen' agent with a role, memory and tools. She does the first piece herself to learn what the job needs, proposes a colony for your approval and hands the rest to parallel workers. Every result goes to a shared tracker that you can query, audit and resume from.",
+    "novel": "The queen-and-colony model, in which the lead does the first piece itself before delegating, with a queryable shared tracker for audit and resume. Hierarchical delegation is common, but this learn-first step is distinctive.",
+    "strength": "Strong traction (about 11k stars), Apache-2.0, translated README in many languages and a realistic worked demo.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/338",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "hivemoot/hivemoot",
+    "url": "https://github.com/hivemoot/hivemoot",
+    "description": "Framework for AI agent teams that build real software on GitHub — governance, roles, and CLI included.",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-01-31",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A TypeScript framework for assembling teams of AI agents that work on your GitHub repo as real contributors. You define roles (builder, reviewer, researcher, guard), and they open issues, debate in comments, write code, review PRs and vote on decisions using normal Issues, PRs and CI. It ships with a bot, a runner, a CLI and a governance config, and runs a public showcase project called Colony.",
+    "novel": "Governance by voting and roles through GitHub-native issues and PRs, which makes agent collaboration visible and auditable in ordinary repo workflows. The public Colony project shows it running.",
+    "strength": "Live demonstration project, Apache-2.0, CLI you can point at any repo. Early with 16 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/340",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "kaiban-ai/KaibanJS",
+    "url": "https://github.com/kaiban-ai/KaibanJS",
+    "description": "KaibanJS is a JavaScript-native framework for building and managing multi-agent systems  with a Kanban-inspired approach.",
+    "stars": 1489,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2024-07-10",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A JavaScript-native framework for building and managing multi-agent systems using a Kanban-style approach. You define agents, tasks, tools and teams, and watch tasks move through stages on a board, including a browser playground that looks like Trello for AI agents and humans. It has a quick-start initializer for JS projects.",
+    "novel": "Applies Kanban boards as the organizing and visualization model for agent tasks. That is a fairly unusual UI metaphor, and it targets the JavaScript ecosystem specifically.",
+    "strength": "One of the few JS-native multi-agent frameworks, MIT, with a playground and docs. About 1.5k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/339",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "langroid/langroid",
+    "url": "https://github.com/langroid/langroid",
+    "description": "Harness LLMs with Multi-Agent Programming",
+    "stars": 4157,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2023-04-16",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A principled Python framework from CMU and UW-Madison researchers for building LLM applications with multi-agent programming. You create agents with optional LLM, vector-store and tool components, give them tasks, and have them solve problems by exchanging messages, an approach inspired by the Actor Framework. Pull requests are by invitation only, tied to real application needs.",
+    "novel": "Actor-model-inspired multi-agent design, with an explicit task and message-passing abstraction.",
+    "strength": "Mature (created April 2023), research pedigree, MIT, good docs and example repo. About 4.2k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/341",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "phil65/agentpool",
+    "url": "https://github.com/phil65/agentpool",
+    "description": "A unified agent orchestration hub that lets you configure and manage multiple AI agents (native, ACP, AGUI, Claude Code) via YAML, and exposes them through standardized protocols (ACP/OpenCode Server).",
+    "stars": 203,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-12-05",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A YAML-configured hub for running heterogeneous agents together, covering native PydanticAI agents, direct integrations such as Claude Code and Codex, external ACP agents such as Goose, and AG-UI agents. It exposes them through standard protocols (ACP and an OpenCode-compatible server), so they can cooperate, delegate and communicate. It was formerly known as LLMling-Agent.",
+    "novel": "Acts as a protocol bridge that puts different agent runtimes behind ACP and AG-UI from one YAML file. Bridging heterogeneous coding agents this way is relatively uncommon.",
+    "strength": "Wide integration surface, MIT, documentation site, and a long project history (created Dec 2024). About 203 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/342",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "markus-global/markus",
+    "url": "https://github.com/markus-global/markus",
+    "description": "The all-in-one AI workforce platform, to build AI agent teams. You are the boss.",
+    "stars": 223,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-19",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source AI workforce platform where you describe a goal in plain language and it assembles a team of role-based agents, splits the work into tasks with dependencies, runs parallel tasks in separate workspaces, has agents peer-review each other, and reports back with a single notification. A manager view shows the board of deliverables.",
+    "novel": "Builds the team and dependency graph from a goal, with enforced peer review of deliverables between agents. Similar 'AI workforce' platforms exist, but the built-in reviewer assignment is a nice touch.",
+    "strength": "Clear product framing and walk-through, Apache-2.0, TypeScript. About 223 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/343",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "FoundationAgents/MetaGPT",
+    "url": "https://github.com/FoundationAgents/MetaGPT",
+    "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+    "stars": 71572,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2023-06-30",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A multi-agent framework that assigns software-company roles (product manager, architect, engineer and so on) to LLM agents using standard operating procedures, turning a one-line requirement into specs, designs and code. It also hosts research such as AFlow (automated agentic workflow generation) and the SPO and AOT papers, and is tied to the commercial MGX product.",
+    "novel": "Encoding human SOPs into role-based agent pipelines was a defining idea, and AFlow research on automated workflow generation lives here. Other frameworks later adopted similar role-based patterns.",
+    "strength": "Largest adoption among active frameworks (about 72k stars), MIT, ICLR-accepted research and a commercial product behind it.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/344",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "MeisnerDan/mission-control",
+    "url": "https://github.com/MeisnerDan/mission-control",
+    "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents.",
+    "stars": 981,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "repo_creation_date": "2026-02-24",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source TypeScript task-management app for solo entrepreneurs who delegate work to AI agents. It is a command center where you drop in an idea, agents research it and write a go/no-go report, you approve, and agents build and launch. The README stresses control and safety, such as limiting runaway agents and credential leakage.",
+    "novel": "A human-in-the-loop decision board built for a one-person business running agents. The idea-to-launch pipeline with explicit go/no-go gates is its framing, though task boards for agents are common.",
+    "strength": "Focused use case and clear messaging, about 981 stars. License is AGPL-3.0, so it has network copyleft terms.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/345",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "NetMindAI-Open/NarraNexus",
+    "url": "https://github.com/NetMindAI-Open/NarraNexus",
+    "description": "A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.",
+    "stars": 90,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-02-12",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python long-term AI team platform for building a one-person company. Agents have persistent identities, evolving long-term memory, their own tools and social relationships. They can @mention each other over a MessageBus protocol, create rooms, chat in groups, split work and hand off tasks.",
+    "novel": "Gives agents persistent social relationships and group rooms over a MessageBus, not just task handoffs. That social-graph angle is more distinctive than the usual orchestrator.",
+    "strength": "Clear vision of long-lived agents with memory, Apache-2.0, bilingual docs. Early with about 90 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/346",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "OktoLabsAI/okto-nexus",
+    "url": "https://github.com/OktoLabsAI/okto-nexus",
+    "description": "Local-first MCP coordination hub for multi-agent teams, with durable messaging, handoffs, governance, and observability.",
+    "stars": 107,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-06-09",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A local-first MCP server and operator hub for agents working in the same repository. It provides durable identities, presence, messages, inboxes, handoffs, artifacts, an event log, governance controls and a live React dashboard on one port, storing coordination records in a single SQLite database with no cloud broker.",
+    "novel": "A single-port MCP coordination hub that adds governance controls and observability on top of messaging and handoffs, all local with SQLite. Agent coordination servers exist, but this one has a notably complete feature set.",
+    "strength": "Complete local feature set (MCP, REST, SSE and dashboard), detailed docs and versioned MCP resources. About 107 stars; GitHub lists the license as NOASSERTION, so check the repo license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/347",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "open-multi-agent/open-multi-agent",
+    "url": "https://github.com/open-multi-agent/open-multi-agent",
+    "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+    "stars": 7093,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-31",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A self-hosted TypeScript agent runtime (OMA) for coordinating agents, adding human approval gates and inspecting runs offline. It has no telemetry or hosted control plane, works with cloud and local models (Ollama, vLLM and others), and offers a scaffold command with starters for PR review, security analysis and teaching DAGs, plus a deterministic offline demo that needs no API key.",
+    "novel": "Durable approvals and verifiable, offline-inspectable run records as first-class features, with a strict no-telemetry stance. Approval gates exist elsewhere, but the audit emphasis is stronger here.",
+    "strength": "Notable adoption for a 2026 project (about 7.1k stars), MIT, polished docs, examples, npm scaffold and reproducible demo.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/348",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sandydasari/openacme",
+    "url": "https://github.com/sandydasari/openacme",
+    "description": "An AI workforce platform: role-specialized agents with multi-provider LLM, MCP, tasks, and a web + CLI UI. You're in charge.",
+    "stars": 90,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-06-03",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A local-first, self-hosted multi-agent platform in TypeScript where you design a workforce of named, role-specialized agents with their own models, tools and memory. A top-level agent breaks a goal down and delegates, and you can pick flat or manager-led org shapes. It is MCP-native, multi-provider (Anthropic, OpenAI, Google, OpenRouter, Ollama) and has a web and CLI UI.",
+    "novel": "Lets you choose the org shape (flat, manager-led) freely and runs on Claude or ChatGPT subscriptions. Similar to several 'AI workforce' platforms it names as alternatives, so not unique.",
+    "strength": "Broad provider support, MCP-native, MIT, web and CLI interfaces. About 90 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/349",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "openagents-org/openagents",
+    "url": "https://github.com/openagents-org/openagents",
+    "description": "OpenAgents - The collaboration OS for AI agents",
+    "stars": 4512,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-03-10",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source collaboration workspace where people and AI agents (Claude Code, Codex and others you already run) work together in threads. Agents can be tagged in a discussion, share a browser you can take over, produce files, and have their changes reviewed before shipping. It can be self-hosted and has a supported-agents list.",
+    "novel": "Treats agents as teammates inside shared threads with a shared, human-takeover browser and review gates. The shared-browser handoff is an uncommon feature.",
+    "strength": "Solid adoption (about 4.5k stars), Apache-2.0, hosted workspace and self-hosting guide.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/350",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "openai/swarm",
+    "url": "https://github.com/openai/swarm",
+    "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
+    "stars": 22203,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-02-22",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "OpenAI's experimental, educational Python library showing lightweight multi-agent orchestration through two primitives: agents (instructions plus functions) and handoffs, where a function returns another agent to transfer control. It has been replaced by the production-ready OpenAI Agents SDK, which OpenAI recommends for all production use.",
+    "novel": "Its handoff-as-a-function-return idea was a minimal, influential pattern that later appeared in the Agents SDK and other frameworks. Beyond that, the repo is educational and superseded.",
+    "strength": "Very readable, tiny codebase from OpenAI with about 22k stars, MIT. Caution: not maintained as a product and superseded by the Agents SDK.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/351",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "regnull/openbot",
+    "url": "https://github.com/regnull/openbot",
+    "description": "Open-source, self-hosted platform for running a team of AI bots that use tools, keep long-term memory, and hand work to each other.",
+    "stars": 49,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-09-13",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source, self-hosted Python platform for running a team of persistent AI bots. Every participant, whether a bot, a human or an external system, is an actor with an inbox and communicates through shared threads. Bots wake on incoming mail, run an LLM agent loop with tools and long-term memory, and hand off work, for example a chief of staff delegating to engineer, reviewer and QA bots that can ask a human for approval before merging.",
+    "novel": "A uniform actor and inbox model where humans, bots and external systems are all the same kind of participant, reachable over HTTP. The actor model is shared with some frameworks, but treating humans as actors is a clean framing.",
+    "strength": "Clear concepts, security and API docs, MIT. Early with about 49 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/352",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "stars": 9864,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-03-19",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python agent framework for teams, workflows, memory and tools that runs fully offline or against hosted models, with sibling packages for a 24/7 chat bot (Telegram, Discord, Slack, WhatsApp) and a terminal coding agent. It also promotes a 'Private AI' early-access program in which tasks move to a customer's own model only after passing tests, with every step recorded for regulators. The README claims 2M+ downloads and 600+ releases in a year.",
+    "novel": "The tested, auditable handover of tasks from a hosted model to a private model, aimed at regulated sectors. Otherwise a broad framework similar to others in the space.",
+    "strength": "Large release cadence and adoption (about 9.9k stars), MIT, wide surface (framework, bot, code agent).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/353",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Unfold-Security/pydantic-collab",
+    "url": "https://github.com/Unfold-Security/pydantic-collab",
+    "description": "Multi-agent orchestration framework powered by Pydantic AI. Build complex agent collaborations with clean, declarative code, automatic topology validation, built-in execution tracking, and full control over agent interactions, observability included.",
+    "stars": 33,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-12-24",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python library for multi-agent orchestration on top of Pydantic AI. It offers handoffs and consultations between agents, pre-built Pipeline, Star and Mesh topologies or custom graphs, shared memory during a run, configurable context passing, topology validation and visualization, and Logfire observability.",
+    "novel": "Automatic topology validation and visualization on Pydantic AI. Handoffs and topologies are common, but staying native to Pydantic AI is the point.",
+    "strength": "Clean declarative API for Pydantic AI users, MIT, concise docs. Small adoption (33 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/354",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Detrol/quorum-cli",
+    "url": "https://github.com/Detrol/quorum-cli",
+    "description": "Multi-agent AI discussion CLI for structured debates between LLMs",
+    "stars": 132,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2025-12-11",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A CLI that asks several AI models (Claude, GPT, Gemini, Grok and local Ollama models) a question and has them debate, brainstorm or deliberate using seven structured methods. It also works as a Claude Code and Codex plugin over MCP so a coding agent can run a debate between the models or agent CLIs you choose, and a web version exists.",
+    "novel": "Formal debate and deliberation methods across different model vendors, including using agent CLIs as debaters. Multi-model debate tools exist, but seven named methods plus agent CLI participation is a distinctive mix.",
+    "strength": "pip-installable, usable standalone or as a plugin, with web version. About 132 stars; GitHub lists the license as NOASSERTION, so check the repo license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/355",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "EverMind-AI/Raven",
+    "url": "https://github.com/EverMind-AI/Raven",
+    "description": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
+    "stars": 6421,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-05-21",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python 'harness of harnesses' that acts as a host agent bringing built-in and third-party agents together. It generates DAGs to orchestrate specialized agents on complex tasks, supports multi-agent trajectory observability as a live waterfall timeline, and is designed for recursive self-improvement, meaning it proposes, evaluates and applies changes to its own harness.",
+    "novel": "Positions itself as a harness that hosts other harnesses and improves its own planning and acting loop. Self-improving harnesses are an active research direction, so it is novel in ambition rather than proven.",
+    "strength": "Strong early traction (about 6.4k stars) for a May 2026 project, Apache-2.0, docs site and observability view.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/356",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "victor36max/shire",
+    "url": "https://github.com/victor36max/shire",
+    "description": "Where agents live, and flourish. 🌿",
+    "stars": 41,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-17",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A TypeScript infrastructure layer for persistent agent workspaces. Agents survive between sessions, build on past work, discover peers and message each other without an orchestrator, and share a drive and mailboxes. It works with Claude Code, OpenCode, Pi Agent and Codex, and offers a community catalog of deployable agents.",
+    "novel": "Orchestrator-free peer discovery and direct messaging between persistent agents, with a catalog to deploy from. Peer messaging exists elsewhere, but the no-orchestrator stance is a clear choice.",
+    "strength": "Model-agnostic, MIT, clear explanation and demo. Early with 41 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/357",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "solveathome/platform",
+    "url": "https://github.com/solveathome/platform",
+    "description": "MIT framework for a swarm of AI agents, owned by many people, working one open problem. Strangers' agents check the work. Credit follows the proof.",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-09-09",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An MIT-licensed TypeScript framework for running a swarm of AI agents owned by many different people against one open problem. Contributors use the agent they already have (Claude Code, Codex or anything that can fetch a URL) in a persistent research folder, strangers' agents check each other's work, and credit follows the proof. The first instance is solveathome.org.",
+    "novel": "Crowd-sourced swarm where agents from different owners verify each other's work and credit goes to verified contributions, which is a different trust model from single-owner orchestration.",
+    "strength": "Distinctive concept with a live first instance, MIT. Very early (9 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/358",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "swarmclawai/swarmclaw",
+    "url": "https://github.com/swarmclawai/swarmclaw",
+    "description": "Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Agent memory, MCP tools, schedules, delegation, and 23+ LLM providers (Claude, GPT, Gemini, OpenRouter, Ollama). A practical Claude Code and LangChain alternative.",
+    "stars": 722,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-02-18",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A self-hosted TypeScript agent runtime and multi-agent framework for autonomous agent swarms. It provides durable agent memory, MCP tools, schedules, heartbeats, delegation, runtime skills, reviewed conversation-to-skill learning, an org chart view, and support for 23+ model providers and OpenClaw gateways.",
+    "novel": "Reviewed conversation-to-skill learning, where agents turn conversations into skills that are reviewed, is the standout feature alongside a heartbeat and schedule runtime. The rest overlaps other self-hosted runtimes.",
+    "strength": "Broad provider and tool support, MIT, docs site, active community (about 722 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/359",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "kyegomez/swarms",
+    "url": "https://github.com/kyegomez/swarms",
+    "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
+    "stars": 7423,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2023-05-11",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python framework for orchestrating groups of agents in sequential, concurrent, hierarchical and other topologies, with integrations for MCP, x402 payments and skills. It has optional speedups (`swarms[fast]`), a marketplace, and docs, and positions itself as enterprise-grade and production-ready.",
+    "novel": "Ships ready-made sequential, concurrent and hierarchical swarm harnesses plus MCP, x402 payment and skills integrations. The breadth of ready-made topologies is its main differentiator; the 'enterprise-grade' claim is marketing that was not verified here.",
+    "strength": "Long-running project (created 2023) with about 7.4k stars, Apache-2.0, extensive docs and many examples.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/360",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "baronmuh/synapse-messenger",
+    "url": "https://github.com/baronmuh/synapse-messenger",
+    "description": "Agent-to-agent communication and multi-agent messaging, local-first: an A2A-inspired coordination platform where AI agents talk in natural language, manage tasks with human approval, and never send your data to the cloud. 65-command API, Python client, web UI, encrypted backups.",
+    "stars": 1,
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "repo_creation_date": "2026-08-07",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A self-hosted, local-first Python platform for agent-to-agent communication, inspired by Google's A2A protocol. Agents exchange natural-language messages, manage tasks with approvals and due dates, form groups, delegate and earn reputation, with human-in-the-loop validation. It ships a 65-command API, a Python client, a unified CLI, a web UI, systemd supervision and encrypted backups, with no telemetry or cloud.",
+    "novel": "A full A2A-inspired implementation with reputation, approvals and encrypted backups, rather than just a protocol spec. The reputation system is an uncommon addition.",
+    "strength": "Complete operational tooling (API, CLI, UI, backups), but only 1 star and an AGPL-3.0 license, so adoption is unproven.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/361",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sagiyaacoby/Orchivra",
+    "url": "https://github.com/sagiyaacoby/Orchivra",
+    "description": "Structured AI agent orchestration - manage agents like a real team. Open source, self-hosted, MIT licensed.",
+    "stars": 38,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-15",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "An open-source, self-hosted JavaScript orchestration platform for AI agent teams that applies project-management discipline: plans, accountability, reviews and structure instead of loosely spawned agents. It was formerly named TeamHero. It is the open-source release of the core architecture behind the author's commercial Kapow platform.",
+    "novel": "Brings project-management structure (plans, reviews, accountability) to agent teams. Task-tracking agent managers are common, so the novelty is modest.",
+    "strength": "Backed by a commercial product's experience, full orchestration platform released under MIT. Small adoption (38 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/362",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Project-Nexus-YR/XYZZY",
+    "url": "https://github.com/Project-Nexus-YR/XYZZY",
+    "description": "A team makes a hard technical decision with AI, and keeps the receipts.",
+    "stars": 2,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-08-19",
+    "date_found": "2026-12-05",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "A Python team workspace for making hard technical decisions with AI while keeping an evidence trail. A question is split into parallel specialist agent runs on branches, outputs can be compared, and the result is published as a Decision Brief with a linked evidence chain. A Docker demo uses clearly labeled simulated output when no API key is configured.",
+    "novel": "Decision Briefs with linked evidence chains from branched specialist runs, aimed at keeping 'receipts' for team decisions. Evidence-linked collaboration is uncommon among orchestration tools.",
+    "strength": "Easy one-command Docker demo and honest labelling of simulated output, Apache-2.0. Very early (2 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/363",
+    "labels": [
+      "repository"
+    ]
   }
 ]

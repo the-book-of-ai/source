@@ -181,4 +181,5 @@
 ### [pipecat-ai/purr](https://github.com/pipecat-ai/purr)
 > is a human-in-the-loop agentic code reviewer.
 
+## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

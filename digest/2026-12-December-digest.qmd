@@ -25,6 +25,12 @@
 - [Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index at about a third of Claude Opus 5.5's cost per task](https://x.com/ArtificialAnlys/status/2128897423720202341), Dec 4
 - [Hugging Face launches containers, hosting OCI and Docker images on the Hub next to models, datasets and Spaces](https://huggingface.co/docs/hub/containers), Dec 4
 - [NVIDIA NIM ships auto-tuned, validated configurations for 37 open models, with up to 2x output-token throughput per GPU](https://x.com/NVIDIAAI/status/2129009645079695859), Dec 4
+- [OpenAI posts six papers claiming an internal model disproved the smooth 4D Poincaré conjecture by constructing infinitely many exotic four-spheres](https://github.com/openai/math/blob/main/CONTENTS.md#family-381), Dec 4
+- [Andon Labs launches Make Me a Million-Bench, where AI agents get real money to build businesses over three days](https://x.com/andonlabs/status/2129017340528660765), Dec 4
+- [Stealth model Tinsel Alpha, a small 1M-context model for coding and tool calls, launches free on OpenRouter](https://x.com/OpenRouter/status/2129023077044670466), Dec 4
+- [OpenAI and Anthropic say their unreleased models found weaknesses in some internet cryptography and pull their own post-quantum migration forward to the first half of 2027](https://openai.com/index/joint-statement-recent-advances-cryptography/), Dec 5
+- [Google DeepMind releases Formal Papers, AI-written Lean 4 formalizations of published math and CS papers across dozens of Apache 2.0 repos](https://github.com/google-deepmind/formal-papers), Dec 5
+- [The FBI warns that threat actors have run SI-enabled automated cyberattack campaigns since at least October 2026](https://x.com/FBICyberBranch/status/2129219978394054868), Dec 5
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -180,6 +186,51 @@
 
 ### [pipecat-ai/purr](https://github.com/pipecat-ai/purr)
 > is a human-in-the-loop agentic code reviewer.
+
+### [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+> is Alibaba's AI code review CLI (ocr), released after internal use.
+
+### [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+> is the source repository for Modern Web Guidance, a set of agent skills carrying web-platform best practices and browser-compatibility data.
+
+### [fujibee/agmsg](https://github.com/fujibee/agmsg)
+> is a tool that lets CLI coding agents such as Claude Code, Codex and Gemini CLI message each other directly.
+
+### [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)
+> is a Rust desktop app for managing agent skills across 56 coding agents.
+
+### [superdesigndev/treg](https://github.com/superdesigndev/treg)
+> is a gateway that gives agents one token for thousands of API endpoints, billed as an OpenRouter for agent tools.
+
+### [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+> is a workbench for running 19+ coding agents in one place.
+
+### [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun)
+> is a layer that adds self-improvement, durable execution and a control plane on top of an existing agent harness.
+
+### [gmpetrov/brigade](https://github.com/gmpetrov/brigade)
+> is a self-hosted team of AI teammates for code, support, marketing and sales.
+
+### [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+> is a skill plus proxy that makes coding agents say less and read less.
+
+### [jaz-lang/jaz](https://github.com/jaz-lang/jaz)
+> is a Python framework that mixes deterministic code with LLM reasoning.
+
+### [qaml-ai/run](https://github.com/qaml-ai/run)
+> is a durable agent runtime that runs on Cloudflare Workers or self-hosted.
+
+### [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+> is Microsoft's minimal agent harness built around a single bash tool.
+
+### [ibehnam/saboshi](https://github.com/ibehnam/saboshi)
+> is an audit skill and scanner for covert agent sabotage and sandbagging.
+
+### [Uranid/mnem](https://github.com/Uranid/mnem)
+> is a versioned memory layer for agents in Rust, billed as Git for agent knowledge.
+
+### [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+> is a library of agent skills for the Gemini API and SDK that the README says is not an officially supported Google product.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

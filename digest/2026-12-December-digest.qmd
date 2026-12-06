@@ -187,5 +187,50 @@
 ### [pipecat-ai/purr](https://github.com/pipecat-ai/purr)
 > is a human-in-the-loop agentic code reviewer.
 
+### [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+> is Alibaba's AI code review CLI (ocr), released after internal use.
+
+### [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+> is the source repository for Modern Web Guidance, a set of agent skills carrying web-platform best practices and browser-compatibility data.
+
+### [fujibee/agmsg](https://github.com/fujibee/agmsg)
+> is a tool that lets CLI coding agents such as Claude Code, Codex and Gemini CLI message each other directly.
+
+### [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)
+> is a Rust desktop app for managing agent skills across 56 coding agents.
+
+### [superdesigndev/treg](https://github.com/superdesigndev/treg)
+> is a gateway that gives agents one token for thousands of API endpoints, billed as an OpenRouter for agent tools.
+
+### [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
+> is a workbench for running 19+ coding agents in one place.
+
+### [Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun)
+> is a layer that adds self-improvement, durable execution and a control plane on top of an existing agent harness.
+
+### [gmpetrov/brigade](https://github.com/gmpetrov/brigade)
+> is a self-hosted team of AI teammates for code, support, marketing and sales.
+
+### [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+> is a skill plus proxy that makes coding agents say less and read less.
+
+### [jaz-lang/jaz](https://github.com/jaz-lang/jaz)
+> is a Python framework that mixes deterministic code with LLM reasoning.
+
+### [qaml-ai/run](https://github.com/qaml-ai/run)
+> is a durable agent runtime that runs on Cloudflare Workers or self-hosted.
+
+### [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+> is Microsoft's minimal agent harness built around a single bash tool.
+
+### [ibehnam/saboshi](https://github.com/ibehnam/saboshi)
+> is an audit skill and scanner for covert agent sabotage and sandbagging.
+
+### [Uranid/mnem](https://github.com/Uranid/mnem)
+> is a versioned memory layer for agents in Rust, billed as Git for agent knowledge.
+
+### [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+> is a library of agent skills for the Gemini API and SDK that the README says is not an officially supported Google product.
+
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

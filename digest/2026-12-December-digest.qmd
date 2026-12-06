@@ -25,6 +25,12 @@
 - [Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index at about a third of Claude Opus 5.5's cost per task](https://x.com/ArtificialAnlys/status/2128897423720202341), Dec 4
 - [Hugging Face launches containers, hosting OCI and Docker images on the Hub next to models, datasets and Spaces](https://huggingface.co/docs/hub/containers), Dec 4
 - [NVIDIA NIM ships auto-tuned, validated configurations for 37 open models, with up to 2x output-token throughput per GPU](https://x.com/NVIDIAAI/status/2129009645079695859), Dec 4
+- [OpenAI posts six papers claiming an internal model disproved the smooth 4D Poincaré conjecture by constructing infinitely many exotic four-spheres](https://github.com/openai/math/blob/main/CONTENTS.md#family-381), Dec 4
+- [Andon Labs launches Make Me a Million-Bench, where AI agents get real money to build businesses over three days](https://x.com/andonlabs/status/2129017340528660765), Dec 4
+- [Stealth model Tinsel Alpha, a small 1M-context model for coding and tool calls, launches free on OpenRouter](https://x.com/OpenRouter/status/2129023077044670466), Dec 4
+- [OpenAI and Anthropic say their unreleased models found weaknesses in some internet cryptography and pull their own post-quantum migration forward to the first half of 2027](https://openai.com/index/joint-statement-recent-advances-cryptography/), Dec 5
+- [Google DeepMind releases Formal Papers, AI-written Lean 4 formalizations of published math and CS papers across dozens of Apache 2.0 repos](https://github.com/google-deepmind/formal-papers), Dec 5
+- [The FBI warns that threat actors have run SI-enabled automated cyberattack campaigns since at least October 2026](https://x.com/FBICyberBranch/status/2129219978394054868), Dec 5
 
 ## :toolbox: Agentic Engineering Tools
 

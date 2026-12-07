@@ -1,7 +1,6 @@
 ## Youtube Channels XML Feeds
 (Order by Name ↑)
 
-- [0xSero](https://www.youtube.com/feeds/videos.xml?channel_id=UCeNLqAes-kUMjWksPA6d-BA)
 - [Agent Zero](https://www.youtube.com/feeds/videos.xml?channel_id=UCm4Sy7W36u_ZFOZWX9cd07w)
 - [Agentic AI Foundation](https://www.youtube.com/feeds/videos.xml?channel_id=UCgkApalw5crKXOtr_mqtPQg)
 - [AI Engineer](https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA)

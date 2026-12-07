@@ -31,6 +31,10 @@
 - [OpenAI and Anthropic say their unreleased models found weaknesses in some internet cryptography and pull their own post-quantum migration forward to the first half of 2027](https://openai.com/index/joint-statement-recent-advances-cryptography/), Dec 5
 - [Google DeepMind releases Formal Papers, AI-written Lean 4 formalizations of published math and CS papers across dozens of Apache 2.0 repos](https://github.com/google-deepmind/formal-papers), Dec 5
 - [The FBI warns that threat actors have run SI-enabled automated cyberattack campaigns since at least October 2026](https://x.com/FBICyberBranch/status/2129219978394054868), Dec 5
+- [Microsoft Research releases Freehand, an agent harness with one bash tool, self-managed memory and a cost meter that beats Codex, Claude Code and Gemini CLI at lower cost](https://microsoft.github.io/FreeHand/), Dec 5
+- [Satya Nadella's essay "The Two Frontiers of Intelligence" argues for building with intelligence on the cost-to-outcome frontier, not only scaling models](https://x.com/satyanadella/status/2129601701812592963), Dec 6
+- [Apple discusses an App Store for AI agents, where installing an iPhone app could also install its agent](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement), Dec 6
+- [NHN Cloud confirms attackers breached South Korea's national AI data center in Gwangju through an NVIDIA GPU driver flaw that led to a hypervisor compromise](https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/), Dec 6
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -231,6 +235,57 @@
 
 ### [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 > is a library of agent skills for the Gemini API and SDK that the README says is not an officially supported Google product.
+
+### [glassray/good-mcp-server](https://github.com/glassray/good-mcp-server)
+> is a skill that audits, fixes and agent-tests MCP servers.
+
+### [kayba-ai/agentic-context-engine](https://github.com/kayba-ai/agentic-context-engine)
+> is an open-source engine for agents that learn from their own experience.
+
+### [ikamensh/kodo](https://github.com/ikamensh/kodo)
+> is an overnight multi-agent coding orchestrator.
+
+### [kstevica/captain-claw](https://github.com/kstevica/captain-claw)
+> is a self-hosted multi-agent command center.
+
+### [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)
+> is a spec-driven context-engineering system for coding agents, now developed here after gsd-build/get-shit-done was archived.
+
+### [openai/mcpfs](https://github.com/openai/mcpfs)
+> is OpenAI's tool for mounting MCP servers as a read-only filesystem, and the README calls it a developer demo that is not production ready.
+
+### [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
+> is a coding skill that brings formal verification into an agent's workflow.
+
+### [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
+> is an agent skill that uses folder structure as agent architecture.
+
+### [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+> is an open-source alternative to Grok Bot, and the README says it is not affiliated with xAI.
+
+### [andrewyng/openworker](https://github.com/andrewyng/openworker)
+> is Andrew Ng's desktop coworker app and Harness SDK.
+
+### [Belluxx/sharp-search](https://github.com/Belluxx/sharp-search)
+> is a web search MCP server that needs no browser or API key.
+
+### [posit-dev/mcp-console](https://github.com/posit-dev/mcp-console)
+> is Posit's sandboxed R, Python and SQL workbench for agents.
+
+### [samzong/Recall](https://github.com/samzong/Recall)
+> is a local-first tool for searching across AI coding sessions on your machine.
+
+### [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare)
+> is Cloudflare's collection of MCP servers.
+
+### [novaspivack/eos](https://github.com/novaspivack/eos)
+> is a Git-native operating system that coordinates AI coding agents and the people working with them.
+
+### [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+> is a local MCP server that builds a knowledge graph of code, docs, configuration, and infrastructure.
+
+### [lathe-cli/lathe](https://github.com/lathe-cli/lathe)
+> is a tool that generates agent-friendly CLIs from OpenAPI, Swagger, protobuf, and GraphQL specs.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

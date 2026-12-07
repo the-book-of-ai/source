@@ -43,7 +43,11 @@
     "novel": "A closed learning loop in the agent itself: it autonomously creates skills after complex tasks, improves them during use, curates memory with self-nudges, and recalls past sessions via FTS5 search with LLM summaries plus Honcho user modeling. Pairing this with RL-ready trajectory export from a model-training lab is distinctive.",
     "strength": "Persistent, self-improving personal agent that is model-agnostic and runs anywhere (serverless backends hibernate when idle) with multi-platform messaging; strong research tie-in.",
     "issue_url": "https://github.com/the-book-of-ai/source/issues/45",
-    "repo_creation_date": "2025-07-22"
+    "repo_creation_date": "2025-07-22",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
   },
   {
     "full_name": "firecrawl/firecrawl",
@@ -148,7 +152,11 @@
     "novel": "Combines bring-your-own-subscription agents with chat/terminal switching mid-conversation, built-in worker orchestration in separate worktrees, and ticket-system bots in one IDE with a mobile companion. The pieces exist elsewhere; this combination is the novelty. Note: existing issues #28/#32 mention Orca in passing.",
     "strength": "Practical multi-agent parallel work environment that keeps using your existing agent subscriptions, with remote/mobile continuity (MIT, ~143k stars).",
     "issue_url": "https://github.com/the-book-of-ai/source/issues/52",
-    "repo_creation_date": "2026-03-17"
+    "repo_creation_date": "2026-03-17",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
   },
   {
     "full_name": "TauricResearch/TradingAgents",
@@ -598,7 +606,11 @@
     "novel": "Combines an isolated virtual computer and browser with human-confirmation gates and a credential vault that the LLM cannot read; other personal agents overlap.",
     "strength": "Clear privacy and safety boundaries plus model choice (Anthropic, OpenAI, Gemini, OpenRouter, Ollama); still early.",
     "issue_url": "https://github.com/the-book-of-ai/source/issues/81",
-    "repo_creation_date": "2026-09-25"
+    "repo_creation_date": "2026-09-25",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
   },
   {
     "full_name": "backnotprop/plannotator",
@@ -2617,7 +2629,11 @@
     "summary": "OpenClaw is an open-source personal AI assistant that runs on your own machine and talks to you through the chat apps you already use (Discord, iMessage, Slack, Teams, Telegram, WhatsApp and 20+ more), plus native desktop and mobile apps. A single Gateway runs it as a personal 'claw' on a laptop or as a shared multiplayer instance. Models and agent harnesses (Claude, Codex, local models) are swappable plugins, and state, memory and credentials stay on your hardware. It is stewarded by the nonprofit OpenClaw Foundation.",
     "novel": "A trusted-gateway / untrusted-execution design where policy is enforced in code, with the agent harness itself (Claude, Codex, local) treated as a swappable plugin behind one gateway that fronts 20+ messaging channels.",
     "strength": "Huge adoption (roughly 396K stars) and a broad channel and platform surface, run as a foundation-backed project with no paid tier. Note: a daily update check is on by default.",
-    "issue_url": "https://github.com/the-book-of-ai/source/issues/215"
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/215",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
   },
   {
     "full_name": "morluto/rea",
@@ -5315,7 +5331,8 @@
     "strength": "Very fast adoption (~31k stars), Apache-2.0, with desktop releases.",
     "issue_url": "https://github.com/the-book-of-ai/source/issues/379",
     "labels": [
-      "repository"
+      "repository",
+      "agent-harness"
     ]
   },
   {
@@ -7324,6 +7341,66 @@
     "issue_url": "https://github.com/the-book-of-ai/source/issues/494",
     "labels": [
       "repository"
+    ]
+  },
+  {
+    "full_name": "nightly-labs/openbot",
+    "url": "https://github.com/nightly-labs/openbot",
+    "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+    "stars": 15093,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-08-12",
+    "date_found": "2026-12-07",
+    "source_post_url": "https://pbs.twimg.com/media/HY9ZOcpWEAA8rRC?format=jpg&name=large",
+    "source_note": "agent-harness list image submitted by David",
+    "summary": "OpenBot (by Nightly Labs / Synthetify Labs) is a local-first desktop workspace for persistent AI teammates on macOS, Windows and Linux. Each agent is backed by its own session of a coding-agent engine, such as the Codex App Server, Claude Code, Grok CLI, OpenCode, Gemini, Cursor CLI, Cline, Kimi Code, Devin CLI, GitHub Copilot CLI, Mistral Vibe or Hermes Agent through ACP, and gets its own workspace and conversation. Around those agents it provides FIFO message queues with pause and resume, file transfers between agents, a persistent embedded browser, optional computer use, agent-to-agent messaging, and shared channel chats with a task owner and delegation. Agents can write and revise local skills in a shared library, and an import flow brings agents (name, instructions, avatar, skills, routines and memories) over from Grok Bot.",
+    "novel": "It puts many competing agent CLIs behind one chat-style desktop where each teammate keeps its own engine, workspace and queue, and it adds agent-to-agent messaging and delegation between them. A dedicated Grok Bot export agent lets users move their Grok Bot agents into OpenBot, which makes switching from the closed product a first-class feature.",
+    "strength": "Broad engine coverage, local-first storage and frequent releases, with about 15.1k stars. Caveats: the code is source-available under PolyForm Noncommercial 1.0.0 (versions up to 0.1.11 were Apache-2.0), and the README warns that agents run with danger-full-access and approvalPolicy never after a one-time first-launch consent.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/496",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "DuskBotAI/duskbot",
+    "url": "https://github.com/DuskBotAI/duskbot",
+    "description": "Free Grok Bot alternative that runs on your own models. Use the ChatGPT, Claude, or Grok subscription you already pay for, and get a team of bots each with its own memory and computer.",
+    "stars": 809,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-11-05",
+    "date_found": "2026-12-07",
+    "source_post_url": "https://pbs.twimg.com/media/HY9ZOcpWEAA8rRC?format=jpg&name=large",
+    "source_note": "agent-harness list image submitted by David",
+    "summary": "dusk bot is a local-first desktop app for macOS, Windows and Linux where a team of AI bots lives as chat contacts. You give each bot a job in plain words and text it; it does the work on a computer of its own (a browser and desktop per bot), keeps editable notes on how you like things done, runs routines on schedules, app events or webhooks, and asks before risky steps through one-tap approval cards. It runs on the AI subscriptions you already pay for (ChatGPT, Claude, Grok and others), on API keys, or on local models, and bots, chats and files stay on your machine or on a server you choose. Bots can share rooms and hand work to each other, connect to apps such as GitHub, Notion, Linear and Stripe or any MCP server, and use saved logins from a vault without seeing them. It started as a fork of OpenMausBot.",
+    "novel": "A contacts-style bot team that reuses the user's existing AI subscriptions and sign-ins instead of a vendor cloud, with a per-bot computer and a credential vault that lets a bot sign in without the model seeing the secret. It also offers import paths from OpenClaw, Hermes Agent and Grok Bot.",
+    "strength": "Free for personal use, local-first with self-hosting on a VPS or Docker, and clients for desktop and phone. Still young (about 800 stars), and the code is source-available under PolyForm Noncommercial 1.0.0, so business use needs a paid work license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/497",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "elie222/rakazo",
+    "url": "https://github.com/elie222/rakazo",
+    "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+    "stars": 11294,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-08-13",
+    "date_found": "2026-12-07",
+    "source_post_url": "https://pbs.twimg.com/media/HY9ZOcpWEAA8rRC?format=jpg&name=large",
+    "source_note": "agent-harness list image submitted by David",
+    "summary": "Rakazo is an open-source, self-hosted alternative to Grok Bot. You give each AI bot a job, and each one gets its own memory, routines, connected apps and computer, with a browser, terminal, files and a graphical desktop that you can watch and take over. It runs on your own machine or a server with the model you choose and your own keys, and you can reach the same server from the web, an Electron desktop app, iPhone and Android. Bots can collaborate in group chats, delegate to subagents, run routines triggered by schedules, email, GitHub events or webhooks, and build live dashboards and documents that can be shared by link.",
+    "novel": "It combines persistent bot teammates that each own a computer with a choice of sandbox back ends, from local Docker to cloud providers such as E2B, Daytona and Boat, and serves web, desktop and mobile clients from one self-hosted server, all under Apache-2.0.",
+    "strength": "Fully open source (Apache-2.0) with a published-image Docker Compose installer, model and sandbox choice, and broad adoption (about 11.3k stars). It also positions itself as an alternative to Meta Muse, OpenAI Dots, Instinct, OpenClaw, Hermes Agent and Claude Duet.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/498",
+    "labels": [
+      "repository",
+      "agent-harness"
     ]
   }
 ]

@@ -7306,5 +7306,24 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "tetherto/qvac",
+    "url": "https://github.com/tetherto/qvac",
+    "description": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+    "stars": 867,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-01-03",
+    "date_found": "2026-12-07",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "QVAC is Tether's open-source, local-first AI SDK and model provider for running open models on-device, with no cloud and no API keys required. It offers JavaScript/TypeScript and Python SDKs for building local-first apps, plus a CLI that runs an OpenAI-compatible HTTP server so tools such as OpenCode and OpenClaw can use QVAC as their local model provider. Its capabilities span LLM text generation, embeddings and RAG, LoRA fine-tuning, multimodal inference, image, video and music generation, speech-to-text and speaker diarization, text-to-speech, translation, OCR, vision-language-action robot control and brain-computer interface transcription, across Linux, macOS, Windows, Android and iOS.",
+    "novel": "It pairs a broad on-device multimodal stack with built-in peer-to-peer features: models can be fetched directly from peers through a distributed model registry, and blind relays route traffic across NATs and firewalls, which the project describes as BitTorrent or IPFS but for AI.",
+    "strength": "One cross-platform SDK, with JS/TS and Python clients and an OpenAI-compatible local server, covers many AI workloads from LLMs and RAG to speech, vision and generation, released under Apache-2.0 by Tether.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/494",
+    "labels": [
+      "repository"
+    ]
   }
 ]

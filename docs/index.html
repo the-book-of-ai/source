@@ -662,17 +662,18 @@ Warning
 </section>
 <section id="repository-file-structure" class="level2">
 <h2 class="anchored" data-anchor-id="repository-file-structure">Repository File Structure</h2>
-<p>The Quarto project configuration defines the book’s chapter and appendix order. The chapter files contain the main narrative; underscore-prefixed files under <code>chapters/blocks/</code> are reusable Chapter 5 sections, labs, and microlabs included by the chapter.</p>
-<pre class="text"><code>AI/
+<p>The Quarto project configuration defines the book’s chapter and appendix order. The chapter files contain the main narrative; underscore-prefixed files under <code>chapters/blocks/</code> are reusable Chapter 5 sections, labs, and microlabs included by the chapter. The tree below highlights the main files and folders rather than listing every file.</p>
+<pre class="text"><code>source/
 ├── _quarto.yml                 # Book configuration and reading order
 ├── README.md                   # Project overview and progress
+├── CONTRIBUTING.md
+├── AGENTS.md
 ├── LICENSE
 ├── index.qmd                   # Book landing page
-├── chapter-structure.qmd       # This overview
-├── references.bib
-├── ieee.csl
-├── scratch.md                  # Working notes
+├── references.bib              # Bibliography
+├── ieee.csl                    # Citation style
 ├── chapters/
+│   ├── book-cover.qmd
 │   ├── 00-introduction.qmd
 │   ├── 02-models.qmd
 │   ├── 03-running-a-model.qmd
@@ -680,6 +681,8 @@ Warning
 │   ├── 05-building-a-working-stack.qmd
 │   ├── 06-miscellaneous-tools.qmd
 │   ├── 07-resources.qmd
+│   ├── _chapter-structure.qmd  # This overview
+│   ├── _publishing-roles.qmd
 │   ├── _05.1-nvidia-working-stack.qmd
 │   ├── _07.1-youtube-xml-feeds.qmd
 │   ├── _07.2-youtube-videos.qmd
@@ -703,7 +706,10 @@ Warning
 │               ├── _0.3.1-mise.qmd
 │               └── _0.3.2-uv-python.qmd
 ├── appendices/
-│   ├── glossary.qmd
+│   ├── glossary.qmd            # Maintained glossary
+│   ├── glossary.yml            # Generated glossary data
+│   ├── ai-tools.qmd
+│   ├── ai-tools.csv
 │   ├── references.qmd
 │   ├── SOURCES.qmd
 │   ├── notes.qmd
@@ -711,17 +717,25 @@ Warning
 ├── digest/
 │   ├── digest_index.qmd
 │   ├── 2026-10-October-digest.qmd
-│   └── 2026-11-November-digest.qmd
-├── assets/
-├── configuration/
-├── examples/
-├── scripts/
-├── tests/
-├── _extensions/
-├── archive/
-├── _book/                      # Generated book artifacts
-└── docs/                        # Generated website output</code></pre>
-<p>The source files are the maintained material; <code>_book/</code> and <code>docs/</code> are generated outputs. The monthly digest and linked resources keep the book’s map current as tools, models, and practices evolve.</p>
+│   ├── 2026-11-November-digest.qmd
+│   ├── 2026-12-December-digest.qmd
+│   └── _github_top_10_repo.qmd
+├── sources/
+│   ├── claims.yml
+│   ├── github/                 # Repository index
+│   └── youtube/                # Video catalog, summaries, and transcripts
+├── assets/                     # Images and other media
+├── configuration/              # Example configuration
+├── examples/                   # Prompt and configuration examples
+├── field-notes/                # Working notes
+├── scripts/                    # Catalog and pre-render scripts
+├── tests-ai/                   # AI testing materials
+├── .agents/                    # Agent skills
+├── .github/                    # GitHub workflows
+├── _extensions/                # Quarto extensions
+├── archive/                    # Archived material
+└── docs/                       # Generated website output</code></pre>
+<p>The source files are the maintained material; <code>docs/</code> is the generated website output. The glossary data in <code>appendices/glossary.yml</code> is generated from <code>appendices/glossary.qmd</code>. The monthly digest and linked resources keep the book’s map current as tools, models, and practices evolve.</p>
 <p>Looking at <a href="./sources/claims.yml">claims</a> as a <a href="references.bib">reference</a> for supporting evidence and examples for the book. The goal is to have a curated set of claims with supporting evidence and examples that can be used to support the arguments in the book.</p>
 <section id="claims-relationship-diagram" class="level4">
 <h4 class="anchored" data-anchor-id="claims-relationship-diagram">Claims Relationship Diagram</h4>

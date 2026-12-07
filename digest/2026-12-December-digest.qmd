@@ -31,6 +31,10 @@
 - [OpenAI and Anthropic say their unreleased models found weaknesses in some internet cryptography and pull their own post-quantum migration forward to the first half of 2027](https://openai.com/index/joint-statement-recent-advances-cryptography/), Dec 5
 - [Google DeepMind releases Formal Papers, AI-written Lean 4 formalizations of published math and CS papers across dozens of Apache 2.0 repos](https://github.com/google-deepmind/formal-papers), Dec 5
 - [The FBI warns that threat actors have run SI-enabled automated cyberattack campaigns since at least October 2026](https://x.com/FBICyberBranch/status/2129219978394054868), Dec 5
+- [Microsoft Research releases Freehand, an agent harness with one bash tool, self-managed memory and a cost meter that beats Codex, Claude Code and Gemini CLI at lower cost](https://microsoft.github.io/FreeHand/), Dec 5
+- [Satya Nadella's essay "The Two Frontiers of Intelligence" argues for building with intelligence on the cost-to-outcome frontier, not only scaling models](https://x.com/satyanadella/status/2129601701812592963), Dec 6
+- [Apple discusses an App Store for AI agents, where installing an iPhone app could also install its agent](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement), Dec 6
+- [NHN Cloud confirms attackers breached South Korea's national AI data center in Gwangju through an NVIDIA GPU driver flaw that led to a hypervisor compromise](https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/), Dec 6
 
 ## :toolbox: Agentic Engineering Tools
 

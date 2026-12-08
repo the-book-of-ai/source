@@ -35,6 +35,13 @@
 - [Satya Nadella's essay "The Two Frontiers of Intelligence" argues for building with intelligence on the cost-to-outcome frontier, not only scaling models](https://x.com/satyanadella/status/2129601701812592963), Dec 6
 - [Apple discusses an App Store for AI agents, where installing an iPhone app could also install its agent](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement), Dec 6
 - [NHN Cloud confirms attackers breached South Korea's national AI data center in Gwangju through an NVIDIA GPU driver flaw that led to a hypervisor compromise](https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/), Dec 6
+- [OpenAI, Microsoft, NVIDIA and Notion launch the Interoperable Context working group so users can carry their context across AI agents](https://interoperable-context.org), Dec 7
+- [OpenAI adds a Capture plugin to Codex that records and edits video walkthroughs of app changes for pull request reviewers](https://x.com/OpenAIDevs/status/2130036423755780118), Dec 7
+- [inclusionAI open-sources Ling-3.2-flash, a native multimodal MoE with 560B total and 25B active parameters and a 1M-token context](https://x.com/AntLingAGI/status/2129983905034100982), Dec 7
+- [Reflection AI completes pretraining of Beam 2, an 839B-parameter (39B active) MoE trained on 30.7T tokens](https://reflection.ai/blog/pretraining-beam2), Dec 7
+- [Cohere releases Transcribe 2.0 and Transcribe Nano, Apache 2.0 open speech recognition models](https://x.com/cohere/status/2129946885452615697), Dec 7
+- [Perplexity says agents now run nearly all of its day-to-day security operations, with human approval for consequential actions](https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed), Dec 7
+- [Anthropic's Levent Alpöge says he and a colleague obtained proofs of the abc conjecture and other number theory results heavily using Claude (not yet independently verified)](https://x.com/__alpoge__/status/2130080183470411888), Dec 7
 
 ## :toolbox: Agentic Engineering Tools
 

@@ -3969,7 +3969,8 @@
     "strength": "Rigorous multi-benchmark evaluation with a paper and PyPI package; about 2k stars, MIT.",
     "issue_url": "https://github.com/the-book-of-ai/source/issues/304",
     "labels": [
-      "repository"
+      "repository",
+      "agent-harness"
     ]
   },
   {

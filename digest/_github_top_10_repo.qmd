@@ -1,6 +1,6 @@
 # Top 10 GitHub Repositories by Stars {.unnumbered}
 
-<!-- GitHub repository index SHA-256: aea1f5ce55cf79d291b3e95e9b9b21788fef67ecc5878034d285995ee5d1b81d -->
+<!-- GitHub repository index SHA-256: 998a0a73d195af418c53435ab795c59eceefeda769d7e3aee40663f617386ff3 -->
 
 This ranking uses the star counts recorded in the [agentic repositories index](../sources/github/agentic-repos-index.json). Counts are a snapshot and may differ from GitHub.
 
@@ -15,7 +15,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2026-04-14
 - **Date found:** 2026-12-02
 - **Source post:** https://x.com/ankidotdev/status/2127733267491361097
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/216
+- **Issue note:** 
+- **Labels:** 
+- **category:** mcp & protocols
 
 **Summary:** REA (Reverse Engineer Anything) is an MCP server, skill and CLI that lets a coding agent investigate apps without source code: native binaries, JavaScript/Electron apps, .NET assemblies and websites. Setup (npx rea-agents setup) registers the MCP connection and an investigation skill with your agent. Native analysis can drive an existing Hopper, Ghidra, IDA or Kuna install, and results come with the evidence and limits behind each conclusion. It can also be used to build RL environments.
 
@@ -35,7 +39,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2025-11-24
 - **Date found:** 2026-12-02
 - **Source post:** https://x.com/ankidotdev/status/2127733267491361097
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/215
+- **Issue note:** 
+- **Labels:** repository, agent-harness
+- **category:** agent-application, agent-harness
 
 **Summary:** OpenClaw is an open-source personal AI assistant that runs on your own machine and talks to you through the chat apps you already use (Discord, iMessage, Slack, Teams, Telegram, WhatsApp and 20+ more), plus native desktop and mobile apps. A single Gateway runs it as a personal 'claw' on a laptop or as a shared multiplayer instance. Models and agent harnesses (Claude, Codex, local models) are swappable plugins, and state, memory and credentials stay on your hardware. It is stewarded by the nonprofit OpenClaw Foundation.
 
@@ -55,7 +63,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2026-02-03
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/i/status/2126685938718060685
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/97
+- **Issue note:** 
+- **Labels:** 
+- **category:** agent-skills
 
 **Summary:** Matt Pocock's daily-use agent skills for 'real engineering, not vibe coding': small, composable skills that work with any model and deliberately avoid owning the whole process like BMAD, Spec-Kit or GSD.
 
@@ -75,7 +87,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2025-10-09
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/itsharmanjot/status/2126252764619816982
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/88
+- **Issue note:** 
+- **Labels:** 
+- **category:** agent-skills
 
 **Summary:** Superpowers is a complete software-development methodology for coding agents built from composable skills: the agent first asks what you are really building, drafts a spec and plan, then follows TDD and review steps. It installs on Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI, OpenCode, Pi, Hermes and more.
 
@@ -95,8 +111,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2026-01-18
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/cyrilXBT/status/2126643526280896586
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/43
 - **Issue note:** Pre-existing issue #43 'ECC' (https://ecc.tools/) already covers this project; no new issue created.
+- **Labels:** 
+- **category:** ADEs and orchestration
 
 **Summary:** ECC bundles 72 specialist agents, 328 skills, hooks, rules, memory and an AgentShield security scanner into one install that turns a coding agent into a plan -> test -> implement -> review -> verify -> remember -> improve workflow. It targets Claude Code first, with native Codex/Qoder plugin paths and limited adapters for Cursor, OpenCode, Gemini, Zed, Copilot and others.
 
@@ -116,7 +135,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2026-08-13
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/cyrilXBT/status/2126643526280896586
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/44
+- **Issue note:** 
+- **Labels:** 
+- **category:** agent-harness, agent-application
 
 **Summary:** DeepSeek Harness (`dsh`) is DeepSeek AI's open-source agent harness, launched with `npx @deepseek-ai/dsh web` and a local Web UI/Desktop app. Everything in it (tools, UI, providers) is a plugin on the Cordis runtime. It is in developer preview with expected breaking changes, and other tools (e.g. claude-mem) already integrate with it.
 
@@ -136,7 +159,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2025-07-22
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/cyrilXBT/status/2126643526280896586
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/45
+- **Issue note:** 
+- **Labels:** repository, agent-harness
+- **category:** agent-application, agent-harness
 
 **Summary:** Hermes Agent is Nous Research's self-improving agent: it runs in a TUI and through Telegram/Discord/Slack/WhatsApp/Signal from one gateway, works with any model provider, and runs on six terminal backends (local, Docker, SSH, Modal, Daytona, Vercel Sandbox). It has built-in cron scheduling, subagents, and trajectory generation for training tool-calling models.
 
@@ -146,7 +173,31 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 :::
 
 ::: {.callout-note collapse="true"}
-## 8. [anomalyco/opencode](https://github.com/anomalyco/opencode)
+## 8. [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
+
+**Description:** A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+
+- **Stars:** 239,359
+- **Language:** Not provided
+- **License:** Not provided
+- **Repository created:** 2026-01-27
+- **Date found:** 2026-12-08
+- **Source post:** https://x.com/falconhere1/status/2130263928408027333
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/609
+- **Issue note:** 
+- **Labels:** repository
+- **category:** context-engineering
+
+**Summary:** A single CLAUDE.md file that improves Claude Code behavior based on Andrej Karpathy's observations about LLM coding pitfalls, such as making wrong assumptions without checking, not managing confusion, not surfacing tradeoffs and overcomplicating code. The repository moved from forrestchang/andrej-karpathy-skills to multica-ai.
+
+**Novel:** Extreme simplicity: one guidelines file that addresses well-known failure modes.
+
+**Strength:** Enormous adoption (about 239k stars); no license file detected.
+:::
+
+::: {.callout-note collapse="true"}
+## 9. [anomalyco/opencode](https://github.com/anomalyco/opencode)
 
 **Description:** The open source coding agent.
 
@@ -156,7 +207,11 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2025-04-30
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/x_xJuanchox_xx/status/2126383555135549562
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/106
+- **Issue note:** 
+- **Labels:** 
+- **category:** agent-coding, agent-application, agent-harness
 
 **Summary:** OpenCode is an open-source terminal coding agent with provider-agnostic models and a very large community; the README now points to a v2 install path.
 
@@ -166,7 +221,7 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 :::
 
 ::: {.callout-note collapse="true"}
-## 9. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 10. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 **Description:** Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
 
@@ -176,31 +231,15 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Repository created:** 2024-04-15
 - **Date found:** 2026-11-28
 - **Source post:** https://x.com/cyrilXBT/status/2126643526280896586
+- **Source note:** 
 - **Issue:** https://github.com/the-book-of-ai/source/issues/46
+- **Issue note:** 
+- **Labels:** 
+- **category:** retrieval-rag
 
 **Summary:** Firecrawl turns websites into clean markdown/structured data for AI agents. The repo has Firecrawl Local (single Rust binary doing scrape/crawl/map, installable as an MCP server into Claude Code, Cursor, Codex, Gemini CLI etc.), the self-hosted API server, and SDKs; the hosted cloud adds search and 550+ data providers (Alexandria).
 
 **Novel:** Nothing architecturally unique to agent engineering; its edge is packaging web-to-LLM-ready-data as one local binary that auto-registers as an MCP server in every major coding agent, backed by a large hosted data-provider catalog.
 
 **Strength:** Reliable, widely adopted web data layer for agents (scrape, crawl, map, JS rendering, PDF/Office parsing) with easy MCP integration and a self-hostable option (AGPL).
-:::
-
-::: {.callout-note collapse="true"}
-## 10. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-
-**Description:** Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-
-- **Stars:** 205,186
-- **Language:** JavaScript
-- **License:** MIT
-- **Repository created:** 2026-06-12
-- **Date found:** 2026-11-28
-- **Source post:** https://x.com/cyrilXBT/status/2126643526280896586
-- **Issue:** https://github.com/the-book-of-ai/source/issues/47
-
-**Summary:** Ponytail is a skill that makes AI coding agents write only what the task needs - preferring existing components and platform features over new code - while never dropping validation, security or accessibility. It adds /ponytail-review and /ponytail-audit commands and, in Claude Code, a status 'band' showing task cost, tokens and agent time. The README reports -53% code, -41% time, -26% cost, -45% tokens on a 39-task benchmark.
-
-**Novel:** It is a behavior skill that targets code minimalism as the optimization goal and ships a published A/B benchmark (same agent with/without the skill) including risky-logic test coverage (98% vs 68%). Behavioral skills are common; the 'laziest senior dev' framing plus measured cost/code deltas is the distinguishing part. Benchmark figures are the author's own claims.
-
-**Strength:** Simple drop-in skill with quantified cost/token reduction and review/audit commands; very popular (~200k stars) and easy to adopt.
 :::

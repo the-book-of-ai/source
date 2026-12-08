@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ADEs and orchestration",
+    "description": "Agentic development environment"
+  },
+  {
+    "id": "agent-application",
+    "description": "User-facing AI agent applications, beyond developer SDKs."
+  },
+  {
+    "id": "agent-coding",
+    "description": "Agents primarily used to write, review, or modify code."
+  },
+  {
+    "id": "agent-evaluation",
+    "description": "Testing agent behavior, tool use, and execution trajectories."
+  },
+  {
+    "id": "agent-harness",
+    "description": "Agent execution loops, context management, and operational controls."
+  },
+  {
+    "id": "agent-memory",
+    "description": "Persistent memory and knowledge for agents."
+  },
+  {
+    "id": "agent-plugins",
+    "description": "Plugins and extension packages for AI agents."
+  },
+  {
+    "id": "agent-sdk",
+    "description": "Code-first SDKs and frameworks for building and running AI agents."
+  },
+  {
+    "id": "agent-skills",
+    "description": "Agent skills, skill collections, and skill managers."
+  },
+  {
+    "id": "agent-tools",
+    "description": "Reusable capabilities and integrations that agents can invoke."
+  },
+  {
+    "id": "benchmark",
+    "description": "all things related to benchmarking"
+  },
+  {
+    "id": "context-engineering",
+    "description": "Design and management of context provided to AI systems and agents."
+  },
+  {
+    "id": "hardware & drivers",
+    "description": "anything hardware"
+  },
+  {
+    "id": "inference engine",
+    "description": "Local serving and model execution"
+  },
+  {
+    "id": "learning-resource",
+    "description": "Courses, examples, curated lists, and books for learning about AI."
+  },
+  {
+    "id": "mcp & protocols",
+    "description": "Model Context Protocol"
+  },
+  {
+    "id": "model",
+    "description": "models et al"
+  },
+  {
+    "id": "model-gateway",
+    "description": "Model routing, provider gateways, and API proxies."
+  },
+  {
+    "id": "observability & Evaluation",
+    "description": "Tracing, monitoring, debugging, and evaluating AI systems and agents."
+  },
+  {
+    "id": "retrieval-rag",
+    "description": "Retrieval, document processing, and retrieval-augmented generation."
+  },
+  {
+    "id": "sandbox",
+    "description": "Isolated environments for executing code and agent actions."
+  },
+  {
+    "id": "security",
+    "description": "security-related"
+  }
+]

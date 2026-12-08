@@ -7402,5 +7402,24 @@
       "repository",
       "agent-harness"
     ]
+  },
+  {
+    "full_name": "velox-foundation/velox",
+    "url": "https://github.com/velox-foundation/velox",
+    "description": "A composable and fully extensible C++ execution engine library for data management systems.",
+    "stars": 4292,
+    "language": "C++",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2021-07-23",
+    "date_found": "2026-12-07",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Velox is a composable execution engine distributed as an open-source C++ library, created by Meta. It provides reusable, extensible, high-performance data processing components (a typing system, an Arrow-compatible columnar vector format, vectorized expression evaluation, Presto- and Spark-compatible functions, relational operators such as scans, joins and aggregations, I/O connectors for ORC, Parquet and Nimble on S3, HDFS, GCS and ABFS, network serializers, and resource management with spilling and caching) that engine developers use to build data management systems for batch, interactive, stream processing and AI/ML workloads. It is not a standalone database: it has no SQL parser, dataframe layer or query optimizer, and it takes a fully optimized query plan from a host engine. It powers Presto C++ (Prestissimo), Apache Gluten's native execution for Apache Spark, and hardware-accelerated work with NVIDIA cuDF. On December 7, 2026, Meta contributed Velox to the Linux Foundation, which announced its intent to launch the Velox Foundation, and the repository moved from facebookincubator/velox to velox-foundation/velox.",
+    "novel": "Instead of each data system building its own execution layer, Velox factors the execution engine out into one shared, extensible library, so analytics engines and ML data pipelines can reuse the same vectorized operators, functions and memory formats rather than reimplementing them. It is not an AI agent tool. Its tie to AI is as data infrastructure: at Meta it has been used for ML data preprocessing (for example through PyTorch's TorchArrow, which translated dataframe operations into Velox plans) and for AI training-data normalization through Prestissimo, and Meta cites AI agents and AI-enhanced workflows as a reason interoperability between its data systems matters.",
+    "strength": "It is a mature, widely adopted native C++ execution layer, with about 4.3k stars, an Apache-2.0 license, contributions from hundreds of engineers, and deployment by dozens of organizations. It is backed by a broad ecosystem and partners including IBM, Intel, Microsoft, Google, NVIDIA and ByteDance, and it now has a vendor-neutral home under the Linux Foundation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/501",
+    "labels": [
+      "repository"
+    ]
   }
 ]

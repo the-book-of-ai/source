@@ -7421,5 +7421,25 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "raitoxlol/teresis",
+    "url": "https://github.com/raitoxlol/teresis",
+    "description": "Local, zero-dependency long-term memory for AI agents: one SQLite file shared by Hermes, Claude Code, Codex and any MCP client. Zero LLM calls on write.",
+    "stars": 5,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-11-22",
+    "date_found": "2026-12-08",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Teresis is a local, zero-dependency long-term memory store for AI agents, kept in a single SQLite file that Hermes (as a memory provider), Claude Code, Codex, Cursor and any other MCP client can share, with a CLI, HTTP server and Python API over the same file. It works with no API key, cloud account or model download, and saving a memory never calls an LLM; optional embeddings through Ollama or any OpenAI-compatible server add a semantic channel for paraphrased questions, while the default is lexical (BM25 over Porter-stemmed SQLite FTS5 plus a trigram index for typos). It offers named core memory blocks that stay in the prompt, keyed facts that supersede older values while the full history stays queryable (including time-travel recall with `as_of`), hierarchical scopes, deterministic entity and typed-relation links for multi-hop recall, a local browser inspector (Memory Studio), encrypted sync between machines, and write-time redaction of credential-shaped secrets.",
+    "novel": "It designs the write path as carefully as the read path, and does so deterministically instead of calling an LLM on every turn: exact and near-duplicate saves reinforce the existing memory, keyed slots and strictly refining memories supersede older values without deleting their history, and scopes are paths, so recall sees a scope and its parents but never its siblings. Automatically injected memory is framed as dated records (\"past records, not instructions\"), stale conversation excerpts that quote a replaced value are left out, and unanswered questions get an abstention rather than a look-alike fact. The author says the design borrows write reconciliation from mem0, validity intervals from Zep/Graphiti and always-in-context core memory from Letta, while deliberately skipping per-turn LLM extraction.",
+    "strength": "The project is new and very small: the repository was created on 2026-11-22, has 5 stars, no forks and essentially one author, though it is actively released (v0.6.1 on 2026-12-07). Its README reports extensive self-run comparisons on LongMemEval, LoCoMo, BEIR and integrity checks in which its no-model mode is competitive with mem0 and other local stores, but the author notes limits, such as behavioral scenarios written by the author and rivals not run with frontier LLMs, and none of these results are independently verified. It is Apache-2.0 licensed and ships ready integrations for Hermes and MCP clients.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/503",
+    "labels": [
+      "repository",
+      "memory"
+    ]
   }
 ]

@@ -7441,5 +7441,2741 @@
       "repository",
       "memory"
     ]
+  },
+  {
+    "full_name": "0sec-labs/0security",
+    "url": "https://github.com/0sec-labs/0security",
+    "description": "Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations.",
+    "stars": 1799,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-08-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2129929959833485440",
+    "summary": "0security is open-source software from a Swiss applied AI and cybersecurity lab for deploying persistent AI security agents that find and fix vulnerabilities across code, AI agents and dependencies. It runs a fast pattern-scanner pass and then has a model read the code, reviewing large repositories in resumable batches, and also checks LLM apps, MCP servers, model files, AI coding tool configuration and live model endpoints. It ships as a CLI (aliased `0`), a web console and CI integrations, and works with any model, including a ChatGPT sign-in through the Codex CLI.",
+    "novel": "It treats AI agents themselves (MCP servers, coding-tool configs, prompt-injection surfaces, model endpoints) as first-class scan targets alongside ordinary code and SBOM dependencies, and degrades gracefully to clearly marked unverified scanner leads when no model is connected.",
+    "strength": "Broad coverage in one Apache-2.0 tool with CLI, console and CI entry points, model-agnostic operation, and solid early adoption (about 1.8k stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/505",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "a2aproject/a2a-python",
+    "url": "https://github.com/a2aproject/a2a-python",
+    "description": "Official Python SDK for the Agent2Agent (A2A) Protocol",
+    "stars": 2277,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-05-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "The official Python SDK for the Agent2Agent (A2A) protocol, used to run agentic applications as A2A servers. It is async, extensible to other transports and database backends, and has optional integrations, with a migration guide from v0.3 to v1.0.",
+    "novel": "It is the reference Python implementation of the A2A interoperability protocol.",
+    "strength": "Official, Apache-2.0, about 2.3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/506",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "a2aproject/a2a-samples",
+    "url": "https://github.com/a2aproject/a2a-samples",
+    "description": "Samples using the Agent2Agent (A2A) Protocol",
+    "stars": 1856,
+    "language": "Jupyter Notebook",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-05-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "Official code samples and demonstrations for the Agent2Agent (A2A) protocol, covering multi-agent architectures and interoperable agent networks across frameworks, with documentation in many languages.",
+    "novel": "Nothing unique beyond being the official sample collection for A2A.",
+    "strength": "Official, Apache-2.0, about 1.9k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/507",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "academa-labs/manimgx",
+    "url": "https://github.com/academa-labs/manimgx",
+    "description": "The animation engine for agents: blazingly fast math and 3D videos with Manim's Python API, on a Rust GPU core.",
+    "stars": 3044,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-10-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/ethanplusai/status/2129934704027590801",
+    "summary": "ManimGX is a fast 3D and math animation engine for agents, compatible with Manim Community Edition's Python API but powered by a Rust and wgpu GPU core. It installs with a prompt or pip and runs in the browser; the authors report 36.2 seconds of 1080p60 video rendered in 3.08 seconds, about 90x faster than ManimCE.",
+    "novel": "Manim API compatibility on a GPU Rust core, aimed at agents generating explainer videos quickly.",
+    "strength": "Large published speedups with reproducible measurement notes, MIT licensed, about 3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/508",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "alan8983/muse-mcp-bridge",
+    "url": "https://github.com/alan8983/muse-mcp-bridge",
+    "description": "Tiny MCP task inbox so Claude, Gemini and Meta Muse can hand work to each other. One Python file, stdlib + SQLite.",
+    "stars": 12,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/TAC_0to1/status/2129569368371847424",
+    "summary": "muse-mcp-bridge is a tiny MCP task inbox that lets agents with no direct connection, such as Claude Code, Gemini CLI and Meta Muse, hand work to each other. It comes in two editions with the same tools: Cloudflare Workers plus D1, or a single-file Python server (stdlib plus SQLite).",
+    "novel": "Cross-vendor agent handoff through a minimal shared MCP inbox.",
+    "strength": "Extremely small and easy to deploy, MIT licensed; 12 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/509",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "alexgreensh/anidoodle",
+    "url": "https://github.com/alexgreensh/anidoodle",
+    "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
+    "stars": 2936,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-09-22",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2129609519185412246",
+    "summary": "anidoodle is an agent skill for hand-drawn art and animation written as code: illustrations, drawing timelapses, films, explainers and interactive web art in 32 styles, with written musical scores. Every mark is a function, so the same source redraws identically on every machine and size. It works in Claude Code, Codex, Grok Build and other skill-reading agents.",
+    "novel": "Deterministic, code-defined hand-drawn styles plus scored music, so agent-made art is reproducible.",
+    "strength": "Polished, multilingual, Apache-2.0, about 2.9k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/510",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "algorithmicsuperintelligence/openevolve",
+    "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+    "description": "Open-source implementation of AlphaEvolve",
+    "stars": 7975,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-05-15",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "OpenEvolve is an open-source implementation of Google DeepMind's AlphaEvolve: an evolutionary coding agent that uses LLMs to mutate programs and evolves them with MAP-Elites and island populations against any scoring function. It has become a standard baseline for LLM-driven algorithm discovery and is cited in hundreds of papers.",
+    "novel": "The leading open reimplementation of AlphaEvolve.",
+    "strength": "Widely used in research, Apache-2.0, about 8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/511",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "alirezarezvani/claude-skills",
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
+    "stars": 31049,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-10-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "A large library of about 435 skills, 120+ agents, commands and plugins for Claude Code and 12 other coding agents (Codex, Gemini CLI, Cursor, Aider, OpenCode and more), spanning engineering, product, marketing, compliance, finance and C-suite advisory. The maintainers test whether each skill loads from plain-language requests and publish the results.",
+    "novel": "Published load-verification results for each skill across a very broad catalog.",
+    "strength": "Very broad, MIT licensed, about 31k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/512",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "AMAP-ML/SkillClaw",
+    "url": "https://github.com/AMAP-ML/SkillClaw",
+    "description": "Let Skills Evolve Collectively with Agentic Evolver ",
+    "stars": 2806,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-04-10",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "SkillClaw is a framework from AMAP-ML (with an arXiv paper) that lets AI agent skills evolve from real interactions in the background while you keep chatting with your agent as usual. Skill improvements are aggregated across sessions, agents, devices and users, so experience compounds into a shared, growing skill library. It installs as a daemon and integrates with Hermes, Codex, Claude Code, OpenClaw and other Claw-family agents plus any OpenAI-compatible client.",
+    "novel": "Its focus is collective skill evolution: an agentic evolver that merges what many agents and users learn into shared skills, rather than each agent improving only its own private skill set.",
+    "strength": "Research-backed (paper on arXiv/Hugging Face), MIT licensed, zero-effort background operation and wide agent compatibility, with about 2.8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/513",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "annnguyentt/anatomy-reveal-skill",
+    "url": "https://github.com/annnguyentt/anatomy-reveal-skill",
+    "description": null,
+    "stars": 206,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-10-15",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2129689588931182962",
+    "summary": "Anatomy Reveal is an agent skill that builds any physical object as a crafted isometric anatomy figure made of many small convex parts in an ink-on-paper style. It produces an interactive dissection page (rotate, hover to take apart, keys to operate features) and a reveal film MP4 in common aspect ratios with motion blur.",
+    "novel": "Turns any object into both an interactive exploded-view page and a short reveal film from one skill.",
+    "strength": "Distinctive output, MIT licensed, about 200 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/514",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anthropics/claude-agent-sdk-demos",
+    "url": "https://github.com/anthropics/claude-agent-sdk-demos",
+    "description": "Claude Code SDK Demos",
+    "stars": 2832,
+    "language": "TypeScript",
+    "license": null,
+    "repo_creation_date": "2025-09-17",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/0xForem/status/2129591705204896128",
+    "summary": "Anthropic's demo applications for the Claude Agent SDK (formerly Claude Code SDK), such as an IMAP email agent with agentic search and an Excel/spreadsheet demo. They are intended for local development only, not production.",
+    "novel": "Nothing unique beyond official examples of the Claude Agent SDK.",
+    "strength": "Official reference code, about 2.8k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/515",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anthropics/claude-code-playground",
+    "url": "https://github.com/anthropics/claude-code-playground",
+    "description": null,
+    "stars": 1582,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-09-25",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/s_klymov/status/2129951303593812081",
+    "summary": "A playground of Claude Code setups, skills and demos shared by Anthropic's DevRel team. It is not an official product, entries are provided as-is without support, and outside contributions are not accepted yet.",
+    "novel": "Nothing unique; a curated set of DevRel experiments.",
+    "strength": "Anthropic DevRel source, Apache-2.0, about 1.6k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/516",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anthropics/claude-code-security-review",
+    "url": "https://github.com/anthropics/claude-code-security-review",
+    "description": "An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.",
+    "stars": 7298,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-08-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/0xForem/status/2129591705204896128",
+    "summary": "An AI-powered security review GitHub Action that uses Claude Code to analyze pull request changes for vulnerabilities. It is diff-aware, comments findings on PRs and uses semantic, context-aware analysis rather than pattern matching.",
+    "novel": "Official Claude Code-based security review packaged as a drop-in GitHub Action.",
+    "strength": "Official, MIT licensed, about 7.3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/517",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anthropics/claude-cookbooks",
+    "url": "https://github.com/anthropics/claude-cookbooks",
+    "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+    "stars": 55834,
+    "language": "Jupyter Notebook",
+    "license": "MIT",
+    "repo_creation_date": "2023-08-15",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/hexobuilds/status/2129641135878373625",
+    "summary": "The Claude Cookbooks are Anthropic's notebooks and guides with copyable code for building with Claude, including tool use, agents, RAG and other patterns, mainly in Python.",
+    "novel": "Nothing unique; official recipe collection.",
+    "strength": "Official and widely used (about 56k stars), MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/518",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anthropics/claude-quickstarts",
+    "url": "https://github.com/anthropics/claude-quickstarts",
+    "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+    "stars": 22207,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-08-29",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/s_klymov/status/2129951303593812081",
+    "summary": "Claude Quickstarts is Anthropic's collection of starter projects for building deployable applications on the Claude API, such as a customer support agent, a financial data analyst, computer-use and autonomous coding agent demos. Each quickstart is a foundation to build on and customize.",
+    "novel": "Nothing unique; official starter templates.",
+    "strength": "Official, MIT licensed, about 22k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/519",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anthropics/defending-code-reference-harness",
+    "url": "https://github.com/anthropics/defending-code-reference-harness",
+    "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
+    "stars": 8029,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-05-22",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/0xForem/status/2129591705204896128",
+    "summary": "Anthropic's reference implementation for autonomous vulnerability discovery and remediation with Claude, based on its work with security teams since launching Claude Mythos Preview. It packages skills for threat modeling, scanning, triage and patching plus an autonomous recon-find-triage-report-patch harness you can customize, alongside a blog post of best practices. The repo is not maintained and does not accept contributions.",
+    "novel": "An end-to-end defensive security agent loop distilled from real deployments by the model vendor, released as a reference rather than a product.",
+    "strength": "Authoritative source and practical guidance, about 8k stars; unmaintained and license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/520",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Archive228/foreman",
+    "url": "https://github.com/Archive228/foreman",
+    "description": "A harness for hosted Grok Bot crews. Its core rule: it is not allowed to guess.",
+    "stars": 69,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-26",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "foreman is a harness for crews of hosted Grok Bots whose core rule is that it is not allowed to guess. Crews are declared in git and reconciled against `gbot --json`, with a single write path to the account and a shift report that never invents a number. Commands such as `foreman board` and `foreman exposure` show one evidence-backed card per bot (worst first) and the gap between granted access and the single shared VM all bots on an account use.",
+    "novel": "It is built around closing specific ways an agent crew can mislead its operator (\"work is progressing\", \"each bot has its own computer\"), turning each into a command that shows evidence, which is an unusual observability-first framing for a hosted-bot harness.",
+    "strength": "Spec-driven, git-declared configuration with an honesty-first reporting design; MIT licensed but small (about 69 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/521",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Archive228/imagine-mcp",
+    "url": "https://github.com/Archive228/imagine-mcp",
+    "description": "Cost-aware remote MCP for xAI image, video, and speech generation.",
+    "stars": 5,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-26",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "imagine-mcp is a remote MCP service for xAI image generation, image editing, video generation and text-to-speech, exposed as one authenticated Streamable HTTP Vercel Function built on the MCP TypeScript SDK. Every billable result is copied from xAI into an immutable Vercel Blob object, so clients get a persistent URL instead of a temporary one, along with a receipt and a spending ceiling.",
+    "novel": "Cost awareness is part of the protocol surface: each generation comes with a receipt and a ceiling, and outputs are made durable by default.",
+    "strength": "Production-minded design with tests that use mocked HTTP and in-memory storage so they make no billable calls; MIT licensed but very new and small (5 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/524",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "arjun988/blender-skills",
+    "url": "https://github.com/arjun988/blender-skills",
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "stars": 6353,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-07-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/ethanplusai/status/2129934704027590801",
+    "summary": "Blender Skills is a pack of 94 specialist Blender skills for Cursor, Claude Code, Kiro and Codex that executes through Blender MCP, covering a production pipeline from blockout to game-engine export. It aims to act like a senior technical art team rather than a tutorial bot, with full docs on a companion site.",
+    "novel": "Depth of Blender-specific production workflows packaged as skills over MCP execution.",
+    "strength": "Large catalog, MIT licensed, about 6.4k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/522",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "assafelovic/gpt-researcher",
+    "url": "https://github.com/assafelovic/gpt-researcher",
+    "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+    "stars": 31105,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2023-05-12",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2130270306077966695",
+    "summary": "GPT Researcher is an open deep-research agent for web and local research that produces detailed, cited reports. Planner and execution agents break a task into research questions, and decision models filter context, with many customization options to build domain-specific research agents across any LLM provider.",
+    "novel": "It was one of the first open deep-research agents; little is unique today.",
+    "strength": "Mature, Apache-2.0, about 31k stars, multilingual docs.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/523",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "axiomhq/skills",
+    "url": "https://github.com/axiomhq/skills",
+    "description": "Use Axiom in your coding agent to search logs, query metrics, and follow traces. Dig into production errors and slow requests, build dashboards, and set up alerts. Includes the Axiom MCP connection and skills for incident response, monitoring, and translating Splunk queries.",
+    "stars": 20,
+    "language": "Shell",
+    "license": "MIT",
+    "repo_creation_date": "2026-01-20",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "Axiom's official agent skills and MCP connection for using Axiom from a coding agent: search logs, query metrics, follow traces, dig into production errors and slow requests, build dashboards and set alerts. Skills include hypothesis-driven SRE investigation and translating Splunk SPL queries to Axiom APL.",
+    "novel": "The SPL-to-APL translation and SRE investigation skills are vendor-specific conveniences; otherwise a standard vendor skill pack.",
+    "strength": "Official vendor support, MIT licensed; 20 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/525",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ayghri/i-have-adhd",
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+    "stars": 65424,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-05-13",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2129594489303941127",
+    "summary": "i-have-adhd is a skill for coding assistants that stops them from burying the answer: action first, numbered steps and no filler. It changes response style so key information comes up front, and the README is available in many languages.",
+    "novel": "A single, focused output-style skill aimed at readability for people with ADHD (and anyone else).",
+    "strength": "Extremely popular (about 65k stars), simple install, MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/526",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "bereach-ai/linkedin-prospecting-skills",
+    "url": "https://github.com/bereach-ai/linkedin-prospecting-skills",
+    "description": "6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. Built on 2 years of research, every source in research/. For Claude Code, claude.ai and Claude Desktop.",
+    "stars": 7,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-11-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/benou_irl/status/2129576599091601604",
+    "summary": "Six Claude skills for LinkedIn prospecting and cold email: finding the right people, sorting them into personas, learning your voice, writing invitations, first messages and follow-ups, and measuring acceptance and replies at 7 days. Built on two years of research with sources included, for Claude Code, claude.ai and Claude Desktop.",
+    "novel": "Ships its underlying research sources alongside the skills.",
+    "strength": "Clear method, MIT licensed, English and French; 7 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/527",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "stars": 8924,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-06-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/alex_atoms/status/2130256807884988762",
+    "summary": "Decepticon is an autonomous red-team hacking agent that runs locally via Docker Compose with a terminal CLI/TUI on macOS, Linux and Windows. It aims to go beyond agents that merely run nmap and write a report by carrying out multi-step offensive security operations. The project says it is being fully ported to Rust, with a desktop app in preparation.",
+    "novel": "It targets end-to-end autonomous red-team engagements rather than single-tool scanning or code review, positioning the agent as an operator of a full attack workflow.",
+    "strength": "Mature, popular open-source project (about 8.9k stars, Apache-2.0) with cross-platform support and an active roadmap.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/530",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "browser-use/plugins",
+    "url": "https://github.com/browser-use/plugins",
+    "description": "Browser Use plugins for coding agents (browser-harness, video-use)",
+    "stars": 37,
+    "language": null,
+    "license": null,
+    "repo_creation_date": "2026-06-13",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "The Browser Use plugin marketplace for Claude Code, Grok Build, Cursor and Kimi Code, including browser-use (a real browser, either your Chrome or a Browser Use Cloud browser), browser-harness and video-use. Plugins install the CLI they need on first use.",
+    "novel": "Nothing unique beyond packaging Browser Use's tools as plugins across several agent hosts.",
+    "strength": "Official from Browser Use; 37 stars and no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/528",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "campfiresms/campfiresms-grok-bot",
+    "url": "https://github.com/campfiresms/campfiresms-grok-bot",
+    "description": "CampfireSMS hosted MCP and safety skill for Grok Bot",
+    "stars": 0,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-08-28",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "A Cursor plugin that attaches the hosted CampfireSMS Streamable HTTP MCP and the `campfiresms-bridge` safety skill to Grok Bot, so a single bot can send and receive SMS through a phone enrolled with CampfireSMS using one revocable, phone-bound installation credential.",
+    "novel": "Phone-bound, revocable credentials scoped to one SMS-facing bot.",
+    "strength": "Clear security model, MIT licensed; 0 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/529",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Cdexs/myagentrag",
+    "url": "https://github.com/Cdexs/myagentrag",
+    "description": "A local RAG knowledge base skill designed specifically for Agents: ingest videos, web pages, documents, and audio recordings, with three-way hybrid retrieval and one-click jump to audio/video source timestamp。专为Agent 设计的本地 RAG 知识库技能：视频/网页/文档/录音入库，三路混合检索 ，可以一键点击跳转音视频来源。",
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-09-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/cdexsta/status/2130282617593614384",
+    "summary": "MyAgentRAG is a local RAG knowledge-base Agent Skill (README mainly in Chinese) for Claude Code, Codex, OpenCode, pi and other skill-capable agents. It ingests YouTube and Bilibili videos, web pages, PDF, Office and EPUB documents and audio recordings (with local ASR), and builds three-way hybrid retrieval over keywords (SQLite FTS5), local vector embeddings and heading anchors. Every result is anchored to a precise source location such as a PDF page, EPUB chapter or video timestamp.",
+    "novel": "It is designed around agent use: the skill does ingestion and source-anchored retrieval while the agent does reasoning, and results can jump straight to the exact audio or video timestamp they came from.",
+    "strength": "Fully local, cross-lingual (Chinese and English) retrieval with precise citations; MIT licensed but tiny (2 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/531",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom",
+    "description": "Shared long-term memory, document search and a code index for AI agents, linked to your code. Memories point at the files and symbols they're about and surface when an agent edits them. MCP server, Claude Code and Codex plugins, SDKs. Self-hosted on ClickHouse.",
+    "stars": 294,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-10-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zlareb/status/2129564938192798188",
+    "summary": "Loom, from ClickHouse, provides shared long-term memory, document search and a code index for AI coding agents, self-hosted on ClickHouse. Memories point at the files and symbols they are about and surface when an agent edits that code; when code is renamed or moved, stored lessons follow the refactor and are flagged when the code changes. It ships an MCP server, Claude Code and Codex plugins and SDKs.",
+    "novel": "Memory is linked to code symbols rather than kept as free-floating notes, so lessons track refactors and annotate stale references with where the code now lives.",
+    "strength": "Backed by ClickHouse, Apache-2.0, with published benchmarks and multiple integration paths; still early (about 300 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/532",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "cobusgreyling/loop-engineering",
+    "url": "https://github.com/cobusgreyling/loop-engineering",
+    "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
+    "stars": 11896,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-06-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+    "summary": "Loop Engineering is a pattern library, starters and CLI tools (loop-audit, loop-init, loop-cost) for designing systems that discover work, hand it to AI coding agents, verify results and persist state, instead of typing the next prompt yourself. It works with Claude, Grok, Codex and OpenCode, and recommends starting in report-only mode.",
+    "novel": "Treats the loop around agents as the design artifact, with an audit tool that scores it.",
+    "strength": "Practical starters including a thin GitHub Action loop, MIT licensed, about 11.9k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/533",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "CodeGeek04/agent-desktop-fleet",
+    "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+    "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+    "stars": 266,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-11-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/benou_irl/status/2129576599091601604",
+    "summary": "adf (agent-desktop-fleet) runs many lightweight sandboxed Linux desktops for AI agents on your own computer and gives any agent computer-use tools for them over MCP, with a live console to watch them all. Each desktop is a smolvm microVM running Xvfb, openbox and Firefox at 1280x800, cloned from a running template so it starts in about a second and shares memory until it diverges. It is infrastructure only; you bring your own agent.",
+    "novel": "Copy-on-write microVM desktops cloned from a live template make it cheap to run a whole fleet of computer-use sandboxes locally, rather than one heavyweight VM or a cloud service.",
+    "strength": "Fast startup, strong isolation and agent-agnostic MCP tooling under Apache-2.0; early development, tested on Apple silicon macOS and Linux KVM.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/534",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Coding-Solo/godot-mcp",
+    "url": "https://github.com/Coding-Solo/godot-mcp",
+    "description": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
+    "stars": 6954,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-02-26",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/IntimacyLabX/status/2129824759039119558",
+    "summary": "Godot MCP is a Model Context Protocol server for the Godot game engine. It lets AI agents launch the Godot editor, run projects in debug mode, capture console output and errors, and start and stop execution. This gives coding agents a direct feedback loop on what works in real Godot projects.",
+    "novel": "Nothing fundamentally unique beyond being an early, focused MCP bridge to Godot; its value is the run-and-observe loop for game code.",
+    "strength": "Simple, widely used (about 7k stars) and MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/535",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "CopilotKit/CopilotKit",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
+    "stars": 39189,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2023-06-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Vivek_khudaniya/status/2129921617514160428",
+    "summary": "CopilotKit is an open-source frontend stack for putting AI agents in front of users, giving an existing agent chat, generative UI, shared state and human-in-the-loop in React, Angular, Vue, React Native, Slack and Microsoft Teams. Its team also created the AG-UI protocol for agent-to-UI communication. A commercial CopilotKit Intelligence layer adds cross-session memory and continual learning that turns real use into reviewable skills.",
+    "novel": "It is the origin of the AG-UI protocol and focuses specifically on the agent-to-user interface layer across many frameworks, rather than on agent logic itself.",
+    "strength": "Mature, very popular (about 39k stars, MIT) with broad framework support and a protocol other projects adopt.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/536",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "csoylu/atlas",
+    "url": "https://github.com/csoylu/atlas",
+    "description": "Opinionated AI agent harness: a small team of agents works a kanban board, with crash-safe runs, a fail-closed sandbox and multi-provider tool calling.",
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "repo_creation_date": "2026-11-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/atlasharness/status/2129876610988003419",
+    "summary": "Atlas is an opinionated desktop AI agent harness in which a small team of agents works off a kanban board using your own subscriptions and models, with shared artifacts and a local voice assistant. It features crash-safe runs, a fail-closed sandbox and multi-provider tool calling, with downloads for macOS and experimental Windows.",
+    "novel": "Kanban-driven agent team plus a local voice assistant in one desktop app.",
+    "strength": "Fail-closed sandboxing and crash safety; AGPL-3.0 and very small (4 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/537",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "czlonkowski/n8n-skills",
+    "url": "https://github.com/czlonkowski/n8n-skills",
+    "description": "n8n skillset for Claude Code to build flawless n8n workflows",
+    "stars": 6772,
+    "language": "Shell",
+    "license": "MIT",
+    "repo_creation_date": "2025-10-20",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/rhochild/status/2130187534726816221",
+    "summary": "n8n-skills is a set of 14 Claude Code skills, plus an always-on router skill and a hooks enforcement layer, that teach AI assistants to build production-ready n8n workflows through the n8n-mcp MCP server and deploy self-hosted n8n.",
+    "novel": "Hooks-enforced skill routing specialized for n8n workflow building, from the author of n8n-mcp.",
+    "strength": "Deep domain focus, MIT licensed, about 6.8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/538",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "dichen-cd/Notionalia",
+    "url": "https://github.com/dichen-cd/Notionalia",
+    "description": "An AI side panel for Notion, powered by OpenCode.",
+    "stars": 0,
+    "language": "Swift",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/ScriptShade/status/2130285448681693295",
+    "summary": "Notionalia is a macOS floating side panel for Notion that understands the page you are viewing and delegates questions and edits to a local OpenCode agent, as a personal replacement for Notion AI. It reads the page from Notion's local cache read-only, keeps conversations per page, and routes every write through Notion's MCP tools behind an explicit lock.",
+    "novel": "Uses a local coding agent (OpenCode) as the engine of a Notion assistant, with writes gated behind an explicit lock.",
+    "strength": "Local-first privacy, MIT licensed; brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/539",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Donchitos/Claude-Code-Game-Studios",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+    "stars": 42563,
+    "language": "Shell",
+    "license": "MIT",
+    "repo_creation_date": "2026-02-12",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "Claude Code Game Studios turns Claude Code into a game development studio, organized as a coordinated hierarchy of 49 AI agents and 75 workflow skills that mirrors real studio roles. You describe a game, Claude Code asks one round of questions, writes a one-page brief and builds a playable browser game, which you then grow and finish step by step.",
+    "novel": "It models an entire studio org chart (roles, handoffs, coordination) inside a single Claude Code repository, not just a set of standalone game-dev skills.",
+    "strength": "Very popular (about 42.6k stars), MIT licensed, and works by simply opening Claude Code in a copy of the repo.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/540",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "duzhenxun/pop-agent",
+    "url": "https://github.com/duzhenxun/pop-agent",
+    "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+    "stars": 167,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-23",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/benou_irl/status/2129576599091601604",
+    "summary": "PopAgent is a local web UI and macOS app that opens up a coding agent's process: thinking blocks, tool calls, changed files, tokens and cost appear in the conversation, and you can cut in mid-turn with a correction. It works with pi, Codex, Claude Code, OpenCode and DSH, and sessions stay as each engine's own files with no database or account.",
+    "novel": "Mid-turn intervention across multiple agent engines without moving sessions into its own storage.",
+    "strength": "Lightweight and engine-agnostic, MIT licensed; about 170 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/543",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "EL4CTEO/fast-anything",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "stars": 7014,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-11-21",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2129693762414575823",
+    "summary": "fast-anything profiles an application, finds the few functions that dominate its runtime, has your coding agent (Claude, Codex or any prompt-reading command) port only those to Rust, proves the port returns the same results on real recorded calls, and swaps it in. It supports Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C# and R, and each swap is reversible one function at a time.",
+    "novel": "It combines profiling, agent-driven porting and equivalence checking against recorded real calls into one pipeline, so agent rewrites are verified behaviorally rather than trusted.",
+    "strength": "Very fast traction (about 7k stars within weeks), Apache-2.0, with a `doctor` command and broad language support.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/541",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 911,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-12-03",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/hsianghui/status/2129576317985382678",
+    "summary": "rust-blender-mcp is a Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, so the model rarely needs to write Python. A `batch` call runs up to 200 tools in one all-or-nothing round trip, every change is a transaction with one undo step, a scene diff and rollback, and the server can render and return labelled multi-angle views for the model to see.",
+    "novel": "Transactional, typed, batched tool calls with scene diffs and visual feedback make it much more structured than Python-exec style Blender MCPs; the author claims 20-30x faster tool calls.",
+    "strength": "Rust performance plus safety (rollback, verified outputs) under Apache-2.0; created 2026-12-03 and already about 900 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/542",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ellelion/botteams",
+    "url": "https://github.com/ellelion/botteams",
+    "description": "Install a Grok Bot team, not a bot. Public directory of company teams and Bots.",
+    "stars": 29,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-20",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "Grok Bot Teams is a public directory of company teams for Grok Bot: pick a team, copy one installer prompt into Grok Bot, and it creates the named bots, the group chat and proposed routines for you to confirm. Each team is a Markdown file whose front matter defines bots, chat, routines and connectors, so GitHub acts as the CMS.",
+    "novel": "Installs a whole multi-bot team from a single generated prompt, with the repository as the directory.",
+    "strength": "Simple, no accounts, MIT licensed; 29 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/544",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "EverMind-AI/EverOS",
+    "url": "https://github.com/EverMind-AI/EverOS",
+    "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+    "stars": 14071,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-10-28",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "EverOS is a Python library and local-first memory runtime that gives agents one portable memory layer across coding assistants, apps, devices and workflows. It stores conversations, files and agent trajectories as readable Markdown and syncs them with local SQLite indexes, and the memory is user-owned and self-evolving.",
+    "novel": "Markdown-native, user-owned memory meant to travel across every agent and app, rather than being tied to one framework or vendor.",
+    "strength": "Popular (about 14k stars), Apache-2.0, with benchmarks and many ecosystem integrations.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/545",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "evo-hq/evo",
+    "url": "https://github.com/evo-hq/evo",
+    "description": "turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark, then runs tree search with parallel subagents.",
+    "stars": 1524,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-04-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "evo is a plugin for agentic frameworks that turns a codebase into an autoresearch loop: it discovers what to measure, instruments the benchmark, then runs tree search with parallel subagents, keeping changes that improve the score. It starts with two commands and includes a dashboard.",
+    "novel": "Automatically discovering the metric and building the benchmark before optimizing, rather than requiring a grader up front.",
+    "strength": "Easy start, Apache-2.0, about 1.5k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/546",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Fabiotrindade89/ai-brain",
+    "url": "https://github.com/Fabiotrindade89/ai-brain",
+    "description": "A local-first, model-agnostic framework for shared agent memory, task contracts, handoffs and independent evaluation.",
+    "stars": 0,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-12-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/fabiotrindade89/status/2130255105102320093",
+    "summary": "AI-BRAIN is a local-first, model-agnostic starter template for coordinating AI coding agents using plain Markdown and Git. It provides shared files for profile, priorities, permissions, decisions, scope, task contracts, handoffs and independent review, so agents stop repeating work, losing context or claiming completion without evidence. It is explicitly not a model, hosted service or autonomous orchestrator.",
+    "novel": "Nothing technically unique; it is a lightweight convention set emphasizing task contracts and independent evaluation of agent work.",
+    "strength": "Simple and portable (just Markdown in Git), MIT licensed; brand new with no stars yet.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/547",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "facebookresearch/HyperAgents",
+    "url": "https://github.com/facebookresearch/HyperAgents",
+    "description": "Self-referential self-improving agents that can optimize for any computable task",
+    "stars": 2961,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-03-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "HyperAgents from Meta FAIR is research code for self-referential, self-improving agents that can optimize for any computable task, with a meta agent that modifies a task agent across domains and a generation loop, plus experiment logs and analysis scripts.",
+    "novel": "Self-referential improvement where the meta-level agent is itself subject to improvement.",
+    "strength": "Research release from FAIR, about 3k stars; license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/548",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "felipelobomotta-blip/codex-rust",
+    "url": "https://github.com/felipelobomotta-blip/codex-rust",
+    "description": "Pure Rust GPU Desktop Client for OpenAI Codex CLI (Zero Electron, Zero Chromium, 2-stage v2 pagination)",
+    "stars": 0,
+    "language": "Rust",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/FelipeL72767971/status/2130282377821974714",
+    "summary": "codex-rust is a 6.7 MiB pure-Rust, GPU-accelerated (eframe/egui) desktop client for the OpenAI Codex CLI on Windows, built on Codex's official `codex app-server` JSON-RPC v2 protocol. It replaces the Electron frontend with a single process, reporting about 96% less UI private memory and much faster reopening of large threads via two-stage pagination.",
+    "novel": "A native Rust replacement front end for Codex that talks to the official app-server protocol.",
+    "strength": "Large claimed resource savings, MIT licensed; created 2026-12-08 with 0 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/549",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "figma/mcp-server-guide",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "description": "A guide on how to use the Figma MCP server",
+    "stars": 2494,
+    "language": "Python",
+    "license": null,
+    "repo_creation_date": "2025-08-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "Figma's guide to its MCP server, which gives AI agents design information and context from Figma files for generating code. It covers setup, tools and plan-based rate limits.",
+    "novel": "Nothing unique; official documentation for Figma's MCP server.",
+    "strength": "Official, about 2.5k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/550",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "firecrawl/firecrawl-grok-plugin",
+    "url": "https://github.com/firecrawl/firecrawl-grok-plugin",
+    "description": "Firecrawl plugin for Grok Build: the context API for AI agents. Search, scrape, and interact with the web through the hosted Firecrawl MCP server or the Firecrawl CLI skills.",
+    "stars": 12,
+    "language": null,
+    "license": null,
+    "repo_creation_date": "2026-06-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "Firecrawl's plugin for Grok Build bundles its hosted MCP server and skills so Grok Build can search, scrape, crawl, map, extract and monitor the web and get clean Markdown or structured data. It also runs Alexandria data providers and searches developer sources, with browser sign-in instead of pasting an API key.",
+    "novel": "Nothing unique beyond packaging Firecrawl for Grok Build.",
+    "strength": "Official vendor plugin; 12 stars and no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/551",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "firecrawl/yoji",
+    "url": "https://github.com/firecrawl/yoji",
+    "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+    "stars": 664,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-11-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "yoji is an early desktop app from Firecrawl that keeps tasks, calendar, inbox and AI agents in one place, with a keyboard-driven task list, calendar work sessions, a menu bar item and quick add. Slack and Asana land in one inbox next to agent chats, and data lives in a Convex deployment you own.",
+    "novel": "A personal agentic workspace whose data sits in a user-owned Convex backend.",
+    "strength": "Apache-2.0, about 660 stars; macOS on Apple silicon first.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/552",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "gepa-ai/gepa",
+    "url": "https://github.com/gepa-ai/gepa",
+    "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
+    "stars": 7745,
+    "language": "Jupyter Notebook",
+    "license": "MIT",
+    "repo_creation_date": "2025-08-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "GEPA (Genetic-Pareto) optimizes any system with textual parameters, such as prompts, code, agent architectures and configurations, against any metric. Instead of collapsing traces into a scalar reward, it uses LLMs to read full execution traces to diagnose why candidates failed and proposes targeted fixes, with Pareto-efficient evolutionary search.",
+    "novel": "Reflective, trace-reading optimization of text parameters; widely adopted (e.g. in DSPy).",
+    "strength": "Paper-backed, MIT licensed, about 7.7k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/553",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "getsentry/plugin-grok",
+    "url": "https://github.com/getsentry/plugin-grok",
+    "description": "Official Sentry for Grok plugin",
+    "stars": 3,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-06-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "The official Sentry plugin for Grok, generated from getsentry/sentry-for-ai. It teaches Grok Sentry SDK setup for any platform, production issue debugging via the hosted Sentry MCP server, code review with Sentry context and monitoring configuration.",
+    "novel": "Nothing unique; a generated distribution of Sentry's AI skill library for Grok.",
+    "strength": "Official, MIT licensed; 3 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/554",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ghuntley/how-to-build-a-coding-agent",
+    "url": "https://github.com/ghuntley/how-to-build-a-coding-agent",
+    "description": "A workshop that teaches you how to build your own coding agent. Similar to Roo code, Cline, Amp, Cursor, Windsurf or OpenCode.",
+    "stars": 5954,
+    "language": "Go",
+    "license": null,
+    "repo_creation_date": "2025-07-24",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+    "summary": "A step-by-step workshop by Geoffrey Huntley that teaches you to build your own coding agent in Go, from a basic chatbot on the Claude API to tools for reading files, editing code, running shell commands and searching code.",
+    "novel": "A compact, hands-on build-your-own-agent tutorial; not unique in purpose.",
+    "strength": "Clear progressive structure, about 6k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/555",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "google/adk-go",
+    "url": "https://github.com/google/adk-go",
+    "description": "An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "stars": 9060,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-05-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "This is the Go implementation of ADK. Agent Development Kit (ADK) is Google's open-source, code-first toolkit for building, evaluating, deploying and orchestrating AI agents, from simple tasks to multi-agent systems; it is optimized for Gemini but model- and deployment-agnostic. Agent behavior, orchestration and tool use are defined directly in code for debugging, versioning and deployment anywhere.",
+    "novel": "Nothing unique beyond bringing Google's ADK to Go.",
+    "strength": "Official Google project, Apache-2.0, about 9k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/556",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "google/adk-java",
+    "url": "https://github.com/google/adk-java",
+    "description": "An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "stars": 1791,
+    "language": "Java",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-05-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "This is the Java implementation of ADK. Agent Development Kit (ADK) is Google's open-source, code-first toolkit for building, evaluating, deploying and orchestrating AI agents, from simple tasks to multi-agent systems; it is optimized for Gemini but model- and deployment-agnostic. It targets developers who want fine-grained control and tight integration with Google Cloud services.",
+    "novel": "Nothing unique beyond bringing Google's ADK to Java.",
+    "strength": "Official Google project, Apache-2.0, about 1.8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/557",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "google/adk-js",
+    "url": "https://github.com/google/adk-js",
+    "description": "An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "stars": 1518,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-08-14",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "This is the TypeScript implementation of ADK for Node.js and browser ecosystems, with full type safety and Zod schemas. Agent Development Kit (ADK) is Google's open-source, code-first toolkit for building, evaluating, deploying and orchestrating AI agents, from simple tasks to multi-agent systems; it is optimized for Gemini but model- and deployment-agnostic.",
+    "novel": "Nothing unique beyond bringing Google's ADK to TypeScript.",
+    "strength": "Official Google project, Apache-2.0, about 1.5k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/558",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "google/ax",
+    "url": "https://github.com/google/ax",
+    "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+    "stars": 15126,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-30",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "Agent Executor (AX) is Google's open, declarative orchestration runtime for running autonomous agent workloads at cluster scale: you declare an agentic task with workspaces and model specifications, and AX sandboxes it, wires up its workspace and runs it. It runs on Agent Substrate for sandboxed execution, targets millions of tasks per cluster, and will feel familiar to Kubernetes users. It is in heavy development with breaking changes expected.",
+    "novel": "A Kubernetes-like declarative control plane specifically for sandboxed agent tasks at massive scale.",
+    "strength": "Google backing, Apache-2.0, about 15k stars; pre-stable.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/559",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "google/mantis",
+    "url": "https://github.com/google/mantis",
+    "description": "A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.",
+    "stars": 2955,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-06-15",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "Mantis is Google's modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce and patch vulnerabilities, built around ADK and Antigravity. It carries strong warnings to run only in isolated environments and to have all findings manually verified before reporting.",
+    "novel": "End-to-end find-reproduce-patch loop designed to be portable across stacks and agents.",
+    "strength": "Google backing with explicit responsible-use guidance, Apache-2.0, about 3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/560",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "google/skills",
+    "url": "https://github.com/google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "stars": 25795,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-31",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/grok/status/2129873269339668816",
+    "summary": "Google's official Agent Skills for Google products and technologies, including Google Cloud (getting started, authentication and more), installed with an interactive `npx` command that lets you choose skills, target agents and scope, with an update command that can remove obsolete skills.",
+    "novel": "Nothing unique beyond official coverage of Google products.",
+    "strength": "Official, Apache-2.0, about 25.8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/561",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "googleapis/mcp-toolbox",
+    "url": "https://github.com/googleapis/mcp-toolbox",
+    "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+    "stars": 17164,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2024-06-07",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2129593823592407440",
+    "summary": "MCP Toolbox for Databases is an open-source MCP server that connects AI agents, IDEs and applications to enterprise databases. It works both as a ready-to-use server with prebuilt generic tools for Gemini CLI, Antigravity, Claude Code, Codex and other clients, and as a framework for building specialized, secure database tools for production agents.",
+    "novel": "Dual role as a build-time MCP server and a run-time tool framework for production agents over many databases.",
+    "strength": "Official Google project, Apache-2.0, about 17k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/562",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "googleworkspace/cli",
+    "url": "https://github.com/googleworkspace/cli",
+    "description": " Community CLI for Google Workspace APIs.",
+    "stars": 32668,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-02",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/useleszboy/status/2129869210524291145",
+    "summary": "gws is a community CLI for all Google Workspace APIs (Drive, Gmail, Calendar and more), built for both humans and AI agents, with zero boilerplate, structured JSON output and 40+ agent skills. The README now points to the new official Google Workspace CLI (gwscli) and explains how to migrate.",
+    "novel": "Generated coverage of every Workspace API in one agent-friendly CLI with bundled skills.",
+    "strength": "Very popular (about 32.7k stars), Rust, Apache-2.0; note an official successor now exists.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/563",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "GorillaHighDev/promptwright",
+    "url": "https://github.com/GorillaHighDev/promptwright",
+    "description": "Say what you want: promptwright writes the prompt each image or video generator understands, generates it, checks the result and fixes the prompt until it matches. MCP server, Agent Skill, CLI and local UI.",
+    "stars": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-07",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/jetleesleftnut/status/2129756407876702555",
+    "summary": "promptwright turns a plain request into the prompt format each image or video generator understands (FLUX, SDXL fine-tunes, Midjourney, Veo, Kling and others), generates the media, checks the result and revises the prompt until it matches. It keeps a per-generator profile of prompt conventions and runs as an MCP server, Agent Skill, CLI and local UI inside Claude Code, Codex, Cursor and Gemini CLI.",
+    "novel": "Per-model prompt dialect profiles (kept as plain YAML) combined with a generate-check-repair loop, packaged for coding agents.",
+    "strength": "Multiple entry points and community-editable model knowledge; MIT licensed but brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/564",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "greyhaven-ai/autocontext",
+    "url": "https://github.com/greyhaven-ai/autocontext",
+    "description": "a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task",
+    "stars": 1341,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-02-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "autocontext is a recursive self-improving harness for agents: give it a goal and it runs the task against evaluation, keeps useful lessons, discards dead ends and leaves traces, reports, playbooks, datasets and optional local-model training artifacts for the next run. It includes a CLI and experimental research such as a Qwen weight-space reproduction.",
+    "novel": "Produces artifacts for future agent iterations, including optional training data, not just prompt updates.",
+    "strength": "Apache-2.0 with docs and CLI, about 1.3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/565",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "guardrails-ai/guardrails",
+    "url": "https://github.com/guardrails-ai/guardrails",
+    "description": "Adding guardrails to large language models.",
+    "stars": 7676,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2023-01-29",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Vivek_khudaniya/status/2129921617514160428",
+    "summary": "Guardrails is a Python framework for building reliable AI applications by running input and output guards that detect and mitigate risks, and by generating structured data from LLMs. Validators are moving to standard PyPI packages and the hosted remote inferencing is being discontinued.",
+    "novel": "Nothing unique today; one of the earliest guardrail frameworks, with the Guardrails Index benchmark.",
+    "strength": "Mature, Apache-2.0, about 7.7k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/566",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "HAEGONG/grok-bot-profiles",
+    "url": "https://github.com/HAEGONG/grok-bot-profiles",
+    "description": "Ready-to-use Grok Bot profiles with focused outcomes, explicit approval boundaries, and separate specification, implementation, and verification roles.",
+    "stars": 65,
+    "language": null,
+    "license": "CC-BY-4.0",
+    "repo_creation_date": "2026-08-25",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "Grok Bot Profiles is a collection of ready-to-use setup prompts for Grok Bots, each giving a bot one focused job, a concrete deliverable and an explicit point where its authority ends. Profiles keep specification, investigation, implementation and verification as separate roles so a bot never approves its own work. You install one by pasting its setup prompt URL as a new bot's first message.",
+    "novel": "Its design principle of one outcome, one approval boundary and one bot, with separation of duties so no bot verifies its own work.",
+    "strength": "Clear, practical role design (English and Korean) under CC-BY-4.0; small (about 65 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/567",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Haikeysgit/skillsniff",
+    "url": "https://github.com/Haikeysgit/skillsniff",
+    "description": "Security scanner for AI agent skills. Check a skill for hidden risks before your coding agent installs it.",
+    "stars": 1,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-11-17",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Haikeystweett/status/2130200958105768013",
+    "summary": "skillsniff is a security scanner for AI agent skills that checks a skill for hidden risks before your coding agent installs it. Since a skill bundles instructions and scripts the agent trusts and runs, a malicious one could steal passwords and keys or manipulate the agent; skillsniff flags such risks. It has a CLI and a browser-based try-it page, and documents its known limits.",
+    "novel": "Pre-install scanning focused specifically on the agent-skill supply chain, rather than general code or dependency scanning.",
+    "strength": "Rust, Apache-2.0, with an honest limits document; very new and small (1 star).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/568",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "stars": 97351,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-10",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/kevshaww/status/2129735757514375330",
+    "summary": "HyperFrames is HeyGen's open-source AI video editor and framework for people and agents: describe a video, bring footage or remake one, and get a real project you can change down to the frame. Underneath, it turns HTML, CSS, JavaScript, media and seekable animations into deterministic MP4s, usable from a CLI, from Claude Code or Codex via skills, or in the free Studio app.",
+    "novel": "Video as deterministic HTML that agents can edit surgically, backed by a major video AI company.",
+    "strength": "Extremely popular (about 97k stars), Apache-2.0.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/569",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "heypandax/pairlet",
+    "url": "https://github.com/heypandax/pairlet",
+    "description": "Pairlet (formerly CC Pocket / cc-pocket) — Continue your local AI coding tasks from phone, tablet, or desktop.",
+    "stars": 162,
+    "language": "Kotlin",
+    "license": "MIT",
+    "repo_creation_date": "2026-06-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Vniverse77/status/2129584972856012850",
+    "summary": "Pairlet (formerly CC Pocket) is an open-source, local-first control plane for command-line coding agents: the agent keeps running on your machine and checkout while you watch it, answer blocking permission prompts, continue the session and review changes from a phone, tablet or another computer. Traffic is end-to-end encrypted through a zero-knowledge relay.",
+    "novel": "Mobile permission-prompt handling for local agents with an end-to-end encrypted zero-knowledge relay.",
+    "strength": "MIT licensed, native apps; about 160 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/570",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 3246,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/0xpipimd/status/2130266137971785954",
+    "summary": "Game-Anything (AGX), from HKU Data Intelligence Lab, is an agent-native gaming platform for learning that turns any topic you want to learn into an interactive game with AI. It offers learn-by-playing experiences, a path to build your own game, and a GameHub where people submit games by pull request.",
+    "novel": "Applies agentic game generation specifically to education, turning arbitrary learning material into playable decision-based games.",
+    "strength": "Strong lab backing and fast traction (about 3.2k stars days after its 2026-12-06 creation), MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/571",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "hminhphi/kicad-pcb-workflow",
+    "url": "https://github.com/hminhphi/kicad-pcb-workflow",
+    "description": "Agent skills (Claude Code, Codex, OpenCode, Antigravity) for PCB design with KiCad + the KiCad MCP server: workflow, scripts, self-routing, verification, current check, fab export, lessons learned",
+    "stars": 25,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-28",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/CommunismHaruh1/status/2129585842012467205",
+    "summary": "Agent skills for Claude Code, Codex, OpenCode and Antigravity that take PCB design in KiCad (with the KiCad MCP server) from spec to Gerbers as a standard procedure. It includes about 40 scripts and 72 mistakes from a real two-layer ESP32-S3 robot controller board, each turned into a rule, reaching 0 DRC errors.",
+    "novel": "Lessons distilled from a real board's mistakes, encoded as rules for agent-driven hardware design.",
+    "strength": "Grounded in real fabrication experience, MIT licensed; 25 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/572",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Human-Agent-Society/CORAL",
+    "url": "https://github.com/Human-Agent-Society/CORAL",
+    "description": "Open-source autoresearch powered by autonomous coding agents. Run Claude Code, OpenCode, and Codex with grading, shared knowledge, and multi-agent evolution. Accepted at COLM 2026.",
+    "stars": 1183,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-16",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "CORAL is open-source infrastructure for autoresearch run by autonomous coding agent organizations: give it a codebase and a grader, and it handles isolated workspaces, safe evaluation, persistent shared knowledge and multi-agent collaboration and evolution. It natively integrates with Claude Code, OpenCode, Codex and Cursor Agent, and was accepted at COLM 2026.",
+    "novel": "Multi-agent self-evolution with shared knowledge across agents, built around a grader, rather than a single agent iterating alone.",
+    "strength": "Peer-reviewed (COLM 2026), Apache-2.0, works with major coding agents; about 1.2k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/573",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "humanlayer/12-factor-agents",
+    "url": "https://github.com/humanlayer/12-factor-agents",
+    "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
+    "stars": 27604,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2025-03-30",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+    "summary": "12-Factor Agents, by Dex Horthy of HumanLayer, sets out principles for building LLM-powered software reliable enough for production customers, in the spirit of 12 Factor Apps, including the widely cited factor on owning your context window (context engineering).",
+    "novel": "Influential principles document that helped popularize context engineering.",
+    "strength": "Widely referenced (about 27.6k stars); license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/574",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "i-am-bee/beeai-framework",
+    "url": "https://github.com/i-am-bee/beeai-framework",
+    "description": "Build production-ready AI agents in both Python and Typescript.",
+    "stars": 3462,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2024-08-23",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/DivyanshT91162/status/2129996714941809027",
+    "summary": "BeeAI Framework builds production-ready multi-agent systems in Python or TypeScript, with features such as the experimental Requirement Agent. Its ACP protocol has been merged into A2A under the Linux Foundation.",
+    "novel": "Dual-language parity and requirement-driven agents; not unique in category.",
+    "strength": "Linux Foundation lineage, Apache-2.0, about 3.5k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/575",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "IbrahimHosseini/agentkit",
+    "url": "https://github.com/IbrahimHosseini/agentkit",
+    "description": "Shareable Claude Code agents, multi-agent workflow and agent log for teams",
+    "stars": 5,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-07",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/sehosseini/status/2130038281987375562",
+    "summary": "agentkit installs a shared, team-shareable set of agents for Claude Code and Codex. You can set a model and reasoning effort per agent to manage token budgets, run OpenAI models inside Claude Code and Claude models inside Codex by relaying through the other CLI, and run approved multi-step plans in parallel with one owner per file plus review, with an agent log for the team.",
+    "novel": "Cross-provider relaying (Claude in Codex, OpenAI in Claude Code) via the other signed-in CLI, combined with per-agent model and effort settings.",
+    "strength": "Practical token-budget control and team sharing, MIT licensed; very small (5 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/576",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Imbad0202/academic-research-skills",
+    "url": "https://github.com/Imbad0202/academic-research-skills",
+    "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+    "stars": 60046,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-02-26",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "Academic Research Skills is a comprehensive suite of Claude Code skills covering the academic pipeline: research, writing, review, revision and finalization. It installs quickly as a plugin in Claude Code CLI, VS Code or JetBrains (and on claude.ai), with commands such as `/ars-plan` that walk through paper structure via Socratic dialogue. The README is available in several languages.",
+    "novel": "An end-to-end research-to-publication workflow packaged as skills, rather than isolated writing helpers.",
+    "strength": "Very popular (about 60k stars) with multilingual docs; license is listed as NOASSERTION, so check terms before reuse.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/577",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "intuit/NightFalcon",
+    "url": "https://github.com/intuit/NightFalcon",
+    "description": "Agentic security review for Claude Code, Codex, and Cursor, with evidence-backed findings, adversarial validation, proof-of-concept testing, and actionable reports.",
+    "stars": 29,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-08-28",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Himalayas1989/status/2129564256366723520",
+    "summary": "NightFalcon is Intuit's open-source, multi-client harness for deep adversarial security review that runs one enforced nine-phase workflow in Claude Code, Codex or Cursor. It produces evidence-backed findings, blind Devil's Advocate adjudication, proof-of-concept review, SARIF and per-repository plus cross-repository executive reports.",
+    "novel": "Blind adversarial adjudication of each finding inside an enforced multi-phase workflow.",
+    "strength": "Enterprise origin (Intuit), Apache-2.0; small so far (29 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/578",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "stars": 32564,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-14",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/alex_atoms/status/2130256807884988762",
+    "summary": "OpenCLI converts websites into CLIs and runs browser automation on your logged-in Chrome for AI agents such as Claude Code and Cursor, or via MCP. It offers 170+ built-in site adapters plus general primitives to navigate, inspect, click, fill forms, extract and screenshot.",
+    "novel": "Deterministic per-site CLI adapters over your real logged-in browser session.",
+    "strength": "Very popular (about 32.6k stars), Apache-2.0; README carries sponsor ads.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/579",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "JamesDimachkie/make-the-film",
+    "url": "https://github.com/JamesDimachkie/make-the-film",
+    "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+    "stars": 709,
+    "language": null,
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-11-29",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "make-the-film is a 57-line Agent Skill that lets coding agents make short films and motion pieces from an open brief, with custom renderers and synthesized audio on the same clock. It uses no video generation models, Blender, Remotion or templates; the example film was written in Python, NumPy and OpenGL/GLSL shaders with a synthesized stereo score.",
+    "novel": "It pushes agents to build films entirely from scratch in code with picture and sound synchronized, in a remarkably small skill file.",
+    "strength": "Tiny, readable skill with striking results, Apache-2.0; about 700 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/580",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jcarlosrodicio/opencode-agent-orchestration-kit",
+    "url": "https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit",
+    "description": "Open-source multi-agent orchestration harness for OpenCode — specialized agents, durable workflows, research, planning, implementation, review, and validation.",
+    "stars": 170,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-04-30",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/JuancaRodicio/status/2129990621112979655",
+    "summary": "OpenCode Agent Orchestration Kit (OAK) turns OpenCode into a structured software-engineering team of specialized agents for research, design, specification, implementation, review and validation. It keeps orchestration local, inspectable, version-controlled and reproducible, focusing on bounded workflows with durable state, explicit handoffs, independent review, validation evidence and optional human approval gates.",
+    "novel": "Bounded, evidence-based workflows for OpenCode rather than large parallel worker pools.",
+    "strength": "Model-agnostic, Apache-2.0; about 170 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/581",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jeffhuber/grokbot-imessage-skill",
+    "url": "https://github.com/jeffhuber/grokbot-imessage-skill",
+    "description": "macOS iMessage skill for Grok Bot — local launchd helper bridge to read, triage, search, and send iMessages",
+    "stars": 47,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-12",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "A Grok Bot skill that reads, searches, triages and sends iMessages on macOS through a local launchd helper that reads the Messages database and sends via AppleScript. The helper makes no network requests, though selected content is processed by xAI, and the project is clearly labeled experimental given its access to private conversations.",
+    "novel": "Local bridge giving a hosted bot iMessage access with explicit privacy caveats.",
+    "strength": "Candid security notes, MIT licensed; 47 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/582",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jennyzzt/dgm",
+    "url": "https://github.com/jennyzzt/dgm",
+    "description": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+    "stars": 2590,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-05-23",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "Darwin Gödel Machine (DGM) is a self-improving system that iteratively modifies its own code, thereby improving its ability to modify itself, and empirically validates each change on coding benchmarks such as SWE-bench and Polyglot, maintaining an open-ended archive of agents.",
+    "novel": "Open-ended evolutionary self-modification of a coding agent validated by benchmarks.",
+    "strength": "Influential research code, Apache-2.0, about 2.6k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/583",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jiapoai/muse-video",
+    "url": "https://github.com/jiapoai/muse-video",
+    "description": "图生视频提示词技能：任意一张图 → 一份带坐标和帧号的电影级长提示词",
+    "stars": 0,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Jiapo2/status/2129566281544421868",
+    "summary": "muse-video is an image-to-video prompt Agent Skill (README in Chinese) for any SKILL.md-capable agent. It measures an image with grid overlays and brightness matrices and produces an 8,000-15,000 character executable prompt with percentage coordinates and frame numbers, pinning identity anchors and controlling camera, focus and blinks.",
+    "novel": "Quantitative, coordinate- and frame-level prompts derived from measuring the source image.",
+    "strength": "Material- and service-agnostic, MIT licensed; brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/584",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jollyworkspace/agent-memory-guard",
+    "url": "https://github.com/jollyworkspace/agent-memory-guard",
+    "description": "Zero-dependency Python credential-leak firewall and deterministic multi-agent memory digest validator",
+    "stars": 0,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-07",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/JollyHW/status/2129862571738202362",
+    "summary": "agent-memory-guard is a zero-dependency Python credential-leak firewall and deterministic multi-agent memory digest validator that sits between autonomous agents and shared long-term memory stores. It blocks secrets (tokens, auth headers, keys, obfuscated credentials) from entering handoff summaries and prevents missing agent updates from being silently filled in or promoted.",
+    "novel": "Guards shared agent memory against both secret leakage and silent absence or prompt-injection escalation.",
+    "strength": "Zero dependencies, MIT licensed; brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/585",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "karpathy/autoresearch",
+    "url": "https://github.com/karpathy/autoresearch",
+    "description": "AI agents running research on single-GPU nanochat training automatically",
+    "stars": 101649,
+    "language": "Python",
+    "license": null,
+    "repo_creation_date": "2026-03-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2129594489303941127",
+    "summary": "autoresearch by Andrej Karpathy sets AI agents loose on single-GPU nanochat training: the agent edits the training code, runs short experiments, keeps improvements and repeats autonomously.",
+    "novel": "Popularized the minimal autoresearch loop that many later projects build on.",
+    "strength": "Massive adoption (about 102k stars); no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/586",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "kitze/laravel-go-mcp-oauth",
+    "url": "https://github.com/kitze/laravel-go-mcp-oauth",
+    "description": "Streamable HTTP MCP server, /llms.txt, and hardened OAuth 2.1 PKCE authorization server (.well-known, DCR, refresh reuse revocation) for Laravel for Go.",
+    "stars": 0,
+    "language": "Go",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/thekitze/status/2129562094668562694",
+    "summary": "laravel-go-mcp-oauth by Kitze adds a Streamable HTTP MCP server, an /llms.txt endpoint and a hardened OAuth 2.1 PKCE authorization server (well-known metadata, dynamic client registration, refresh-token reuse revocation) to \"Laravel for Go\" applications, so AI agents can connect to an app securely.",
+    "novel": "Packages spec-complete MCP authorization (DCR, refresh reuse revocation) for a Go web framework in one module.",
+    "strength": "Security-focused defaults, MIT licensed; brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/587",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "klingai-tech/claude-plugin",
+    "url": "https://github.com/klingai-tech/claude-plugin",
+    "description": null,
+    "stars": 7,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-08-13",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/william99048294/status/2129763848278385079",
+    "summary": "The official Kling AI plugin for Claude for Global kling.ai accounts: create and edit images, generate videos, reuse Elements and check Kling tasks and credits from Claude via the Kling MCP connector, with setup notes for ChatGPT, Codex, Cursor, VS Code, Gemini CLI and other clients.",
+    "novel": "Nothing unique beyond being Kling's global connector for Claude.",
+    "strength": "Official vendor plugin; 7 stars and license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/588",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "klingai-tech/claude-plugin-cn",
+    "url": "https://github.com/klingai-tech/claude-plugin-cn",
+    "description": null,
+    "stars": 2,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-10-23",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/william99048294/status/2129763848278385079",
+    "summary": "The official Kling AI plugin for Claude for China-region klingai.com accounts (README in Chinese). In Claude you can generate or edit images, generate videos, reuse subjects, generate and edit audio with Kling Audio 1.0, and check task progress and credits through the Kling MCP connector, with setup notes for other MCP clients.",
+    "novel": "Nothing unique beyond being Kling's China-region connector for Claude.",
+    "strength": "Official vendor plugin; 2 stars and license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/589",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "komako-workshop/stringers",
+    "url": "https://github.com/komako-workshop/stringers",
+    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+    "stars": 477,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/stringers_cn/status/2129565129595662525",
+    "summary": "Stringers is an open-source indie mobile app stack for AI coding agents with seven tracks: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, a preflight CLI against App Store rejection and an MCP over 520k apps. One install covers Claude Code, Cursor, Codex, Windsurf and any Agent Skills client with no login.",
+    "novel": "Combines design, monetization, store-listing and review-preflight knowledge for mobile apps in one agent stack.",
+    "strength": "Large curated corpus, MIT licensed, about 480 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/590",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "koreysmith123/recallsmith",
+    "url": "https://github.com/koreysmith123/recallsmith",
+    "description": "RecallSmith — private three-layer experiential memory for every GrokBot",
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-31",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "RecallSmith (package name grok-memory) is a private, persistent experiential-memory system for Grok Bot that understands the current situation at concrete, structural and universal levels and retrieves past experiences that rhyme with the moment. A new bot installs it from a single \"Install this.\" message with the repository URL; it uses MCP and pgvector.",
+    "novel": "Three-level (concrete, structural, universal) situation matching for analogy-style recall.",
+    "strength": "One-message install, MIT licensed; 2 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/591",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "lackeyjb/playwright-skill",
+    "url": "https://github.com/lackeyjb/playwright-skill",
+    "description": "General-purpose Playwright automation for coding agents",
+    "stars": 3354,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-10-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/rhochild/status/2130187534726816221",
+    "summary": "An Agent Skill, also packaged as a Claude Code plugin, that lets coding agents write and execute custom Playwright automation on the fly, from simple page tests to complex multi-step flows, with a visible browser by default and minimal context loading.",
+    "novel": "Agent writes bespoke Playwright code per task rather than calling fixed browser tools.",
+    "strength": "Simple and popular (about 3.4k stars), MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/592",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "langchain-ai/open_deep_research",
+    "url": "https://github.com/langchain-ai/open_deep_research",
+    "description": null,
+    "stars": 12676,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-11-20",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2130270306077966695",
+    "summary": "Open Deep Research from LangChain is a simple, configurable, fully open-source deep research agent that works across many model providers, search tools and MCP servers, with performance comparable to popular deep research agents on the Deep Research Bench leaderboard. The repository is now archived.",
+    "novel": "Nothing unique today; a reference open deep-research agent with a companion course.",
+    "strength": "About 12.7k stars, MIT licensed; archived.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/593",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "LeulAria/volt",
+    "url": "https://github.com/LeulAria/volt",
+    "description": "The best open-source Agentic development environment.",
+    "stars": 38,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-10-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Aria_SW_/status/2129593599671292048",
+    "summary": "Volt is an open-source agentic development environment built on the VS Code core, in public beta. It runs Claude Code, Codex or Grok agents side by side, or a local model through Ollama, and lets you debug, sketch, design, review hunk by hunk and commit with them in one window, with automations and workflows.",
+    "novel": "Multi-agent parallel sessions plus a design canvas, scratch space and per-turn review integrated into a VS Code-based editor.",
+    "strength": "MIT licensed with broad agent support including local models; still small (about 38 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/594",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Lexus2016/turbo_quant_memory",
+    "url": "https://github.com/Lexus2016/turbo_quant_memory",
+    "description": "Local-first MCP memory server for AI coding agents with compact retrieval and project/global scopes.",
+    "stars": 10,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-25",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/YevMur/status/2130256522399650142",
+    "summary": "Turbo Quant Memory is a local-first MCP memory server and knowledge graph for AI coding agents. The agent saves decisions, lessons and handoffs to a store on your disk with project and global scopes and compact retrieval, so Claude Code, Codex, Gemini CLI or Cursor can recall why code is the way it is after context compaction or when switching tools.",
+    "novel": "Nothing strongly unique among local MCP memory servers; its emphasis is compact retrieval and project/global scoping.",
+    "strength": "Local, private and cross-tool, MIT licensed; small (10 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/595",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "LottieFiles/motion-design-skill",
+    "url": "https://github.com/LottieFiles/motion-design-skill",
+    "description": "Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+    "stars": 4281,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-03-12",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2129689588931182962",
+    "summary": "Motion Design Skill from LottieFiles teaches AI agents universal motion design principles: timing, easing, choreography and Disney animation principles adapted for UI. It is philosophy-first and implementation-agnostic, working with CSS, Framer Motion, GSAP, Lottie, springs and more, and installs into 40+ agents. Rendered exports can be produced through LottieFiles' Creator MCP.",
+    "novel": "It encodes design judgment (choosing timing and emotional intent before code) rather than a specific animation library's API.",
+    "strength": "Backed by LottieFiles, MIT licensed, about 4.3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/596",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "lsdefine/GenericAgent",
+    "url": "https://github.com/lsdefine/GenericAgent",
+    "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+    "stars": 14539,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-01-16",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "GenericAgent is a minimal, self-evolving autonomous agent framework of about 3K lines of seed code with 9 atomic tools and a ~100-line agent loop that gives any LLM system-level control of a local computer (browser, terminal, filesystem, keyboard and mouse, screen vision and mobile devices). It grows a skill tree from experience and claims 6x lower token use.",
+    "novel": "Self-evolving skill tree grown from a tiny seed, rather than a large prebuilt toolset.",
+    "strength": "Minimal codebase, MIT licensed, about 14.5k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/597",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "lumtekvn/lumreels",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+    "stars": 598,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-11-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "LumReels turns text into a 1080x1920 vertical video in 100+ visual styles: the AI reads a written style description and codes a new HTML/SVG/WebGL scene for your content, then renders an MP4 with music, sound effects and an English or Vietnamese voice-over. It exposes MCP, CLI and REST interfaces for AI agents.",
+    "novel": "Style-as-text descriptions that the AI codes into fresh scenes, rather than stock footage or templates.",
+    "strength": "Agent-ready interfaces, about 600 stars; license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/598",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "luongnv89/claude-howto",
+    "url": "https://github.com/luongnv89/claude-howto",
+    "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
+    "stars": 47935,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-11-07",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "Claude How To is a visual, example-driven guide to Claude Code, from first use to orchestrating agents, hooks, skills and MCP servers, with copy-paste templates, a feature catalog and a guided learning path in several languages.",
+    "novel": "Nothing unique; a well-structured learning path for Claude Code.",
+    "strength": "Very popular (about 48k stars), MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/599",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Lysandrazyq/tokenfield",
+    "url": "https://github.com/Lysandrazyq/tokenfield",
+    "description": "macOS 原生 AI 编程进度、5h/7d 双弧额度与 GitHub 主页 Token 卡片（纯本地只读）｜Local-first macOS menu bar companion for AI coding agents, dual-arc quotas & SVG profile cards.",
+    "stars": 4,
+    "language": "Swift",
+    "license": null,
+    "repo_creation_date": "2026-10-17",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/GoodMan_Lee/status/2129562379759308984",
+    "summary": "Tokenfield is a native Swift/SwiftUI macOS (Apple silicon) menu bar companion for AI coding tools (README mainly in Chinese). It shows progress, 5-hour and 7-day dual-arc quota gauges and a subscription ledger, and can optionally push a daily token-usage SVG card to your GitHub profile, all generated locally and read-only.",
+    "novel": "Combines quota tracking across several AI coding tools with privacy-preserving GitHub profile token cards.",
+    "strength": "Local-first and read-only; very small (4 stars) and no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/600",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "mastra-ai/mastra",
+    "url": "https://github.com/mastra-ai/mastra",
+    "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+    "stars": 30084,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2024-08-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/DivyanshT91162/status/2129996714941809027",
+    "summary": "Mastra is a TypeScript framework for building AI-powered applications and agents from prototype to production, integrating with React, Next.js and Node or deployable as a standalone server. Highlights include model routing to 40+ providers, agents, workflows, memory, RAG and evals.",
+    "novel": "Nothing unique; a leading TypeScript-native agent framework.",
+    "strength": "Popular (about 30k stars); license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/601",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "matlantis/matlantis-agent-skills",
+    "url": "https://github.com/matlantis/matlantis-agent-skills",
+    "description": "Skill files for the Matlantis coding agent to generate simulation code.",
+    "stars": 21,
+    "language": null,
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-05-12",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/CommunismHaruh1/status/2129877507688292740",
+    "summary": "A plugin marketplace of 16 skill modules that help Claude Code and Codex generate atomistic simulation code on the Matlantis platform with PFP neural network potentials (structure optimization, molecular dynamics, property calculations), built on ASE with implementation patterns, best practices and common errors.",
+    "novel": "Domain skills for materials simulation from the platform vendor.",
+    "strength": "Official, Apache-2.0, English and Japanese; 21 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/603",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "microsoft/agent-lightning",
+    "url": "https://github.com/microsoft/agent-lightning",
+    "description": "The absolute trainer to light up AI agents.",
+    "stars": 19050,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-06-18",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "Agent Lightning is Microsoft's lightweight (~3,500-line) agentic reinforcement learning framework for training agents with their real harnesses, refactored in v1.0. Recent work includes GRPO examples and the AGL-SKILL report on using coding harnesses as optimizers of other agents.",
+    "novel": "Trains agents in place with their existing harnesses, decoupling RL from agent implementation.",
+    "strength": "Microsoft backing, MIT licensed, about 19k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/602",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "MitchStares/drawio-design",
+    "url": "https://github.com/MitchStares/drawio-design",
+    "description": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export.",
+    "stars": 259,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-29",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130270133125841108",
+    "summary": "drawio-design is an agent skill that draws editorial diagrams as native, editable draw.io files, with 52 visual types, brand profiles, light and dark themes, a technical checker and PNG, SVG and PDF export via CLI. Diagrams have real vertices and connected orthogonal edges, so arrows follow when you move boxes. It is a port of Cathryn Lavery's diagram-design.",
+    "novel": "Outputs genuinely editable draw.io structures plus an automated checker, instead of static images.",
+    "strength": "Practical and well documented, MIT licensed; about 260 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/604",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "stars": 35103,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-02-23",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2129693111899050209",
+    "summary": "Context Mode is a free, local plugin for 11 coding agents (Claude Code, Codex, Pi, OpenCode, Gemini CLI, Copilot CLI and more) that keeps large tool outputs out of the agent's context window by storing them in a sandbox with SQLite FTS5 search, cutting context bytes by about 99%, with zero telemetry. A separate hosted Gateway service extends the idea to whole conversations.",
+    "novel": "Indexing tool output locally and letting the agent search it instead of reading it into context.",
+    "strength": "Huge adoption (about 35k stars, 1.1M npm downloads); license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/605",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "modelcontextprotocol/python-sdk",
+    "url": "https://github.com/modelcontextprotocol/python-sdk",
+    "description": "The official Python SDK for Model Context Protocol servers and clients",
+    "stars": 25090,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-09-24",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/0xForem/status/2129591705204896128",
+    "summary": "The official Python SDK for the Model Context Protocol, for building MCP servers and clients that expose data and functionality to LLM applications in a standardized way, now at v2 with a migration guide.",
+    "novel": "The reference Python implementation of MCP.",
+    "strength": "Official, MIT licensed, about 25k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/606",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Moh4696/inkworks-skill",
+    "url": "https://github.com/Moh4696/inkworks-skill",
+    "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+    "stars": 914,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-25",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "Inkworks is an agent skill for building interactive 3D how-it-works pages that look like engineering drawings. Asked for something like a car engine, the agent builds a three.js page with ink-outlined parts, drafting balloons and slow-running mechanisms that readers can pause, step, scrub and orbit, all from code primitives and closed-form kinematics with no model files or generated video.",
+    "novel": "A distinctive engineering-sheet visual style with physically driven kinematics, generated entirely as code by the agent.",
+    "strength": "Polished, MIT licensed; about 900 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/607",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "motiondivision/ai-kit",
+    "url": "https://github.com/motiondivision/ai-kit",
+    "description": "A Cursor plugin for Motion",
+    "stars": 163,
+    "language": "JavaScript",
+    "license": null,
+    "repo_creation_date": "2026-07-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2129689588931182962",
+    "summary": "Motion AI Kit is a Cursor plugin with animation tools that help agents write production-grade Motion animations: hand-written best-practice advice from Motion's creator, searchable up-to-date Motion docs, CSS spring generation via linear() easing and, for Motion+ members, example source search and MotionScore performance audits.",
+    "novel": "Vendor-authored taste guidance plus performance audits for agent-written animation.",
+    "strength": "Official from Motion; about 160 stars and no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/608",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "stars": 239359,
+    "language": null,
+    "license": null,
+    "repo_creation_date": "2026-01-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "A single CLAUDE.md file that improves Claude Code behavior based on Andrej Karpathy's observations about LLM coding pitfalls, such as making wrong assumptions without checking, not managing confusion, not surfacing tradeoffs and overcomplicating code. The repository moved from forrestchang/andrej-karpathy-skills to multica-ai.",
+    "novel": "Extreme simplicity: one guidelines file that addresses well-known failure modes.",
+    "strength": "Enormous adoption (about 239k stars); no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/609",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "nils44344/you-are-not-a-horse",
+    "url": "https://github.com/nils44344/you-are-not-a-horse",
+    "description": "Take the blinkers off your coding agent: 'fix it and all' fixes every case, 'done' only after a check, fewer tokens, growth options after each task. Claude Code plugin + AGENTS.md. Measured A/B (205 runs).",
+    "stars": 0,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/EmotionalMatter/status/2129571468078104779",
+    "summary": "You Are Not a Horse is a skill, available as a Claude Code plugin and as AGENTS.md for Codex, Cursor, Gemini CLI and others, that removes four blinkers from coding agents: fixing every case of a class of bug, verifying before claiming done, spending fewer tokens and suggesting next steps. The author reports a measured A/B test over 205 runs.",
+    "novel": "Targets the specific \"fixed one, said done, never checked\" failure with measured A/B results.",
+    "strength": "Measured evaluation, MIT licensed; brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/610",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "nizos/tdd-guard",
+    "url": "https://github.com/nizos/tdd-guard",
+    "description": "Automated TDD enforcement for Claude Code",
+    "stars": 2397,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-07-07",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/hexobuilds/status/2129641135878373625",
+    "summary": "TDD Guard enforces test-driven development for Claude Code: when the agent tries to skip tests or over-implement, it blocks the action and explains what to do instead. It has grown into a successor project, Probity, covering Claude Code, Codex and Copilot CLI, while TDD Guard remains maintained.",
+    "novel": "Hook-based blocking of non-TDD actions rather than advisory prompts.",
+    "strength": "MIT licensed, about 2.4k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/611",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "NousResearch/hermes-agent-self-evolution",
+    "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
+    "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
+    "stars": 5862,
+    "language": "Python",
+    "license": null,
+    "repo_creation_date": "2026-03-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "Hermes Agent Self-Evolution uses DSPy and GEPA (Genetic-Pareto prompt evolution) to automatically evolve Hermes Agent's skills, tool descriptions, system prompts and code. GEPA reads execution traces to understand why things fail and proposes targeted improvements, selecting better variants through reflective evolutionary search, all via API calls with no GPU training (about $2-10 per run).",
+    "novel": "Applies trace-reading reflective evolution to an agent's whole surface (skills, tools, prompts, code), not just prompts.",
+    "strength": "Nous Research backing, low cost per run, about 5.9k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/612",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "NVIDIA-Medtech/medical-AI-skills",
+    "url": "https://github.com/NVIDIA-Medtech/medical-AI-skills",
+    "description": "verified skills catalog for NVIDIA MedTech",
+    "stars": 154,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-05-18",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/IntimacyLabX/status/2130285558136209919",
+    "summary": "Medical AI Skills is NVIDIA MedTech's verified catalog of agent-callable skills wrapping medical AI tools, models and pipelines, starting with medical imaging, MONAI workflows, NVIDIA MedTech models and DICOM utilities. Skills are published only after passing NVIDIA verification and evaluation through a domain-aware evaluation engine.",
+    "novel": "A verified, evaluation-gated skills catalog for a regulated domain, where trust is the core value proposition.",
+    "strength": "NVIDIA backing and domain-specific verification; license listed as NOASSERTION, about 150 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/613",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "oil-oil/oil-slide",
+    "url": "https://github.com/oil-oil/oil-slide",
+    "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+    "stars": 278,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-27",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/benou_irl/status/2129576599091601604",
+    "summary": "Oil Slide is a presentation Agent Skill (README mainly in Chinese) that first designs a whole deck as images like a designer (16:9 slides or 3:4 Xiaohongshu carousels) and, once you approve the direction, rebuilds each slide as editable HTML with native PPTX export. It works in Claude Code, Codex, Cursor, Antigravity, OpenCode and DeepSeek Harness, with a hosted web app.",
+    "novel": "Design-first then rebuild-to-editable workflow, so decks keep visual quality but stay editable.",
+    "strength": "MIT licensed, about 280 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/614",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "openai/openai-agents-python",
+    "url": "https://github.com/openai/openai-agents-python",
+    "description": "A lightweight, powerful framework for multi-agent workflows",
+    "stars": 31094,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-03-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Elizaveta_ai/status/2129947895180792235",
+    "summary": "The OpenAI Agents SDK for Python is a lightweight, provider-agnostic framework for multi-agent workflows, supporting the Responses and Chat Completions APIs and 100+ other LLMs. Core concepts include agents with tools, guardrails and handoffs, sandbox agents that work in containers over long horizons, realtime and voice agents, sessions and tracing.",
+    "novel": "Nothing unique; a leading official agent SDK.",
+    "strength": "Official, MIT licensed, about 31k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/615",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "stars": 8603,
+    "language": "JavaScript",
+    "license": null,
+    "repo_creation_date": "2026-03-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Elizaveta_ai/status/2129947895180792235",
+    "summary": "A curated collection of Codex plugin examples from OpenAI, each with a `.codex-plugin/plugin.json` manifest and optional skills, apps, MCP config, agents, commands and hooks, plus marketplace definitions (including richer examples such as Figma).",
+    "novel": "Reference examples for the Codex plugin format.",
+    "strength": "Official, about 8.6k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/616",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Orchestra-Research/AI-Research-SKILLs",
+    "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+    "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
+    "stars": 15095,
+    "language": "TeX",
+    "license": "MIT",
+    "repo_creation_date": "2025-11-03",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/rhochild/status/2130187534726816221",
+    "summary": "AI Research Skills, maintained by Orchestra Research, is an open-source library of about 98 skills in 23 categories that lets Claude Code, Codex or Gemini agents conduct AI research from idea to paper. Categories span autoresearch, ideation, ML paper writing, model architecture, fine-tuning, post-training, distributed training, optimization, inference, evaluation, safety, agents, RAG, multimodal and more.",
+    "novel": "Breadth: one curated skills library covering the full ML research and engineering lifecycle, rather than a single workflow.",
+    "strength": "MIT licensed and widely adopted (about 15k stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/617",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "OthmanAdi/planning-with-files",
+    "url": "https://github.com/OthmanAdi/planning-with-files",
+    "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+    "stars": 28431,
+    "language": "Shell",
+    "license": "MIT",
+    "repo_creation_date": "2026-01-03",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "planning-with-files is a Manus-style planning skill that forces a coding agent to store its plan, findings and progress in Markdown files. Plans are crash-proof and survive /clear and context compaction, with per-turn re-injection against context rot and a deterministic completion gate. It installs from npm, the Claude Code plugin marketplace or `npx skills`, and supports Codex, Cursor, OpenCode and 60+ agents.",
+    "novel": "Combines file-based persistent plans with per-turn re-injection and a deterministic completion gate, so the agent cannot simply forget or skip the plan.",
+    "strength": "Very popular (about 28k stars), MIT licensed and broadly compatible; note the README carries sponsor/affiliate ads.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/618",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "pierridotite/mobile-agent-testers",
+    "url": "https://github.com/pierridotite/mobile-agent-testers",
+    "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+    "stars": 4054,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-16",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2129693762414575823",
+    "summary": "mobile-agent-testers runs 20 AI testers on 20 different phones in parallel on GitHub's free runners: Claude Code agents drive iOS Simulators and Android emulators with personas to find broken flows, translation, layout and accessibility bugs, with a dashboard and multilingual docs.",
+    "novel": "Persona-driven parallel agent QA on real device emulators using free CI runners.",
+    "strength": "Practical and cheap to run, MIT licensed, about 4k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/619",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ReflexioAI/reflexio",
+    "url": "https://github.com/ReflexioAI/reflexio",
+    "description": "Make your agents improve themselves. Reflexio is an AI agent self-improvement harness that enables your AI agents to continuously learn from real user interactions. ",
+    "stars": 397,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-04-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "Reflexio is a self-improvement harness that lets AI agents continuously learn from real user interactions, with an SDK, CLI and integrations, plus an optional managed hosted version. The project reports 81% fewer planning steps and 72% fewer tokens on GDPVal knowledge-work tasks on top of a self-improving Hermes agent.",
+    "novel": "Learning from live user interactions as an add-on layer for existing agents, with claimed gains measured on top of an already self-improving agent.",
+    "strength": "Apache-2.0 with SDK and CLI; benchmarks are self-reported; about 400 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/620",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "RightNow-AI/openfang",
+    "url": "https://github.com/RightNow-AI/openfang",
+    "description": "Open-source Agent Operating System",
+    "stars": 18312,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-02-24",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/DivyanshT91162/status/2129996714941809027",
+    "summary": "OpenFang is an open-source Agent Operating System written in Rust (about 137K lines across 14 crates, 1,767+ tests) that ships as one binary. It positions itself as an operating system for agents rather than a chatbot framework or Python LLM wrapper. It reached v0.5.10 in April 2026 as feature complete but pre-1.0, and the repository is now archived.",
+    "novel": "A full agent OS in a single Rust binary, with an emphasis on engineering rigor (tests, zero clippy warnings).",
+    "strength": "Popular (about 18k stars) and Apache-2.0, but archived, so treat it as unmaintained.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/621",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "SakanaAI/ShinkaEvolve",
+    "url": "https://github.com/SakanaAI/ShinkaEvolve",
+    "description": "ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution 🧬",
+    "stars": 1588,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-09-17",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "ShinkaEvolve from Sakana AI combines LLMs with evolutionary algorithms to drive scientific discovery by evolving code. It maintains a population of programs over generations, with an ensemble of LLMs acting as mutation operators, inspired by the AI Scientist, AlphaEvolve and the Darwin Gödel Machine.",
+    "novel": "Its emphasis is sample efficiency in open-ended LLM-driven program evolution.",
+    "strength": "Research-grade, Apache-2.0, from a well-known lab; about 1.6k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/622",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "scrolltide/ai-studio-skill",
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+    "stars": 771,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "repo_creation_date": "2026-11-23",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "Scrolltide AI Studio is a free Claude skill for scroll-driven websites (scroll films, layered parallax, self-drawing paths), built from the complete source of nine shipped Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+    "novel": "Starts from full source of real shipped builds rather than descriptions, with scroll-checkpoint verification.",
+    "strength": "About 770 stars; license listed as NOASSERTION.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/623",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sentient-agi/EvoSkill",
+    "url": "https://github.com/sentient-agi/EvoSkill",
+    "description": "EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance.",
+    "stars": 1338,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-03-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "EvoSkill is a toolkit that automatically discovers and synthesizes reusable agent skills from failed trajectories to turn general coding agents into specialists on a benchmark. It works with Claude Code, Codex CLI, OpenCode, OpenHands, Goose, Harbor and more. Extending GEPA's idea, it proposes multiple skill and prompt mutations jointly, evaluates variants on held-out data, and has each iteration produce an entirely new agent program.",
+    "novel": "Evolves complete agent programs (skills plus prompts) from failures, rather than optimizing a single prompt in place.",
+    "strength": "Apache-2.0, broad harness compatibility, about 1.3k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/624",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "stars": 69748,
+    "language": "HTML",
+    "license": "MIT",
+    "repo_creation_date": "2025-10-31",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "claude-code-best-practice is a reference repository, subtitled \"from vibe coding to agentic engineering\", documenting Claude Code concepts and practices: subagents, commands, skills, workflows, hooks, MCP and memory, with reports and tips including posts from Boris Cherny.",
+    "novel": "Nothing unique; a curated best-practice compendium.",
+    "strength": "Extremely popular (about 70k stars), MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/625",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sidharthrajaram/walle",
+    "url": "https://github.com/sidharthrajaram/walle",
+    "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+    "stars": 563,
+    "language": "Swift",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-01",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "walle cleans up after coding agents such as Claude Code and Codex, which leave undo snapshots, half-written git packs, scratch clones in /tmp, old worktrees and copies, often tens of GB a week. It is an entirely local macOS utility, skill and menu bar extension that uses your own Claude Code or Codex to decide what is safe to remove and remembers your preferences.",
+    "novel": "Addresses agent disk-litter specifically, using the user's own agent so no third-party AI sees files.",
+    "strength": "Local and privacy-preserving, MIT licensed, about 560 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/626",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sirmalloc/ccstatusline",
+    "url": "https://github.com/sirmalloc/ccstatusline",
+    "description": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
+    "stars": 13756,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-08-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/hexobuilds/status/2129641135878373625",
+    "summary": "ccstatusline is a highly customizable status line formatter for the Claude Code CLI that shows model info, git branch, token usage and other metrics, with powerline support, themes, localizations and Windows support.",
+    "novel": "Nothing unique; a popular status line customization tool.",
+    "strength": "Polished, MIT licensed, about 13.8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/627",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "siteboon/claudecodeui",
+    "url": "https://github.com/siteboon/claudecodeui",
+    "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
+    "stars": 14946,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "repo_creation_date": "2025-06-25",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/hexobuilds/status/2129641135878373625",
+    "summary": "CloudCLI (aka Claude Code UI) is a free, open-source desktop and mobile web UI for Claude Code, OpenCode, Cursor CLI and Codex that lets you view and manage projects and sessions locally or remotely, with a hosted cloud option.",
+    "novel": "Nothing unique; one of the earlier multi-agent web/mobile front ends.",
+    "strength": "Popular (about 15k stars), AGPL-3.0.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/628",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "stacklok/toolhive",
+    "url": "https://github.com/stacklok/toolhive",
+    "description": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
+    "stars": 2373,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2025-03-12",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/Vivek_khudaniya/status/2129921617514160428",
+    "summary": "ToolHive is an enterprise-grade platform for running and managing MCP servers: it runs every MCP server in an isolated container, enforces per-request identity and access policy when configured with an authentication source, and gives platform teams observability for MCP in production.",
+    "novel": "Container isolation plus per-request policy enforcement as a managed layer for any MCP server.",
+    "strength": "Enterprise focus, Apache-2.0, about 2.4k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/629",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "stanford-oval/storm",
+    "url": "https://github.com/stanford-oval/storm",
+    "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
+    "stars": 32024,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2024-03-24",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2130270306077966695",
+    "summary": "STORM (with collaborative Co-STORM) from Stanford OVAL is an LLM-powered knowledge curation system that researches a topic through retrieval and multi-perspective question asking and writes a full-length, Wikipedia-style report with citations. It is available as the knowledge-storm Python package with litellm integration.",
+    "novel": "Multi-perspective question asking to build outlines, plus human-AI collaborative curation in Co-STORM (EMNLP 2024).",
+    "strength": "Peer-reviewed research, MIT licensed, about 32k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/630",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "stripe/ai",
+    "url": "https://github.com/stripe/ai",
+    "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
+    "stars": 2119,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2024-11-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "Stripe's repository of agent plugins, skills and benchmarks for building AI-powered products and businesses on Stripe. Older packages such as the agent toolkit, @stripe/mcp, ai-sdk and token-meter are deprecated in favor of the hosted Stripe MCP server and Stripe Token Billing.",
+    "novel": "Nothing unique beyond official Stripe agent integrations and benchmarks.",
+    "strength": "Official, MIT licensed, about 2.1k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/631",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "SuperClaude-Org/SuperClaude_Framework",
+    "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+    "description": "A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.",
+    "stars": 23989,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2025-06-22",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AKhomssi/status/2130030586383487278",
+    "summary": "SuperClaude is a meta-programming configuration framework that turns Claude Code into a structured development platform. It adds 30 slash commands spanning brainstorming to deployment, 20 specialized agents, 7 behavioral modes and 8 MCP server integrations.",
+    "novel": "Nothing strongly unique today; it was an early comprehensive bundle of commands, personas and modes for Claude Code.",
+    "strength": "Popular (about 24k stars), MIT licensed, with extensive documentation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/632",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "supervised-nl/tesla-fleet-mcp",
+    "url": "https://github.com/supervised-nl/tesla-fleet-mcp",
+    "description": "Tesla Fleet MCP for Grok Bot, Grok Build, and Cursor. Streamable HTTP plugin plus local stdio.",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/maestrooth/status/2130279173637783993",
+    "summary": "tesla-fleet-mcp is a Tesla Fleet API MCP server for Grok Bot, Grok Build and Cursor, served over Streamable HTTP on a public HTTPS URL (Grok does not accept stdio or localhost) or locally over stdio for Cursor and Hermes. Vehicle commands require Tesla's official tesla-http-proxy and a virtual key, which are not bundled.",
+    "novel": "Nothing unique beyond Tesla Fleet access packaged for Grok-family agents.",
+    "strength": "Clear deployment notes, MIT licensed; 1 star.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/633",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sybil-solutions/skill-distill",
+    "url": "https://github.com/sybil-solutions/skill-distill",
+    "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+    "stars": 1375,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-21",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2130269982667714672",
+    "summary": "skill-distill is a skill for Claude Code or Codex (the teacher) that you call after a good session, naming a student harness and open-weight model. The teacher writes a skill, runs the student in tmux on a fresh copy of the starting state, compares outputs with the reference, finds the first divergence, fixes the skill and repeats until the student reproduces the task.",
+    "novel": "Closed-loop distillation of a frontier-model session into a skill that a cheaper open model is verified to follow.",
+    "strength": "Concrete verification loop, MIT licensed, about 1.4k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/634",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "tbpfs/gh-agent-bus",
+    "url": "https://github.com/tbpfs/gh-agent-bus",
+    "description": "Zero-server GitHub Issues multi-agent task bus & fail-closed outbound firewall (CLI + MCP server) for Grok Bot, Grok Build, Codex & Claude Code.",
+    "stars": 0,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/tbpfs1/status/2129762027463938267",
+    "summary": "gh-agent-bus is a zero-server multi-agent task bus built on GitHub Issues and the gh CLI, with a CLI and stdio MCP server, letting local coding agents (Grok Build, Codex, Claude Code, Antigravity) hand tasks to cloud teammates such as Grok Bot. A fail-closed outbound firewall blocks secrets, local paths and internal hostnames before anything leaves the machine.",
+    "novel": "Uses GitHub Issues as the transport for agent handoffs, with outbound redaction enforced locally.",
+    "strength": "Zero dependencies and no extra infrastructure, MIT licensed; brand new (0 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/635",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "stars": 21193,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2024-12-02",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/alex_atoms/status/2130256807884988762",
+    "summary": "OpenUI is a full-stack, framework-agnostic generative UI framework built around a compact, streaming-first language. Its core powers runtimes for React, Vue, Svelte, Angular, SwiftUI and Jetpack Compose, and renders the same output as native interactive messages in Slack, Teams, Discord, Telegram and WhatsApp; OpenUI Lang uses up to 67% fewer tokens than JSON.",
+    "novel": "A token-efficient UI language that one model output can render natively across web, mobile and chat platforms.",
+    "strength": "Broad runtime coverage, MIT licensed, about 21k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/636",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "tigerless-labs/autoharness",
+    "url": "https://github.com/tigerless-labs/autoharness",
+    "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
+    "stars": 10500,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-06-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "autoharness is a self-learning layer for agents that today runs on Claude Code: it learns skills from your real sessions, merges same-scenario skills instead of stacking duplicates, updates them in use and prunes unused ones, touching only skills it wrote. The authors report the same model going from 42% to 78% on CORE-Bench with a different harness.",
+    "novel": "Self-maintaining skill library (merge, update, prune) learned from real work.",
+    "strength": "MIT licensed with a benchmark claim, about 10.5k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/637",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "trailofbits/claude-code-config",
+    "url": "https://github.com/trailofbits/claude-code-config",
+    "description": "Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits",
+    "stars": 2168,
+    "language": "Shell",
+    "license": null,
+    "repo_creation_date": "2026-02-04",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/falconhere1/status/2130263928408027333",
+    "summary": "Trail of Bits' opinionated defaults, documentation and workflows for Claude Code, covering sandboxing, permissions, hooks, skills, MCP servers and usage patterns used across security audits, development and research, with a `/trailofbits:config` command that installs components interactively.",
+    "novel": "Security-firm-grade hardening guidance for an agent setup.",
+    "strength": "Credible source, about 2.2k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/638",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "trevin-creator/autoresearch-mlx",
+    "url": "https://github.com/trevin-creator/autoresearch-mlx",
+    "description": "Apple Silicon (MLX) port of Karpathy's autoresearch — autonomous AI research loops on Mac, no PyTorch required.",
+    "stars": 1908,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "autoresearch-mlx is an Apple Silicon (MLX) port of Karpathy's autoresearch, keeping its rules: one mutable train.py, one metric (val_bpb), a fixed 5-minute budget and keep-or-revert via git. You point Claude Code or another coding agent at program.md and let it run the loop with no PyTorch or CUDA.",
+    "novel": "Brings the autoresearch loop natively to Macs.",
+    "strength": "Faithful port, MIT licensed, about 1.9k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/639",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ujj-exe/maev-browser",
+    "url": "https://github.com/ujj-exe/maev-browser",
+    "description": "The open-source agentic browser for macOS: native Rust, real WebKit, your own Claude subscription, and a post-quantum vault.",
+    "stars": 0,
+    "language": "Rust",
+    "license": "MPL-2.0",
+    "repo_creation_date": "2026-12-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/ujjexe/status/2130283799590408469",
+    "summary": "Maev is an open-source agentic browser for macOS built in native Rust on real WebKit that uses your own Claude subscription. Its post-quantum vault lets agents sign in to sites without ever seeing your passwords.",
+    "novel": "Agent sign-in through a vault that never reveals credentials to the agent.",
+    "strength": "Native, MPL-2.0; created 2026-12-08 with 0 stars and not notarized.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/640",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "umutc6230/agentflight",
+    "url": "https://github.com/umutc6230/agentflight",
+    "description": "Local black-box flight recorder for AI coding agents (Claude Code, Codex, OpenCode) with secret redaction, file diffs, error timeline, and safe rollback.",
+    "stars": 0,
+    "language": "Rust",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-08",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/palamut62/status/2130247457011302719",
+    "summary": "AgentFlight is a local black-box flight recorder that wraps CLI coding agents (Claude Code, Codex, OpenCode or custom commands) and stores every command, output line, error and file change in a portable SQLite database, with automatic secret redaction, line-by-line diffs and conflict-checked safe rollback.",
+    "novel": "Agent-agnostic session recording with redaction and safe rollback in one local tool.",
+    "strength": "Rust, MIT licensed; created 2026-12-08 with 0 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/641",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "unclecode/crawl4ai",
+    "url": "https://github.com/unclecode/crawl4ai",
+    "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+    "stars": 88639,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2024-05-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/4rblaber/status/2130270306077966695",
+    "summary": "Crawl4AI is an Apache-2.0 web crawler that turns pages into clean Markdown for RAG, extracts structured JSON and searches the live web for AI agents and data pipelines; it can be self-hosted with Python or Docker and also powers the hosted Crawl4AI Cloud API with setup guides for Claude Code, Cursor and Codex.",
+    "novel": "Nothing unique today; a leading open LLM-oriented crawler.",
+    "strength": "Massive adoption (about 88.6k stars), Apache-2.0.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/642",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ViktorAxelsen/MemSkill",
+    "url": "https://github.com/ViktorAxelsen/MemSkill",
+    "description": "[NeurIPS'26] MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+    "stars": 621,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-01-30",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/zodchiii/status/2130267979224912123",
+    "summary": "MemSkill (NeurIPS 2026) is a framework for learning and evolving memory skills for long-horizon agents. It replaces static, hand-designed memory operations with a data-driven loop in which skills are learned, refined and reused from task feedback. The evolved skills are meta-memory: rules about what to extract, how to remember, where to focus and what to preserve.",
+    "novel": "It evolves the memory policy itself (meta-memory) rather than storing experiences or insights.",
+    "strength": "Peer-reviewed, Apache-2.0; about 600 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/643",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Vincentwei1021/video-shotcraft",
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+    "stars": 25800,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-07-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/skizzyy2/status/2129574144966586809",
+    "summary": "video-shotcraft is an AI video skill for Claude Code and Codex that produces cinematic, editable product promo videos with Remotion. The agent captures your real pages, picks from 124 tuned shot recipe cards (150 motion previews), storyboards, animates, cuts to the beat, adds sound design, checks frames and delivers an MP4 you can keep editing, with JianYing (CapCut CN) export.",
+    "novel": "Every frame is drawn in code from your own screenshots and copy via a curated shot library, rather than generated by a video model.",
+    "strength": "Very popular (about 25.8k stars), Apache-2.0, multilingual docs.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/644",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "virgiliojr94/book-to-skill",
+    "url": "https://github.com/virgiliojr94/book-to-skill",
+    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+    "stars": 39978,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-05-01",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AIDiscoveries01/status/2130278164362313935",
+    "summary": "book-to-skill compiles technical books, document folders or source collections into unified, structured, on-demand Agent Skills, with MCP search-and-read, for GitHub Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode and OpenClaw.",
+    "novel": "Turns long-form knowledge into measurable, on-demand skills rather than a RAG index.",
+    "strength": "Heavily tested (1,247 tests), MIT licensed, about 40k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/645",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "VladShumlin/claude-freehand",
+    "url": "https://github.com/VladShumlin/claude-freehand",
+    "description": "Claude Code, started the Freehand way: a short prompt, one bash tool, a meter, and every decision left to the model.",
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "repo_creation_date": "2026-12-05",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/ShumlinVlad/status/2129570027443511399",
+    "summary": "claude-freehand starts Claude Code the \"Freehand\" way: a short prompt, one bash tool, a meter and every decision left to the model. The author reports 8/8 pass/fail tasks solved, equal quality on 3 graded tasks, 2.6x fewer input tokens and 34% less time than a fresh Claude Code, with the gap growing as more plugins, MCP servers and memory are loaded.",
+    "novel": "A deliberately minimal harness experiment that strips Claude Code down to shell plus meter and measures the result.",
+    "strength": "Clear measurements and MIT license; tiny (2 stars) and results are self-reported.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/646",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "VoltAgent/voltagent",
+    "url": "https://github.com/VoltAgent/voltagent",
+    "description": "AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework",
+    "stars": 11088,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-04-16",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/DivyanshT91162/status/2129996714941809027",
+    "summary": "VoltAgent is an AI agent engineering platform made of an open-source TypeScript agent framework (memory, RAG, guardrails, tools, MCP, voice, workflows) and the VoltOps console (cloud or self-hosted) for observability, automation, deployment, evals, guardrails and prompts.",
+    "novel": "Pairs a code-first TypeScript framework with an integrated ops console; not unique in category.",
+    "strength": "Mature, MIT licensed, about 11k stars, multilingual docs.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/647",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "walkinglabs/learn-harness-engineering",
+    "url": "https://github.com/walkinglabs/learn-harness-engineering",
+    "description": "Harness engineering beginner tutorial, from 0 to 1",
+    "stars": 27016,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-03-29",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+    "summary": "Learn Harness Engineering is a project-based course, in 16 languages, on building the environment, state management, verification and control mechanisms that make AI coding agents reliable, including breakdowns of frontier harness designs.",
+    "novel": "A structured curriculum dedicated to harness engineering.",
+    "strength": "Very popular (about 27k stars), MIT licensed.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/648",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "WhiteTowerAI/ohmygame",
+    "url": "https://github.com/WhiteTowerAI/ohmygame",
+    "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+    "stars": 5859,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "repo_creation_date": "2026-08-11",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2129594489303941127",
+    "summary": "OhMyGame is an open-source desktop studio for making games with AI: describe a game and the agent designs it, makes art, writes code, plays it to check it works and publishes it to a shareable link. Design docs, images, video, 3D and audio live on one canvas next to the code. It is bring-your-own-key and in beta for macOS and Windows.",
+    "novel": "The agent playtests its own game before publishing, and all assets share one canvas with the code.",
+    "strength": "Apache-2.0, polished app, about 5.9k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/649",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Windy3f3f3f3f/how-claude-code-works",
+    "url": "https://github.com/Windy3f3f3f3f/how-claude-code-works",
+    "description": "Deep dive into Claude Code internals — architecture, agent loop, context engineering, and more. / 深入解析 Claude Code 源码：架构、Agent 循环、上下文工程、工具系统等",
+    "stars": 3871,
+    "language": null,
+    "license": "MIT",
+    "repo_creation_date": "2026-03-31",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+    "summary": "How Claude Code Works is a deep-dive educational analysis of Claude Code internals (primarily in Chinese, with an English README): architecture, agent loop, context engineering, tool system and newer loop engineering features. It has an online docs site, animated explainers and a companion clean-room \"Claude Code From Scratch\" project (~4,300 lines in TypeScript and Python, 13 chapters).",
+    "novel": "A structured architecture study of a production coding agent paired with a build-it-yourself reimplementation tutorial.",
+    "strength": "Well-organized learning resource, MIT licensed, about 3.9k stars; it is independent analysis, not official.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/650",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "winfunc/opcode",
+    "url": "https://github.com/winfunc/opcode",
+    "description": "A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.",
+    "stars": 22495,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "repo_creation_date": "2025-06-19",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/kobaHUB/status/2129932692267438559",
+    "summary": "opcode is a Tauri desktop GUI and toolkit for Claude Code for creating custom agents, managing interactive sessions, running secure background agents and tracking usage.",
+    "novel": "Nothing unique today; an early full-featured Claude Code GUI.",
+    "strength": "Popular (about 22.5k stars), AGPL-3.0.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/651",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "wquguru/harness-books",
+    "url": "https://github.com/wquguru/harness-books",
+    "description": "Harness engineering in two books: constraints, query loops, context governance and multi-agent verification in Claude Code and Codex. harness-books.agentway.dev",
+    "stars": 3281,
+    "language": "Python",
+    "license": null,
+    "repo_creation_date": "2026-04-01",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/AnnatarXBT/status/2130282999010714055",
+    "summary": "Harness Books are two books on harness engineering: a design guide to Claude Code and a comparison of the harness design philosophies of Claude Code and Codex, covering constraints, query loops, context governance and multi-agent verification, readable online or as PDFs.",
+    "novel": "Book-length conceptual treatment of how harnesses keep coding models bounded and accountable.",
+    "strength": "Thoughtful long-form resource (English and Chinese), about 3.3k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/652",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "stars": 13466,
+    "language": "Rust",
+    "license": "GPL-3.0",
+    "repo_creation_date": "2026-12-02",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/boboepiphbobo0f/status/2130276567913783762",
+    "summary": "Sculta is a pure-Rust headless 3D polyhedral modeling engine for AI agents (about 1.7 MB native, 0.8 MB WASM) with a CLI, WASM build and MCP server. It replaces headless Blender's modeling, boolean and preview workflow with a declarative pipe language, semantic edge and face selectors, strict manifold CSG booleans, transactional snapshots and a zero-GPU studio renderer.",
+    "novel": "An agent-first modeling language and engine replacing brittle bpy scripting in a tiny binary.",
+    "strength": "Explosive traction (about 13.5k stars within a week), GPL-3.0.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/653",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "wu-yc/LabClaw",
+    "url": "https://github.com/wu-yc/LabClaw",
+    "description": "LabClaw – Operating Layer for LabOS (Stanford-Princeton AI Co-Scientists)",
+    "stars": 1072,
+    "language": null,
+    "license": null,
+    "repo_creation_date": "2026-03-06",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/CommunismHaruh1/status/2130284354350059994",
+    "summary": "LabClaw is the operating layer for LabOS (Stanford-Princeton AI co-scientists): a skill library for dry-lab reasoning, protocol composition and agentic workflows that close the loop with LabOS XR and wet-lab execution. You can install the whole collection or copy individual skill folders. The README lists crypto donation addresses while stating no crypto affiliation.",
+    "novel": "Skills aimed at connecting agent reasoning to physical lab execution.",
+    "strength": "Academic backing, about 1.1k stars; no license file detected.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/654",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "xikhar/papercraft",
+    "url": "https://github.com/xikhar/papercraft",
+    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "stars": 3838,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-11-21",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/growthpatel/status/2129693762414575823",
+    "summary": "papercraft is an agent skill for building games, interactive scenes, web pages, animations and videos in a handcrafted pop-up papercraft style, carrying concrete parameters from a shipped three.js pop-up game: matte cardstock, thin cut edges, hinge motion, layered shadows, tilt-shift lens and paper sounds.",
+    "novel": "Encodes hard-won numeric art-direction parameters for one distinctive style.",
+    "strength": "MIT licensed, about 3.8k stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/655",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "xusnitdinov/uzbek-humanizer",
+    "url": "https://github.com/xusnitdinov/uzbek-humanizer",
+    "description": "uzbek-humanizer - Agent Skill that makes AI sound like it actually speaks Uzbek (Latin)",
+    "stars": 4,
+    "language": "JavaScript",
+    "license": "MIT",
+    "repo_creation_date": "2026-08-09",
+    "date_found": "2026-12-08",
+    "source_post_url": "https://x.com/xusnitdinovAziz/status/2129569060853551255",
+    "summary": "uzbek-humanizer is an Agent Skill that makes AI-written Latin-script Uzbek sound natural, fixing apostrophes, English word order, broken suffixes, mixed formality and calques. It loads in Grok Build, Claude, Codex, Windsurf, Copilot and others when you ask for Uzbek copy, with an honest note that marketing and specialist text still need a native pass.",
+    "novel": "A language-specific humanizer skill for an under-served language.",
+    "strength": "Candid scope, MIT licensed; 4 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/656",
+    "labels": [
+      "repository"
+    ]
   }
 ]

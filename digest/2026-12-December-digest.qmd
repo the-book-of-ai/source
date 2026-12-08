@@ -35,6 +35,13 @@
 - [Satya Nadella's essay "The Two Frontiers of Intelligence" argues for building with intelligence on the cost-to-outcome frontier, not only scaling models](https://x.com/satyanadella/status/2129601701812592963), Dec 6
 - [Apple discusses an App Store for AI agents, where installing an iPhone app could also install its agent](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement), Dec 6
 - [NHN Cloud confirms attackers breached South Korea's national AI data center in Gwangju through an NVIDIA GPU driver flaw that led to a hypervisor compromise](https://biz.chosun.com/en/en-it/2026/12/07/BEHFKES4TZHHHFL4YZSZWVYYKI/), Dec 6
+- [OpenAI, Microsoft, NVIDIA and Notion launch the Interoperable Context working group so users can carry their context across AI agents](https://interoperable-context.org), Dec 7
+- [OpenAI adds a Capture plugin to Codex that records and edits video walkthroughs of app changes for pull request reviewers](https://x.com/OpenAIDevs/status/2130036423755780118), Dec 7
+- [inclusionAI open-sources Ling-3.2-flash, a native multimodal MoE with 560B total and 25B active parameters and a 1M-token context](https://x.com/AntLingAGI/status/2129983905034100982), Dec 7
+- [Reflection AI completes pretraining of Beam 2, an 839B-parameter (39B active) MoE trained on 30.7T tokens](https://reflection.ai/blog/pretraining-beam2), Dec 7
+- [Cohere releases Transcribe 2.0 and Transcribe Nano, Apache 2.0 open speech recognition models](https://x.com/cohere/status/2129946885452615697), Dec 7
+- [Perplexity says agents now run nearly all of its day-to-day security operations, with human approval for consequential actions](https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed), Dec 7
+- [Anthropic's Levent Alpöge says he and a colleague obtained proofs of the abc conjecture and other number theory results heavily using Claude (not yet independently verified)](https://x.com/__alpoge__/status/2130080183470411888), Dec 7
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -286,6 +293,51 @@
 
 ### [lathe-cli/lathe](https://github.com/lathe-cli/lathe)
 > is a tool that generates agent-friendly CLIs from OpenAPI, Swagger, protobuf, and GraphQL specs.
+
+### [tetherto/qvac](https://github.com/tetherto/qvac)
+> is Tether's open-source SDK for running AI on-device, with no cloud and no API keys.
+
+### [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
+> is a local-first desktop workspace for persistent AI teammates running Codex, Claude and Grok.
+
+### [elie222/rakazo](https://github.com/elie222/rakazo)
+> is an open-source, self-hosted Grok Bot alternative where you choose your own model and sandbox.
+
+### [DuskBotAI/duskbot](https://github.com/DuskBotAI/duskbot)
+> is a source-available Grok Bot alternative that runs on the ChatGPT, Claude, or Grok subscription you already pay for.
+
+### [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk)
+> is a modular SDK for building agents on OpenHands V1.
+
+### [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)
+> is a secure, extensible sandbox runtime for AI agents.
+
+### [e2b-dev/runtime](https://github.com/e2b-dev/runtime)
+> is the open-source runtime behind E2B's agent sandboxes, which you can run yourself on one Linux machine.
+
+### [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator)
+> is an AWS Labs multi-agent orchestrator for coding CLIs, running in isolated tmux sessions.
+
+### [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)
+> is a Ghostty-based macOS terminal built for running many coding agents.
+
+### [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)
+> is OpenAI's plugin for calling Codex from inside Claude Code.
+
+### [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent)
+> is a set of Claude Code skills that take a founder from idea to a live Claude Managed Agent, and the README calls it an unmaintained reference implementation.
+
+### [phuryn/mini-harness](https://github.com/phuryn/mini-harness)
+> is a teaching agent harness with a Python core of about 1,400 lines, plus permissions, skills, MCP and ACP.
+
+### [harbor-framework/terminal-bench](https://github.com/harbor-framework/terminal-bench)
+> is the Terminal-Bench benchmark for agents doing terminal work.
+
+### [facebookresearch/Mini-Frontier-Lab](https://github.com/facebookresearch/Mini-Frontier-Lab)
+> is Meta's benchmark of LLM training work for agents, asking whether they can automate AI research and train language models from scratch.
+
+### [mvplab-ai/agentdream](https://github.com/mvplab-ai/agentdream)
+> is sleep-time memory consolidation that "dreams" over any agent's memories.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

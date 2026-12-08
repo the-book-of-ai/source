@@ -27,6 +27,21 @@ Reusable microlabs and shared snippets use Quarto `{{< include >}}` shortcodes s
 - docs/ — Generated site output (do not edit directly).
 - glossary.yml — Generated glossary (do not edit directly). Maintained in appendices/glossary.qmd.
 
+## Graphs (using Mermaid)
+
+```{mermaid}
+%%| file: ../assets/diagrams/shared/agentic-engineering-stack.mmd
+%%| label: fig-agentic-stack
+%%| fig-cap: "The agentic engineering stack."
+```
+
+## Glossary technical reference
+
+Examples of how to link to glossary terms in the text:
+
+```text
+[{{< glossary "(AI) Artificial Intelligence" display="AI" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#ai-artificial-intelligence)
+```
 
 ## History
 

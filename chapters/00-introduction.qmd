@@ -86,3 +86,8 @@ This book focuses on [{{< glossary "Agentic Engineer" popup="hover" >}}](https:/
 Use this book as a living toolkit: consult the chapters for practical
 orientation, and follow the linked source materials and quarterly snapshots as
 the landscape changes.
+
+<!-- Regenerate from the project root after editing the Mermaid source:
+npx --yes @mermaid-js/mermaid-cli@12.2.0 -i assets/diagrams/shared/agentic-engineering-stack.mmd -o assets/diagrams/shared/agentic-engineering-stack.svg -b "#002b36"
+-->
+![The agentic engineering stack.](../assets/diagrams/shared/agentic-engineering-stack.svg){#fig-agentic-stack fig-alt="Swimlanes show the application, agent runtime and memory, tools, governance, model serving, and infrastructure layers, with connections between their components."}

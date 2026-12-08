@@ -91,13 +91,6 @@ The framework is there, but the content is still being written. The book is a wo
 | final       | Considered done (may still get minor tweaks) | Chapter is solid                   |
 | active      | Currently being worked on                    | Highlight current focus            |
 
-## Glossary technical reference
-
-Examples of how to link to glossary terms in the text:
-
-```text
-[{{< glossary "(AI) Artificial Intelligence" display="AI" popup="hover" >}}](https://the-book-of-ai.github.io/source/appendices/glossary.html#ai-artificial-intelligence)
-```
 
 ## Work with the source
 

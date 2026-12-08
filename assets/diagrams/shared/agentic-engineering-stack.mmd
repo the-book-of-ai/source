@@ -1,0 +1,67 @@
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#002b36', 'primaryColor': '#073642', 'primaryTextColor': '#93a1a1', 'primaryBorderColor': '#586e75', 'lineColor': '#839496', 'secondaryColor': '#073642', 'tertiaryColor': '#002b36'}}}%%
+swimlane-beta LR
+    subgraph AppLayer [Application Layer]
+        App["Agent Application<br/>(UI, API, Workflows, Triggers)"]:::blue
+    end
+
+    subgraph CoreLayer [Agent Runtime & Memory]
+        Harness["Agent Harness<br/>(Control Loop, Planning, State Machine)"]:::cyan
+        Memory["Agent-Memory<br/>(Short-Term Context, Episodic, Vector Store)"]:::cyan
+    end
+
+    subgraph ToolLayer [MCP & Tooling Layer]
+        Tools["Agent-MCP-Toolset<br/>(MCP Servers, APIs, Connectors)"]:::green
+    end
+
+    subgraph SecurityLayer [Cross-Cutting Governance]
+        Security["Agent Security<br/>(Guardrails, Auth/IAM, Prompt Defense, Policy)"]:::red
+    end
+
+    subgraph ModelLayer [Model & Serving Layer]
+        Inference["Inference Engine<br/>(vLLM, SGLang, TensorRT-LLM, KV Cache)"]:::violet
+        LLM["LLM Model<br/>(Base Weights, Fine-Tunes, LoRA Adapters)"]:::violet
+    end
+
+    subgraph InfraLayer [Infrastructure Layer]
+        Hardware["Hardware<br/>(GPUs, TPUs, Interconnects, Compute Nodes)"]:::yellow
+    end
+
+    App --> Harness
+    Harness <--> Tools
+    Harness <--> Memory
+    Harness --> Inference
+    Inference --> LLM
+    LLM --> Hardware
+
+    Security -.-> App
+    Security -.-> Harness
+    Security -.-> Tools
+    Security -.-> Memory
+
+    %% Lane header styles
+    style AppLayer font-size:16px,font-weight:bold,color:#859900
+    style CoreLayer font-size:16px,font-weight:bold,color:#859900
+    style ToolLayer font-size:16px,font-weight:bold,color:#859900
+    style SecurityLayer font-size:16px,font-weight:bold,color:#859900
+    style ModelLayer font-size:16px,font-weight:bold,color:#859900
+    style InfraLayer font-size:16px,font-weight:bold,color:#859900
+
+    %% Solarized Accents
+    classDef yellow fill:#073642,stroke:#b58900,color:#fdf6e3,stroke-width:2px
+    classDef orange fill:#073642,stroke:#cb4b16,color:#fdf6e3,stroke-width:2px
+    classDef red fill:#073642,stroke:#dc322f,color:#fdf6e3,stroke-width:2px
+    classDef magenta fill:#073642,stroke:#d33682,color:#fdf6e3,stroke-width:2px
+    classDef violet fill:#073642,stroke:#6c71c4,color:#fdf6e3,stroke-width:2px
+    classDef blue fill:#073642,stroke:#268bd2,color:#fdf6e3,stroke-width:2px
+    classDef cyan fill:#073642,stroke:#2aa198,color:#fdf6e3,stroke-width:2px
+    classDef green fill:#073642,stroke:#859900,color:#fdf6e3,stroke-width:2px
+
+    %% Solarized Base Tones
+    classDef base03 fill:#002b36,stroke:#586e75,color:#93a1a1,stroke-width:2px
+    classDef base02 fill:#073642,stroke:#586e75,color:#93a1a1,stroke-width:2px
+    classDef base01 fill:#586e75,stroke:#839496,color:#fdf6e3,stroke-width:2px
+    classDef base00 fill:#657b83,stroke:#93a1a1,color:#fdf6e3,stroke-width:2px
+    classDef base0 fill:#839496,stroke:#073642,color:#002b36,stroke-width:2px
+    classDef base1 fill:#93a1a1,stroke:#073642,color:#002b36,stroke-width:2px
+    classDef base2 fill:#eee8d5,stroke:#586e75,color:#073642,stroke-width:2px
+    classDef base3 fill:#fdf6e3,stroke:#586e75,color:#073642,stroke-width:2px

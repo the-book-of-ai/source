@@ -3638,12 +3638,12 @@
     },
     {
       "name": "Social Accounts to Follow",
-      "count": 916,
+      "count": 917,
       "items": [],
       "subsections": [
         {
           "name": "X",
-          "count": 755,
+          "count": 756,
           "items": [
             {
               "name": "@jason",
@@ -4309,6 +4309,11 @@
               "name": "Cerebras",
               "url": "https://x.com/cerebras",
               "description": "@cerebras — official account of Cerebras Systems, maker of wafer-scale AI chips for large model training and inference."
+            },
+            {
+              "name": "Cerebral Coding",
+              "url": "https://x.com/CerebralCoding_",
+              "description": "@CerebralCoding_ — developer account; see its [GitHub profile](https://github.com/CerebralCoding)."
             },
             {
               "name": "Chad Jones",

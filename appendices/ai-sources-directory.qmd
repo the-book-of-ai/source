@@ -741,9 +741,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [AlphaXiv Trending](https://alphaxiv.org): Trending arXiv research surfaced for fast monitoring of academic AI momentum.
 - [HuggingFace Daily Papers](https://huggingface.co): Daily paper feed from Hugging Face highlighting current ML research.
 
-## Social Accounts to Follow (916)
+## Social Accounts to Follow (917)
 
-### X (755)
+### X (756)
 
 - [\@jason](https://x.com/Jason): \@Jason — Jason Calacanis, investor and host of This Week in AI, covers AI founders and trends.
 - [\@levelsio](https://x.com/levelsio): \@levelsio — indie hacker building AI products (PhotoAI, InteriorAI), shares building-in-public AI and startup insight.
@@ -878,6 +878,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Carlos E. Perez](https://x.com/IntuitMachine): \@IntuitMachine — Carlos E. Perez, author writing on deep learning theory and AI cognition.
 - [Cat Wu](https://x.com/_catwu): Anthropic Claude Code product and engineering voice tracked for AI coding, agents, and developer workflow signal.
 - [Cerebras](https://x.com/cerebras): \@cerebras — official account of Cerebras Systems, maker of wafer-scale AI chips for large model training and inference.
+- [Cerebral Coding](https://x.com/CerebralCoding_): \@CerebralCoding_ — developer account; see its [GitHub profile](https://github.com/CerebralCoding).
 - [Chad Jones](https://x.com/ChadJonesEcon): \@ChadJonesEcon — Stanford economist researching AI's impact on economic growth.
 - [Chamath Palihapitiya](https://x.com/chamath): \@chamath — Chamath Palihapitiya, VC and All-In Podcast host, frequent AI industry commentary.
 - [Charles Liang](https://x.com/charlesliang): \@charlesliang — CEO of Supermicro, builds AI infrastructure and server hardware.

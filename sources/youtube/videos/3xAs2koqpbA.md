@@ -5,7 +5,7 @@ channel: "Kai"
 speaker: null
 published: 2026-12-02
 url: "https://www.youtube.com/watch?v=3xAs2koqpbA"
-duration: "PT28M19S"
+duration: "PT28M10S"
 topics:
   - recursive self-improvement
   - ai research automation

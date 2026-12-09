@@ -5,7 +5,7 @@ channel: "Kai"
 speaker: null
 published: 2026-12-03
 url: "https://www.youtube.com/watch?v=8ujjkGw97JY"
-duration: "PT26M23S"
+duration: "PT27M19S"
 topics:
   - local ai security
   - gguf

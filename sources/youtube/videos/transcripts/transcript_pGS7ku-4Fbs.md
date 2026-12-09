@@ -1,0 +1,45 @@
+---
+title: "Claude Code Loop Explained | Loop VS Prompts"
+channel: "Kai"
+channel_id: "UCgUfJoPtkt7-RiiuYh4vmGA"
+published: 2026-07-08
+url: "https://www.youtube.com/watch?v=pGS7ku-4Fbs"
+language: en
+caption_source: auto
+method: yt-dlp
+---
+
+**Claude Code Loop Explained | Loop VS Prompts**
+(by Kai — full transcript)
+
+[00:03] Every prompt you've ever sent to Claude code started a loop. You just weren't the one in control of it. Claude gathered context, took action, checked its work, and handed something back it believed was done. You reviewed it. You wrote the next prompt. You were the loop, the human running the cycle manually, turn every single time. Anthropic published a post on June 30th, 2026 that changes that. It's called Getting Started with Loops written by Delba Deala and Michael Segner from the Claude Code team. And the concept buried in it will either sound obvious or completely reframe how you use this tool depending on how you've been thinking about it. By the end of this video, you'll know exactly what a loop is and
+
+[00:51] how the Claude Code team defines it. the four loop types and which one is right for which task. What skill.md actually does inside a loop and why it matters more than the prompt and the one failure mode the docs mention politely that will eat your token budget if you ignore it. Start with the definition because it's sharper than it sounds. The Claude Code team defines loops as agents repeating cycles of work until a stop condition is met. two parts, repeating cycles of work and a stop condition.
+
+[01:27] That second part is the one nobody talks about. Every loop has to end somehow. Either Claude decides the task is done or you define what done looks like before it starts or a timer fires or an external event triggers it. The stop condition is not an afterthought. It is the architecture. Get it wrong and you don't get a failed loop. You get a loop that keeps running, burning tokens and producing output nobody asked for. There are four loop types. Each one answers the same question differently. Who decides when to stop? The first is what you've been doing the whole time.
+
+[02:07] Turnbased, triggered by your prompt, stopped when Claude judges the task is complete or needs your input. Best for shorter tasks, one-off work, anything where you're still figuring out what you want. Claude reads your code, makes the edit, runs the tests, and hands back something it believes works. The word believes is the problem. Claude's judgment on whether something is done is probabilistic. It can be confidently wrong, and you have no visibility into what checks it ran before declaring victory. The fix is a skill.md file. And this is the part the marketing around claude code almost never explains properly. A skill.md is not a prompt. It is a verification protocol. It encodes
+
+[02:55] what human review actually looks like into a format Claude can execute autonomously. The official example from the post is for UI changes, and it's worth reading carefully. Notice what that skill does. It defines the exact sequence Claude has to execute before it's allowed to say it's done, not describe what it did, actually do it and measure it. The more quantitative the checks, the harder it is for Claude to fake a pass. This is the difference between an agent that reports success and an agent that proves it. The second loop type is goalbased and this is where Claude Code crossed into genuinely new territory triggered manually stopped when the goal is achieved or a turn cap is hit. Best for tasks with verifiable
+
+[03:43] exit criteria. The primitive is /goal. The way it works is important. When you define a success condition, Claude doesn't get to decide when it's good enough. Each time it tries to stop, an evaluator model runs your condition and sends it back to work. If the condition isn't met, it keeps going until it passes or hits the cap you set. That one line contains three things. The task, the measurable success condition, and an explicit ceiling on how many attempts Claude gets. The turn cap is not optional. It's the safety valve. Without it, a goal-based loop on a hard problem runs until your credits run out. The docs are direct on what makes a goal condition work. Deterministic criteria, a lighthouse score, a number of tests
+
+[04:31] passing, clearing a specific threshold, fuzzy success conditions like make the UI look better, hand the judgment back to Claude, which is what you were trying to avoid in the first place. The third is timebased. Two primitives /loop and /schedule triggered on an interval stopped when you cancel it or the underlying work resolves. The PR merges, the queue empties. /loop runs on your machine. Turn off the computer, the loop stops. /schedule moves it to the cloud, which means it runs while you sleep, while you're in meetings, while you're not watching. That last part is both the appeal and the risk. The post frames timebased loops as the right tool for two scenarios. Recurring work where the task stays the same and only the
+
+[05:21] inputs change summarizing Slack every morning. And work that depends on external systems where polling on an interval is the simplest way to react to what changed. A PR waiting on code review or CI. Both of those cases have something in common. The trigger is external and the work is well specified enough that you don't need to be in the room. The fourth is proactive. No human in real time. Triggered by an event or schedule. Stopped when each individual task meets its goal. The routine itself runs until you turn it off. Best for recurring streams of well-defined work, bug triage, issue handling, dependency upgrades, migration pipelines. The example the Claude code team published is dense enough to unpack line by line.
+
+[06:11] Four things happening in that one prompt. A schedule trigger every hour. A goal condition. Every report in this run handled. Dynamic workflows spawning parallel work trees to explore three solutions simultaneously. And a judge agent running adversarial review on the output before it ships. That last piece, the adversarial reviewer, is the agentic engineering pattern the anthropic team has been advocating for since 2025. A second agent with fresh context, no exposure to the reasoning the first agent used, evaluating the output independently. The docs put it plainly, "A reviewer with fresh context is less biased and not influenced by the main agents reasoning." Now, the part the
+
+[07:00] post mentions politely that will cost you money if you treat it as a footnote. Token management. Dynamic workflows can spawn hundreds of agents. The post says this directly and then says to pilot on a smaller slice of the work first. That is not a casual suggestion. It is the voice of experience. An agent swarm that works at 10 tasks will not linearly scale to 500 tasks without exploding the budget and the error rate along with it.
+
+[07:28] The /usage command breaks down recent spend by skills, subagents, and MCPs. /goal with no arguments shows current turn count and token usage midrun. /workflows shows each agents token usage and lets you kill a runaway agent before it finishes spending. These are not power user features. They are the controls you run with your hand on at all times when proactive loops are active. The other management pattern the docs recommend is using cheaper models for the grunt work and saving the capable model for judgment calls. A proactive loop that runs every hour on incoming bug reports does not need opus evaluating every ticket. It needs a fast model triaging and a capable model reviewing the fix.
+
+[08:17] Matching model to task is the variable that separates a loop with a sensible operating cost from one that charges like a nightclub. Zoom out and what Anthropic published on June 30th is not a feature release. It's a mental model shift. Every developer using Claude code right now is operating in turnbased mode by default. You prompt Claude works. You check, you reprompt, you are the loop.
+
+[08:44] That is fine for exploration. It is a bottleneck for everything else. The progression the post describes turnbased to goal-based to timebased to proactive is not a complexity ladder you climb for its own sake. It's a delegation ladder. Each step hands off one more piece of the decision-making to the system. First you hand off the check, then you hand off the stop condition, then you hand off the trigger, then you hand off the prompt itself. The question the Claude Code team leaves you with is the right one. Look at the work you already do.
+
+[09:21] Pick the task where you are the bottleneck. Then ask which piece you could hand off first. Can you write the verification check? That's your skill.md. Is the goal clear enough to measure? That's your /goal. Does the work arrive on a schedule? That's your /loop. Is the work recurring and well-defined? That's the whole stack. You have been the stop condition this entire time. Now you don't have to be.
+
+---
+
+Source: YouTube video by Kai (<https://www.youtube.com/watch?v=pGS7ku-4Fbs>). Transcript from yt-dlp (auto).

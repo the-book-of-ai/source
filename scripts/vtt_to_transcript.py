@@ -109,7 +109,7 @@ def dedupe_cues(cues: list[tuple[float, float, str]]) -> list[tuple[float, str]]
         words = text.split()
         if not words:
             continue
-        overlapping = previous_end is not None and start < previous_end
+        overlapping = previous_end is not None and start <= previous_end
         fresh = new_words(previous, words) if overlapping else words
         if fresh:
             pieces.append((start, " ".join(fresh)))

@@ -8,7 +8,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 
 [Download JSON](ai-sources-directory.json){download="ai-sources-directory.json"}
 
-## Company & Lab Sources (212)
+## Company & Lab Sources (213)
 
 - [A16z](https://a16z.com): a16z's AI hub publishes essays, podcasts, and market analysis on the AI industry.
 - [a16z News](https://a16z.news): Curated blog source covering AI, software, startups, or technical product development.
@@ -131,6 +131,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Metedata](https://metedata.substack.com): Mete Polat's Metedata Digest newsletter analyzing AI product design, consumer AI tools and how AI reshapes software work.
 - [Metr](https://metr.org): METR publishes research and evaluations on frontier AI model capabilities and autonomous risk.
 - [Metr Substack](https://metr.substack.com): METR's research newsletter on autonomous AI agent evaluation, capability benchmarks, and AI safety science.
+- [Mia AI Lab](https://mia-ai.net/): Independent lab publishing open-weight and frontier model comparisons, DGX Spark recipes, local AI benchmarks, and agentic workflows.
 - [Microsoft](https://microsoft.ai): Microsoft AI's official news page covers the company's AI product launches and research updates.
 - [Microsoft Official Blog](https://blogs.microsoft.com): Official Microsoft company blog with product, platform, and AI announcements.
 - [Microsoft Research AI](https://microsoft.com): Microsoft Research feed covering AI papers, labs, and technical work.
@@ -740,9 +741,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [AlphaXiv Trending](https://alphaxiv.org): Trending arXiv research surfaced for fast monitoring of academic AI momentum.
 - [HuggingFace Daily Papers](https://huggingface.co): Daily paper feed from Hugging Face highlighting current ML research.
 
-## Social Accounts to Follow (915)
+## Social Accounts to Follow (916)
 
-### X (754)
+### X (755)
 
 - [\@jason](https://x.com/Jason): \@Jason — Jason Calacanis, investor and host of This Week in AI, covers AI founders and trends.
 - [\@levelsio](https://x.com/levelsio): \@levelsio — indie hacker building AI products (PhotoAI, InteriorAI), shares building-in-public AI and startup insight.
@@ -1167,6 +1168,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Maziyar PANAHI](https://x.com/MaziyarPanahi): \@MaziyarPanahi — ML engineer, active in open-source LLM quantization and fine-tuning community.
 - [Meituan LongCat](https://x.com/Meituan_LongCat): \@Meituan_LongCat — official account for Meituan's LongCat AI model family, shares releases and benchmarks.
 - [METR](https://x.com/METR_Evals): \@METR_Evals — METR, research org focused on rigorous frontier AI model evaluations.
+- [Mia](https://x.com/MiaAI_lab): \@MiaAI_lab — builds and benchmarks open-weight and frontier models locally, including DGX Spark recipes and agentic workflows ([website](https://mia-ai.net/)).
 - [Michael Mignano](https://x.com/mignano): \@mignano — a16z partner, former Spotify exec, writes on AI products and consumer tech.
 - [Michael Truell](https://x.com/mntruell): \@mntruell — Michael Truell, CEO/co-founder of Cursor (Anysphere), a leading AI coding tool.
 - [Michał Podlewski](https://x.com/trajektoriePL): \@trajektoriePL — Polish AI, ML, and robotics commentator, writes the Trajektorie newsletter.

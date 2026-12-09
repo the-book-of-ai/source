@@ -9,7 +9,7 @@
   "sections": [
     {
       "name": "Company & Lab Sources",
-      "count": 212,
+      "count": 213,
       "items": [
         {
           "name": "A16z",
@@ -615,6 +615,11 @@
           "name": "Metr Substack",
           "url": "https://metr.substack.com",
           "description": "METR's research newsletter on autonomous AI agent evaluation, capability benchmarks, and AI safety science."
+        },
+        {
+          "name": "Mia AI Lab",
+          "url": "https://mia-ai.net/",
+          "description": "Independent lab publishing open-weight and frontier model comparisons, DGX Spark recipes, local AI benchmarks, and agentic workflows."
         },
         {
           "name": "Microsoft",
@@ -3633,12 +3638,12 @@
     },
     {
       "name": "Social Accounts to Follow",
-      "count": 915,
+      "count": 916,
       "items": [],
       "subsections": [
         {
           "name": "X",
-          "count": 754,
+          "count": 755,
           "items": [
             {
               "name": "@jason",
@@ -5754,6 +5759,11 @@
               "name": "METR",
               "url": "https://x.com/METR_Evals",
               "description": "@METR_Evals — METR, research org focused on rigorous frontier AI model evaluations."
+            },
+            {
+              "name": "Mia",
+              "url": "https://x.com/MiaAI_lab",
+              "description": "@MiaAI_lab — builds and benchmarks open-weight and frontier models locally, including DGX Spark recipes and agentic workflows ([website](https://mia-ai.net/))."
             },
             {
               "name": "Michael Mignano",

@@ -1,5 +1,5 @@
 ---
-title: "Deepseek Harness: Not What You Think"
+title: "DeepSeek Harness: Not What You Think"
 channel: "Kai"
 channel_id: "UCgUfJoPtkt7-RiiuYh4vmGA"
 published: 2026-08-21
@@ -9,7 +9,7 @@ caption_source: auto
 method: yt-dlp
 ---
 
-**Deepseek Harness: Not What You Think**
+**DeepSeek Harness: Not What You Think**
 (by Kai — full transcript)
 
 [00:03] Okay, so real talk. Last week I spent 3 hours convincing myself that a Chinese AI lab had just built the most capable coding model on the planet. I had the benchmark open, I had the GitHub tab pinned, and then I actually read the footnote. One footnote, buried under a table. And that footnote changed everything I thought I knew about how AI benchmarks work, and honestly, it made me feel a little embarrassed about how I'd been reading leaderboards for the past 2 years. So today, we're talking about DeepSeek Harness. What it actually is, why it matters more than the model score everyone's been arguing about, and why there's a decent chance you've been misled by every benchmark table you've ever seen, including ones I've probably talked about on this channel. Let's get into it. First, what even is a harness?
@@ -50,7 +50,7 @@ method: yt-dlp
 
 [11:39] Now, the part I genuinely respect, and I want to be clear, this is earned, DeepSeek named the room in a footnote and then shipped the room. Alibaba, xAI, and others all published benchmark tables the same week, all self-run, all choosing their own comparison columns, and not one of them gave you the harness. Publishing the harness doesn't make the claim true. It makes it checkable. That's a real difference, and nobody else offered it. On top of that, 728 design notes in the repo are public, everyone required to have an alternatives considered section, and there are four written postmortems, including one where their own agent edited the web UI it was running inside, accidentally started a second dev server, checked that one instead of the original, declared success, and left the users' actual page blank. Then started a
 
-[12:29] third server. That's the kind of failure story companies usually delete. They published it. That matters. There's also a price update that shipped alongside the harness that almost nobody covered. The cash hit input price on V4 Pro went up roughly 12-fold the same afternoon. The cash discount shrank from 120x down to 30x. Peak pricing hours are Chinese business hours. The free harness and the dramatically more expensive cash pricing shipped 90 minutes apart. And the column that got most expensive is exactly the column agentic workloads live in because agents replay the same prefix constantly. The free thing and the expensive thing arrived together. Worth knowing. Here's my practical take after spending way too long in this repo and way too much time rereading that benchmark leaderboard. Don't wire
+[12:29] third server. That's the kind of failure story companies usually delete. They published it. That matters. There's also a price update that shipped alongside the harness that almost nobody covered. The cache hit input price on V4 Pro went up roughly 12-fold the same afternoon. The cache discount shrank from 120x down to 30x. Peak pricing hours are Chinese business hours. The free harness and the dramatically more expensive cash pricing shipped 90 minutes apart. And the column that got most expensive is exactly the column agentic workloads live in because agents replay the same prefix constantly. The free thing and the expensive thing arrived together. Worth knowing. Here's my practical take after spending way too long in this repo and way too much time rereading that benchmark leaderboard. Don't wire
 
 [13:17] production automation to a release candidate with no issues tab. That's just not a place to put anything you care about. But do run minimal mode against a real task you actually have because for the first time you can check a vendor's agentic benchmark score with the vendor's own rig. That's genuinely new. If you install both the Claude code and Codex sub-agent bundles, you're adding about 250 megabytes of your competitor's tooling to your system. Not a big deal, but know it's there. And whatever you use, go read that design note about the append-only log. The discipline in it is free. It applies to anything you build on any model. And it's probably the most transferable idea in the whole repo. The one signal I'm actually watching, a DeepSeek row appearing on the public terminal bench leaderboard submitted by someone who
 

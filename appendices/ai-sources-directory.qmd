@@ -745,8 +745,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 
 ### X (756)
 
-- [\@jason](https://x.com/Jason): \@Jason — Jason Calacanis, investor and host of This Week in AI, covers AI founders and trends.
-- [\@levelsio](https://x.com/levelsio): \@levelsio — indie hacker building AI products (PhotoAI, InteriorAI), shares building-in-public AI and startup insight.
+- [0xSero](https://x.com/0xSero): \@0xSero — developer behind a hardware-aware local AI registry and inference recipes.
 - [a16z](https://x.com/a16z): \@a16z — Andreessen Horowitz, major VC firm with a heavy AI investment thesis and commentary.
 - [Aadit Sheth](https://x.com/aaditsh): X account tracked for AI commentary, launches, and technical signal.
 - [Aakash Gupta](https://x.com/aakashgupta): \@aakashgupta — widely-followed product-management voice covering AI product strategy and AI-PM career content.
@@ -783,6 +782,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Alex Veremeyenko](https://x.com/alex_verem): \@alex_verem — Alex Veremeyenko, curates open-source and applied AI research with wide following.
 - [Alex Wiltschko](https://x.com/awiltschko): \@awiltschko — CEO of Osmo, ex-Google Brain researcher, AI for digitizing the sense of smell.
 - [Alex Zhavoronkov, PhD (aka Aleksandrs Zavoronkovs)](https://x.com/biogerontology): \@biogerontology — CEO of Insilico Medicine, AI drug discovery and longevity research.
+- [Alex Ziskind](https://x.com/digitalix): \@digitalix — software engineer and video creator covering developer hardware, local AI, and tech experiments.
 - [Alex 🧩 Scaling Video GenAI](https://x.com/alexmashrabov): \@alexmashrabov — Alex, focused on scaling video generative AI, posts on video-gen model progress.
 - [Alexander Koch](https://x.com/alexkoch_ai): \@alexkoch_ai — founder of Tau Robotics, shares AI robot-arm training and humanoid robotics work.
 - [Alexander Panfilov](https://x.com/kotekjedi_ml): \@kotekjedi_ml — ML researcher.
@@ -800,6 +800,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Amjad Masad](https://x.com/amasad): Replit CEO tracked for agentic coding, AI developer tools, and builder ecosystem commentary.
 - [anand iyer](https://x.com/ai): \@ai — Anand Iyer, founder of Canonical and Lightspeed venture partner, discusses open-source AI.
 - [Anatoli Kopadze](https://x.com/AnatoliKopadze): \@AnatoliKopadze — posts frequently on AI agents, Claude Code, and AI-driven productivity strategies.
+- [Anders](https://x.com/andersjw_): \@andersjw_ — builds models for DGX Spark and contributes to open-source AI projects including TensorFold and Hermes.
 - [Andon Labs](https://x.com/andonlabs): \@andonlabs — Andon Labs, AI safety and evals startup known for agentic model benchmarks like Vending-Bench.
 - [Andrej Karpathy](https://x.com/karpathy): Andrej Karpathy's account, tracked for model intuition, coding, and research commentary.
 - [Andrew Carr 🤸](https://x.com/andrew_n_carr): \@andrew_n_carr — AI/ML researcher known for RL, generative modeling, and open research posts.
@@ -823,6 +824,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Arthur Mensch](https://x.com/arthurmensch): \@arthurmensch — Arthur Mensch, CEO and co-founder of Mistral AI.
 - [Artificial Analysis](https://x.com/ArtificialAnlys): \@ArtificialAnlys — Artificial Analysis, widely cited independent AI model benchmarking and analysis account.
 - [Arvind Narayanan](https://x.com/random_walker): \@random_walker — Arvind Narayanan, Princeton CS professor, AI research and critique (AI Snake Oil).
+- [Ash Hart](https://x.com/ashxhart): \@ashxhart — builds TensorFold and shares local AI inference experiments.
 - [Ashish Kushwaha](https://x.com/ashishllm): \@ashishllm — Generative AI engineer/consultant, posts on RAG and AI engineering practice.
 - [Ashpreet Bedi](https://x.com/ashpreetbedi): \@ashpreetbedi — Creator of Agno (Phidata), an AI agent framework.
 - [AshutoshShrivastava](https://x.com/ai_for_success): \@ai_for_success — widely-followed AI news curator covering model releases and industry developments daily.
@@ -858,6 +860,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [bilal 🔶](https://x.com/bilalchughtai_): \@bilalchughtai_ — Bilal Chughtai, ex-DeepMind AGI safety researcher, now at BlueDot Impact.
 - [Bindu Reddy](https://x.com/bindureddy): \@bindureddy — Abacus.AI CEO, frequent commentary on LLMs and AI industry developments.
 - [Black Forest Labs](https://x.com/bfl_ai): \@bfl_ai — Black Forest Labs, AI image-generation lab behind the FLUX model family.
+- [Blackfrost](https://x.com/Blackfrost_AI): \@Blackfrost_AI — develops open-weight cybersecurity models and tools for defensive analysis.
 - [Bland](https://x.com/usebland): \@usebland — Bland AI, voice AI agent platform for phone calls.
 - [Bo Wang](https://x.com/BoWang87): \@BoWang87 — ML researcher (Vector Institute/UHN) focused on biomedical and genomics AI models.
 - [Bojan Tunguz](https://x.com/tunguz): \@tunguz — Bojan Tunguz, ex-NVIDIA ML engineer & Kaggle Grandmaster, AI/ML industry commentary.
@@ -877,8 +880,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Carlo Edoardo Ferraris](https://x.com/carloAI): \@carloAI — Carlo Edoardo Ferraris, building hardware interfaces for AI agents at Natura.
 - [Carlos E. Perez](https://x.com/IntuitMachine): \@IntuitMachine — Carlos E. Perez, author writing on deep learning theory and AI cognition.
 - [Cat Wu](https://x.com/_catwu): Anthropic Claude Code product and engineering voice tracked for AI coding, agents, and developer workflow signal.
-- [Cerebras](https://x.com/cerebras): \@cerebras — official account of Cerebras Systems, maker of wafer-scale AI chips for large model training and inference.
 - [Cerebral Coding](https://x.com/CerebralCoding_): \@CerebralCoding_ — developer account; see its [GitHub profile](https://github.com/CerebralCoding).
+- [Cerebras](https://x.com/cerebras): \@cerebras — official account of Cerebras Systems, maker of wafer-scale AI chips for large model training and inference.
+- [Chad Hurley](https://x.com/volatilemarkts): \@volatilemarkts — shares interests in financial markets, AI modeling, and persistent-memory agents.
 - [Chad Jones](https://x.com/ChadJonesEcon): \@ChadJonesEcon — Stanford economist researching AI's impact on economic growth.
 - [Chamath Palihapitiya](https://x.com/chamath): \@chamath — Chamath Palihapitiya, VC and All-In Podcast host, frequent AI industry commentary.
 - [Charles Liang](https://x.com/charlesliang): \@charlesliang — CEO of Supermicro, builds AI infrastructure and server hardware.
@@ -895,6 +899,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Christian Miele](https://x.com/christianmiele): \@christianmiele — Christian Miele, Headline VC General Partner backing European AI/deep-tech startups (incl. Mistral AI).
 - [christina](https://x.com/luoluo_ai): \@luoluo_ai — MIT student and xAI Grok reasoning team contributor, focus on multimodal AI reasoning.
 - [Chubby♨️](https://x.com/kimmonismus): \@kimmonismus (Chubby) — widely-followed account tracking frontier AI model releases and research.
+- [Ciru](https://x.com/ciruai): \@ciruai — shares work on efficient inference, agent behavior, model evaluation, and local AI models.
 - [Clara Bennett](https://x.com/CodeswithClara): \@CodeswithClara — Clara Bennett, AI & tech educator, focus on AI tool reviews and no-code workflows.
 - [Claude](https://x.com/claudeai): Official Claude account monitored for product updates, feature launches, and Claude ecosystem signal.
 - [ClaudeDevs](https://x.com/ClaudeDevs): \@ClaudeDevs — community account for Claude developers sharing agent-building tips and use cases.
@@ -910,6 +915,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Cristóbal Valenzuela](https://x.com/c_valenzuelab): \@c_valenzuelab — Cristóbal Valenzuela, co-founder/CEO of Runway, a leading generative AI company.
 - [Cursor](https://x.com/cursor_ai): \@cursor_ai — Cursor, official account for the AI-powered code editor, focus on AI coding tools.
 - [Curtis G. Northcutt](https://x.com/cgnorthcutt): \@cgnorthcutt — MIT PhD, co-founder/CEO of Cleanlab, data-centric AI quality tools.
+- [Dahuang](https://x.com/realchendahuang): \@realchendahuang — AI co-founder and independent builder sharing product insights.
 - [Daily Dose of Data Science](https://x.com/DailyDoseOfDS_): \@DailyDoseOfDS_ — Daily Dose of Data Science, focus on practical machine learning and AI content.
 - [DAIR.AI](https://x.com/dair_ai): \@dair_ai — DAIR.AI, well-known AI research and education account behind a widely read ML/NLP newsletter.
 - [Dan Hendrycks](https://x.com/hendrycks): \@hendrycks — Director of the Center for AI Safety, leading AI safety and alignment researcher.
@@ -965,6 +971,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Eliezer Yudkowsky ⏹️](https://x.com/ESYudkowsky): \@ESYudkowsky — Eliezer Yudkowsky, prominent AI safety researcher and rationalist thinker.
 - [Elon Musk](https://x.com/elonmusk): \@elonmusk — founder of xAI/Grok, a major AI lab, occasionally posts on AI development.
 - [Elorian AI](https://x.com/ElorianAI): \@ElorianAI — funded multimodal reasoning AI lab building visual-AGI foundation models (Glimpse).
+- [Elshayib](https://x.com/Elshayib): \@Elshayib — profile does not specify a focus.
 - [elvis](https://x.com/omarsar0): X account tracked for AI commentary, launches, and technical signal.
 - [Emad](https://x.com/EMostaque): \@EMostaque — former Stability AI CEO, prominent generative AI industry commentator.
 - [engineer cat 🐈](https://x.com/MLCatttt): \@MLCatttt — Co-founder of Banbury Road, multi-agent AI research lab, posts AI research updates.
@@ -1029,6 +1036,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Gregory M. Kurtzer](https://x.com/gmkurtzer): \@gmkurtzer — Gregory Kurtzer, CEO of Ctrl IQ, founder of Rocky Linux/Apptainer, posts on AI/HPC infrastructure and open foundation models.
 - [Grok](https://x.com/grok): \@grok — Official account for Grok, xAI's AI chatbot.
 - [Guillermo Rauch](https://x.com/rauchg): Vercel CEO tracked for AI application infrastructure, web development, security, and product platform signal.
+- [Gustav RLo](https://x.com/gustavrlo): \@gustavrlo — 3D and VFX artist, pipeline developer, and AI enthusiast.
 - [Hamid Maei](https://x.com/HamidMaei): \@HamidMaei — ML/reinforcement-learning researcher, ex-Snorkel AI, shares AI research commentary.
 - [Han Xiao ✈️ ICML 2026](https://x.com/hxiao): \@hxiao — CEO of Jina AI, builds open-source search and embedding infrastructure, shares AI engineering insight.
 - [hardmaru](https://x.com/hardmaru): \@hardmaru — David Ha, Sakana AI co-founder, widely-followed AI research commentary.
@@ -1041,6 +1049,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [HeyPCB](https://x.com/heypcbai): \@heypcbai — AI-powered PCB design platform, posts product and hardware collaboration updates.
 - [Hieu Pham](https://x.com/hyhieu226): \@hyhieu226 — AI researcher (ex-Google Brain), co-author of AutoAugment, ENAS and other ML papers.
 - [Higgsfield AI 🧩](https://x.com/higgsfield): \@higgsfield — Higgsfield AI, AI-powered video/image generation platform.
+- [Hikari](https://x.com/Hikari_07_jp): \@Hikari_07_jp — shares local LLM experiments and inference optimization, including CUDA kernels.
 - [How To Prompt](https://x.com/HowToPrompt__): \@HowToPrompt__ — AI education account covering prompt engineering and practical AI tool breakdowns.
 - [Hugging Face](https://x.com/huggingface): \@huggingface — leading open-source AI/ML model hub and platform.
 - [Hugging Models](https://x.com/HuggingModels): \@HuggingModels — Curates and explains open-source AI models.
@@ -1065,8 +1074,11 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [James Zou](https://x.com/james_y_zou): \@james_y_zou — Stanford professor, prominent AI/ML researcher (biomedical ML, foundation models).
 - [Jamie Simon](https://x.com/learning_mech): \@learning_mech — Deep learning theory researcher.
 - [jasmine sun](https://x.com/jasminewsun): \@jasminewsun — writer covering AI industry, policy, and tech culture.
+- [jason](https://x.com/Jason): \@Jason — Jason Calacanis, investor and host of This Week in AI, covers AI founders and trends.
 - [Jason Zhou](https://x.com/jasonzhou1993): \@jasonzhou1993 — AI YouTuber (AI Jason) making practical tutorials on AI agents, tools, and workflows.
+- [Javier Bits](https://x.com/javierbits): \@javierbits — builds local AI and security tools and shares model benchmarks and serving recipes.
 - [Jay](https://x.com/jayair): \@jayair — CEO of Anomaly, maker of the opencode AI coding agent.
+- [Jean-Claude](https://x.com/jauneclaude): \@jauneclaude — has examined metadata collection in AI coding tools.
 - [Jeff Dean](https://x.com/JeffDean): \@JeffDean — Google Chief Scientist, updates on Google AI research and infrastructure.
 - [Jeffrey Emanuel](https://x.com/doodlestein): \@doodlestein — Jeffrey Emanuel, AI commentator known for deep-dive analyses on AI economics and labs.
 - [Jeffrey Ladish](https://x.com/JeffLadish): \@JeffLadish — AI safety researcher at Palisade Research, focuses on AI risk, security, and misuse evaluations.
@@ -1078,6 +1090,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Jim Liu](https://x.com/jiahanjimliu): \@jiahanjimliu — Jim Liu, analysis on AI infrastructure spend, compute, and open-source models.
 - [jinjingliang](https://x.com/JinjingLiang): \@JinjingLiang — Jinjing Liang, ex-Google/YC engineer building open-source AI dev tooling (Orca), posts on AI-assisted engineering.
 - [Jino Rohit](https://x.com/jino_rohit): \@jino_rohit — ML engineer sharing LLM systems/inference optimization work.
+- [JJ Eaton](https://x.com/jayleaton): \@jayleaton — shares local LLM recipes for DGX, RTX, Mac, and AMD hardware and contributes to TensorFold.
 - [Jochen Madler](https://x.com/jochenmadler): \@jochenmadler — Jochen Madler, founder of Sitefire, building marketing tools for the agentic AI web.
 - [Joe Benton](https://x.com/JoeJBenton): \@JoeJBenton — Anthropic alignment and safety researcher, works on AI model evaluations.
 - [Joe Lonsdale](https://x.com/JTLonsdale): \@JTLonsdale — Joe Lonsdale, 8VC founder/VC investing heavily in AI, posts on AI industrial policy and regulation.
@@ -1108,6 +1121,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Kevin Patrick Murphy](https://x.com/sirbayes): \@sirbayes — Google DeepMind researcher and author of the Probabilistic Machine Learning textbooks.
 - [Kevin Weil](https://x.com/kevinweil): OpenAI product leader tracked for frontier AI product direction, launches, and platform signal.
 - [Kevin Xu](https://x.com/kevinxu): \@kevinxu — Writes Interconnected newsletter covering China tech and AI developments.
+- [keys](https://x.com/u1tra_instinct): \@u1tra_instinct — publishes local model variants and experiments with inference.
 - [Khairallah AL-Awady](https://x.com/eng_khairallah1): \@eng_khairallah1 — angel investor covering AI and onchain research, shares AI tool and skill roundups.
 - [Kilo](https://x.com/kilocode): \@kilocode — official account for Kilo Code, an open-source AI coding agent and VS Code extension.
 - [Kimi Developers](https://x.com/KimiDevs): \@KimiDevs — official developer account for Kimi AI (Moonshot AI), shares model releases and technical updates.
@@ -1123,12 +1137,14 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Kush](https://x.com/kushbhuwalka): \@kushbhuwalka — Builds AI agent harnesses, shares coding-agent tooling commentary.
 - [Kyle Chan](https://x.com/kyleichan): \@kyleichan — Brookings research fellow, focus on China's AI and tech industrial policy.
 - [kyutai](https://x.com/kyutai_labs): \@kyutai_labs — Kyutai, open AI research lab focused on voice and multimodal models.
+- [Lasse](https://x.com/lasse_ai): \@lasse_ai — shares local AI benchmarks, quantization tests, and inference recipes for NVIDIA GPUs and DGX Spark.
 - [lauren](https://x.com/poteto): \@poteto — React compiler engineer (ex-Cursor, Meta), shares commentary on AI coding tools like Cursor/Claude Code.
 - [Lee Robinson](https://x.com/leerob): \@leerob — Lee Robinson, VP at Vercel, writes on AI coding tools and developer workflows.
 - [Lenny Rachitsky](https://x.com/lennysan): X account tracked for AI commentary, launches, and technical signal.
 - [leo 🐾](https://x.com/synthwavedd): \@synthwavedd — AI/tech commentator known for AI industry scoops.
 - [leonie](https://x.com/helloiamleonie): \@helloiamleonie — ML engineer/DevRel known for practical RAG, LLM, and ML-engineering explainers.
 - [Leonie](https://x.com/helloiamleonie): \@helloiamleonie — Leonie, AI/ML content creator, focus on RAG, vector databases, and applied AI.
+- [levelsio](https://x.com/levelsio): \@levelsio — indie hacker building AI products (PhotoAI, InteriorAI), shares building-in-public AI and startup insight.
 - [Lex Fridman](https://x.com/lexfridman): Lex Fridman's account tracked for interviews and AI conversation signal.
 - [Lian Lim | Dashboard & AI Automation Expert](https://x.com/dashboardlim): \@dashboardlim — Dashboard & AI automation expert sharing AI agent-building and automation workflow content.
 - [Lilian Weng](https://x.com/lilianweng): \@lilianweng — renowned AI safety researcher (ex-OpenAI VP of Research), major technical AI voice.
@@ -1149,6 +1165,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Manus](https://x.com/ManusAI): \@ManusAI — official account of Manus, an AI agent product.
 - [Maor Shlomo](https://x.com/MaorShlomo): \@MaorShlomo — founder of Base44, an AI app-building platform acquired by Wix.
 - [Marc Andreessen 🇺🇸](https://x.com/pmarca): \@pmarca — Marc Andreessen, a16z co-founder, extensive commentary on AI and tech policy.
+- [Marc Seal](https://x.com/Kurcide): \@Kurcide — founder of Aevonix and co-director of the AI Agency Lab, focuses on building and deploying open-source projects.
 - [Marco](https://x.com/maarcoofdezz): \@maarcoofdezz — AI builder posting tutorials on LLM engineering, agents, and generative video tools.
 - [Mark Ajzenstadt](https://x.com/mardehaym): \@mardehaym — Founder of Limestone HQ, focus on embedding AI engineers into enterprise teams.
 - [Mark Chen](https://x.com/markchen90): \@markchen90 — Mark Chen, Chief Research Officer at OpenAI, leading its research organization.
@@ -1177,6 +1194,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Midjourney](https://x.com/midjourney): \@midjourney — leading AI image-generation company and one of the most-followed AI product accounts.
 - [Mihail Eric](https://x.com/mihail_eric): \@mihail_eric — AI/ML writer and engineer covering conversational AI and LLM research.
 - [Mike Bradley](https://x.com/MikeBradleyAI): \@MikeBradleyAI — Mike Bradley, focus on GPU inference benchmarking and open-source AI model security.
+- [Mike Gannotti](https://x.com/MichaelGannotti): \@MichaelGannotti — shares AI model testing, local inference, and hardware experiments.
 - [Min Choi](https://x.com/minchoi): \@minchoi — popular AI content creator covering daily AI tool news and tutorials.
 - [Minh Nhat Nguyen 🦭](https://x.com/menhguin): \@menhguin — Minh Nhat Nguyen, AI agents builder (AIHubCentral) posting AI capability commentary.
 - [MiniMax (official)](https://x.com/MiniMax_AI): \@MiniMax_AI — official account of Chinese AI lab MiniMax, posting model releases and research updates.
@@ -1186,12 +1204,14 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Mistral AI](https://x.com/MistralAI): \@MistralAI — official account of Mistral AI, developer of open-weight frontier models.
 - [ModelScope](https://x.com/ModelScope2022): \@ModelScope2022 — Alibaba's ModelScope, open-source AI model hub and community.
 - [monokern](https://x.com/monokern): \@monokern — posts on AI coding tools and agent workflows (Claude Code, NotebookLM, AI productivity).
+- [Morrowmake](https://x.com/Morrowmake): \@Morrowmake — builds open quantization tools and formats, local inference stacks, and model serving recipes.
 - [Motionfly](https://x.com/Motionfly_co): \@Motionfly_co — AI video generator for product launch and app demo videos.
 - [Muratcan Koylan](https://x.com/koylanai): \@koylanai — Muratcan Koylan, context engineering researcher, focus on multi-agent AI systems.
 - [Mustafa Suleyman](https://x.com/mustafasuleyman): \@mustafasuleyman — CEO of Microsoft AI and DeepMind co-founder, AI policy and product commentary.
 - [Nabeel S. Qureshi](https://x.com/nabeelqu): \@nabeelqu — Nabeel Qureshi, tech essayist writing on AI progress, startups, and technology strategy.
 - [Nace AI](https://x.com/NaceAI): \@NaceAI — AI startup building small, task-specific decision models for enterprises.
 - [nader dabit](https://x.com/dabit3): \@dabit3 — Active commentator/builder on AI agents and dev tooling.
+- [Nader Khalil](https://x.com/NaderLikeLadder): \@NaderLikeLadder — NVIDIA developer technology director and Brev.dev co-founder, posts about AI agents and developer tools.
 - [Nat Friedman](https://x.com/natfriedman): \@natfriedman — Former GitHub CEO, prominent AI investor via AI Grant and NFDG.
 - [Natasha Jaques](https://x.com/natashajaques): \@natashajaques — AI researcher at University of Washington, focus on RL and human-AI interaction.
 - [Nathan Benaich](https://x.com/nathanbenaich): \@nathanbenaich — Nathan Benaich, Air Street Capital, co-author of the annual State of AI Report.
@@ -1199,6 +1219,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Nav Toor](https://x.com/heynavtoor): \@heynavtoor — Nav Toor, AI education creator sharing practical AI guides, prompts, and tool workflows.
 - [Neel Nanda](https://x.com/NeelNanda5): \@NeelNanda5 — DeepMind mechanistic interpretability researcher, writes on AI interpretability.
 - [Neil Chowdhury](https://x.com/ChowdhuryNeil): \@ChowdhuryNeil — Neil Chowdhury, AI safety researcher at Thinking Machines Lab, ex-OpenAI Preparedness.
+- [netrunner](https://x.com/plotarmordev): \@plotarmordev — engineer building with local AI, including The Grill, a tool for benchmarking model servers.
 - [Neuralink](https://x.com/neuralink): \@neuralink — Elon Musk's brain-computer interface company, AI-adjacent neurotech research.
 - [Nicholas Charriere](https://x.com/nichochar): \@nichochar — founder building an AI-powered website builder (Mocha), posts on AI dev tooling.
 - [Nick](https://x.com/nickcammarata): \@nickcammarata — Ex-OpenAI mechanistic interpretability researcher, now at Goodfire AI.
@@ -1207,9 +1228,11 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Nicolas Bustamante](https://x.com/nicbstme): \@nicbstme — AI product lead at Microsoft (ex-Fintool CEO), writes influential AI industry analysis.
 - [Niels Rogge](https://x.com/NielsRogge): \@NielsRogge — well-known HuggingFace/Transformers contributor and computer-vision ML researcher.
 - [NIK](https://x.com/ns123abc): \@ns123abc — NIK, closely-followed AI commentator covering OpenAI, Meta, Google, and xAI strategy.
+- [Niklas](https://x.com/niklaslenz_ai): \@niklaslenz_ai — compares local LLM, image, and video models across GPU and Apple hardware.
 - [Nina Schick](https://x.com/NinaDSchick): \@NinaDSchick — Nina Schick, author and speaker on generative AI and synthetic media.
 - [Ning](https://x.com/totheagi): \@totheagi — AI/AGI-focused commentary account.
 - [Noam Brown](https://x.com/polynoamial): \@polynoamial — OpenAI researcher behind the o-series reasoning models, technical AI voice.
+- [Norsyx](https://x.com/norsyx): \@norsyx — focuses on local AI.
 - [Nous Research](https://x.com/NousResearch): \@NousResearch — official account of Nous Research, open-source LLM research lab.
 - [NVIDIA](https://x.com/nvidia): \@nvidia — official NVIDIA account covering GPU and AI computing platform announcements.
 - [NVIDIA AI](https://x.com/NVIDIAAI): \@NVIDIAAI — official NVIDIA AI account covering GPU/AI platform announcements.
@@ -1245,6 +1268,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Paras Chopra](https://x.com/paraschopra): \@paraschopra — Paras Chopra, founder & AI thinker, focus on generative AI products and startup building.
 - [Pascal Bornet](https://x.com/pascal_bornet): \@pascal_bornet — AI/automation author and keynote speaker on intelligent agents and AI adoption.
 - [Pat Grady](https://x.com/gradypb): \@gradypb — Pat Grady, Sequoia Capital partner focused on AI investments and commentary.
+- [Patrick Moorhead](https://x.com/Picomoorhead): \@Picomoorhead — shares work on open-source models and local AI infrastructure using DGX Spark.
 - [Paul Couvert](https://x.com/itsPaulAi): \@itsPaulAi (Paul Couvert) — well-known AI news account covering daily model/product updates.
 - [Paul Graham](https://x.com/paulg): \@paulg — Paul Graham, Y Combinator co-founder and essayist, frequent commentary on startups and AI.
 - [Paul Klein IV](https://x.com/pk_iv): \@pk_iv — Paul Klein IV, CEO of Browserbase, focus on browser infrastructure for AI agents.
@@ -1258,6 +1282,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Peter Yang](https://x.com/petergyang): AI product writer and operator tracked for practical AI workflows, product strategy, and builder commentary.
 - [Peyman Milanfar](https://x.com/docmilanfar): \@docmilanfar — Peyman Milanfar, computational imaging and computer vision researcher at Google.
 - [PhAI Labs](https://x.com/PhAILabs): \@PhAILabs — AI lab building discovery foundation models and agents for scientific research.
+- [Phil Hauser](https://x.com/pjhauser1): \@pjhauser1 — AI engineer and Linux and open-source enthusiast.
 - [Phil Trubey](https://x.com/PTrubey): \@PTrubey — San Diego AI watcher analyzing robotics, neuromorphic computing, and AI research talks.
 - [Philip Johnston](https://x.com/PhilipJohnston): \@PhilipJohnston — Cofounder/CEO of Starcloud, focus on orbital data centers for AI compute.
 - [Philip Kiely](https://x.com/philipkiely): \@philipkiely — Baseten leader writing on AI model inference infrastructure and LLM deployment.
@@ -1312,6 +1337,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Sam Hogan 🇺🇸](https://x.com/samhogan): \@samhogan — CEO of Inference.net, focus on AI inference infrastructure.
 - [sam lessin 🏴‍☠️](https://x.com/lessin): \@lessin — Slow Ventures partner, former Facebook VP Product, writes on tech and AI trends.
 - [Sam Padilla](https://x.com/theSamPadilla): \@theSamPadilla — Co-founder of Eidon AI, works on applied AI and robotics data.
+- [Sam Wasserman](https://x.com/SamJWasserman): \@SamJWasserman — filmmaker and creative technologist creating open-source AI filmmaking tools.
 - [Samuel Marks](https://x.com/saprmarks): \@saprmarks — Samuel Marks, AI safety and interpretability researcher at Anthropic.
 - [Samuel Sokota](https://x.com/ssokota): \@ssokota — Samuel Sokota, AI researcher working on multi-agent reinforcement learning.
 - [Samuel Zeng](https://x.com/SamuelZengML): \@SamuelZengML — Machine learning researcher/engineer sharing ML research commentary.
@@ -1335,6 +1361,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Shield AI](https://x.com/shieldaitech): \@shieldaitech — Shield AI, defense technology company building autonomous AI systems.
 - [Shirin Ghaffary](https://x.com/shiringhaffary): \@shiringhaffary — Bloomberg journalist covering the AI industry and major labs.
 - [Shital Shah](https://x.com/sytelus): \@sytelus — Shital Shah, Microsoft Research engineer, focus on efficient LLM training and architecture search.
+- [Shoestring Lab](https://x.com/Shoestring_Lab): \@Shoestring_Lab — small-business builder who has shared an AI-assisted 3D game prototype.
 - [Sholto Douglas](https://x.com/_sholtodouglas): \@_sholtodouglas — AI researcher (Anthropic, ex-DeepMind/Physical Intelligence), deep technical AI commentary.
 - [Shruti](https://x.com/heyshrutimishra): \@heyshrutimishra — Shruti, AI and robotics content creator curating daily AI developments.
 - [Shubham Saboo](https://x.com/Saboo_Shubham_): \@Saboo_Shubham_ — Shubham Saboo, author on building LLM apps, focus on generative AI engineering content.
@@ -1380,6 +1407,8 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Tavus](https://x.com/tavus): \@tavus — Tavus, AI company building realistic video/avatar generation APIs.
 - [Teamily AI](https://x.com/Teamily_AI): \@Teamily_AI — Teamily AI, human+agent social platform where AI agents join team chats.
 - [Tech with Mak](https://x.com/techNmak): \@techNmak — AI/tech account covering ML system design and AI engineering career content.
+- [Tech2Wild](https://x.com/Tech2Wild): \@Tech2Wild — local AI lab exploring model serving, multi-GPU hardware, DGX Spark, and agents.
+- [TechMD](https://x.com/TechMDAI): \@TechMDAI — physician and AI enthusiast interested in medicine, immersive technologies, and brain-computer interfaces.
 - [Teknium (e/λ)](https://x.com/Teknium): \@Teknium — Nous Research co-founder, open-source LLM fine-tuning and model releases.
 - [Tencent AI](https://x.com/TencentAI_News): \@TencentAI_News — Tencent's AI lab account posting AI product and research updates.
 - [Tencent Hy](https://x.com/TencentHunyuan): \@TencentHunyuan — official account for Tencent's Hunyuan AI model family, shares releases and benchmarks.
@@ -1441,6 +1470,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Will Bryk](https://x.com/WilliamBryk): \@WilliamBryk — CEO/founder of Exa, an AI search API company.
 - [will depue](https://x.com/willdepue): \@willdepue — will depue, OpenAI team member, focus on frontier model research and product development.
 - [Wise](https://x.com/trikcode): \@trikcode — Wise, co-founder of ship_together, posts about building AI voice agents and dev/AI tooling.
+- [witcheer](https://x.com/witcheer): \@witcheer — Nous Research community member sharing experiments with local models and self-hosted Hermes agents.
 - [World Labs](https://x.com/theworldlabs): \@theworldlabs — Fei-Fei Li's AI startup building spatial intelligence / world models.
 - [Xenova](https://x.com/xenovacom): \@xenovacom — creator of Transformers.js, builds in-browser ML tooling and shares open-source AI/ONNX updates.
 - [Xiaomi MiMo](https://x.com/XiaomiMiMo): \@XiaomiMiMo — official account of Xiaomi's MiMo AI model team, posts open model releases.
@@ -1456,11 +1486,13 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Yu Su](https://x.com/ysu_nlp): \@ysu_nlp — Yu Su, Ohio State NLP/agents researcher with widely-followed research commentary.
 - [Yuandong Tian](https://x.com/tydsh): \@tydsh — Yuandong Tian, Meta AI research scientist known for reinforcement learning and LLM research.
 - [Yuchen Jin](https://x.com/Yuchenj_UW): \@Yuchenj_UW — Yuchen Jin, co-founder of Hyperbolic, a well-known AI infrastructure voice.
+- [Yume](https://x.com/yume_arasaki): \@yume_arasaki — shares local LLM and self-hosted agent experiments using Hermes and consumer AI hardware.
 - [Yun-Ta Tsai](https://x.com/yunta_tsai): \@yunta_tsai — Tesla AI senior staff engineer sharing insight on real-world AI/robotics engineering.
 - [Z.ai](https://x.com/Zai_org): \@Zai_org — Z.ai (Zhipu AI's global brand), maker of the GLM family of open frontier LLMs.
 - [Z.ai for Startups](https://x.com/ZaiforStartups): \@ZaiforStartups — Z.ai (Zhipu AI) startup program, major AI lab.
 - [Zach Lloyd](https://x.com/zachlloydtweets): \@zachlloydtweets — CEO of Warp, an AI agent-powered dev terminal.
 - [Zara Zhang](https://x.com/zarazhangrui): \@zarazhangrui — builds AI products at ByteDance, writes and posts about generative AI tools and building in the AI era.
+- [Zbigniew Majewski](https://x.com/majewskizby): \@majewskizby — publishes multi-DGX Spark serving profiles for local models.
 - [Zhean Xu](https://x.com/zheanxu): \@zheanxu — AI infrastructure engineer at DeepSeek, posts on frontier model releases.
 - [Zixuan Li](https://x.com/ZixuanLi_): \@ZixuanLi_ — Zixuan Li, Head of Z.ai Global Ecosystem, focus on GLM models and LLM ecosystem.
 - [Zvi Mowshowitz](https://x.com/TheZvi): \@TheZvi — prominent AI commentator/analyst writing deep weekly roundups on AI progress and policy.
@@ -1469,38 +1501,6 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [⿻ Andrew Trask](https://x.com/iamtrask): \@iamtrask — OpenMined founder, AI researcher and author focused on privacy-preserving and federated machine learning.
 - [智东西China AI News](https://x.com/Chinazhidx): \@Chinazhidx — Zhidongxi (智东西), Chinese tech media covering AI industry news.
 - [🚨 AI News | TestingCatalog](https://x.com/testingcatalog): \@testingcatalog — well-known AI news account surfacing unreleased AI product features early.
-- [\@0xSero](https://x.com/0xSero)
-- [\@andersjw_](https://x.com/andersjw_)
-- [\@ashxhart](https://x.com/ashxhart)
-- [\@Blackfrost_AI](https://x.com/Blackfrost_AI)
-- [\@ciruai](https://x.com/ciruai)
-- [\@digitalix](https://x.com/digitalix)
-- [\@Elshayib](https://x.com/Elshayib)
-- [\@gustavrlo](https://x.com/gustavrlo)
-- [\@Hikari_07_jp](https://x.com/Hikari_07_jp)
-- [\@jauneclaude](https://x.com/jauneclaude)
-- [\@jayleaton](https://x.com/jayleaton)
-- [\@javierbits](https://x.com/javierbits)
-- [\@Kurcide](https://x.com/Kurcide)
-- [\@lasse_ai](https://x.com/lasse_ai)
-- [\@majewskizby](https://x.com/majewskizby)
-- [\@MichaelGannotti](https://x.com/MichaelGannotti)
-- [\@Morrowmake](https://x.com/Morrowmake)
-- [\@NaderLikeLadder](https://x.com/NaderLikeLadder)
-- [\@niklaslenz_ai](https://x.com/niklaslenz_ai)
-- [\@norsyx](https://x.com/norsyx)
-- [\@Picomoorhead](https://x.com/Picomoorhead)
-- [\@pjhauser1](https://x.com/pjhauser1)
-- [\@plotarmordev](https://x.com/plotarmordev)
-- [\@realchendahuang](https://x.com/realchendahuang)
-- [\@SamJWasserman](https://x.com/SamJWasserman)
-- [\@Shoestring_Lab](https://x.com/Shoestring_Lab)
-- [\@Tech2Wild](https://x.com/Tech2Wild)
-- [\@TechMDAI](https://x.com/TechMDAI)
-- [\@u1tra_instinct](https://x.com/u1tra_instinct)
-- [\@volatilemarkts](https://x.com/volatilemarkts)
-- [\@witcheer](https://x.com/witcheer)
-- [\@yume_arasaki](https://x.com/yume_arasaki)
 
 ### YouTube (141)
 

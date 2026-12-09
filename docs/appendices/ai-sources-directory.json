@@ -3646,14 +3646,9 @@
           "count": 756,
           "items": [
             {
-              "name": "@jason",
-              "url": "https://x.com/Jason",
-              "description": "@Jason — Jason Calacanis, investor and host of This Week in AI, covers AI founders and trends."
-            },
-            {
-              "name": "@levelsio",
-              "url": "https://x.com/levelsio",
-              "description": "@levelsio — indie hacker building AI products (PhotoAI, InteriorAI), shares building-in-public AI and startup insight."
+              "name": "0xSero",
+              "url": "https://x.com/0xSero",
+              "description": "@0xSero — developer behind a hardware-aware local AI registry and inference recipes."
             },
             {
               "name": "a16z",
@@ -3836,6 +3831,11 @@
               "description": "@biogerontology — CEO of Insilico Medicine, AI drug discovery and longevity research."
             },
             {
+              "name": "Alex Ziskind",
+              "url": "https://x.com/digitalix",
+              "description": "@digitalix — software engineer and video creator covering developer hardware, local AI, and tech experiments."
+            },
+            {
               "name": "Alex 🧩 Scaling Video GenAI",
               "url": "https://x.com/alexmashrabov",
               "description": "@alexmashrabov — Alex, focused on scaling video generative AI, posts on video-gen model progress."
@@ -3919,6 +3919,11 @@
               "name": "Anatoli Kopadze",
               "url": "https://x.com/AnatoliKopadze",
               "description": "@AnatoliKopadze — posts frequently on AI agents, Claude Code, and AI-driven productivity strategies."
+            },
+            {
+              "name": "Anders",
+              "url": "https://x.com/andersjw_",
+              "description": "@andersjw_ — builds models for DGX Spark and contributes to open-source AI projects including TensorFold and Hermes."
             },
             {
               "name": "Andon Labs",
@@ -4034,6 +4039,11 @@
               "name": "Arvind Narayanan",
               "url": "https://x.com/random_walker",
               "description": "@random_walker — Arvind Narayanan, Princeton CS professor, AI research and critique (AI Snake Oil)."
+            },
+            {
+              "name": "Ash Hart",
+              "url": "https://x.com/ashxhart",
+              "description": "@ashxhart — builds TensorFold and shares local AI inference experiments."
             },
             {
               "name": "Ashish Kushwaha",
@@ -4211,6 +4221,11 @@
               "description": "@bfl_ai — Black Forest Labs, AI image-generation lab behind the FLUX model family."
             },
             {
+              "name": "Blackfrost",
+              "url": "https://x.com/Blackfrost_AI",
+              "description": "@Blackfrost_AI — develops open-weight cybersecurity models and tools for defensive analysis."
+            },
+            {
               "name": "Bland",
               "url": "https://x.com/usebland",
               "description": "@usebland — Bland AI, voice AI agent platform for phone calls."
@@ -4306,14 +4321,19 @@
               "description": "Anthropic Claude Code product and engineering voice tracked for AI coding, agents, and developer workflow signal."
             },
             {
+              "name": "Cerebral Coding",
+              "url": "https://x.com/CerebralCoding_",
+              "description": "@CerebralCoding_ — developer account; see its [GitHub profile](https://github.com/CerebralCoding)."
+            },
+            {
               "name": "Cerebras",
               "url": "https://x.com/cerebras",
               "description": "@cerebras — official account of Cerebras Systems, maker of wafer-scale AI chips for large model training and inference."
             },
             {
-              "name": "Cerebral Coding",
-              "url": "https://x.com/CerebralCoding_",
-              "description": "@CerebralCoding_ — developer account; see its [GitHub profile](https://github.com/CerebralCoding)."
+              "name": "Chad Hurley",
+              "url": "https://x.com/volatilemarkts",
+              "description": "@volatilemarkts — shares interests in financial markets, AI modeling, and persistent-memory agents."
             },
             {
               "name": "Chad Jones",
@@ -4396,6 +4416,11 @@
               "description": "@kimmonismus (Chubby) — widely-followed account tracking frontier AI model releases and research."
             },
             {
+              "name": "Ciru",
+              "url": "https://x.com/ciruai",
+              "description": "@ciruai — shares work on efficient inference, agent behavior, model evaluation, and local AI models."
+            },
+            {
               "name": "Clara Bennett",
               "url": "https://x.com/CodeswithClara",
               "description": "@CodeswithClara — Clara Bennett, AI & tech educator, focus on AI tool reviews and no-code workflows."
@@ -4469,6 +4494,11 @@
               "name": "Curtis G. Northcutt",
               "url": "https://x.com/cgnorthcutt",
               "description": "@cgnorthcutt — MIT PhD, co-founder/CEO of Cleanlab, data-centric AI quality tools."
+            },
+            {
+              "name": "Dahuang",
+              "url": "https://x.com/realchendahuang",
+              "description": "@realchendahuang — AI co-founder and independent builder sharing product insights."
             },
             {
               "name": "Daily Dose of Data Science",
@@ -4744,6 +4774,11 @@
               "name": "Elorian AI",
               "url": "https://x.com/ElorianAI",
               "description": "@ElorianAI — funded multimodal reasoning AI lab building visual-AGI foundation models (Glimpse)."
+            },
+            {
+              "name": "Elshayib",
+              "url": "https://x.com/Elshayib",
+              "description": "@Elshayib — profile does not specify a focus."
             },
             {
               "name": "elvis",
@@ -5066,6 +5101,11 @@
               "description": "Vercel CEO tracked for AI application infrastructure, web development, security, and product platform signal."
             },
             {
+              "name": "Gustav RLo",
+              "url": "https://x.com/gustavrlo",
+              "description": "@gustavrlo — 3D and VFX artist, pipeline developer, and AI enthusiast."
+            },
+            {
               "name": "Hamid Maei",
               "url": "https://x.com/HamidMaei",
               "description": "@HamidMaei — ML/reinforcement-learning researcher, ex-Snorkel AI, shares AI research commentary."
@@ -5124,6 +5164,11 @@
               "name": "Higgsfield AI 🧩",
               "url": "https://x.com/higgsfield",
               "description": "@higgsfield — Higgsfield AI, AI-powered video/image generation platform."
+            },
+            {
+              "name": "Hikari",
+              "url": "https://x.com/Hikari_07_jp",
+              "description": "@Hikari_07_jp — shares local LLM experiments and inference optimization, including CUDA kernels."
             },
             {
               "name": "How To Prompt",
@@ -5246,14 +5291,29 @@
               "description": "@jasminewsun — writer covering AI industry, policy, and tech culture."
             },
             {
+              "name": "jason",
+              "url": "https://x.com/Jason",
+              "description": "@Jason — Jason Calacanis, investor and host of This Week in AI, covers AI founders and trends."
+            },
+            {
               "name": "Jason Zhou",
               "url": "https://x.com/jasonzhou1993",
               "description": "@jasonzhou1993 — AI YouTuber (AI Jason) making practical tutorials on AI agents, tools, and workflows."
             },
             {
+              "name": "Javier Bits",
+              "url": "https://x.com/javierbits",
+              "description": "@javierbits — builds local AI and security tools and shares model benchmarks and serving recipes."
+            },
+            {
               "name": "Jay",
               "url": "https://x.com/jayair",
               "description": "@jayair — CEO of Anomaly, maker of the opencode AI coding agent."
+            },
+            {
+              "name": "Jean-Claude",
+              "url": "https://x.com/jauneclaude",
+              "description": "@jauneclaude — has examined metadata collection in AI coding tools."
             },
             {
               "name": "Jeff Dean",
@@ -5309,6 +5369,11 @@
               "name": "Jino Rohit",
               "url": "https://x.com/jino_rohit",
               "description": "@jino_rohit — ML engineer sharing LLM systems/inference optimization work."
+            },
+            {
+              "name": "JJ Eaton",
+              "url": "https://x.com/jayleaton",
+              "description": "@jayleaton — shares local LLM recipes for DGX, RTX, Mac, and AMD hardware and contributes to TensorFold."
             },
             {
               "name": "Jochen Madler",
@@ -5461,6 +5526,11 @@
               "description": "@kevinxu — Writes Interconnected newsletter covering China tech and AI developments."
             },
             {
+              "name": "keys",
+              "url": "https://x.com/u1tra_instinct",
+              "description": "@u1tra_instinct — publishes local model variants and experiments with inference."
+            },
+            {
               "name": "Khairallah AL-Awady",
               "url": "https://x.com/eng_khairallah1",
               "description": "@eng_khairallah1 — angel investor covering AI and onchain research, shares AI tool and skill roundups."
@@ -5536,6 +5606,11 @@
               "description": "@kyutai_labs — Kyutai, open AI research lab focused on voice and multimodal models."
             },
             {
+              "name": "Lasse",
+              "url": "https://x.com/lasse_ai",
+              "description": "@lasse_ai — shares local AI benchmarks, quantization tests, and inference recipes for NVIDIA GPUs and DGX Spark."
+            },
+            {
               "name": "lauren",
               "url": "https://x.com/poteto",
               "description": "@poteto — React compiler engineer (ex-Cursor, Meta), shares commentary on AI coding tools like Cursor/Claude Code."
@@ -5564,6 +5639,11 @@
               "name": "Leonie",
               "url": "https://x.com/helloiamleonie",
               "description": "@helloiamleonie — Leonie, AI/ML content creator, focus on RAG, vector databases, and applied AI."
+            },
+            {
+              "name": "levelsio",
+              "url": "https://x.com/levelsio",
+              "description": "@levelsio — indie hacker building AI products (PhotoAI, InteriorAI), shares building-in-public AI and startup insight."
             },
             {
               "name": "Lex Fridman",
@@ -5664,6 +5744,11 @@
               "name": "Marc Andreessen 🇺🇸",
               "url": "https://x.com/pmarca",
               "description": "@pmarca — Marc Andreessen, a16z co-founder, extensive commentary on AI and tech policy."
+            },
+            {
+              "name": "Marc Seal",
+              "url": "https://x.com/Kurcide",
+              "description": "@Kurcide — founder of Aevonix and co-director of the AI Agency Lab, focuses on building and deploying open-source projects."
             },
             {
               "name": "Marco",
@@ -5806,6 +5891,11 @@
               "description": "@MikeBradleyAI — Mike Bradley, focus on GPU inference benchmarking and open-source AI model security."
             },
             {
+              "name": "Mike Gannotti",
+              "url": "https://x.com/MichaelGannotti",
+              "description": "@MichaelGannotti — shares AI model testing, local inference, and hardware experiments."
+            },
+            {
               "name": "Min Choi",
               "url": "https://x.com/minchoi",
               "description": "@minchoi — popular AI content creator covering daily AI tool news and tutorials."
@@ -5851,6 +5941,11 @@
               "description": "@monokern — posts on AI coding tools and agent workflows (Claude Code, NotebookLM, AI productivity)."
             },
             {
+              "name": "Morrowmake",
+              "url": "https://x.com/Morrowmake",
+              "description": "@Morrowmake — builds open quantization tools and formats, local inference stacks, and model serving recipes."
+            },
+            {
               "name": "Motionfly",
               "url": "https://x.com/Motionfly_co",
               "description": "@Motionfly_co — AI video generator for product launch and app demo videos."
@@ -5879,6 +5974,11 @@
               "name": "nader dabit",
               "url": "https://x.com/dabit3",
               "description": "@dabit3 — Active commentator/builder on AI agents and dev tooling."
+            },
+            {
+              "name": "Nader Khalil",
+              "url": "https://x.com/NaderLikeLadder",
+              "description": "@NaderLikeLadder — NVIDIA developer technology director and Brev.dev co-founder, posts about AI agents and developer tools."
             },
             {
               "name": "Nat Friedman",
@@ -5914,6 +6014,11 @@
               "name": "Neil Chowdhury",
               "url": "https://x.com/ChowdhuryNeil",
               "description": "@ChowdhuryNeil — Neil Chowdhury, AI safety researcher at Thinking Machines Lab, ex-OpenAI Preparedness."
+            },
+            {
+              "name": "netrunner",
+              "url": "https://x.com/plotarmordev",
+              "description": "@plotarmordev — engineer building with local AI, including The Grill, a tool for benchmarking model servers."
             },
             {
               "name": "Neuralink",
@@ -5956,6 +6061,11 @@
               "description": "@ns123abc — NIK, closely-followed AI commentator covering OpenAI, Meta, Google, and xAI strategy."
             },
             {
+              "name": "Niklas",
+              "url": "https://x.com/niklaslenz_ai",
+              "description": "@niklaslenz_ai — compares local LLM, image, and video models across GPU and Apple hardware."
+            },
+            {
               "name": "Nina Schick",
               "url": "https://x.com/NinaDSchick",
               "description": "@NinaDSchick — Nina Schick, author and speaker on generative AI and synthetic media."
@@ -5969,6 +6079,11 @@
               "name": "Noam Brown",
               "url": "https://x.com/polynoamial",
               "description": "@polynoamial — OpenAI researcher behind the o-series reasoning models, technical AI voice."
+            },
+            {
+              "name": "Norsyx",
+              "url": "https://x.com/norsyx",
+              "description": "@norsyx — focuses on local AI."
             },
             {
               "name": "Nous Research",
@@ -6146,6 +6261,11 @@
               "description": "@gradypb — Pat Grady, Sequoia Capital partner focused on AI investments and commentary."
             },
             {
+              "name": "Patrick Moorhead",
+              "url": "https://x.com/Picomoorhead",
+              "description": "@Picomoorhead — shares work on open-source models and local AI infrastructure using DGX Spark."
+            },
+            {
               "name": "Paul Couvert",
               "url": "https://x.com/itsPaulAi",
               "description": "@itsPaulAi (Paul Couvert) — well-known AI news account covering daily model/product updates."
@@ -6209,6 +6329,11 @@
               "name": "PhAI Labs",
               "url": "https://x.com/PhAILabs",
               "description": "@PhAILabs — AI lab building discovery foundation models and agents for scientific research."
+            },
+            {
+              "name": "Phil Hauser",
+              "url": "https://x.com/pjhauser1",
+              "description": "@pjhauser1 — AI engineer and Linux and open-source enthusiast."
             },
             {
               "name": "Phil Trubey",
@@ -6481,6 +6606,11 @@
               "description": "@theSamPadilla — Co-founder of Eidon AI, works on applied AI and robotics data."
             },
             {
+              "name": "Sam Wasserman",
+              "url": "https://x.com/SamJWasserman",
+              "description": "@SamJWasserman — filmmaker and creative technologist creating open-source AI filmmaking tools."
+            },
+            {
               "name": "Samuel Marks",
               "url": "https://x.com/saprmarks",
               "description": "@saprmarks — Samuel Marks, AI safety and interpretability researcher at Anthropic."
@@ -6594,6 +6724,11 @@
               "name": "Shital Shah",
               "url": "https://x.com/sytelus",
               "description": "@sytelus — Shital Shah, Microsoft Research engineer, focus on efficient LLM training and architecture search."
+            },
+            {
+              "name": "Shoestring Lab",
+              "url": "https://x.com/Shoestring_Lab",
+              "description": "@Shoestring_Lab — small-business builder who has shared an AI-assisted 3D game prototype."
             },
             {
               "name": "Sholto Douglas",
@@ -6819,6 +6954,16 @@
               "name": "Tech with Mak",
               "url": "https://x.com/techNmak",
               "description": "@techNmak — AI/tech account covering ML system design and AI engineering career content."
+            },
+            {
+              "name": "Tech2Wild",
+              "url": "https://x.com/Tech2Wild",
+              "description": "@Tech2Wild — local AI lab exploring model serving, multi-GPU hardware, DGX Spark, and agents."
+            },
+            {
+              "name": "TechMD",
+              "url": "https://x.com/TechMDAI",
+              "description": "@TechMDAI — physician and AI enthusiast interested in medicine, immersive technologies, and brain-computer interfaces."
             },
             {
               "name": "Teknium (e/λ)",
@@ -7126,6 +7271,11 @@
               "description": "@trikcode — Wise, co-founder of ship_together, posts about building AI voice agents and dev/AI tooling."
             },
             {
+              "name": "witcheer",
+              "url": "https://x.com/witcheer",
+              "description": "@witcheer — Nous Research community member sharing experiments with local models and self-hosted Hermes agents."
+            },
+            {
               "name": "World Labs",
               "url": "https://x.com/theworldlabs",
               "description": "@theworldlabs — Fei-Fei Li's AI startup building spatial intelligence / world models."
@@ -7201,6 +7351,11 @@
               "description": "@Yuchenj_UW — Yuchen Jin, co-founder of Hyperbolic, a well-known AI infrastructure voice."
             },
             {
+              "name": "Yume",
+              "url": "https://x.com/yume_arasaki",
+              "description": "@yume_arasaki — shares local LLM and self-hosted agent experiments using Hermes and consumer AI hardware."
+            },
+            {
               "name": "Yun-Ta Tsai",
               "url": "https://x.com/yunta_tsai",
               "description": "@yunta_tsai — Tesla AI senior staff engineer sharing insight on real-world AI/robotics engineering."
@@ -7224,6 +7379,11 @@
               "name": "Zara Zhang",
               "url": "https://x.com/zarazhangrui",
               "description": "@zarazhangrui — builds AI products at ByteDance, writes and posts about generative AI tools and building in the AI era."
+            },
+            {
+              "name": "Zbigniew Majewski",
+              "url": "https://x.com/majewskizby",
+              "description": "@majewskizby — publishes multi-DGX Spark serving profiles for local models."
             },
             {
               "name": "Zhean Xu",
@@ -7264,166 +7424,6 @@
               "name": "🚨 AI News | TestingCatalog",
               "url": "https://x.com/testingcatalog",
               "description": "@testingcatalog — well-known AI news account surfacing unreleased AI product features early."
-            },
-            {
-              "name": "@0xSero",
-              "url": "https://x.com/0xSero",
-              "description": ""
-            },
-            {
-              "name": "@andersjw_",
-              "url": "https://x.com/andersjw_",
-              "description": ""
-            },
-            {
-              "name": "@ashxhart",
-              "url": "https://x.com/ashxhart",
-              "description": ""
-            },
-            {
-              "name": "@Blackfrost_AI",
-              "url": "https://x.com/Blackfrost_AI",
-              "description": ""
-            },
-            {
-              "name": "@ciruai",
-              "url": "https://x.com/ciruai",
-              "description": ""
-            },
-            {
-              "name": "@digitalix",
-              "url": "https://x.com/digitalix",
-              "description": ""
-            },
-            {
-              "name": "@Elshayib",
-              "url": "https://x.com/Elshayib",
-              "description": ""
-            },
-            {
-              "name": "@gustavrlo",
-              "url": "https://x.com/gustavrlo",
-              "description": ""
-            },
-            {
-              "name": "@Hikari_07_jp",
-              "url": "https://x.com/Hikari_07_jp",
-              "description": ""
-            },
-            {
-              "name": "@jauneclaude",
-              "url": "https://x.com/jauneclaude",
-              "description": ""
-            },
-            {
-              "name": "@jayleaton",
-              "url": "https://x.com/jayleaton",
-              "description": ""
-            },
-            {
-              "name": "@javierbits",
-              "url": "https://x.com/javierbits",
-              "description": ""
-            },
-            {
-              "name": "@Kurcide",
-              "url": "https://x.com/Kurcide",
-              "description": ""
-            },
-            {
-              "name": "@lasse_ai",
-              "url": "https://x.com/lasse_ai",
-              "description": ""
-            },
-            {
-              "name": "@majewskizby",
-              "url": "https://x.com/majewskizby",
-              "description": ""
-            },
-            {
-              "name": "@MichaelGannotti",
-              "url": "https://x.com/MichaelGannotti",
-              "description": ""
-            },
-            {
-              "name": "@Morrowmake",
-              "url": "https://x.com/Morrowmake",
-              "description": ""
-            },
-            {
-              "name": "@NaderLikeLadder",
-              "url": "https://x.com/NaderLikeLadder",
-              "description": ""
-            },
-            {
-              "name": "@niklaslenz_ai",
-              "url": "https://x.com/niklaslenz_ai",
-              "description": ""
-            },
-            {
-              "name": "@norsyx",
-              "url": "https://x.com/norsyx",
-              "description": ""
-            },
-            {
-              "name": "@Picomoorhead",
-              "url": "https://x.com/Picomoorhead",
-              "description": ""
-            },
-            {
-              "name": "@pjhauser1",
-              "url": "https://x.com/pjhauser1",
-              "description": ""
-            },
-            {
-              "name": "@plotarmordev",
-              "url": "https://x.com/plotarmordev",
-              "description": ""
-            },
-            {
-              "name": "@realchendahuang",
-              "url": "https://x.com/realchendahuang",
-              "description": ""
-            },
-            {
-              "name": "@SamJWasserman",
-              "url": "https://x.com/SamJWasserman",
-              "description": ""
-            },
-            {
-              "name": "@Shoestring_Lab",
-              "url": "https://x.com/Shoestring_Lab",
-              "description": ""
-            },
-            {
-              "name": "@Tech2Wild",
-              "url": "https://x.com/Tech2Wild",
-              "description": ""
-            },
-            {
-              "name": "@TechMDAI",
-              "url": "https://x.com/TechMDAI",
-              "description": ""
-            },
-            {
-              "name": "@u1tra_instinct",
-              "url": "https://x.com/u1tra_instinct",
-              "description": ""
-            },
-            {
-              "name": "@volatilemarkts",
-              "url": "https://x.com/volatilemarkts",
-              "description": ""
-            },
-            {
-              "name": "@witcheer",
-              "url": "https://x.com/witcheer",
-              "description": ""
-            },
-            {
-              "name": "@yume_arasaki",
-              "url": "https://x.com/yume_arasaki",
-              "description": ""
             }
           ]
         },

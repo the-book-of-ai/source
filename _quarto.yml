@@ -11,6 +11,7 @@ project:
     - quarto run scripts/latest-digest.ts
     - quarto run scripts/ai-tools-static.ts
     - quarto run scripts/github-top-10.ts
+    - quarto run scripts/github-top-10-new.ts
     - quarto run scripts/ai-sources-directory-json.ts
   preview:
     browser: true

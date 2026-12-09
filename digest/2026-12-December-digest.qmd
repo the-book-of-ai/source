@@ -341,3 +341,6 @@
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}
+
+## Top 10 New GitHub Repositories by Stars
+{{< include "/digest/_github_top_10_new_repo.qmd" >}}

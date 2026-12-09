@@ -1,6 +1,6 @@
 # Top 10 GitHub Repositories by Stars {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 998a0a73d195af418c53435ab795c59eceefeda769d7e3aee40663f617386ff3 -->
+<!-- GitHub repository index SHA-256: c52fc8b4186c2abce4bd1c3d985d3d2ea0ac7d0597ac4325f9488e34f4523d85 -->
 
 This ranking uses the star counts recorded in the [agentic repositories index](../sources/github/agentic-repos-index.json). Counts are a snapshot and may differ from GitHub.
 
@@ -115,7 +115,7 @@ This ranking uses the star counts recorded in the [agentic repositories index](.
 - **Issue:** https://github.com/the-book-of-ai/source/issues/43
 - **Issue note:** Pre-existing issue #43 'ECC' (https://ecc.tools/) already covers this project; no new issue created.
 - **Labels:** 
-- **category:** ADEs and orchestration
+- **category:** agent-harness
 
 **Summary:** ECC bundles 72 specialist agents, 328 skills, hooks, rules, memory and an AgentShield security scanner into one install that turns a coding agent into a plan -> test -> implement -> review -> verify -> remember -> improve workflow. It targets Claude Code first, with native Codex/Qoder plugin paths and limited adapters for Cursor, OpenCode, Gemini, Zed, Copilot and others.
 

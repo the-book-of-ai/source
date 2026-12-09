@@ -102,6 +102,7 @@ With Quarto installed, run `quarto render` from the repository root to build the
 - [Github emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet) -- for using emojis in markdown
 - [Quarto website](https://quarto.org/) -- publishing and rendering engine for the book
 - [Mermaid](https://mermaid.js.org/) -- create diagrams and visualizations using text and code
+  - [Mermaid live editor](https://mermaid.live/) -- online editor for mermaid diagrams
 
 ## License
 

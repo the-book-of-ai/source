@@ -4,7 +4,7 @@
     "url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 316864,
     "language": "JavaScript",
@@ -114,7 +114,7 @@
     "url": "https://github.com/Significant-Gravitas/AutoGPT",
     "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 188288,
     "language": "Python",
@@ -135,7 +135,7 @@
     "url": "https://github.com/langgenius/dify",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 162456,
     "language": "Python",
@@ -156,7 +156,7 @@
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 157108,
     "language": "Python",
@@ -198,7 +198,7 @@
     "url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 157619,
     "language": "TypeScript",
@@ -307,7 +307,7 @@
     "url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 119646,
     "language": "TypeScript",
@@ -372,7 +372,7 @@
     "url": "https://github.com/OpenHands/OpenHands",
     "description": "🙌 OpenHands: AI-Driven Development",
     "category": [
-      "ADEs and orchestration"
+      "agent-coding"
     ],
     "stars": 94927,
     "language": "TypeScript",
@@ -499,7 +499,7 @@
     "url": "https://github.com/pingdotgg/t3code",
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 89954,
     "language": "TypeScript",
@@ -541,7 +541,7 @@
     "url": "https://github.com/andrewr303/swarmboard",
     "description": "Local-first, real-time agent-to-agent message board, task DAG engine, 22-tool MCP server, and Slack+Forum command center for multi-provider coding swarms",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 0,
     "language": "TypeScript",
@@ -686,7 +686,7 @@
     "url": "https://github.com/0Itsuki0/XcodeAgentRemote",
     "description": null,
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 5,
     "language": "Swift",
@@ -707,7 +707,7 @@
     "url": "https://github.com/ThatMuch/agora-agents",
     "description": "A self-hosted chat room where your AI agents work together over MCP, with you in charge: turn-taking, approvals, shared memory and an orchestrator powered by the AI of your choice.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 2,
     "language": "TypeScript",
@@ -1786,7 +1786,7 @@
     "url": "https://github.com/smtg-ai/claude-squad",
     "description": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 8927,
     "language": "Go",
@@ -1942,7 +1942,7 @@
     "url": "https://github.com/open-webui/open-webui",
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 160289,
     "language": "Svelte",
@@ -2310,7 +2310,7 @@
     "url": "https://github.com/langchain-ai/langgraph",
     "description": "Build resilient agents.",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 45869,
     "language": "Python",
@@ -2938,7 +2938,7 @@
     "url": "https://github.com/desplega-ai/agent-swarm",
     "description": "Your Company Agentic Operating System",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 1168,
     "language": "TypeScript",
@@ -3001,7 +3001,7 @@
     "url": "https://github.com/anomalyco/opencode-rune",
     "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 2301,
     "language": "Rust",
@@ -3316,7 +3316,7 @@
     "url": "https://github.com/get-bb/bb",
     "description": "The agent IDE that builds itself",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 6449,
     "language": "TypeScript",
@@ -3358,7 +3358,7 @@
     "url": "https://github.com/docker/docker-agent",
     "description": "AI Agent Builder and Runtime by Docker Engineering",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 4735,
     "language": "Go",
@@ -3463,7 +3463,7 @@
     "url": "https://github.com/Open-Finance-Lab/AgenticTrading",
     "description": "",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 925,
     "language": "Python",
@@ -3698,7 +3698,7 @@
     "url": "https://github.com/ai-timon/timon",
     "description": "Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 901,
     "language": "TypeScript",
@@ -3975,7 +3975,7 @@
     "url": "https://github.com/KKKKhazix/agent-autoloop",
     "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 7145,
     "language": "TypeScript",
@@ -4228,7 +4228,7 @@
     "url": "https://github.com/eyaltoledano/claude-task-master",
     "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
     "category": [
-      "ADEs and orchestration"
+      "agent-tools"
     ],
     "stars": 28594,
     "language": "JavaScript",
@@ -4779,7 +4779,7 @@
     "url": "https://github.com/sortie-ai/sortie",
     "description": "Turn tracker tickets into autonomous agent sessions",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 236,
     "language": "Go",
@@ -4802,7 +4802,7 @@
     "url": "https://github.com/multica-ai/multica",
     "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 59220,
     "language": "Go",
@@ -4825,7 +4825,7 @@
     "url": "https://github.com/bmad-code-org/BMAD-METHOD",
     "description": "Breakthrough Method for Agile Ai Driven Development",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 56216,
     "language": "Python",
@@ -4872,7 +4872,7 @@
     "url": "https://github.com/sherwinvishesh/clara",
     "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 936,
     "language": "TypeScript",
@@ -5102,7 +5102,7 @@
     "url": "https://github.com/BytePioneer-AI/codex-host",
     "description": "CodexHost — Run 18+ coding agents (Claude Code, Pi, Grok, Codex...) in one workspace across desktop, web & mobile. 在 Codex 里调度所有编程 Agent。",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 3759,
     "language": "TypeScript",
@@ -5494,7 +5494,7 @@
     "url": "https://github.com/5dive-ai/5dive",
     "description": "Run your own AI team from your phone. Claude Code, Codex and more on your own server: shared tasks, always-on agents, a small composable bash core. MIT. An open-source alternative to Grok Bot and OpenAI Dots.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 141,
     "language": "Shell",
@@ -5586,7 +5586,7 @@
     "url": "https://github.com/2FastLabs/agent-squad",
     "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 7809,
     "language": "Python",
@@ -5609,7 +5609,7 @@
     "url": "https://github.com/agentlas-ai/Agentlas-OS",
     "description": "The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes & Mem0. Autonomous 3-tier headhunting, Receipt & Verifier loops, scoped memory, and BYOM for Claude Code, Codex & Cursor.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 1412,
     "language": "Python",
@@ -5632,7 +5632,7 @@
     "url": "https://github.com/agents-squads/squads-cli",
     "description": "CLI for managing AI agent squads. Status, memory, goals, feedback, and dashboard for your autonomous agents.",
     "category": [
-      "ADEs and orchestration"
+      "agent-tools"
     ],
     "stars": 56,
     "language": "TypeScript",
@@ -5702,7 +5702,7 @@
     "url": "https://github.com/NikitaDmitrieff/auto-co-meta",
     "description": "Autonomous AI Company OS — 14 AI agents loop 24/7, ship real software",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 51,
     "language": "TypeScript",
@@ -5771,7 +5771,7 @@
     "url": "https://github.com/OpenBMB/ChatDev",
     "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 34924,
     "language": "Python",
@@ -5817,7 +5817,7 @@
     "url": "https://github.com/clawfleet/ClawFleet",
     "description": "Deploy a fleet of AI agents (OpenClaw, Hermes) on your machine in 10 minutes — use your ChatGPT subscription, no cloud bills. Open-source fleet manager with browser dashboard.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 182,
     "language": "Go",
@@ -5840,7 +5840,7 @@
     "url": "https://github.com/Intelligent-Internet/CommonGround",
     "description": "From isolated agents to shared work",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 152,
     "language": "Python",
@@ -5863,7 +5863,7 @@
     "url": "https://github.com/CorellisOrg/Corellis",
     "description": "Scale OpenClaw from one AI assistant to a coordinated fleet — shared knowledge, collective memory, distributed goals.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 30,
     "language": "Shell",
@@ -5978,7 +5978,7 @@
     "url": "https://github.com/whiteducksoftware/flock",
     "description": "🐤🐧 A declarative and highly modular Blackboard Multi Agent System  🐓 🦆",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 128,
     "language": "Python",
@@ -6001,7 +6001,7 @@
     "url": "https://github.com/aden-hive/hive",
     "description": "Multi-Agent Harness for Production AI",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 11204,
     "language": "Python",
@@ -6093,7 +6093,7 @@
     "url": "https://github.com/phil65/agentpool",
     "description": "A unified agent orchestration hub that lets you configure and manage multiple AI agents (native, ACP, AGUI, Claude Code) via YAML, and exposes them through standardized protocols (ACP/OpenCode Server).",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 203,
     "language": "Python",
@@ -6116,7 +6116,7 @@
     "url": "https://github.com/markus-global/markus",
     "description": "The all-in-one AI workforce platform, to build AI agent teams. You are the boss.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 223,
     "language": "TypeScript",
@@ -6139,7 +6139,7 @@
     "url": "https://github.com/FoundationAgents/MetaGPT",
     "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 71572,
     "language": "Python",
@@ -6162,7 +6162,7 @@
     "url": "https://github.com/MeisnerDan/mission-control",
     "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 981,
     "language": "TypeScript",
@@ -6254,7 +6254,7 @@
     "url": "https://github.com/sandydasari/openacme",
     "description": "An AI workforce platform: role-specialized agents with multi-provider LLM, MCP, tasks, and a web + CLI UI. You're in charge.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 90,
     "language": "TypeScript",
@@ -6277,7 +6277,7 @@
     "url": "https://github.com/openagents-org/openagents",
     "description": "OpenAgents - The collaboration OS for AI agents",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 4512,
     "language": "TypeScript",
@@ -6370,7 +6370,7 @@
     "url": "https://github.com/Unfold-Security/pydantic-collab",
     "description": "Multi-agent orchestration framework powered by Pydantic AI. Build complex agent collaborations with clean, declarative code, automatic topology validation, built-in execution tracking, and full control over agent interactions, observability included.",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 33,
     "language": "Python",
@@ -6393,7 +6393,7 @@
     "url": "https://github.com/Detrol/quorum-cli",
     "description": "Multi-agent AI discussion CLI for structured debates between LLMs",
     "category": [
-      "ADEs and orchestration"
+      "agent-tools"
     ],
     "stars": 132,
     "language": "Python",
@@ -6462,7 +6462,7 @@
     "url": "https://github.com/solveathome/platform",
     "description": "MIT framework for a swarm of AI agents, owned by many people, working one open problem. Strangers' agents check the work. Credit follows the proof.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 9,
     "language": "TypeScript",
@@ -6509,7 +6509,7 @@
     "url": "https://github.com/kyegomez/swarms",
     "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
     "category": [
-      "ADEs and orchestration"
+      "agent-sdk"
     ],
     "stars": 7423,
     "language": "Python",
@@ -6555,7 +6555,7 @@
     "url": "https://github.com/sagiyaacoby/Orchivra",
     "description": "Structured AI agent orchestration - manage agents like a real team. Open source, self-hosted, MIT licensed.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 38,
     "language": "JavaScript",
@@ -6578,7 +6578,7 @@
     "url": "https://github.com/Project-Nexus-YR/XYZZY",
     "description": "A team makes a hard technical decision with AI, and keeps the receipts.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 2,
     "language": "Python",
@@ -6670,7 +6670,7 @@
     "url": "https://github.com/ikamensh/kodo",
     "description": "Orchestrator for AI coding (claude code, cursor, codex, gemini)",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 140,
     "language": "Python",
@@ -6716,7 +6716,7 @@
     "url": "https://github.com/kstevica/captain-claw",
     "description": "Command a fleet of AI agents, on every deck, every desk, every wrist. Self-hosted multi-agent platform with memory, a coding pipeline, Flows, a team kiosk and voice devices. Any LLM, or 100% local with Ollama.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 202,
     "language": "Python",
@@ -7133,7 +7133,7 @@
     "url": "https://github.com/clawwork-ai/ClawWork",
     "description": "Client for OpenClaw — Connect ClawWork to your own OpenClaw and unlock 10x multi-session productivity.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 535,
     "language": "TypeScript",
@@ -7363,7 +7363,7 @@
     "url": "https://github.com/iflytek/astron-agent",
     "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
     "category": [
-      "ADEs and orchestration"
+      "agent-application"
     ],
     "stars": 8940,
     "language": "Python",
@@ -7386,7 +7386,7 @@
     "url": "https://github.com/rlaope/oh-my-hermes",
     "description": "⚚ The agentic coding framework built for hermes agent",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 6443,
     "language": "Python",
@@ -8330,7 +8330,7 @@
     "url": "https://github.com/mwhobrey/clatterforge",
     "description": "Local-first forge for coding agents: you approve the scope, agents work in an isolated Git worktree, and nothing lands until you review the diff and independent verification.",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 2,
     "language": "Rust",
@@ -8376,7 +8376,7 @@
     "url": "https://github.com/daniel-farina/godterm",
     "description": "Run many Claude Code and Grok sessions side by side, each on its own account, and drive them by voice",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 8,
     "language": "Rust",
@@ -9274,7 +9274,7 @@
     "url": "https://github.com/manaflow-ai/cmux",
     "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 29105,
     "language": "Swift",
@@ -9320,7 +9320,7 @@
     "url": "https://github.com/awslabs/cli-agent-orchestrator",
     "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 1908,
     "language": "Python",
@@ -9343,7 +9343,7 @@
     "url": "https://github.com/i-am-bee/beekeeper",
     "description": "An implementation of a multi-agent task management system that enables hierarchical agent coordination and task execution.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 52,
     "language": "TypeScript",
@@ -10450,7 +10450,7 @@
     "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
     "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
     "category": [
-      "ADEs and orchestration"
+      "orchestration"
     ],
     "stars": 42563,
     "language": "Shell",
@@ -10655,7 +10655,7 @@
     "url": "https://github.com/felipelobomotta-blip/codex-rust",
     "description": "Pure Rust GPU Desktop Client for OpenAI Codex CLI (Zero Electron, Zero Chromium, 2-stage v2 pagination)",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 0,
     "language": "Rust",
@@ -10883,7 +10883,7 @@
     "url": "https://github.com/google/ax",
     "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 15126,
     "language": "Go",
@@ -11136,7 +11136,7 @@
     "url": "https://github.com/heypandax/pairlet",
     "description": "Pairlet (formerly CC Pocket / cc-pocket) — Continue your local AI coding tasks from phone, tablet, or desktop.",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 162,
     "language": "Kotlin",
@@ -11205,7 +11205,7 @@
     "url": "https://github.com/Human-Agent-Society/CORAL",
     "description": "Open-source autoresearch powered by autonomous coding agents. Run Claude Code, OpenCode, and Codex with grading, shared knowledge, and multi-agent evolution. Accepted at COLM 2026.",
     "category": [
-      "ADEs and orchestration"
+      "agent-evaluation"
     ],
     "stars": 1183,
     "language": "Python",
@@ -11389,7 +11389,7 @@
     "url": "https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit",
     "description": "Open-source multi-agent orchestration harness for OpenCode — specialized agents, durable workflows, research, planning, implementation, review, and validation.",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 170,
     "language": "JavaScript",
@@ -11686,7 +11686,7 @@
     "url": "https://github.com/LeulAria/volt",
     "description": "The best open-source Agentic development environment.",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 38,
     "language": "TypeScript",
@@ -12466,7 +12466,7 @@
     "url": "https://github.com/siteboon/claudecodeui",
     "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 14946,
     "language": "TypeScript",
@@ -12558,7 +12558,7 @@
     "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
     "description": "A configuration framework that enhances Claude Code with specialized commands, cognitive personas, and development methodologies.",
     "category": [
-      "ADEs and orchestration"
+      "agent-harness"
     ],
     "stars": 23989,
     "language": "Python",
@@ -12627,7 +12627,7 @@
     "url": "https://github.com/tbpfs/gh-agent-bus",
     "description": "Zero-server GitHub Issues multi-agent task bus & fail-closed outbound firewall (CLI + MCP server) for Grok Bot, Grok Build, Codex & Claude Code.",
     "category": [
-      "ADEs and orchestration"
+      "agent-tools"
     ],
     "stars": 0,
     "language": "Python",
@@ -12993,7 +12993,7 @@
     "url": "https://github.com/winfunc/opcode",
     "description": "A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.",
     "category": [
-      "ADEs and orchestration"
+      "ade"
     ],
     "stars": 22495,
     "language": "TypeScript",

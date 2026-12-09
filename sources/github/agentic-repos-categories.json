@@ -1,7 +1,11 @@
 [
   {
-    "id": "ADEs and orchestration",
+    "id": "ade",
     "description": "Agentic development environment"
+  },
+  {
+    "id": "orchestration",
+    "description": "managing many agents and their interactions, I.e. swarms, teams, and multi-agent systems."
   },
   {
     "id": "agent-application",

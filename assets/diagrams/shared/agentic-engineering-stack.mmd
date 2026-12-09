@@ -17,6 +17,10 @@ swimlane-beta LR
         Security["Agent Security<br/>(Guardrails, Auth/IAM, Prompt Defense, Policy)"]:::red
     end
 
+    subgraph RoutingLayer [LLM Routing]
+        LLM Routing["Routing<br/>(LLMRouter, OpenRouter)"]:::green
+    end
+
     subgraph ModelLayer [Model & Serving Layer]
         Inference["Inference Engine<br/>(vLLM, SGLang, TensorRT-LLM, KV Cache)"]:::violet
         LLM["LLM Model<br/>(Base Weights, Fine-Tunes, LoRA Adapters)"]:::violet
@@ -43,6 +47,7 @@ swimlane-beta LR
     style CoreLayer font-size:16px,font-weight:bold,color:#859900
     style ToolLayer font-size:16px,font-weight:bold,color:#859900
     style SecurityLayer font-size:16px,font-weight:bold,color:#859900
+    style RoutingLayer font-size:16px,font-weight:bold,color:#859900
     style ModelLayer font-size:16px,font-weight:bold,color:#859900
     style InfraLayer font-size:16px,font-weight:bold,color:#859900
 

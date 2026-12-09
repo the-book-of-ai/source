@@ -11,6 +11,7 @@ project:
     - quarto run scripts/latest-digest.ts
     - quarto run scripts/ai-tools-static.ts
     - quarto run scripts/github-top-10.ts
+    - quarto run scripts/ai-sources-directory-json.ts
   preview:
     browser: true
     watch-inputs: false
@@ -90,7 +91,7 @@ book:
     - appendices/glossary.qmd
     - appendices/ai-tools.qmd
     - appendices/references.qmd
-    - appendices/SOURCES.qmd
+    - appendices/ai-sources-directory.qmd
     - part: "Notes"
     - appendices/notes.qmd
     - appendices/prompt-engineering-notes.qmd

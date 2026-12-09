@@ -741,9 +741,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [AlphaXiv Trending](https://alphaxiv.org): Trending arXiv research surfaced for fast monitoring of academic AI momentum.
 - [HuggingFace Daily Papers](https://huggingface.co): Daily paper feed from Hugging Face highlighting current ML research.
 
-## Social Accounts to Follow (917)
+## Social Accounts to Follow (918)
 
-### X (756)
+### X (757)
 
 - [0xSero](https://x.com/0xSero): \@0xSero — developer behind a hardware-aware local AI registry and inference recipes.
 - [a16z](https://x.com/a16z): \@a16z — Andreessen Horowitz, major VC firm with a heavy AI investment thesis and commentary.
@@ -1305,6 +1305,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Qwen](https://x.com/Alibaba_Qwen): \@Alibaba_Qwen — official account for Alibaba's Qwen open-weight LLM family and releases.
 - [Rachel Metz](https://x.com/rachelmetz): \@rachelmetz — Rachel Metz, Bloomberg journalist, focus on AI industry news and analysis.
 - [RadixArk](https://x.com/radixark): \@radixark — AI infrastructure startup building large-scale inference/training systems, founded by SGLang core devs.
+- [Raitox](https://x.com/Raitox_tech): \@Raitox_tech — independent developer building open-source AI-agent tools for agent coordination and local memory.
 - [Rahul](https://x.com/sairahul1): \@sairahul1 — AI educator posting practical tool breakdowns and analysis of AI lab strategy shifts.
 - [Rajesh Thallam](https://x.com/rajesh_thallam): \@rajesh_thallam — AI infrastructure engineer (ex-Google Cloud), building EnsureCare, focus on agentic AI systems.
 - [Ravi Gupta](https://x.com/GuptaRK22): \@GuptaRK22 — Ravi Gupta, Sequoia Capital partner, posts commentary on AI-driven business transformation.

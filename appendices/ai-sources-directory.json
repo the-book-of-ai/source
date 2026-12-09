@@ -3638,12 +3638,12 @@
     },
     {
       "name": "Social Accounts to Follow",
-      "count": 917,
+      "count": 918,
       "items": [],
       "subsections": [
         {
           "name": "X",
-          "count": 756,
+          "count": 757,
           "items": [
             {
               "name": "0xSero",
@@ -6444,6 +6444,11 @@
               "name": "RadixArk",
               "url": "https://x.com/radixark",
               "description": "@radixark — AI infrastructure startup building large-scale inference/training systems, founded by SGLang core devs."
+            },
+            {
+              "name": "Raitox",
+              "url": "https://x.com/Raitox_tech",
+              "description": "@Raitox_tech — independent developer building open-source AI-agent tools for agent coordination and local memory."
             },
             {
               "name": "Rahul",

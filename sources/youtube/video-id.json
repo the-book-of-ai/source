@@ -23574,5 +23574,40 @@
   "url": "https://www.youtube.com/watch?v=8ughEQWZmUc",
   "transcript": "sources/youtube/videos/transcripts/transcript_8ughEQWZmUc.md",
   "summary": "sources/youtube/videos/8ughEQWZmUc.md"
+},
+{
+  "video_id": "SGh85p5WEQg",
+  "title": "Why is Everyone Suddenly Looking At Amazon Ergo?",
+  "url": "https://www.youtube.com/watch?v=SGh85p5WEQg",
+  "transcript": "sources/youtube/videos/transcripts/transcript_SGh85p5WEQg.md",
+  "summary": "sources/youtube/videos/SGh85p5WEQg.md"
+},
+{
+  "video_id": "QFWxR4Hcczc",
+  "title": "Qwen 4 35B Runs on a 16GB Mac Mini. It Shouldn't",
+  "url": "https://www.youtube.com/watch?v=QFWxR4Hcczc",
+  "transcript": "sources/youtube/videos/transcripts/transcript_QFWxR4Hcczc.md",
+  "summary": "sources/youtube/videos/QFWxR4Hcczc.md"
+},
+{
+  "video_id": "wrSRYBGGgaU",
+  "title": "Anthropic Didn't Just Break Encryption. It Broke Something Worse.",
+  "url": "https://www.youtube.com/watch?v=wrSRYBGGgaU",
+  "transcript": "sources/youtube/videos/transcripts/transcript_wrSRYBGGgaU.md",
+  "summary": "sources/youtube/videos/wrSRYBGGgaU.md"
+},
+{
+  "video_id": "aTzQHmyQWI0",
+  "title": "We Just Got Looped Qwen 3.8 Flash Next!",
+  "url": "https://www.youtube.com/watch?v=aTzQHmyQWI0",
+  "transcript": "sources/youtube/videos/transcripts/transcript_aTzQHmyQWI0.md",
+  "summary": "sources/youtube/videos/aTzQHmyQWI0.md"
+},
+{
+  "video_id": "is-EGZyc8qM",
+  "title": "What it Costs to Run ChatGPT Intelligent UI Locally?",
+  "url": "https://www.youtube.com/watch?v=is-EGZyc8qM",
+  "transcript": "sources/youtube/videos/transcripts/transcript_is-EGZyc8qM.md",
+  "summary": "sources/youtube/videos/is-EGZyc8qM.md"
 }
 ]

@@ -1,0 +1,16 @@
+::: {.callout-tip collapse="true"}
+## Abliterated Models Hosted Services
+
+- [Abliteration.ai](https://abliteration.ai) -- A service that provides access to a curated set of AI models for various applications.
+- [Abliterator.ai](https://abliterator.ai) -- A platform that allows users to deploy and manage AI models in a secure and scalable environment.
+- [AllModels.io](https://allmodels.io) -- One API for the best abliterated models.
+- [Blackfrost](https://blackfrostai.com) -- Security-focused LLM for threat detection and analysis.
+- [CommentLLM](https://commentllm.com) -- Hosted abliterated uncensored models for coding, cybersecurity and research.
+- [Experiential Labs, Inference.net](https://experiential.ai) -- Uncensored models for security work.
+- [Featherless.ai](https://featherless.ai) -- Switch between frontier flagships, fast small models, abliterated, and niche specialists.
+- [Lutheos.com](https://lutheos.com) -- A platform that provides access to a curated set of AI models for various applications.
+- [OpenUncensored](https://openuncensored.com) -- One OpenAI compatible API for every abliterated and uncensored model.
+- [UncensoredLLM.ai](https://uncensoredllm.ai) -- A platform that provides access to uncensored AI models for various applications.
+- [Venice.ai](https://venice.ai) -- A platform that allows users to deploy and manage AI models in a secure and scalable environment.
+
+:::

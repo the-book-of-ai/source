@@ -14,6 +14,14 @@ Sections
 
 ## Licensing. The difference between open weights and fully open models like Olmo, plus Apache-style licenses versus custom ones like Llama's.
 
+An open-weights model makes its learned parameters available for others to download and run. An open-source model goes further: it provides the code and training information needed to study and modify the model, under terms that allow those freedoms. The labels are not interchangeable—check both the release materials and the license.
+
+|                     | Open-weights LLM                                                              | Open-source LLM                                                                               |
+|---------------------|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| What’s available    | The trained weights, usually with enough code to run them                     | Weights **plus** the source code and detailed information about the training data and process |
+| What you can do     | Often run locally or fine-tune, subject to the model’s license                | Study, use, modify, and share the model under terms that permit those freedoms                |
+| What may be missing | Training code, data details, or the right to redistribute or use commercially | Ideally, the materials needed to reproduce or meaningfully modify the model                   |
+
 ## Fine-tuning and distillation. LoRA and when adapting a model beats prompting it.
 
 ## Model lifecycle. Versioning, deprecations, and pinning a model version so an agent behaves the same over time.
@@ -106,6 +114,9 @@ Refusal-removal techniques and fine-tunes, including Heretic and Ajax, can
 change how a model responds. Consider their impact on behavior and agent
 autonomy when selecting a model.
 
+{{< include "/chapters/_02.1_models-abliterated-services.qmd" >}}
+
+
 ## Prominent AI Labs/Organizations Creating Foundational AI Models
 (Order by Name ↑)
 
@@ -178,6 +189,9 @@ autonomy when selecting a model.
 - [Stable Diffusion](https://stability.ai/stable-image) (Stability AI)
 - [Veo / Imagen](https://deepmind.google/models/veo/) (Google DeepMind)
 
+#### Specialized AI Models
+
+- [Blackfrost](https://blackfrostai.com) -- Security-focused LLM for threat detection and analysis.
 
 ### [MODELS.DEV Project](https://models.dev/)
 is an open-source, community-maintained database and API that standardizes technical specifications and pricing for AI models across providers.

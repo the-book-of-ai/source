@@ -32,6 +32,7 @@
 | Look up terms and concepts                                      | [Glossary](https://the-book-of-ai.github.io/source/appendices/glossary.html)                           |
 | Catch up on recent shifts in the landscape                      | [Monthly Digest](https://the-book-of-ai.github.io/source/digest/digest_index.html)                     |
 | Chapter 3: Running a Model {rough draft}                        | [Chapter 3: Running a Model](https://the-book-of-ai.github.io/source/chapters/03-running-a-model.html) |
+| AI Sources Directory {continues update}                         | [AI Sources Directory](https://the-book-of-ai.github.io/source/appendices/ai-sources-directory.html)   |
 
 ## :construction: _This book is currently under heavy construction._ :construction:
 
@@ -72,11 +73,12 @@ The framework is there, but the content is still being written. The book is a wo
 | Chapter 4                         | Agents and Harnesses     | draft    | :red_circle:    |
 | Chapter 5                         | Building a working stack | notes    | :red_circle:    |
 | Chapter 7                         | Resources                | review   | :red_circle:    |
-| Appendix-Glossary                 | Glossary                 | revising | :green_circle:  |
+| Appendix-Glossary                 | Glossary                 | revising | :yellow_circle: |
 | Appendix-AI-Tools                 | AI-Tools                 | draft    | :yellow_circle: |
 | Appendix-Prompt Engineering Notes | Prompt Engineering Notes | final    | :red_circle:    |
 | Appendix-Digest Catalog           | Digest Catalog           | draft    | :red_circle:    |
 | Appendix-Bibliography             | Bibliography             | draft    | :yellow_circle: |
+| Appendix-ai-sources-directory     | AI Sources Directory     | draft    | :green_circle:  |
 
 #### Status key
 

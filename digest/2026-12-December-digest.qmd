@@ -42,6 +42,12 @@
 - [Cohere releases Transcribe 2.0 and Transcribe Nano, Apache 2.0 open speech recognition models](https://x.com/cohere/status/2129946885452615697), Dec 7
 - [Perplexity says agents now run nearly all of its day-to-day security operations, with human approval for consequential actions](https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed), Dec 7
 - [Anthropic's Levent Alpöge says he and a colleague obtained proofs of the abc conjecture and other number theory results heavily using Claude (not yet independently verified)](https://x.com/__alpoge__/status/2130080183470411888), Dec 7
+- [Google expands the Gemini agent for business globally, with specialized "minis" agents in preview and Claude among its model choices](https://x.com/Google/status/2130720360748220839), Dec 9
+- [Anthropic finds its internal multi-agent systems reproduce human governance failures such as rule proliferation and the tragedy of the commons](https://www.anthropic.com/research/multi-agent-governance), Dec 9
+- [Anthropic launches async tools on the Messages API and Claude Managed Agents, so Claude keeps working while long-running tools finish](https://x.com/ClaudeDevs/status/2130763921577726006), Dec 9
+- [OpenAI publishes a technical report on the electricity, water and emissions behind a typical ChatGPT or Codex query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), Dec 9
+- [Anthropic's Alignment Science team reports that pretraining data can contribute to misalignment and recommends filtering high-risk data](https://alignment.anthropic.com/2026/pretraining-misalignment/), Dec 9
+- [Google pilots a separate Gemini allowance for AI Ultra subscribers in third-party coding agents, including OpenCode, OpenClaw, Hermes Agent and Amp](https://x.com/Google/status/2130825738446078054), Dec 9
 
 ## :toolbox: Agentic Engineering Tools
 

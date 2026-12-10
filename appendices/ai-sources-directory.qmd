@@ -741,9 +741,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [AlphaXiv Trending](https://alphaxiv.org): Trending arXiv research surfaced for fast monitoring of academic AI momentum.
 - [HuggingFace Daily Papers](https://huggingface.co): Daily paper feed from Hugging Face highlighting current ML research.
 
-## Social Accounts to Follow (932)
+## Social Accounts to Follow (934)
 
-### X (771)
+### X (773)
 
 - [0xSero](https://x.com/0xSero): \@0xSero — developer behind a hardware-aware local AI registry and inference recipes.
 - [a16z](https://x.com/a16z): \@a16z — Andreessen Horowitz, major VC firm with a heavy AI investment thesis and commentary.
@@ -1153,6 +1153,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Liquid AI](https://x.com/liquidai): \@liquidai — official account of Liquid AI, maker of Liquid Foundation Models (LFMs) for efficient on-device AI.
 - [Lisa Su](https://x.com/LisaSu): \@LisaSu — AMD CEO, central figure in AI chips and compute infrastructure.
 - [Lisan al Gaib](https://x.com/scaling01): \@scaling01 — well-known AI Twitter analyst tracking frontier model releases, benchmarks, and scaling laws.
+- [LiteLLM](https://x.com/LiteLLM): \@LiteLLM — official account for the open-source AI gateway, covering model routing and infrastructure for models, agents, and MCP servers.
 - [Liv Boeree](https://x.com/Liv_Boeree): \@Liv_Boeree — poker champion turned science communicator, known for AI existential-risk commentary.
 - [LM Studio](https://x.com/lmstudio): \@lmstudio — official account of LM Studio, desktop app for running local LLMs.
 - [Logan Kilpatrick](https://x.com/OfficialLoganK): \@OfficialLoganK — Logan Kilpatrick, leads Google AI Studio and Gemini API developer platform.
@@ -1292,6 +1293,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Pierrick Chevallier | IA](https://x.com/CharaspowerAI): \@CharaspowerAI — French AI (IA) content creator.
 - [Pietro Schirano](https://x.com/skirano): \@skirano — Pietro Schirano, well-known AI builder and designer sharing hands-on AI product demos.
 - [Piotr Sankowski](https://x.com/piotrsankowski): \@piotrsankowski — professor and AI research institute director (IDEAS NCBR/ELLIS Warsaw), algorithms and AI.
+- [Pirate Face](https://x.com/thepirateface): \@thepirateface — builds decentralized, checksum-verified torrent mirrors to help preserve and distribute open AI models.
 - [Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭](https://x.com/elder_plinius): \@elder_plinius — Pliny the Liberator, prominent AI jailbreak/red-teaming figure closely followed in AI Twitter.
 - [Pokee AI](https://x.com/Pokee_AI): \@Pokee_AI — Pokee AI, AI agent startup.
 - [Prajwal Tomar](https://x.com/PrajwalTomar_): \@PrajwalTomar_ — no-code/AI educator sharing tutorials on building apps with AI tools and agents.

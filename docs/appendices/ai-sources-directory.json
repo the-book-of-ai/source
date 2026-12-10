@@ -3638,12 +3638,12 @@
     },
     {
       "name": "Social Accounts to Follow",
-      "count": 932,
+      "count": 934,
       "items": [],
       "subsections": [
         {
           "name": "X",
-          "count": 771,
+          "count": 773,
           "items": [
             {
               "name": "0xSero",
@@ -5686,6 +5686,11 @@
               "description": "@scaling01 — well-known AI Twitter analyst tracking frontier model releases, benchmarks, and scaling laws."
             },
             {
+              "name": "LiteLLM",
+              "url": "https://x.com/LiteLLM",
+              "description": "@LiteLLM — official account for the open-source AI gateway, covering model routing and infrastructure for models, agents, and MCP servers."
+            },
+            {
               "name": "Liv Boeree",
               "url": "https://x.com/Liv_Boeree",
               "description": "@Liv_Boeree — poker champion turned science communicator, known for AI existential-risk commentary."
@@ -6379,6 +6384,11 @@
               "name": "Piotr Sankowski",
               "url": "https://x.com/piotrsankowski",
               "description": "@piotrsankowski — professor and AI research institute director (IDEAS NCBR/ELLIS Warsaw), algorithms and AI."
+            },
+            {
+              "name": "Pirate Face",
+              "url": "https://x.com/thepirateface",
+              "description": "@thepirateface — builds decentralized, checksum-verified torrent mirrors to help preserve and distribute open AI models."
             },
             {
               "name": "Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭",

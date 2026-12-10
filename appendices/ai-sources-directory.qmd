@@ -741,9 +741,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [AlphaXiv Trending](https://alphaxiv.org): Trending arXiv research surfaced for fast monitoring of academic AI momentum.
 - [HuggingFace Daily Papers](https://huggingface.co): Daily paper feed from Hugging Face highlighting current ML research.
 
-## Social Accounts to Follow (918)
+## Social Accounts to Follow (932)
 
-### X (757)
+### X (771)
 
 - [0xSero](https://x.com/0xSero): \@0xSero — developer behind a hardware-aware local AI registry and inference recipes.
 - [a16z](https://x.com/a16z): \@a16z — Andreessen Horowitz, major VC firm with a heavy AI investment thesis and commentary.
@@ -1502,6 +1502,20 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [⿻ Andrew Trask](https://x.com/iamtrask): \@iamtrask — OpenMined founder, AI researcher and author focused on privacy-preserving and federated machine learning.
 - [智东西China AI News](https://x.com/Chinazhidx): \@Chinazhidx — Zhidongxi (智东西), Chinese tech media covering AI industry news.
 - [🚨 AI News | TestingCatalog](https://x.com/testingcatalog): \@testingcatalog — well-known AI news account surfacing unreleased AI product features early.
+- [Bertholomus AI](https://x.com/bertholomusai): \@bertholomusai — Kindling AI builder working on reproducible distributed LLM inference and fine-tuning recipes.
+- [Carlo](https://x.com/Italianclownz): \@Italianclownz — 4GQTV producer and WIRED contributor, open-source AI developer building ROCmFPX for AMD GPUs.
+- [Daniel Morris](https://x.com/danielmorris): \@danielmorris — CTO and technologist writing on AI agents, including a purpose-built programming language for them.
+- [GPTware](https://x.com/GPTWare): \@GPTWare — fine-tunes and serves open-weight LLMs on owned GPUs and builds agent orchestration tooling such as OHDash.
+- [Hector Isaza](https://x.com/hecisaza): \@hecisaza — network automation engineer applying AI agents to NetOps; runs NetworkingDev.
+- [JCode](https://x.com/jmurillocode): \@jmurillocode — generative artist and entrepreneur combining p5.js algorithms, custom LoRAs and AI pipelines with painting.
+- [JRB](https://x.com/JRB_AI): \@JRB_AI — local AI on DGX Spark and Apple silicon, building MuraTalkApp and other local-first projects.
+- [KireiStudios](https://x.com/KireiStudios): \@KireiStudios — engineer and lawyer building fast local AI on AMD and NVIDIA: Strix Halo clusters, custom kernels and MoE engines.
+- [llmwish.open](https://x.com/ciprianveg): \@ciprianveg — IT developer and LLM enthusiast sharing local open-model experiments and builds.
+- [Palmer](https://x.com/CaryPalmerr): \@CaryPalmerr — senior ML engineer at Pacers Sports, posts on ML research, math and the Kintsugi Method.
+- [Sufyan](https://x.com/sfxnz): \@sfxnz — local AI experimenter publishing measured DGX Spark / GB10 serving recipes and benchmark numbers.
+- [TheDavidTai](https://x.com/TheDavidTai): \@TheDavidTai — founder and hacker at Eigen Labs, ex-Microsoft; builds developer tooling including a GitHub Actions emulator.
+- [Tim Messerschmidt](https://x.com/SeraAndroid): \@SeraAndroid — agents and developer experience ecosystems lead EMEA at Google, O'Reilly author on local AI and fine-tuning.
+- [tj ☄️](https://x.com/wrldsuksgo2mars): \@wrldsuksgo2mars — publishes local-model quants and custom inference engine builds (vLLM forks, CuteAFD) for multi-GPU rigs.
 
 ### YouTube (141)
 

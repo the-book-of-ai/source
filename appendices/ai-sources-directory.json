@@ -3638,12 +3638,12 @@
     },
     {
       "name": "Social Accounts to Follow",
-      "count": 918,
+      "count": 932,
       "items": [],
       "subsections": [
         {
           "name": "X",
-          "count": 757,
+          "count": 771,
           "items": [
             {
               "name": "0xSero",
@@ -7429,6 +7429,76 @@
               "name": "🚨 AI News | TestingCatalog",
               "url": "https://x.com/testingcatalog",
               "description": "@testingcatalog — well-known AI news account surfacing unreleased AI product features early."
+            },
+            {
+              "name": "Bertholomus AI",
+              "url": "https://x.com/bertholomusai",
+              "description": "@bertholomusai — Kindling AI builder working on reproducible distributed LLM inference and fine-tuning recipes."
+            },
+            {
+              "name": "Carlo",
+              "url": "https://x.com/Italianclownz",
+              "description": "@Italianclownz — 4GQTV producer and WIRED contributor, open-source AI developer building ROCmFPX for AMD GPUs."
+            },
+            {
+              "name": "Daniel Morris",
+              "url": "https://x.com/danielmorris",
+              "description": "@danielmorris — CTO and technologist writing on AI agents, including a purpose-built programming language for them."
+            },
+            {
+              "name": "GPTware",
+              "url": "https://x.com/GPTWare",
+              "description": "@GPTWare — fine-tunes and serves open-weight LLMs on owned GPUs and builds agent orchestration tooling such as OHDash."
+            },
+            {
+              "name": "Hector Isaza",
+              "url": "https://x.com/hecisaza",
+              "description": "@hecisaza — network automation engineer applying AI agents to NetOps; runs NetworkingDev."
+            },
+            {
+              "name": "JCode",
+              "url": "https://x.com/jmurillocode",
+              "description": "@jmurillocode — generative artist and entrepreneur combining p5.js algorithms, custom LoRAs and AI pipelines with painting."
+            },
+            {
+              "name": "JRB",
+              "url": "https://x.com/JRB_AI",
+              "description": "@JRB_AI — local AI on DGX Spark and Apple silicon, building MuraTalkApp and other local-first projects."
+            },
+            {
+              "name": "KireiStudios",
+              "url": "https://x.com/KireiStudios",
+              "description": "@KireiStudios — engineer and lawyer building fast local AI on AMD and NVIDIA: Strix Halo clusters, custom kernels and MoE engines."
+            },
+            {
+              "name": "llmwish.open",
+              "url": "https://x.com/ciprianveg",
+              "description": "@ciprianveg — IT developer and LLM enthusiast sharing local open-model experiments and builds."
+            },
+            {
+              "name": "Palmer",
+              "url": "https://x.com/CaryPalmerr",
+              "description": "@CaryPalmerr — senior ML engineer at Pacers Sports, posts on ML research, math and the Kintsugi Method."
+            },
+            {
+              "name": "Sufyan",
+              "url": "https://x.com/sfxnz",
+              "description": "@sfxnz — local AI experimenter publishing measured DGX Spark / GB10 serving recipes and benchmark numbers."
+            },
+            {
+              "name": "TheDavidTai",
+              "url": "https://x.com/TheDavidTai",
+              "description": "@TheDavidTai — founder and hacker at Eigen Labs, ex-Microsoft; builds developer tooling including a GitHub Actions emulator."
+            },
+            {
+              "name": "Tim Messerschmidt",
+              "url": "https://x.com/SeraAndroid",
+              "description": "@SeraAndroid — agents and developer experience ecosystems lead EMEA at Google, O'Reilly author on local AI and fine-tuning."
+            },
+            {
+              "name": "tj ☄️",
+              "url": "https://x.com/wrldsuksgo2mars",
+              "description": "@wrldsuksgo2mars — publishes local-model quants and custom inference engine builds (vLLM forks, CuteAFD) for multi-GPU rigs."
             }
           ]
         },

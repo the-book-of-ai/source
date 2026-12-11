@@ -3638,12 +3638,12 @@
     },
     {
       "name": "Social Accounts to Follow",
-      "count": 934,
+      "count": 935,
       "items": [],
       "subsections": [
         {
           "name": "X",
-          "count": 773,
+          "count": 774,
           "items": [
             {
               "name": "0xSero",
@@ -4593,7 +4593,7 @@
             {
               "name": "David Sacks",
               "url": "https://x.com/DavidSacks",
-              "description": "@DavidSacks — VC (Craft Ventures), All-In podcast host, US government AI & crypto policy lead."
+              "description": "@DavidSacks — Craft Ventures investor, All-In podcast host, PCAST co-chair and former White House AI and crypto advisor."
             },
             {
               "name": "Dawn Song",
@@ -4934,6 +4934,11 @@
               "name": "François Fleuret",
               "url": "https://x.com/francoisfleuret",
               "description": "@francoisfleuret — ML professor (Univ. of Geneva) known for deep learning research commentary."
+            },
+            {
+              "name": "Franz Bruckhoff",
+              "url": "https://x.com/franzbruckhoff",
+              "description": "@franzbruckhoff — founder building AI-driven organizational modeling systems and exploring the implications of AI breakthroughs."
             },
             {
               "name": "Freda Duan",

@@ -1,11 +1,59 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 8b1d0e311f914541c52337c22d924b9d49984142ddd41ae2c525f3a88a1eed2e -->
+<!-- GitHub repository index SHA-256: bb2a0e5cafea6063a81bc39876c7939588e784efbc6c099cb7cb2862ac4f9d23 -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date and are snapshots that may differ from GitHub.
 
 ::: {.callout-note collapse="true"}
-## 1. [maxpetriev/cleanevals](https://github.com/maxpetriev/cleanevals)
+## 1. [loayabdalslam/ceaserhacks](https://github.com/loayabdalslam/ceaserhacks)
+
+**Description:** If Caesar perishes, there shall be no Caesar after it
+
+- **Stars:** 15
+- **Language:** Python
+- **License:** NOASSERTION
+- **Repository created:** 2026-12-11
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/loaiabdalslam1/status/2131198614097522811
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/718
+- **Issue note:** 
+- **Labels:** repository, security
+- **category:** security, sandbox, mcp & protocols
+
+**Summary:** CaesarHacks is an isolation proxy between an AI agent and its targets for authorized red-team engagements. The agent works in a virtual world where targets appear as opaque handles and addresses in 172.30.0.0/16, while real addresses, raw output, runner details and scope policy stay in operator space; everything returned from targets is wrapped and scrubbed of prompt-injection attempts.
+
+**Novel:** Presenting a virtualized, pseudonymized target space to the agent so it never sees real infrastructure details, combined with injection scrubbing of target output.
+
+**Strength:** Strong separation-of-concerns design for agentic pentesting; created today with a non-standard license (NOASSERTION).
+:::
+
+::: {.callout-note collapse="true"}
+## 2. [wovan2uk-collab/veritas-mcp](https://github.com/wovan2uk-collab/veritas-mcp)
+
+**Description:** Anti-hallucination gate for LLM agents — mandatory verification, correction loop, cited sources.
+
+- **Stars:** 0
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-11
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/Wanders00627302/status/2131355530417541319
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/719
+- **Issue note:** 
+- **Labels:** repository
+- **category:** observability & Evaluation, mcp & protocols
+
+**Summary:** Veritas is an anti-hallucination gate that sits outside the LLM on the mandatory delivery path: no factual claim ships without a registered, cited source. A block is turned into a work order to find the real source, rewrite with citation and re-verify, with abstention only after search genuinely fails.
+
+**Novel:** Treats verification failures as a correction loop rather than a hard block, enforced outside the model rather than via prompting.
+
+**Strength:** Clear enforcement-first design; brand new with no adoption yet.
+:::
+
+::: {.callout-note collapse="true"}
+## 3. [maxpetriev/cleanevals](https://github.com/maxpetriev/cleanevals)
 
 **Description:** Use Claude Code to generate evals from your agent's production traces
 
@@ -29,7 +77,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 2. [goace/SoloGameStudio](https://github.com/goace/SoloGameStudio)
+## 4. [goace/SoloGameStudio](https://github.com/goace/SoloGameStudio)
 
 **Description:** A multi-agent framework for building, validating, and continuously shipping 2D H5 games with Orca.
 
@@ -53,7 +101,127 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 3. [Muthu324/shiv-cli](https://github.com/Muthu324/shiv-cli)
+## 5. [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)
+
+**Description:** Open Factory Spec is an open, declarative specification for building software factories.
+
+- **Stars:** 419
+- **Language:** Not provided
+- **License:** MIT
+- **Repository created:** 2026-12-09
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/StalwartCoder/status/2131358656318878157
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/744
+- **Issue note:** 
+- **Labels:** repository, agent-harness
+- **category:** orchestration, agent-harness
+
+**Summary:** Open Factory Spec, from Warp, is an open, declarative, version-controlled specification for defining a "software factory": the agents, workflows, triggers and sandboxes a team uses to build software, independent of the infrastructure that runs it. It aims to move teams from per-machine agent setups to one shared definition they can build, measure and improve together.
+
+**Novel:** A vendor-neutral spec for describing a whole team's agent system as code, rather than a runtime.
+
+**Strength:** Backed by Warp and quickly adopted (~420 stars in two days); a spec, not an implementation.
+:::
+
+::: {.callout-note collapse="true"}
+## 6. [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent)
+
+**Description:** Your AI coding agents, working as one team. Talk to one lead; it runs Claude Code, Codex, Antigravity and OpenCode (local models too) for you, a second vendor checks the work, and you keep talking to it when it's done. Zero dependencies, MCP server.
+
+- **Stars:** 4
+- **Language:** JavaScript
+- **License:** MIT
+- **Repository created:** 2026-12-09
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/Furkanydev/status/2131204607808561293
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/721
+- **Issue note:** 
+- **Labels:** repository, agent-harness
+- **category:** orchestration, agent-coding, mcp & protocols
+
+**Summary:** headagent turns several AI coding CLIs into one team: the user talks to a lead model that plans the work and assigns it to Claude Code, Codex, Antigravity, OpenCode or free local models, while an optional auditor from another vendor checks the lead. Agents message each other, share a task board, review each other's work and hand off unfinished sessions, all visible live in the terminal.
+
+**Novel:** Cross-vendor auditing, where a model from a different provider reviews the lead agent, using the CLIs the user is already signed in to with no server or API keys.
+
+**Strength:** Zero dependencies, local-first, and includes an MCP server; very new.
+:::
+
+::: {.callout-note collapse="true"}
+## 7. [Gainciarte/Cronos](https://github.com/Gainciarte/Cronos)
+
+**Description:** A permanent memory for AI agents, kept as a plain-Markdown notebook.
+
+- **Stars:** 0
+- **Language:** Not provided
+- **License:** MIT
+- **Repository created:** 2026-12-09
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/Gainciarte/status/2130658196096516292
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/715
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-memory, context-engineering
+
+**Summary:** Cronos is a permanent memory for AI agents kept as a plain-Markdown notebook. It pairs a short rulebook that sets the agent's attitude (discretion, asking before acting, closing the loop) with a notebook "agenda" recording what happened, what was decided and what comes next, which the agent checks before asking the user again.
+
+**Novel:** Frames agent memory as a human assistant's rulebook plus agenda in plain Markdown, with no database or tooling; simple rather than technically unique.
+
+**Strength:** Zero-dependency, human-readable and portable across agents.
+:::
+
+::: {.callout-note collapse="true"}
+## 8. [nbardy/runviz](https://github.com/nbardy/runviz)
+
+**Description:** Headless ML Research Visualization Tools: 100x leaner context for agents via non-blocking file-backed logging, TOON configs, and ultra-dense Rust WebP charts
+
+- **Stars:** 0
+- **Language:** Rust
+- **License:** MIT
+- **Repository created:** 2026-12-09
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/NicholasBardy/status/2130685285889667165
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/700
+- **Issue note:** 
+- **Labels:** repository
+- **category:** context-engineering, agent-tools
+
+**Summary:** runviz is a headless visualization library for agent-driven ML research. Instead of verbose logs or browser dashboards, it uses non-blocking file-backed logging and token-efficient TOON configs, and renders dense WebP charts from a single ~1 MB Rust binary so agents can read training curves as images.
+
+**Novel:** Treats dense rendered images as a context-compression format for agents reading ML runs; the "100x leaner context" figure is the author's unverified claim.
+
+**Strength:** Tiny dependency-free Rust binary with fast rendering (author-reported ~35-50 ms per 9-panel chart).
+:::
+
+::: {.callout-note collapse="true"}
+## 9. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)
+
+**Description:** Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+
+- **Stars:** 785
+- **Language:** Rust
+- **License:** MIT
+- **Repository created:** 2026-12-08
+- **Date found:** 2026-12-11
+- **Source post:** https://x.com/growthpatel/status/2130653053980201452
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/709
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-application, orchestration
+
+**Summary:** sleepytoken uses leftover AI subscription quota overnight. It mines Claude, Codex, Gemini and other agent sessions, notes, TODO comments and issues for recurring ideas, has an agent pick feasible ones, "grills" each decision, and dispatches coding agents to build them while the user sleeps, with replayable nights.
+
+**Novel:** Turning unused plan quota before reset into autonomous overnight project builds sourced from your own notes and agent history.
+
+**Strength:** Clear concept with strong early traction (~790 stars in days) and a Rust implementation with replay tooling.
+:::
+
+::: {.callout-note collapse="true"}
+## 10. [Muthu324/shiv-cli](https://github.com/Muthu324/shiv-cli)
 
 **Description:** Zero-latency Rust proxy, token X-ray, and SHA-256 audit logger for Claude Code
 
@@ -74,172 +242,4 @@ These repositories are ranked by creation date in the [agentic repositories inde
 **Novel:** Combines a token 'X-ray', spend monitoring and hash-chained audit logs in one proxy; its zero-latency claim is unverified.
 
 **Strength:** Rust implementation aimed at team FinOps and audit needs; very new (0 stars).
-:::
-
-::: {.callout-note collapse="true"}
-## 4. [YoussofAshraf/omarchy-agent-relay](https://github.com/YoussofAshraf/omarchy-agent-relay)
-
-**Description:** Omarchy shell plugin: hand a task to the next coding agent when yours nears its usage limit
-
-- **Stars:** 0
-- **Language:** Shell
-- **License:** MIT
-- **Repository created:** 2026-12-08
-- **Date found:** 2026-12-10
-- **Source post:** https://x.com/Yousef_Rashed47/status/2130437709596418114
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/676
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-plugins, context-engineering
-
-**Summary:** Agent Relay is an Omarchy (Hyprland) shell plugin that watches your coding agent's usage and turns the bar icon red as it nears its limit, then lets you hand the task to another agent. The handoff writes .relay/handoff.md with recent messages, edited files, git state and a continue-from-here task, with best-effort secret redaction; it supports Claude Code, opencode and pi.
-
-**Novel:** Desktop-bar integration that turns usage-limit exhaustion into a structured cross-agent handoff.
-
-**Strength:** Practical, well-scoped tooling for Omarchy users; very new (0 stars).
-:::
-
-::: {.callout-note collapse="true"}
-## 5. [arfin-parween/works-in-my-timezone](https://github.com/arfin-parween/works-in-my-timezone)
-
-**Description:** Claude skill: run your tests in 8 time zones at risky clock times, find the date bugs your own zone hides, and fix the code until every run passes.
-
-- **Stars:** 0
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-08
-- **Date found:** 2026-12-10
-- **Source post:** https://x.com/StartPracticing/status/2130293284853723293
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/675
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-skills, agent-coding
-
-**Summary:** works-in-my-timezone is a Claude skill that runs your test suite in 8 time zones at risky clock times such as 23:30, reports which tests fail where, and has Claude fix the date-handling code until every run passes. It is day 5 of the author's '30 Days of Claude Skills' series.
-
-**Novel:** Targets timezone and clock-time bugs in AI-written code by sweeping zones and times, which ordinary agent test runs miss.
-
-**Strength:** Narrow, concrete and demonstrable with a worked example; very new (0 stars).
-:::
-
-::: {.callout-note collapse="true"}
-## 6. [dichen-cd/Notionalia](https://github.com/dichen-cd/Notionalia)
-
-**Description:** An AI side panel for Notion, powered by OpenCode.
-
-- **Stars:** 0
-- **Language:** Swift
-- **License:** MIT
-- **Repository created:** 2026-12-08
-- **Date found:** 2026-12-08
-- **Source post:** https://x.com/ScriptShade/status/2130285448681693295
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/539
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-application
-
-**Summary:** Notionalia is a macOS floating side panel for Notion that understands the page you are viewing and delegates questions and edits to a local OpenCode agent, as a personal replacement for Notion AI. It reads the page from Notion's local cache read-only, keeps conversations per page, and routes every write through Notion's MCP tools behind an explicit lock.
-
-**Novel:** Uses a local coding agent (OpenCode) as the engine of a Notion assistant, with writes gated behind an explicit lock.
-
-**Strength:** Local-first privacy, MIT licensed; brand new (0 stars).
-:::
-
-::: {.callout-note collapse="true"}
-## 7. [felipelobomotta-blip/codex-rust](https://github.com/felipelobomotta-blip/codex-rust)
-
-**Description:** Pure Rust GPU Desktop Client for OpenAI Codex CLI (Zero Electron, Zero Chromium, 2-stage v2 pagination)
-
-- **Stars:** 0
-- **Language:** Rust
-- **License:** MIT
-- **Repository created:** 2026-12-08
-- **Date found:** 2026-12-08
-- **Source post:** https://x.com/FelipeL72767971/status/2130282377821974714
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/549
-- **Issue note:** 
-- **Labels:** repository
-- **category:** ade
-
-**Summary:** codex-rust is a 6.7 MiB pure-Rust, GPU-accelerated (eframe/egui) desktop client for the OpenAI Codex CLI on Windows, built on Codex's official `codex app-server` JSON-RPC v2 protocol. It replaces the Electron frontend with a single process, reporting about 96% less UI private memory and much faster reopening of large threads via two-stage pagination.
-
-**Novel:** A native Rust replacement front end for Codex that talks to the official app-server protocol.
-
-**Strength:** Large claimed resource savings, MIT licensed; created 2026-12-08 with 0 stars.
-:::
-
-::: {.callout-note collapse="true"}
-## 8. [ujj-exe/maev-browser](https://github.com/ujj-exe/maev-browser)
-
-**Description:** The open-source agentic browser for macOS: native Rust, real WebKit, your own Claude subscription, and a post-quantum vault.
-
-- **Stars:** 0
-- **Language:** Rust
-- **License:** MPL-2.0
-- **Repository created:** 2026-12-08
-- **Date found:** 2026-12-08
-- **Source post:** https://x.com/ujjexe/status/2130283799590408469
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/640
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-application
-
-**Summary:** Maev is an open-source agentic browser for macOS built in native Rust on real WebKit that uses your own Claude subscription. Its post-quantum vault lets agents sign in to sites without ever seeing your passwords.
-
-**Novel:** Agent sign-in through a vault that never reveals credentials to the agent.
-
-**Strength:** Native, MPL-2.0; created 2026-12-08 with 0 stars and not notarized.
-:::
-
-::: {.callout-note collapse="true"}
-## 9. [umutc6230/agentflight](https://github.com/umutc6230/agentflight)
-
-**Description:** Local black-box flight recorder for AI coding agents (Claude Code, Codex, OpenCode) with secret redaction, file diffs, error timeline, and safe rollback.
-
-- **Stars:** 0
-- **Language:** Rust
-- **License:** MIT
-- **Repository created:** 2026-12-08
-- **Date found:** 2026-12-08
-- **Source post:** https://x.com/palamut62/status/2130247457011302719
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/641
-- **Issue note:** 
-- **Labels:** repository
-- **category:** observability & Evaluation
-
-**Summary:** AgentFlight is a local black-box flight recorder that wraps CLI coding agents (Claude Code, Codex, OpenCode or custom commands) and stores every command, output line, error and file change in a portable SQLite database, with automatic secret redaction, line-by-line diffs and conflict-checked safe rollback.
-
-**Novel:** Agent-agnostic session recording with redaction and safe rollback in one local tool.
-
-**Strength:** Rust, MIT licensed; created 2026-12-08 with 0 stars.
-:::
-
-::: {.callout-note collapse="true"}
-## 10. [GorillaHighDev/promptwright](https://github.com/GorillaHighDev/promptwright)
-
-**Description:** Say what you want: promptwright writes the prompt each image or video generator understands, generates it, checks the result and fixes the prompt until it matches. MCP server, Agent Skill, CLI and local UI.
-
-- **Stars:** 0
-- **Language:** JavaScript
-- **License:** MIT
-- **Repository created:** 2026-12-07
-- **Date found:** 2026-12-08
-- **Source post:** https://x.com/jetleesleftnut/status/2129756407876702555
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/564
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-tools
-
-**Summary:** promptwright turns a plain request into the prompt format each image or video generator understands (FLUX, SDXL fine-tunes, Midjourney, Veo, Kling and others), generates the media, checks the result and revises the prompt until it matches. It keeps a per-generator profile of prompt conventions and runs as an MCP server, Agent Skill, CLI and local UI inside Claude Code, Codex, Cursor and Gemini CLI.
-
-**Novel:** Per-model prompt dialect profiles (kept as plain YAML) combined with a generate-check-repair loop, packaged for coding agents.
-
-**Strength:** Multiple entry points and community-editable model knowledge; MIT licensed but brand new (0 stars).
 :::

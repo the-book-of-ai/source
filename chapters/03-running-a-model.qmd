@@ -206,7 +206,13 @@ Unlike traditional hyperscalers (AWS, Microsoft Azure, Google Cloud), which offe
 
 ## Making models usable by agents
 
+### Finding and preserving model files
 
+[OpenFace](https://openface.co/) is a community archive for open-weight models and public datasets. It combines peer-to-peer distribution with HTTP mirrors and offers Hugging Face-compatible access. Availability depends on active peers or reachable mirrors; it is not guaranteed permanent storage.
+
+::: {.callout-caution  collapse="false"}
+Before using a model, check its license and verify its files against a trusted publisher's checksums. A matching hash confirms file integrity, not that the model is safe or its source trustworthy.
+:::
 
 ## Security and operational considerations
 

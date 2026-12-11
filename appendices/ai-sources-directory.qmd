@@ -741,9 +741,9 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [AlphaXiv Trending](https://alphaxiv.org): Trending arXiv research surfaced for fast monitoring of academic AI momentum.
 - [HuggingFace Daily Papers](https://huggingface.co): Daily paper feed from Hugging Face highlighting current ML research.
 
-## Social Accounts to Follow (934)
+## Social Accounts to Follow (935)
 
-### X (773)
+### X (774)
 
 - [0xSero](https://x.com/0xSero): \@0xSero — developer behind a hardware-aware local AI registry and inference recipes.
 - [a16z](https://x.com/a16z): \@a16z — Andreessen Horowitz, major VC firm with a heavy AI investment thesis and commentary.
@@ -934,7 +934,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [David](https://x.com/dzhng): \@dzhng — Builder of the open-source deep-research AI agent project.
 - [David Ondrej](https://x.com/DavidOndrej1): \@DavidOndrej1 — AI YouTuber/creator covering AI agents, automation, and practical build tutorials.
 - [David Roberts](https://x.com/recap_david): \@recap_david — builds and shares practical AI agents/automations (email triage, AI newsletters) for businesses.
-- [David Sacks](https://x.com/DavidSacks): \@DavidSacks — VC (Craft Ventures), All-In podcast host, US government AI & crypto policy lead.
+- [David Sacks](https://x.com/DavidSacks): \@DavidSacks — Craft Ventures investor, All-In podcast host, PCAST co-chair and former White House AI and crypto advisor.
 - [Dawn Song](https://x.com/dawnsongtweets): \@dawnsongtweets — Dawn Song, UC Berkeley professor and leading researcher in AI security and blockchain.
 - [dax](https://x.com/thdxr): \@thdxr — SST/OpenCode founder, builds and writes about AI coding agent tooling.
 - [Dean W. Ball](https://x.com/deanwball): \@deanwball — Dean W. Ball, AI policy researcher, focus on US AI regulation and governance debates.
@@ -1003,6 +1003,7 @@ description: "Public source library of company blogs, independent writers, AI ne
 - [Francois Chaubard](https://x.com/FrancoisChauba1): \@FrancoisChauba1 — Francois Chaubard, Stanford AI researcher and YC partner, posts on LLM research.
 - [François Chollet](https://x.com/fchollet): \@fchollet — François Chollet, Keras creator and ARC-AGI benchmark author.
 - [François Fleuret](https://x.com/francoisfleuret): \@francoisfleuret — ML professor (Univ. of Geneva) known for deep learning research commentary.
+- [Franz Bruckhoff](https://x.com/franzbruckhoff): \@franzbruckhoff — founder building AI-driven organizational modeling systems and exploring the implications of AI breakthroughs.
 - [Freda Duan](https://x.com/FredaDuan): \@FredaDuan — Altimeter Capital investor, sharp analysis on enterprise AI and AI agents.
 - [Freehand.ai](https://x.com/freehand_ai): \@freehand_ai — AI startup/product account.
 - [Furkan Gözükara](https://x.com/FurkanGozukara): \@FurkanGozukara — prolific tutorial creator for Stable Diffusion and open-source generative AI tooling.

@@ -8952,7 +8952,8 @@
     "url": "https://github.com/promptfoo/promptfoo",
     "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
     "category": [
-      "agent-evaluation"
+      "agent-evaluation",
+      "security"
     ],
     "stars": 28100,
     "language": "TypeScript",
@@ -8967,7 +8968,8 @@
     "issue_note": "",
     "repo_creation_date": "2023-04-28",
     "labels": [
-      "repository"
+      "repository",
+      "security"
     ]
   },
   {
@@ -9036,7 +9038,8 @@
     "issue_note": "",
     "repo_creation_date": "2023-05-10",
     "labels": [
-      "repository"
+      "repository",
+      "security"
     ]
   },
   {
@@ -15162,6 +15165,102 @@
     "labels": [
       "repository",
       "model"
+    ]
+  },
+  {
+    "full_name": "promptfoo/modelaudit",
+    "url": "https://github.com/promptfoo/modelaudit",
+    "description": "Security scanner for AI/ML model files. Detects malicious code, backdoors, and vulnerabilities before deployment",
+    "category": [
+      "security"
+    ],
+    "stars": 139,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-11",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "ModelAudit is a static security scanner from the promptfoo team that checks AI/ML model files for malicious code, potential backdoor indicators, embedded secrets and other vulnerabilities without loading or executing them. It ships 45 registered scanners covering pickle, PyTorch, SafeTensors, ONNX, TensorFlow, Keras, GGUF, archives and configs, and can scan local paths or remote sources such as Hugging Face, S3, GCS, MLflow and JFrog. It produces JSON or SARIF output and CycloneDX SBOMs for CI, and reports bounded-analysis gaps instead of presenting incomplete scans as fully covered.",
+    "novel": "Very broad format coverage compared with pickle-only scanners, plus explicit reporting of coverage limits and scanning straight from model registries; its claim of broader coverage than picklescan, fickling and modelscan is the project's own.",
+    "strength": "CI-friendly design (SARIF, strict mode, exit codes, hardened Docker images) with thorough documentation; modest adoption so far (139 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/751",
+    "issue_note": "",
+    "repo_creation_date": "2025-03-07",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "protectai/modelscan",
+    "url": "https://github.com/protectai/modelscan",
+    "description": "Protection against Model Serialization Attacks",
+    "category": [
+      "security"
+    ],
+    "stars": 811,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-11",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "ModelScan is Protect AI's open-source scanner that detects unsafe code planted in serialized ML models (model serialization attacks). It reads model files byte by byte without loading them, so malicious payloads never execute, and ranks findings from CRITICAL to LOW. It supports pickle-derived formats (Pickle, Cloudpickle, Dill, Joblib) used by PyTorch, scikit-learn and XGBoost, plus TensorFlow SavedModel and Keras H5/Keras v3 files, and runs as a CLI or pre-commit hook.",
+    "novel": "The README describes it as the first model scanning tool to support multiple model formats (pickle, H5 and SavedModel); that is the author's claim.",
+    "strength": "Simple, fast static scanning from an established AI-security vendor, with solid test and CI hygiene and moderate adoption (811 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/752",
+    "issue_note": "",
+    "repo_creation_date": "2023-07-25",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "trailofbits/fickling",
+    "url": "https://github.com/trailofbits/fickling",
+    "description": "A Python pickling decompiler and static analyzer",
+    "category": [
+      "security"
+    ],
+    "stars": 681,
+    "language": "Python",
+    "license": "LGPL-3.0",
+    "date_found": "2026-12-11",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Fickling is Trail of Bits' decompiler, static analyzer and bytecode rewriter for Python pickle serializations, including PyTorch model files. It symbolically executes pickle bytecode in its own implementation of the pickle virtual machine and decompiles it to a Python AST, so it can assess safety without running malicious code. It works as a library or CLI, can hook Python's pickle module to block unsafe loads at runtime (with an ML-library import allowlist), and can trace, analyze and identify PyTorch polyglot files.",
+    "novel": "Decompiles pickle bytecode into readable Python via symbolic execution rather than only matching opcode or import signatures, and can enforce safety checks at load time by hooking pickle.",
+    "strength": "Deep, analysis-grade pickle inspection from a respected security firm, maintained since 2021 and usable both offline and as a runtime guard.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/753",
+    "issue_note": "",
+    "repo_creation_date": "2021-01-21",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "microsoft/PyRIT",
+    "url": "https://github.com/microsoft/PyRIT",
+    "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
+    "category": [
+      "security"
+    ],
+    "stars": 5338,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-11",
+    "source_post_url": null,
+    "source_note": "submitted by David as https://github.com/Azure/PyRIT, which is archived and whose README says PyRIT moved to microsoft/PyRIT; indexed under the current location.",
+    "summary": "PyRIT (Python Risk Identification Tool for generative AI) is Microsoft's open-source AI red-teaming toolkit for finding security and safety weaknesses in generative AI systems through automated scans, adaptive multi-turn attacks and human-led testing. It combines a command-line scanner, the CoPyRIT browser GUI and an extensible Python framework. It connects to many model providers (OpenAI, Anthropic, Azure, Gemini, Bedrock, Hugging Face, Ollama and others) and can test full applications through HTTP, WebSocket, Playwright browser automation or custom targets.",
+    "novel": "Adaptive multi-turn attack orchestration alongside scripted scans, with targets that reach whole applications via HTTP, WebSockets and browser automation, plus a GUI for human-led red teaming.",
+    "strength": "Built and maintained by the Microsoft AI Red Team with an active community, broad provider support, extensive docs and strong adoption (5.3k stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/754",
+    "issue_note": "",
+    "repo_creation_date": "2023-12-12",
+    "labels": [
+      "repository",
+      "security"
     ]
   }
 ]

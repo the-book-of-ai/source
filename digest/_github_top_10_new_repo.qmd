@@ -1,6 +1,6 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: bb2a0e5cafea6063a81bc39876c7939588e784efbc6c099cb7cb2862ac4f9d23 -->
+<!-- GitHub repository index SHA-256: ce78f12c59e1f5d84f74a4d5aed3a34ca1d3e4e9aec0b39c907b670fa2622340 -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date and are snapshots that may differ from GitHub.
 

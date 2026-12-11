@@ -206,7 +206,7 @@ Unlike traditional hyperscalers (AWS, Microsoft Azure, Google Cloud), which offe
 
 ## Making models usable by agents
 
-### Finding and preserving model files
+## Finding and preserving model files
 
 [OpenFace](https://openface.co/) is a community archive for open-weight models and public datasets. It combines peer-to-peer distribution with HTTP mirrors and offers Hugging Face-compatible access. Availability depends on active peers or reachable mirrors; it is not guaranteed permanent storage.
 
@@ -269,6 +269,18 @@ Most real-world incidents combine several of the above (e.g., indirect [{{< glos
 
 The landscape evolves quickly; the dominant practical risks in production systems right now center on **prompt/context injection**, **agent tool abuse**, and **supply-chain model/package poisoning**. Defenses typically involve layered controls: input/output filtering, least-privilege tooling, provenance checks, retrieval isolation, and continuous red-teaming rather than relying on any single technique.
 
+## LLM Security Scanners
+
+### Before loading (static file and supply-chain scanners)
+
+- [ModelAudit](https://github.com/promptfoo/modelaudit), broadest format coverage and highest completion rate in recent benchmarks, though it produces more warnings on benign files
+- [ModelScan](https://github.com/protectai/modelscan), Protect AI's scanner for PyTorch, TensorFlow, Keras, and Pickle files with very low false positives, though it skips more edge-case or malformed files
+- [Fickling](https://github.com/trailofbits/fickling), Trail of Bits' deep static and symbolic analyzer for Python pickle files (.pt and .bin), which can also act as a load-time allowlist hook
+
+### After loading (behavioral and red-teaming scanners)
+
+- [garak](https://github.com/NVIDIA/garak), NVIDIA's vulnerability scanner with 190+ probes for jailbreaks, prompt injection, toxicity, and data leakage that runs completely offline against local Hugging Face models or an OpenAI-compatible server
+- [Promptfoo](https://github.com/promptfoo/promptfoo), CLI red-teaming and eval runner with strong coverage for agents, RAG, and tool use (point its grader at a local model if you want to stay offline, since its default grader uses a hosted service)
 
 
 ## **Security Summary: What Can the Model Reach?**

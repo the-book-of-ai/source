@@ -53,6 +53,9 @@
 - [Ai2 previews the next Olmo, a fully open 72.6B-parameter MoE (4.1B active) pretrained on 14T tokens on 3,072 Google Cloud TPU v4 chips in 17.8 days](https://allenai.org/blog/google-cloud-neurips), Dec 10
 - [Google DeepMind releases Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models for voice agents and recordings up to 8 hours long](https://x.com/GoogleDeepMind/status/2131074195765227562), Dec 10
 - [OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into 3D protein maps in hours, and releases CryoAnalysisBench](https://openai.com/index/reconstructing-molecular-structures-with-ai/), Dec 10
+- [OpenAI releases GPT-6.3 Astra, its new flagship model, which perceives audio and video natively and can work on a single request for hours in "persistent mode"](https://openai.com/index/introducing-gpt-6-3-astra/), Dec 11
+- [Meta introduces PSIVal, a benchmark that tests personal agents on simulated months of real-life tasks; its strongest Muse model barely passes one run in four](https://research.meta.ai/blog/psival), Dec 11
+- [Nvidia says it will retain ownership of the Vera Rubin systems it supplies to regional cloud providers, to track their use and stop chip diversion to China](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing), Dec 10
 
 ## :toolbox: Agentic Engineering Tools
 

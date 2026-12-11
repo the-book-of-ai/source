@@ -48,6 +48,11 @@
 - [OpenAI publishes a technical report on the electricity, water and emissions behind a typical ChatGPT or Codex query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), Dec 9
 - [Anthropic's Alignment Science team reports that pretraining data can contribute to misalignment and recommends filtering high-risk data](https://alignment.anthropic.com/2026/pretraining-misalignment/), Dec 9
 - [Google pilots a separate Gemini allowance for AI Ultra subscribers in third-party coding agents, including OpenCode, OpenClaw, Hermes Agent and Amp](https://x.com/Google/status/2130825738446078054), Dec 9
+- [Anthropic takes Claude Duet, its proactive work agent that picks up tasks from connected email and calendar, out of research preview in 150+ countries](https://x.com/claudeai/status/2131090969177334183), Dec 10
+- [Anthropic updates its Risk Report: misalignment risk is still "low" but rising, and automated AI R&D risk moves from "low" to "uncertain" because of its newest internal model](https://www.anthropic.com/news/risk-report-updates), Dec 10
+- [Ai2 previews the next Olmo, a fully open 72.6B-parameter MoE (4.1B active) pretrained on 14T tokens on 3,072 Google Cloud TPU v4 chips in 17.8 days](https://allenai.org/blog/google-cloud-neurips), Dec 10
+- [Google DeepMind releases Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models for voice agents and recordings up to 8 hours long](https://x.com/GoogleDeepMind/status/2131074195765227562), Dec 10
+- [OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into 3D protein maps in hours, and releases CryoAnalysisBench](https://openai.com/index/reconstructing-molecular-structures-with-ai/), Dec 10
 
 ## :toolbox: Agentic Engineering Tools
 

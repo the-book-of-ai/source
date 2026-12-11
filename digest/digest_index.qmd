@@ -2,7 +2,8 @@
 
 ## :date: Checked daily
 
-- [X List for Agentic Engineering](https://x.com/i/lists/2113733734537)
+- [X List for Agentic Engineering](https://x.com/i/lists/2113733734537) -- X.com account required.
+- [AI News Dashboard](https://the-book-of-ai.github.io/ai-news-dashboard/)
 - [YouTube Feed for Agentic Engineering](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai)
 
 ## :spiral_calendar: Checked monthly

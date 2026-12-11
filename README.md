@@ -29,6 +29,7 @@
 | If you want to...                                               | Go to                                                                                                  |
 |:----------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------|
 | View a curated list of Youtube videos about agentic engineering | [YouTube Feed](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/)                            |
+| View AI News Dashboard                                          | [AI News Dashboard](https://the-book-of-ai.github.io/ai-news-dashboard/)                               |
 | Look up terms and concepts                                      | [Glossary](https://the-book-of-ai.github.io/source/appendices/glossary.html)                           |
 | Catch up on recent shifts in the landscape                      | [Monthly Digest](https://the-book-of-ai.github.io/source/digest/digest_index.html)                     |
 | Chapter 3: Running a Model {rough draft}                        | [Chapter 3: Running a Model](https://the-book-of-ai.github.io/source/chapters/03-running-a-model.html) |

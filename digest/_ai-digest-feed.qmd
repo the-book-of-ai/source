@@ -1,5 +1,3 @@
 ## Daily Digest Feeds
 
-- https://latent.space/news/
-- https://news.kabyik.dev/
 - https://huggingface.co/blog

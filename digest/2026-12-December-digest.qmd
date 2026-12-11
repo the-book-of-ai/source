@@ -48,6 +48,11 @@
 - [OpenAI publishes a technical report on the electricity, water and emissions behind a typical ChatGPT or Codex query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), Dec 9
 - [Anthropic's Alignment Science team reports that pretraining data can contribute to misalignment and recommends filtering high-risk data](https://alignment.anthropic.com/2026/pretraining-misalignment/), Dec 9
 - [Google pilots a separate Gemini allowance for AI Ultra subscribers in third-party coding agents, including OpenCode, OpenClaw, Hermes Agent and Amp](https://x.com/Google/status/2130825738446078054), Dec 9
+- [Anthropic takes Claude Duet, its proactive work agent that picks up tasks from connected email and calendar, out of research preview in 150+ countries](https://x.com/claudeai/status/2131090969177334183), Dec 10
+- [Anthropic updates its Risk Report: misalignment risk is still "low" but rising, and automated AI R&D risk moves from "low" to "uncertain" because of its newest internal model](https://www.anthropic.com/news/risk-report-updates), Dec 10
+- [Ai2 previews the next Olmo, a fully open 72.6B-parameter MoE (4.1B active) pretrained on 14T tokens on 3,072 Google Cloud TPU v4 chips in 17.8 days](https://allenai.org/blog/google-cloud-neurips), Dec 10
+- [Google DeepMind releases Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models for voice agents and recordings up to 8 hours long](https://x.com/GoogleDeepMind/status/2131074195765227562), Dec 10
+- [OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into 3D protein maps in hours, and releases CryoAnalysisBench](https://openai.com/index/reconstructing-molecular-structures-with-ai/), Dec 10
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -344,6 +349,57 @@
 
 ### [mvplab-ai/agentdream](https://github.com/mvplab-ai/agentdream)
 > is sleep-time memory consolidation that "dreams" over any agent's memories.
+
+### [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)
+> is an agent-agnostic persistent memory system (Go, SQLite with full-text search) for AI coding agents.
+
+### [SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent)
+> is a coding-agent skill that builds and maintains a personal knowledge-base wiki from the sources you drop in.
+
+### [strands-agents/box](https://github.com/strands-agents/box)
+> is a sandbox that restricts what AI agents can execute, read, write and reach on the network.
+
+### [NVlabs/nanolize](https://github.com/NVlabs/nanolize)
+> is an NVIDIA tool that has a coding agent rewrite a repository to about half the tokens while keeping the selected behavior.
+
+### [evrendom/opaline](https://github.com/evrendom/opaline)
+> is a local desktop app for macOS and Linux that inspects your coding-agent sessions.
+
+### [0gfoundation/0gm-memory](https://github.com/0gfoundation/0gm-memory)
+> is an MCP server that gives long-term memory to Claude Code, Codex, OpenCode and Hermes.
+
+### [Psionic-labs/contextlock](https://github.com/Psionic-labs/contextlock)
+> is a CLI that scans coding-agent configuration for hard-coded credentials, unpinned MCP packages, and hooks that download and execute code.
+
+### [Prithvi100x/pablo](https://github.com/Prithvi100x/pablo)
+> is a coding-agent harness that gets small local models (4B, via Ollama) to do verified real work.
+
+### [YoussofAshraf/omarchy-agent-relay](https://github.com/YoussofAshraf/omarchy-agent-relay)
+> is an Omarchy shell plugin that lets you hand a task to the next coding agent when yours nears its usage limit.
+
+### [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+> is an agent memory system that learns over time.
+
+### [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
+> is Tencent's open-source framework that turns documents into a queryable RAG knowledge base, a reasoning agent, and a wiki.
+
+### [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)
+> is a fast, self-hostable memory and context engine for AI apps and agents.
+
+### [maxpetriev/cleanevals](https://github.com/maxpetriev/cleanevals)
+> is a tool that uses Claude Code to generate evals from an agent's production traces.
+
+### [anthropics/multi-agent-political-economy](https://github.com/anthropics/multi-agent-political-economy)
+> is Anthropic's code and harness for five simulated multi-agent experiments, with the agents' prompts for four of them, and the README calls it an unmaintained research artifact.
+
+### [vercel/ai](https://github.com/vercel/ai)
+> is Vercel's open-source TypeScript AI SDK for building AI apps and agents.
+
+### [expo/skills](https://github.com/expo/skills)
+> is Expo's official collection of agent skills for Expo projects and Expo Application Services.
+
+### [cactus-compute/cactus](https://github.com/cactus-compute/cactus)
+> is a sub-50 MB on-device engine for agentic, voice and vision AI on consumer devices.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

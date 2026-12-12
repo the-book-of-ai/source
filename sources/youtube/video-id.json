@@ -23665,5 +23665,26 @@
   "url": "https://www.youtube.com/watch?v=NGS9OUbCpbs",
   "transcript": "sources/youtube/videos/transcripts/transcript_NGS9OUbCpbs.md",
   "summary": "sources/youtube/videos/NGS9OUbCpbs.md"
+},
+{
+  "video_id": "lTtug9ZOCbE",
+  "title": "Before You Spend Thousands on Local AI, Watch This",
+  "url": "https://www.youtube.com/watch?v=lTtug9ZOCbE",
+  "transcript": "sources/youtube/videos/transcripts/transcript_lTtug9ZOCbE.md",
+  "summary": "sources/youtube/videos/lTtug9ZOCbE.md"
+},
+{
+  "video_id": "PfL1_K4_rp0",
+  "title": "Qwen 4 + Hermes Agent 1.0 is INSANE (Why I Dropped Claude Code)",
+  "url": "https://www.youtube.com/watch?v=PfL1_K4_rp0",
+  "transcript": "sources/youtube/videos/transcripts/transcript_PfL1_K4_rp0.md",
+  "summary": "sources/youtube/videos/PfL1_K4_rp0.md"
+},
+{
+  "video_id": "-W2aW2kKXEA",
+  "title": "Best Ways to Get 32GB VRAM for Qwen4 35B A3B (Full Context)",
+  "url": "https://www.youtube.com/watch?v=-W2aW2kKXEA",
+  "transcript": "sources/youtube/videos/transcripts/transcript_-W2aW2kKXEA.md",
+  "summary": "sources/youtube/videos/-W2aW2kKXEA.md"
 }
 ]

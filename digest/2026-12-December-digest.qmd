@@ -56,6 +56,9 @@
 - [OpenAI releases GPT-6.3 Astra, its new flagship model, which perceives audio and video natively and can work on a single request for hours in "persistent mode"](https://openai.com/index/introducing-gpt-6-3-astra/), Dec 11
 - [Meta introduces PSIVal, a benchmark that tests personal agents on simulated months of real-life tasks; its strongest Muse model barely passes one run in four](https://research.meta.ai/blog/psival), Dec 11
 - [Nvidia says it will retain ownership of the Vera Rubin systems it supplies to regional cloud providers, to track their use and stop chip diversion to China](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing), Dec 10
+- [Thinking Machines releases Inkling 2 Mini Base, the Apache-2.0 base model behind Inkling 2 Mini, for open research into how training shapes model character and alignment](https://x.com/thinkymachines/status/2131512385060155713), Dec 11
+- [Google launches Nano Banana 3, its next image generation and editing model, in the Gemini app, Flow and Google AI Studio](https://x.com/Google/status/2131499014818590834), Dec 11
+- [Linear opens Workbench to any agent: run local agents on your existing subscriptions, connect cloud agents like Codex, Cursor or Devin, or use Linear Code, alongside issues and projects](https://x.com/linear/status/2131410699670962434), Dec 11
 
 ## :toolbox: Agentic Engineering Tools
 

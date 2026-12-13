@@ -59,6 +59,9 @@
 - [Thinking Machines releases Inkling 2 Mini Base, the Apache-2.0 base model behind Inkling 2 Mini, for open research into how training shapes model character and alignment](https://x.com/thinkymachines/status/2131512385060155713), Dec 11
 - [Google launches Nano Banana 3, its next image generation and editing model, in the Gemini app, Flow and Google AI Studio](https://x.com/Google/status/2131499014818590834), Dec 11
 - [Linear opens Workbench to any agent: run local agents on your existing subscriptions, connect cloud agents like Codex, Cursor or Devin, or use Linear Code, alongside issues and projects](https://x.com/linear/status/2131410699670962434), Dec 11
+- [Google will charge 1.25x the base input rate for Gemini 4 cache writes from January 12, 2027, in exchange for a default 5-minute minimum TTL on the 95% cached-read discount](https://ai.google.dev/gemini-api/docs/changelog), Dec 11
+- [Nasdaq confirms Anthropic joins the Nasdaq-100 on December 21, while AI cloud provider CoreWeave is removed](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12), Dec 11
+- [OpenAI adds papers to its math repo claiming proofs of Schanuel's conjecture, the abc conjecture and the extended Riemann hypothesis, with Lean formalizations (not yet independently verified)](https://github.com/openai/math/blob/main/CONTENTS.md#family-382), Dec 12
 
 ## :toolbox: Agentic Engineering Tools
 

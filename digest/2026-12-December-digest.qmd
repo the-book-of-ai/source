@@ -410,6 +410,60 @@
 ### [cactus-compute/cactus](https://github.com/cactus-compute/cactus)
 > is a sub-50 MB on-device engine for agentic, voice and vision AI on consumer devices.
 
+### [openai/symphony](https://github.com/openai/symphony)
+> is OpenAI's orchestration system that turns project work into isolated, autonomous coding-agent runs.
+
+### [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe)
+> is Robin, LangChain's open-source software factory that plans work, implements it in an isolated sandbox, and opens a pull request.
+
+### [gastownhall/gastown](https://github.com/gastownhall/gastown)
+> is a multi-agent workspace manager for coordinating parallel coding agents.
+
+### [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer)
+> is a multiplayer coding-agent workspace.
+
+### [charmbracelet/crush](https://github.com/charmbracelet/crush)
+> is Charm's terminal-first agentic coding CLI.
+
+### [1jehuang/jcode](https://github.com/1jehuang/jcode)
+> is a Rust coding-agent harness built for heavy multi-agent development workflows.
+
+### [snarktank/ralph](https://github.com/snarktank/ralph)
+> is an autonomous loop that reruns Amp or Claude Code until every PRD item is complete.
+
+### [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox)
+> is a SIG Apps Kubernetes controller for isolated, stateful singleton sandboxes, suited to agent runtimes and reinforcement-learning workloads.
+
+### [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs)
+> is a copy-on-write filesystem giving parallel agents ephemeral workspaces over shared committed history with checkpoints, branching, and merging.
+
+### [microsoft/wassette](https://github.com/microsoft/wassette)
+> is a security-oriented runtime from Microsoft that runs WebAssembly components via MCP.
+
+### [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+> is Cloudflare's coding-agent skill for codebase and diff security audits, with a second independent check and machine-readable findings.
+
+### [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
+> is a context-compression library, proxy, and MCP server that shrinks tool outputs, logs, files, and RAG chunks before they reach the LLM.
+
+### [gastownhall/beads](https://github.com/gastownhall/beads)
+> is a persistent memory upgrade for coding agents.
+
+### [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
+> is Microsoft's CLI for common Playwright browser actions, selector inspection, and screenshots.
+
+### [vercel/eve](https://github.com/vercel/eve)
+> is Vercel's filesystem-first framework for durable AI agents.
+
+### [livekit/agents](https://github.com/livekit/agents)
+> is LiveKit's framework for building realtime voice and multimodal AI agents.
+
+### [NVIDIA/skills](https://github.com/NVIDIA/skills)
+> is NVIDIA's collection of agent skills and plugins for CUDA, robotics, physical AI, simulation, and RAG workflows.
+
+### [microsoft/skills](https://github.com/microsoft/skills)
+> is Microsoft's collection of skills, custom agents, AGENTS.md templates, and MCP configurations for coding agents on Azure SDKs and Microsoft AI Foundry.
+
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}
 

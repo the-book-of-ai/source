@@ -20077,5 +20077,29 @@
       "repository",
       "security"
     ]
+  },
+  {
+    "full_name": "zenbu-labs/terminal-browser",
+    "url": "https://github.com/zenbu-labs/terminal-browser",
+    "description": "A real browser inside your terminal",
+    "category": [
+      "agent-tools",
+      "agent-plugins"
+    ],
+    "stars": 5386,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-13",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "terminal-browser is a real Chromium-based browser (via Electron's offscreen rendering) that draws its pixels inside a terminal using the kitty graphics protocol, with a browser UI built in Rust and React. It can open in a split pane next to a coding agent, and agents can drive the open browser through `terminal-browser action`, a CLI compatible with Vercel's agent-browser that can snapshot, click, fill, evaluate and invoke WebMCP tools that a page publishes. It ships a Claude Code plugin (`/browser`), a herdr plugin, and a skill for Claude Code, Codex, Cursor and Gemini, supports embedding in other TUIs, and has an SSH mode (`--ssh`) that renders locally while proxying the browser's network requests through a remote machine.",
+    "novel": "Unlike headless or separate-window browser tools for agents (agent-browser, browser-use), the live browser sits visibly in the same terminal tab as the coding agent, so the human and the agent share and watch the same page. It integrates with the host terminal through a socket API (with built-in support for ghostty, kitty, iTerm2, wezterm, tmux, herdr and others) to split panes and send page content or selected elements to the agent, and its rendering layer is extracted as the `pixel` library for building other graphical terminal apps. The README credits chase/awrit as the first attempt to embed Chromium in a terminal, so the core idea is not unprecedented.",
+    "strength": "Good early adoption (about 5.4k stars, MIT) and a thorough README covering installation, shortcuts, SSH behavior, the terminal API and telemetry controls, plus plugins and skills for several coding agents. The claim that it renders \"smoothly without dropping any frames\" is the author's and has not been verified. It requires a terminal with kitty graphics support, and the Claude Code plugin is marked experimental and relies on an unstable Claude Code function-hooks API.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/964",
+    "issue_note": "",
+    "repo_creation_date": "2026-07-06",
+    "labels": [
+      "repository"
+    ]
   }
 ]

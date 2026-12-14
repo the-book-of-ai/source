@@ -62,6 +62,8 @@
 - [Google will charge 1.25x the base input rate for Gemini 4 cache writes from January 12, 2027, in exchange for a default 5-minute minimum TTL on the 95% cached-read discount](https://ai.google.dev/gemini-api/docs/changelog), Dec 11
 - [Nasdaq confirms Anthropic joins the Nasdaq-100 on December 21, while AI cloud provider CoreWeave is removed](https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12), Dec 11
 - [OpenAI adds papers to its math repo claiming proofs of Schanuel's conjecture, the abc conjecture and the extended Riemann hypothesis, with Lean formalizations (not yet independently verified)](https://github.com/openai/math/blob/main/CONTENTS.md#family-382), Dec 12
+- [NVIDIA open-sources SoloSpec, LoRA adapters that let a model draft its own token blocks for speculative decoding without a separate draft model, with weights for Qwen3.8-27B, Nemotron 3.5 Lightning and DiffusionGemma](https://nvlabs.github.io/SoloSpec/), Dec 11
+- [TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/), Dec 10
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -463,6 +465,60 @@
 
 ### [microsoft/skills](https://github.com/microsoft/skills)
 > is Microsoft's collection of skills, custom agents, AGENTS.md templates, and MCP configurations for coding agents on Azure SDKs and Microsoft AI Foundry.
+
+### [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser)
+> is a real browser that runs inside the terminal, and a coding agent can drive the pages it has open through its CLI.
+
+### [microsoft/agent-framework](https://github.com/microsoft/agent-framework)
+> is Microsoft's open framework for building, orchestrating, and deploying AI agents and multi-agent workflows in Python and .NET.
+
+### [open-gitagent/gitagent](https://github.com/open-gitagent/gitagent)
+> is a git-native agent whose identity, rules, memory, skills, and tools are files committed in a git repository.
+
+### [openai/skills](https://github.com/openai/skills)
+> is a catalog of agent skills for Codex, and the README says the repository is deprecated in favor of openai/plugins.
+
+### [herdrdev/herdr](https://github.com/herdrdev/herdr)
+> is a terminal runtime that keeps coding-agent sessions running, marks each pane working, blocked, or idle, and lets agents drive it through a CLI and socket API.
+
+### [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale)
+> is an open-source Rust coding agent for the terminal, a local web client, and a desktop app, with any model, multi-agent fleets, MCP and plugins, an OS sandbox, and session receipts.
+
+### [Tencent/LoopForge](https://github.com/Tencent/LoopForge)
+> is a self-hosted workspace for shipping software with coding agents, where a reusable LOOP is agents, scripts, and human approval gates.
+
+### [runkora/kora](https://github.com/runkora/kora)
+> is an open-source control plane for running agent factories on your own Kubernetes cluster, governing the coding-agent harnesses you already use.
+
+### [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+> is a modular, self-hostable workspace for AI coworkers where you choose the models and bring your own agents.
+
+### [software-mansion/argent](https://github.com/software-mansion/argent)
+> is an agent toolkit for driving, inspecting, and profiling mobile, web, desktop, and TV apps through MCP or a CLI.
+
+### [anomalyco/tear](https://github.com/anomalyco/tear)
+> is a toolkit for finding concurrency, state, and protocol bugs by driving real software with deterministic tests, and it includes an agent skill.
+
+### [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3)
+> is Sakana's pipeline that turns a task description into experiments, ablations, and a paper by orchestrating coding agents.
+
+### [mlflow/mlflow](https://github.com/mlflow/mlflow)
+> is an open-source platform for debugging, evaluating, monitoring, and optimizing agents, LLMs, and machine-learning models.
+
+### [comet-ml/opik](https://github.com/comet-ml/opik)
+> is Comet's open-source platform for tracing AI agents, evaluating LLMs, managing prompts, and monitoring them in production.
+
+### [traceloop/openllmetry](https://github.com/traceloop/openllmetry)
+> is a set of OpenTelemetry extensions for observing LLM applications, with instrumentations for model providers and vector databases.
+
+### [lmnr-ai/lmnr](https://github.com/lmnr-ai/lmnr)
+> is Laminar, an open-source observability platform built for AI agents, with tracing, signals, and evaluations.
+
+### [openlit/openlit](https://github.com/openlit/openlit)
+> is an OpenTelemetry-native platform for tracing, evaluating, and guarding AI agents and LLMs, with prompt management and cost and GPU monitoring.
+
+### [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+> is an autonomous AI pentester for web applications and APIs that analyzes source code and reports only vulnerabilities it has exploited.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

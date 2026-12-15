@@ -21622,5 +21622,28 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "arthurrasmusson/open-iov",
+    "url": "https://github.com/arthurrasmusson/open-iov",
+    "description": null,
+    "category": [
+      "hardware & drivers"
+    ],
+    "stars": 132,
+    "language": "HTML",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-15",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Open-IOV (`vgsp.ko`) is an open-source, clean-room GPU virtualization layer that lets virtual machines run completely unmodified, stock NVIDIA Linux and Windows drivers with hardware-accelerated CUDA, PyTorch, vLLM, Direct3D 11/12, OpenGL 4.6, Vulkan 1.4 and DXVK, without proprietary vGPU licenses and without patching guest drivers, host drivers, firmware or the hypervisor. It is a single standalone Linux host kernel module that implements NVIDIA's GPU System Processor (GSP) and GSP-RM firmware interface over VFIO mediated devices (`mdev`), mediates memory translation, enforces per-tenant VRAM budgets and post-teardown VRAM zero-scrub, and passes guest command streams through to the physical GPU. It targets KVM/QEMU (Xen/Qubes later) and is positioned for \"High Assurance Platform + AI\" setups where untrusted AI-agent harnesses and local inference servers share physical GPUs across hardware-enforced VM boundaries.",
+    "novel": "Unlike NVIDIA's licensed vGPU software or plain PCIe passthrough (one VM per GPU), Open-IOV claims to virtualize consumer and DGX GPUs for several VMs by emulating the GSP firmware interface while running stock vendor drivers unchanged (\"Emulate the interface. Pass through the work. Never patch anyone.\"). It also ships a zero-dependency io_uring `vhost-user-blk` daemon and a RISC-V GSP-RM firmware debugger workbench. Validated platforms are limited so far to Turing (RTX 2080 SUPER) and DGX Spark GB10; the RTX 3090 and RTX 5090 support added in v1.0.1 is marked experimental and still awaiting community hardware validation. All performance figures (e.g. 96–103% of bare-metal prefill, up to 144% of bare-metal decode, 351k IOPS) are the author's own and have not been independently verified.",
+    "strength": "An ambitious, BSD/GPL dual-licensed approach to license-free NVIDIA GPU sharing across VMs, with extensive documentation, acceptance test suites, an SBOM, and stated multi-tenant isolation features (VRAM budget accounting, per-tenant isolation, zero-scrub). The authors themselves recommend independent security auditing and fuzzing before exposing hosts to hostile multi-tenant guests.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1032",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-05",
+    "labels": [
+      "repository"
+    ]
   }
 ]

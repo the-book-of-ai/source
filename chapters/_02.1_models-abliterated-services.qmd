@@ -6,7 +6,7 @@
 - [AllModels.io](https://allmodels.io) -- One API for the best abliterated models.
 - [Blackfrost](https://blackfrostai.com) -- Security-focused LLM for threat detection and analysis.
 - [CommentLLM](https://commentllm.com) -- Hosted abliterated uncensored models for coding, cybersecurity and research.
-- [Experiential Labs, Inference.net](https://experiential.ai) -- Uncensored models for security work.
+- [DECEASED][Experiential Labs, Inference.net](https://experiential.ai) -- Uncensored models for security work.
 - [Featherless.ai](https://featherless.ai) -- Switch between frontier flagships, fast small models, abliterated, and niche specialists.
 - [Lutheos.com](https://lutheos.com) -- A platform that provides access to a curated set of AI models for various applications.
 - [OpenUncensored](https://openuncensored.com) -- One OpenAI compatible API for every abliterated and uncensored model.

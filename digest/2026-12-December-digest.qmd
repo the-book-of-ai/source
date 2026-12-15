@@ -526,6 +526,57 @@
 ### [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
 > is an autonomous AI pentester for web applications and APIs that analyzes source code and reports only vulnerabilities it has exploited.
 
+### [openai/openai-agents-js](https://github.com/openai/openai-agents-js)
+> is a provider-agnostic JavaScript and TypeScript SDK for multi-agent workflows and realtime voice agents, with tools, handoffs, guardrails, sessions, and tracing.
+
+### [genkit-ai/genkit](https://github.com/genkit-ai/genkit)
+> is an open-source framework for full-stack AI applications, built and used in production by Google's Firebase, with production SDKs for JavaScript and Go, a beta Python SDK, and a preview Dart SDK.
+
+### [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack)
+> is an archived template pack for shipping AI agents to Google Cloud, replaced by Agents CLI and no longer maintained after release v0.41.3.
+
+### [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent)
+> is Microsoft's agent for data-driven R&D that proposes ideas and implements models and data, and currently runs only on Linux.
+
+### [google/agentmesh](https://github.com/google/agentmesh)
+> is a private network for AI agents whose nodes publish tools and models, call what other nodes publish, and carry a verifiable identity, with nothing reachable until policy grants it.
+
+### [openai/mcp-extensions](https://github.com/openai/mcp-extensions)
+> is a set of ChatGPT-specific MCP extensions, with TypeScript and Python SDKs, for plugins that add sidebar entrypoints, file viewers, composer mentions, and extended forms.
+
+### [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)
+> is an open-source plugin for AI assistants that drafts a software specification from project context and reviews it with agents that have not seen the drafting conversation.
+
+### [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek)
+> is a fully local assistant that browses the web, writes and runs code, and plans tasks on your machine, with voice still marked in progress and its legacy custom LLM server deprecated.
+
+### [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)
+> is an open-source Chrome agent that reads pages, clicks, types, and moves between tabs in your own browser to carry out a task from the side panel.
+
+### [mvschwarz/openrig](https://github.com/mvschwarz/openrig)
+> is open-source software that defines a persistent team of coding agents, including Claude Code, Codex, and Pi, in YAML and boots them as one system.
+
+### [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires)
+> is a local orchestrator that runs coding-agent CLIs in persistent sessions, optionally on their own branch or in a container, from a terminal UI or a browser.
+
+### [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)
+> is persistent memory for coding agents that keeps project history on your machine by default and recalls a decision saved in one agent from another.
+
+### [jundot/omlx](https://github.com/jundot/omlx)
+> is an LLM inference server for Apple Silicon with continuous batching and tiered KV caching across memory and SSD, managed from the macOS menu bar.
+
+### [0xMassi/webclaw](https://github.com/0xMassi/webclaw)
+> is a local-first Rust tool that scrapes, crawls, and extracts websites into markdown and JSON through a CLI, MCP server, REST API, and SDKs.
+
+### [flohoeller/affectui](https://github.com/flohoeller/affectui)
+> is a React component library for agent runs, tool calls, traces, handoffs, and approvals, installed one file at a time with shadcn or MCP.
+
+### [openai/evals](https://github.com/openai/evals)
+> is a framework and open-source registry for evaluating LLMs and systems built with them, including custom evals.
+
+### [openai/codex-security](https://github.com/openai/codex-security)
+> is a CLI and TypeScript SDK for finding, validating, and fixing code vulnerabilities, also usable as security workflows inside Codex.
+
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}
 

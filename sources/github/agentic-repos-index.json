@@ -23512,5 +23512,18 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "can1357/oh-my-pi",
+    "url": "https://github.com/can1357/oh-my-pi",
+    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "stars": 41259,
+    "language": "TypeScript",
+    "license": "MIT",
+    "repo_creation_date": "2025-12-31",
+    "date_found": "2026-12-16",
+    "summary": "oh-my-pi (omp) is a batteries-included terminal coding agent forked from Mario Zechner's pi-mono, built by Stencil Labs and installable as a standalone binary or through Bun. It combines a TypeScript agent stack with a substantial Rust native layer and reports support for more than 60 model providers, 31 built-in tools, 14 LSP operations, and 28 debugger operations. Beyond ordinary file and shell tools, it wires IDE language services into writes, drives DAP debuggers, runs persistent Python and Bun cells that can call agent tools, and exposes browser and desktop control. Collaboration features include isolated-worktree subagents, typed task results, an optional second-model advisor, and relayed terminal or browser sessions.",
+    "novel": "Its distinctive angle is bringing IDE-grade operations and native runtime pieces into one agent rather than treating the agent as a wrapper around grep, sed, and shell commands. Hashline edits use content-hash anchors, AST edits can be previewed before acceptance, and in-process search, shell, and coreutils work across macOS, Linux, and Windows without a WSL bridge. Internal schemes such as pr://, agent://, and conflict:// let the same path-shaped tools inspect pull requests, subagent results, and merge conflicts.",
+    "strength": "A broad, coherent built-in tool surface with strong emphasis on precise edits, code intelligence, debugging, multi-agent work, and provider choice. It also accepts existing project conventions from AGENTS.md, CLAUDE.md, .claude, .codex, opencode.json, and .agents, and supports TypeScript extensions. The tradeoff is trust and complexity: opening a repository can load project settings, extensions, hooks, tools, commands, skills, and MCP configuration, while advanced browser, desktop, subagent, and collaboration capabilities need careful permission and secret handling. README benchmark and provider claims were not independently verified."
   }
 ]

@@ -70,6 +70,11 @@
 - [Google launches the new Gemini agent, one continuous proactive conversation that runs errands across Google apps and the web](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), Dec 14
 - [Meta releases Leanified Hoare Logic, the ProofCert verifier for C and a code-proof agent skill for AI-written proofs of code safety](https://research.meta.ai/blog/code-proof-for-everybody), Dec 14
 - [Anthropic adds /eval-builder to Claude Code, turning past bug-fix pull requests into evals for its code review](https://x.com/ClaudeDevs/status/2132635379463537078), Dec 14
+- [OpenAI submits its first in-house chip, Jalapeño, to SemiAnalysis's AgentX agentic inference benchmark, posting up to 17x the performance per watt of NVIDIA Vera Rubin NVL72](https://x.com/SemiAnalysis_/status/2132922319513239687), Dec 15
+- [NVIDIA releases Nemotron 3.5 Decision, an open 8B model for the routing, action-checking and prioritization decisions inside agents](https://x.com/NVIDIAAI/status/2132869189526512018), Dec 15
+- [Sakana AI open-sources Sakana Code, its Apache-2.0 coding agent app and CLI, with Fugu Max v2, a multi-model orchestration model it says tops Terminal-Bench 4.0 at a fraction of the cost](https://x.com/SakanaAILabs/status/2132652765755359386), Dec 14
+- [Fly.io makes Sprites 2.0 generally available, adding forking, custom images and 2x faster restores to its sandboxes](https://x.com/flydotio/status/2132867187635331215), Dec 15
+- [Google DeepMind launches Lyria 4, a music model that maps out a song from your own recordings so you can rework sections, genres or stems](https://x.com/GoogleDeepMind/status/2132898781733761348), Dec 15
 
 ## :toolbox: Agentic Engineering Tools
 

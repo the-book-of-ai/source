@@ -70,6 +70,11 @@
 - [Google launches the new Gemini agent, one continuous proactive conversation that runs errands across Google apps and the web](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), Dec 14
 - [Meta releases Leanified Hoare Logic, the ProofCert verifier for C and a code-proof agent skill for AI-written proofs of code safety](https://research.meta.ai/blog/code-proof-for-everybody), Dec 14
 - [Anthropic adds /eval-builder to Claude Code, turning past bug-fix pull requests into evals for its code review](https://x.com/ClaudeDevs/status/2132635379463537078), Dec 14
+- [OpenAI submits its first in-house chip, Jalapeño, to SemiAnalysis's AgentX agentic inference benchmark, posting up to 17x the performance per watt of NVIDIA Vera Rubin NVL72](https://x.com/SemiAnalysis_/status/2132922319513239687), Dec 15
+- [NVIDIA releases Nemotron 3.5 Decision, an open 8B model for the routing, action-checking and prioritization decisions inside agents](https://x.com/NVIDIAAI/status/2132869189526512018), Dec 15
+- [Sakana AI open-sources Sakana Code, its Apache-2.0 coding agent app and CLI, with Fugu Max v2, a multi-model orchestration model it says tops Terminal-Bench 4.0 at a fraction of the cost](https://x.com/SakanaAILabs/status/2132652765755359386), Dec 14
+- [Fly.io makes Sprites 2.0 generally available, adding forking, custom images and 2x faster restores to its sandboxes](https://x.com/flydotio/status/2132867187635331215), Dec 15
+- [Google DeepMind launches Lyria 4, a music model that maps out a song from your own recordings so you can rework sections, genres or stems](https://x.com/GoogleDeepMind/status/2132898781733761348), Dec 15
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -576,6 +581,60 @@
 
 ### [openai/codex-security](https://github.com/openai/codex-security)
 > is a CLI and TypeScript SDK for finding, validating, and fixing code vulnerabilities, also usable as security workflows inside Codex.
+
+### [arthurrasmusson/open-iov](https://github.com/arthurrasmusson/open-iov)
+> is an open-source clean-room virtualization layer for NVIDIA GPUs that runs unmodified stock Linux and Windows drivers inside virtual machines, with CUDA, PyTorch, and vLLM, without proprietary vGPU licenses or driver patches.
+
+### [getpaseo/paseo](https://github.com/getpaseo/paseo)
+> is an open-source agentic development environment for desktop, mobile, web, and CLI that drives Claude Code, Codex, Copilot, OpenCode, Pi, Antigravity, and Muse Code from one interface, with each agent in its own worktree.
+
+### [elizaOS/eliza](https://github.com/elizaOS/eliza)
+> is the specification workspace for Eliza v4 on Vibestack, covering a kernel, agent host, device image, cloud services, and assistant plugins, with agents running on the device and the cloud serving identity, billing, and model access.
+
+### [agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse)
+> is Ant Group's Python multi-agent framework for building single agents and collaboration patterns such as PEER and DOE, with domain-knowledge injection and MCP server support.
+
+### [dropbox/witchcraft](https://github.com/dropbox/witchcraft)
+> is Dropbox's safe-Rust reimplementation of Stanford's XTR-WARP semantic search engine, stored in a single SQLite file and runnable on device without API keys, and it includes Pickbrain for indexing agent sessions.
+
+### [zilliztech/claude-context](https://github.com/zilliztech/claude-context)
+> is an MCP plugin that adds semantic code search over an entire codebase for Claude Code and other coding agents, storing embeddings in a vector database such as Milvus or Zilliz Cloud.
+
+### [zilliztech/memsearch](https://github.com/zilliztech/memsearch)
+> is a semantic memory layer for coding agents that keeps Markdown files as the source of truth and Milvus as a rebuildable index, shared across Claude Code, Codex, OpenCode, and other harnesses.
+
+### [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest)
+> is a tool that turns a Git repository URL or a local directory into a prompt-friendly text digest for LLMs, also reachable by replacing hub with ingest in a GitHub URL.
+
+### [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)
+> is a tool that turns a public or private GitHub repository into an interactive architecture diagram or a short narrated explainer video, and exposes those diagrams to agents through an MCP server.
+
+### [BeehiveInnovations/pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)
+> is a provider-abstraction MCP server, formerly Zen MCP, that lets Claude Code, Gemini CLI, Codex CLI, and similar clients call multiple models inside one workflow.
+
+### [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome)
+> is a Chrome-extension MCP server, still described as early-stage, that exposes your own Chrome browser, including existing logins and settings, to AI assistants for automation, content analysis, and semantic search.
+
+### [automazeio/ccpm](https://github.com/automazeio/ccpm)
+> is an agent skill for spec-driven project management that turns a PRD into epics and GitHub issues, then into code, with parallel agents kept apart by git worktrees.
+
+### [kbwo/ccmanager](https://github.com/kbwo/ccmanager)
+> is a CLI for managing many coding-agent sessions, including Claude Code, Gemini CLI, Codex, Cursor Agent, Copilot, Cline, OpenCode, and Kimi, across Git worktrees.
+
+### [Piebald-AI/tweakcc](https://github.com/Piebald-AI/tweakcc)
+> is a CLI that customizes Claude Code system prompts, toolsets, themes, and UI, and applies those patches to native and npm installs.
+
+### [disler/claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability)
+> is a real-time monitor for Claude Code agents that captures hook events, stores them in SQLite, and shows them in a web client over WebSocket.
+
+### [traccia-ai/traccia-py](https://github.com/traccia-ai/traccia-py)
+> is an OpenTelemetry-native Python SDK for tracing, evaluating, and governing AI agents, including checks that can stop an LLM or tool call before it runs.
+
+### [RawTrail/RawTrail](https://github.com/RawTrail/RawTrail)
+> is an open-source macOS tool that records the processes, file changes, and network activity behind a coding agent's commands through Endpoint Security and ties them to the agent session.
+
+### [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+> is now AutoRAG Agent, a local-first agentic RAG harness that finds, reads, verifies, and cites files on your computer; the original Python RAG AutoML tool remains in `legacy/` in maintenance mode.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

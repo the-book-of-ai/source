@@ -23525,5 +23525,30 @@
     "summary": "oh-my-pi (omp) is a batteries-included terminal coding agent forked from Mario Zechner's pi-mono, built by Stencil Labs and installable as a standalone binary or through Bun. It combines a TypeScript agent stack with a substantial Rust native layer and reports support for more than 60 model providers, 31 built-in tools, 14 LSP operations, and 28 debugger operations. Beyond ordinary file and shell tools, it wires IDE language services into writes, drives DAP debuggers, runs persistent Python and Bun cells that can call agent tools, and exposes browser and desktop control. Collaboration features include isolated-worktree subagents, typed task results, an optional second-model advisor, and relayed terminal or browser sessions.",
     "novel": "Its distinctive angle is bringing IDE-grade operations and native runtime pieces into one agent rather than treating the agent as a wrapper around grep, sed, and shell commands. Hashline edits use content-hash anchors, AST edits can be previewed before acceptance, and in-process search, shell, and coreutils work across macOS, Linux, and Windows without a WSL bridge. Internal schemes such as pr://, agent://, and conflict:// let the same path-shaped tools inspect pull requests, subagent results, and merge conflicts.",
     "strength": "A broad, coherent built-in tool surface with strong emphasis on precise edits, code intelligence, debugging, multi-agent work, and provider choice. It also accepts existing project conventions from AGENTS.md, CLAUDE.md, .claude, .codex, opencode.json, and .agents, and supports TypeScript extensions. The tradeoff is trust and complexity: opening a repository can load project settings, extensions, hooks, tools, commands, skills, and MCP configuration, while advanced browser, desktop, subagent, and collaboration capabilities need careful permission and secret handling. README benchmark and provider claims were not independently verified."
+  },
+  {
+    "full_name": "newjordan/angelX",
+    "url": "https://github.com/newjordan/angelX",
+    "description": "Open-source Rust terminal cockpit for coding and research agents — built to unlock local models and outperform frontier harnesses.",
+    "category": [
+      "agent-coding",
+      "agent-harness"
+    ],
+    "stars": 51,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-16",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "angelX is an open-source Rust terminal \"cockpit\" (agent harness and CLI) for coding and research agents, built local-models-first: `/setup` auto-detects vLLM, llama.cpp, Ollama, LM Studio and SGLang, and it also works with hosted providers via API keys, OpenAI/Anthropic-compatible endpoints, or OAuth for ChatGPT and Grok plans. It ships its own native Rust GPU terminal (`glass`) with four themes, uses content-hashed \"Hybrid Hashline\" edit anchors and an append-only `CACHE_LOCK` prefix strategy to keep KV/prompt caches hot, runs loops and batched repo queries in an embedded V8 runtime (`code_mode`), keeps reviewed repository memory across sessions (Atlas), and offers bounded autonomous `/goal` and `/loop` runs plus multi-model \"Formations\" (`/moa`). The README claims first place on the Runta FrontierHarness Arena and strong Terminal-Bench 2.0 and Polyglot-136 results against Codex CLI, Pi, OpenCode and others; all of these benchmark and performance claims are the author's own and unverified.",
+    "novel": "The distinctive part is the local-first engineering: cache-preserving prompt prefixes, hash-anchored edits with stale-anchor recovery, in-process V8 code execution instead of tool round-trips, tool-argument repair and runaway-thinking rescue for local reasoning models, all bundled with a custom GPU terminal. Terminal coding-agent harnesses themselves are a crowded category (Codex CLI, OpenCode, Pi, Claude Code), so the novelty is in this combination and its local-model focus rather than in the concept.",
+    "strength": "MIT-licensed, actively developed (v0.2.10, pushed Dec 15, 2026), with broad model/provider support, live model switching, documented architecture and cartridges/plugins for extension. Still small (51 stars, 8 forks). The headline claims (e.g. 80.2% on Terminal-Bench 2.0, 3.66× faster wall time than Codex CLI, 97.8% on Polyglot-136 with local Qwen4-35B-A3B, 1.35×–4.0× fewer tokens) are self-reported and unverified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1113",
+    "issue_note": "",
+    "repo_creation_date": "2026-09-20",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
   }
 ]

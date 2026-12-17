@@ -24,6 +24,9 @@
 
 ***Be the Oracle of AI, specifically for agentic engineering, providing the knowledge to create a toolkit for LLM sovereignty.***
 
+- The mission is to capture sources & resources for agentic engineering.
+- Capture the cross-pollination that is happening everyday in the AI landscape.
+
 ## Start Here (What's Ready Now)
 
 | If you want to...                                               | Go to                                                                                                  |
@@ -35,7 +38,7 @@
 | Chapter 3: Running a Model {rough draft}                        | [Chapter 3: Running a Model](https://the-book-of-ai.github.io/source/chapters/03-running-a-model.html) |
 | AI Sources Directory {continues update}                         | [AI Sources Directory](https://the-book-of-ai.github.io/source/appendices/ai-sources-directory.html)   |
 
-## :construction: _This book is currently under heavy construction._ :construction:
+## :construction: *This book is currently under heavy construction.* :construction:
 
 Still a pupa. One day, it will go through metamorphosis and become something spectacular!
 The framework is there, but the content is still being written. The book is a work in progress, and many chapters are still in the early stages of development. Some chapters are just outlines, while others are rough drafts or under review. The goal is to provide a comprehensive resource for understanding and navigating the rapidly evolving landscape of AI and agentic engineering.

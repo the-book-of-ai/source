@@ -23550,5 +23550,30 @@
       "repository",
       "agent-harness"
     ]
+  },
+  {
+    "full_name": "openface-ai/openface",
+    "url": "https://github.com/openface-ai/openface",
+    "description": "The permanent, censorship-resistant archival layer for open-source AI.",
+    "category": [
+      "model-gateway",
+      "inference engine"
+    ],
+    "stars": 500,
+    "language": "Go",
+    "license": "MIT",
+    "date_found": "2026-12-17",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "OpenFace is an MIT-licensed Go archival protocol, CLI, community seeder network and drop-in `HF_ENDPOINT` proxy meant to keep open-weight models and datasets downloadable and verifiable if Hugging Face or other hubs go offline, delist repos or face takedowns. openface.co holds only signed JSON manifests, search indexes and `.torrent` metadata; weights are distributed as deterministic hybrid BitTorrent v1+v2 (BEP-52) archives with HTTP WebSeeds, so downloads work before any P2P seeders exist. The CLI pulls straight into the Hugging Face cache (or Ollama, LM Studio, ComfyUI), can fetch a single GGUF quant, cross-seeds weights already on disk by SHA-256 with zero extra space, and `openface run` verifies weights, picks a quant to fit your VRAM and launches llama.cpp, Ollama, MLX, vLLM or SGLang on localhost.",
+    "novel": "The core idea is coordinator-free determinism: anyone packing the same repo commit derives the same `infohash_v2` and joins the same DHT swarm, so the archive doesn't depend on openface.co existing. Combined with Ed25519 witness attestations, serverless BEP-44 signed DHT pointers, pickle/`trust_remote_code` audits and many discovery channels (Tor mirror, Nostr, RSS/Torznab, IPNS, DNS TXT), this treats model distribution as a supply-chain and preservation problem, not just a mirror.",
+    "strength": "MIT-licensed, very active (v0.4.6, pushed Dec 17, 2026) and gaining quickly (500 stars, 60 forks within a week of creation), with signed releases, SLSA provenance, Docker/NAS seeder kits and a PyPI hook for `huggingface_hub`. Caveats: young project; the large feature surface and resilience claims are self-reported; the security model depends on trusting OpenFace's pinned witness keys; and running a seeder exposes your IP to BitTorrent peers and uses your bandwidth.",
+    "issue_url": null,
+    "issue_note": "",
+    "repo_creation_date": "2026-12-10",
+    "labels": [
+      "repository",
+      "model"
+    ]
   }
 ]

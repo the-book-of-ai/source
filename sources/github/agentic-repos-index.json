@@ -24392,5 +24392,30 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "category": [
+      "agent-application",
+      "agent-harness",
+      "sandbox"
+    ],
+    "stars": 189,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-19",
+    "source_post_url": null,
+    "source_note": "",
+    "summary": "NVIDIA Open Computer Agent (NOCA) is an experimental research toolkit for studying secure computer use: you give it a task, it provisions an isolated target machine (Multipass VM or your own over SSH), runs the agent inside a separate NVIDIA OpenShell sandbox, and drives the target's desktop, browser and terminal through HTTPS services acting in the target user's session. A Go CLI creates and monitors any number of VM-and-sandbox pairs — the README shows eight parallel tasks from one terminal — routes model requests so provider credentials never enter the sandbox, and records actions, approvals and outcomes for inspection. The Python agent is built on Pydantic AI with separate planner, executor and assessor roles, each configurable to different OpenAI-compatible endpoints; tools can be extended with MCP servers, and a Lite mode sends controller requests without a model. Security controls (sandbox filesystem/network policy, credential separation, tool approvals) are the research subject rather than an afterthought, and the repo ships repeatable examples from photo colour grading and geolocating a street photo to booking trains, rebuilding a CAD part in SolveSpace, resolving Overleaf comments and routing a KiCad board.",
+    "novel": "Treats a computer-use agent as a two-machine experiment with an explicit trust boundary: the agent lives in an OpenShell sandbox while the controlled desktop is a different machine reached only through narrow HTTPS tool services, and the CLI's router holds model credentials outside the sandbox. The planner/executor/assessor split lets researchers vary the model per role and audit recorded trajectories, which is aimed at studying agent security and failure cases rather than shipping a general desktop assistant. Most open computer-use projects (Open Interpreter, OSWorld agents, UI-TARS) run the agent and the controlled session in the same trust domain.",
+    "strength": "Apache-2.0, NVIDIA-backed, with a signed agent container image, architecture and CLI protocol specs, third-party license inventories, and a recorded OSWorld 2.1 traces dataset on Hugging Face for inspecting real runs. Caveats: explicitly experimental and research-oriented, the arXiv paper is still a preview PDF, the example traces dataset access is currently restricted, results depend on the configured frontier model (no weights bundled), and its security posture relies on the companion OpenShell project. Star count (189) is modest for an NVIDIA project, so treat the demo outcomes as examples, not benchmark claims.",
+    "issue_url": null,
+    "issue_note": "",
+    "repo_creation_date": "2026-07-21",
+    "labels": [
+      "repository"
+    ]
   }
 ]

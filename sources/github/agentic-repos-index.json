@@ -25341,5 +25341,29 @@
       "observability & Evaluation",
       "agent-evaluation"
     ]
+  },
+  {
+    "full_name": "OpenArchiveProtocol/spec",
+    "url": "https://github.com/OpenArchiveProtocol/spec",
+    "description": "Open Archive Protocol working drafts, distribution profiles, JSON schemas and conformance vectors.",
+    "category": [
+      "mcp & protocols",
+      "model"
+    ],
+    "stars": 0,
+    "language": "Python",
+    "license": "CC0-1.0 or OWFa-1.0 (dual, per repo LICENSE; GitHub reports NOASSERTION)",
+    "date_found": "2026-12-19",
+    "source_post_url": null,
+    "source_note": "",
+    "summary": "Open Archive Protocol (OAP) is a domain-neutral specification for decentralized publication, discovery and preservation of archived content. Its core defines signed JSON/CBOR records with deterministic content IDs, canonical serialization (RFC 8785 JCS, RFC 8949 deterministic CBOR), hybrid post-quantum signatures, lifecycle events and portable checkpoints — with no assumption about what the content is. Digital libraries (oap.library) and AI models (oap.ai-models: weights, quantizations, LoRA adapters, datasets, provenance) are peer domain profiles, and discovery transport (Nostr kinds 3420/33420, HTTP NDJSON delta-sync), byte distribution (canonical hybrid v1+v2 BitTorrent packing, IPFS CARv1, HTTPS mirrors, Blossom) and durable anchoring (Bitcoin OP_RETURN with a UTXO baton) are strictly orthogonal and independently replaceable. The repo holds the v0.5 frozen baseline plus v0.6-draft.4 working drafts, JSON schemas, positive and negative conformance vectors, and offline verifiers in both Python and Node.js. Its stated goal is cold recovery: reconstruct a catalog from a Bitcoin anchor plus surviving mirrors after the original website, database and Nostr relays are gone.",
+    "novel": "Unlike single-transport publishing schemes, OAP separates content domain, discovery, distribution and anchoring into independently versioned profiles under three guardrails (extend never redefine, explicit profile declaration, graceful ignore), so a university library can deploy it with plain HTTP and no P2P or blockchain while an AI model index adds Nostr, BitTorrent and Bitcoin anchoring over the same signed records. The mechanical cold-recovery rules and the three-tier versioning model (wire record vs profile interface vs implementation, so transport upgrades never force re-signing) are unusually explicit for a preservation protocol. Relevant context: it is the specification layer beneath the NostrFace/OpenFace model-distribution ecosystem already in this index.",
+    "strength": "Detailed, implementation-oriented drafts with conformance vectors and dual-language offline verifiers, a clear threat model, and honest pre-1.0 gates: it explicitly requires two independently authored implementations round-tripping byte-identical records, external cryptographic review, and an end-to-end autonomous Bitcoin recovery test before v1.0. Caveats: created 2026-12-17 with zero stars and no forks, everything is a working draft, and the multi-implementation parity it demands does not yet exist — so this is a specification to watch, not deployed infrastructure. Treat its recovery guarantees as design intent, unverified.",
+    "issue_url": null,
+    "issue_note": "",
+    "repo_creation_date": "2026-12-17",
+    "labels": [
+      "repository"
+    ]
   }
 ]

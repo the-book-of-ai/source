@@ -1,11 +1,35 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: d1a8d2452130b8197117cb1c43e0dc255ce3fb260058fdaca8867fd291645458 -->
+<!-- GitHub repository index SHA-256: 40d0e52ecdd0438f5d987a6c6f99f2f071667d1ba44985d8daf3b4d76f16ac62 -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date and are snapshots that may differ from GitHub.
 
 ::: {.callout-note collapse="true"}
-## 1. [anthropics/rattle](https://github.com/anthropics/rattle)
+## 1. [Candaroglu-Ahmet-Yavuz/Savant-Harness](https://github.com/Candaroglu-Ahmet-Yavuz/Savant-Harness)
+
+**Description:** Long-context desktop and CLI workspace for orchestrating profiles on SubQ Savant 1.4.
+
+- **Stars:** 0
+- **Language:** Rust
+- **License:** Not provided
+- **Repository created:** 2026-12-19
+- **Date found:** 2026-12-19
+- **Source post:** https://x.com/CAY31415926/status/2134172295954632821
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1189
+- **Issue note:** 
+- **Labels:** repository, agent-harness
+- **category:** agent-harness, orchestration
+
+**Summary:** Savant-Harness is an open-source Rust desktop and CLI agent harness for orchestrating specialist profiles over long-context engines (currently targeting SubQ Savant 1.4 via an OpenAI-compatible API). The harness owns context management, profile routing, handoffs, and token/cost accounting across both GUI and terminal surfaces.
+
+**Novel:** Separates a Rust-native dual desktop/CLI orchestration harness from a swappable long-context reasoning engine, with built-in specialist profile handoffs.
+
+**Strength:** Clean separation of harness vs. engine responsibilities and thorough documentation.
+:::
+
+::: {.callout-note collapse="true"}
+## 2. [anthropics/rattle](https://github.com/anthropics/rattle)
 
 **Description:** Not provided
 
@@ -29,7 +53,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 2. [openspans/openspans](https://github.com/openspans/openspans)
+## 3. [openspans/openspans](https://github.com/openspans/openspans)
 
 **Description:** Open-source router for AI agent traces. Send OpenTelemetry spans once; OpenSpans delivers each to Langfuse, Braintrust, Datadog, LangSmith and 36 more, redacted, sampled and reshaped per destination
 
@@ -53,7 +77,55 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 3. [perplexityai/hydra](https://github.com/perplexityai/hydra)
+## 4. [hoeeem/become-agent-engineer-in-30-days](https://github.com/hoeeem/become-agent-engineer-in-30-days)
+
+**Description:** 
+
+- **Stars:** 4
+- **Language:** Python
+- **License:** Not provided
+- **Repository created:** 2026-12-17
+- **Date found:** 2026-12-19
+- **Source post:** https://x.com/hooeem/status/2133715753257799922
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1179
+- **Issue note:** 
+- **Labels:** repository, learning-resource, agent-evaluation
+- **category:** learning-resource, agent-evaluation
+
+**Summary:** A self-contained 30-day hands-on curriculum repository that guides learners through building three working Python AI agents, each equipped with deterministic code guardrails ('hard locks') and a pass/fail evaluation suite. The repository bundles the syllabus, synthetic datasets, diagnostics, grading rubric, and one-command eval runner.
+
+**Novel:** Turns the repository itself into a self-grading course where every agent lesson pairs code-enforced safety locks with runnable pass/fail eval suites on synthetic data.
+
+**Strength:** Practical, eval-first pedagogical design with zero external dataset dependencies and GitHub Actions verification.
+:::
+
+::: {.callout-note collapse="true"}
+## 5. [OpenArchiveProtocol/spec](https://github.com/OpenArchiveProtocol/spec)
+
+**Description:** Open Archive Protocol working drafts, distribution profiles, JSON schemas and conformance vectors.
+
+- **Stars:** 0
+- **Language:** Python
+- **License:** CC0-1.0 or OWFa-1.0 (dual, per repo LICENSE; GitHub reports NOASSERTION)
+- **Repository created:** 2026-12-17
+- **Date found:** 2026-12-19
+- **Source post:** Not provided
+- **Source note:** 
+- **Issue:** Not provided
+- **Issue note:** 
+- **Labels:** repository
+- **category:** mcp & protocols, model
+
+**Summary:** Open Archive Protocol (OAP) is a domain-neutral specification for decentralized publication, discovery and preservation of archived content. Its core defines signed JSON/CBOR records with deterministic content IDs, canonical serialization (RFC 8785 JCS, RFC 8949 deterministic CBOR), hybrid post-quantum signatures, lifecycle events and portable checkpoints — with no assumption about what the content is. Digital libraries (oap.library) and AI models (oap.ai-models: weights, quantizations, LoRA adapters, datasets, provenance) are peer domain profiles, and discovery transport (Nostr kinds 3420/33420, HTTP NDJSON delta-sync), byte distribution (canonical hybrid v1+v2 BitTorrent packing, IPFS CARv1, HTTPS mirrors, Blossom) and durable anchoring (Bitcoin OP_RETURN with a UTXO baton) are strictly orthogonal and independently replaceable. The repo holds the v0.5 frozen baseline plus v0.6-draft.4 working drafts, JSON schemas, positive and negative conformance vectors, and offline verifiers in both Python and Node.js. Its stated goal is cold recovery: reconstruct a catalog from a Bitcoin anchor plus surviving mirrors after the original website, database and Nostr relays are gone.
+
+**Novel:** Unlike single-transport publishing schemes, OAP separates content domain, discovery, distribution and anchoring into independently versioned profiles under three guardrails (extend never redefine, explicit profile declaration, graceful ignore), so a university library can deploy it with plain HTTP and no P2P or blockchain while an AI model index adds Nostr, BitTorrent and Bitcoin anchoring over the same signed records. The mechanical cold-recovery rules and the three-tier versioning model (wire record vs profile interface vs implementation, so transport upgrades never force re-signing) are unusually explicit for a preservation protocol. Relevant context: it is the specification layer beneath the NostrFace/OpenFace model-distribution ecosystem already in this index.
+
+**Strength:** Detailed, implementation-oriented drafts with conformance vectors and dual-language offline verifiers, a clear threat model, and honest pre-1.0 gates: it explicitly requires two independently authored implementations round-tripping byte-identical records, external cryptographic review, and an end-to-end autonomous Bitcoin recovery test before v1.0. Caveats: created 2026-12-17 with zero stars and no forks, everything is a working draft, and the multi-implementation parity it demands does not yet exist — so this is a specification to watch, not deployed infrastructure. Treat its recovery guarantees as design intent, unverified.
+:::
+
+::: {.callout-note collapse="true"}
+## 6. [perplexityai/hydra](https://github.com/perplexityai/hydra)
 
 **Description:** An asynchronous multi-agent reinforcement learning system for research.
 
@@ -77,7 +149,31 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 4. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+## 7. [Egbe-Labs/Traces](https://github.com/Egbe-Labs/Traces)
+
+**Description:** Traces is a forensic tool for reconstructing how multiple AI agents interact across a workflow. It uses the AI Village dataset as a test case to show how Subquadratic’s Savant 1.4 can piece together what happened and link its findings to the original event records.
+
+- **Stars:** 0
+- **Language:** Python
+- **License:** Not provided
+- **Repository created:** 2026-12-16
+- **Date found:** 2026-12-19
+- **Source post:** https://x.com/0x1Rb/status/2134139391165501594
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1190
+- **Issue note:** 
+- **Labels:** repository, observability & Evaluation, agent-evaluation
+- **category:** observability & Evaluation, agent-evaluation
+
+**Summary:** Traces is an open-source Python forensic analysis tool for reconstructing causal interactions across multi-agent workflows. It feeds a complete ordered execution trace into a long-context model (demonstrated on SubQ Savant 1.4 with the AI Village dataset), links causal claims back to source event records, and supports checkpoint replay with policy interventions.
+
+**Novel:** Combines full-trace long-context causal reconstruction with event-level citation linking and counterfactual checkpoint replay (no-edit control vs. policy intervention); author benchmark comparisons are self-reported and unverified.
+
+**Strength:** Distinctive forensic debugging angle for multi-agent failure analysis and counterfactual replay.
+:::
+
+::: {.callout-note collapse="true"}
+## 8. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 
 **Description:** The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
@@ -101,7 +197,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 5. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
+## 9. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
 
 **Description:** Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 
@@ -125,7 +221,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 6. [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)
+## 10. [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)
 
 **Description:** Open-source MIT voice + screen desktop agent built with TypeScript, Node and Electron. Validated on Linux GNOME Wayland; macOS and Windows builds are experimental.
 
@@ -146,100 +242,4 @@ These repositories are ranked by creation date in the [agentic repositories inde
 **Novel:** Wayland-native computer use via XDG portals is unusual since most computer-use agents target macOS or X11; otherwise a Skydive-style clone.
 
 **Strength:** Open (MIT) voice+screen agent for Linux Wayland; created today.
-:::
-
-::: {.callout-note collapse="true"}
-## 7. [1510207073/skydive-bridge](https://github.com/1510207073/skydive-bridge)
-
-**Description:** Let Codex hand a UI task to Skydive on macOS and check the result. An unofficial MCP server with a live verification demo.
-
-- **Stars:** 0
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-15
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/shaperdev/status/2132783035565404604
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1067
-- **Issue note:** 
-- **Labels:** repository
-- **category:** mcp & protocols, agent-tools
-
-**Summary:** Skydive Bridge is an unofficial MCP server that lets Codex hand a short UI task to OpenAI Skydive on macOS, watch it work, and get the result back in the same conversation, with a live verification demo that checks an independent receipt.
-
-**Novel:** Agent-to-computer-use-agent delegation with independent verification of the click result; a small, narrow bridge.
-
-**Strength:** Shows a verifiable handoff pattern between agents (MIT); created today.
-:::
-
-::: {.callout-note collapse="true"}
-## 8. [arman1o1/nocompact](https://github.com/arman1o1/nocompact)
-
-**Description:** 
-
-- **Stars:** 0
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-14
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/armann1o1/status/2132493546196439361
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1091
-- **Issue note:** 
-- **Labels:** repository, agent-harness
-- **category:** agent-harness, context-engineering
-
-**Summary:** NoCompact is a 'zero-compaction' 4M-token agent harness that replaces lossy context compaction with an append-only verbatim JSONL trajectory ledger and prefix-cached context branching, powered by the SubQ Savant 1.4 long-context model.
-
-**Novel:** Avoiding compaction entirely via a verbatim ledger and cached branching is a distinctive stance on context management; it depends on one specific long-context model and is brand new and unproven.
-
-**Strength:** Targets 'compaction amnesia' head-on (MIT).
-:::
-
-::: {.callout-note collapse="true"}
-## 9. [kamal20122012/paper-explainer](https://github.com/kamal20122012/paper-explainer)
-
-**Description:** Claude Code plugin: turn any research paper into a narrated, animated explainer video
-
-- **Stars:** 0
-- **Language:** Python
-- **License:** NOASSERTION
-- **Repository created:** 2026-12-14
-- **Date found:** 2026-12-14
-- **Source post:** https://x.com/KamalUtla/status/2132449218870804663
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/982
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-plugins, agent-application
-
-**Summary:** A Claude Code plugin that turns a research paper into a narrated, animated explainer video a newcomer can follow. Scenes are built in parallel, each rendered, inspected and fixed before you see it, and you can revise with plain-English notes.
-
-**Novel:** Paper-to-narrated-video generation with per-scene render-and-review loops inside Claude Code.
-
-**Strength:** Demonstrated full videos produced end to end; brand new with no stars yet.
-:::
-
-::: {.callout-note collapse="true"}
-## 10. [ronert2640/gemini_web_mcp](https://github.com/ronert2640/gemini_web_mcp)
-
-**Description:** 
-
-- **Stars:** 0
-- **Language:** Rust
-- **License:** MIT
-- **Repository created:** 2026-12-14
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/arnoldluojun/status/2132479325345866204
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1081
-- **Issue note:** 
-- **Labels:** repository
-- **category:** model-gateway, mcp & protocols
-
-**Summary:** gwm (gemini-web-mcp) is a single Rust binary that turns a Gemini Web subscription into OpenAI-, Anthropic- and Gemini-compatible APIs plus an MCP server for Claude Code, Codex, Pi, AGY and Magpie, using a real Chrome manual login without cookie extraction.
-
-**Novel:** Subscription-to-API bridges exist; its angle is avoiding cookie extraction. Use may violate provider terms of service.
-
-**Strength:** Single binary exposing multiple API dialects (MIT); created Dec 14.
 :::

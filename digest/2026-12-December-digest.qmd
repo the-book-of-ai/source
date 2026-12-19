@@ -75,6 +75,12 @@
 - [Sakana AI open-sources Sakana Code, its Apache-2.0 coding agent app and CLI, with Fugu Max v2, a multi-model orchestration model it says tops Terminal-Bench 4.0 at a fraction of the cost](https://x.com/SakanaAILabs/status/2132652765755359386), Dec 14
 - [Fly.io makes Sprites 2.0 generally available, adding forking, custom images and 2x faster restores to its sandboxes](https://x.com/flydotio/status/2132867187635331215), Dec 15
 - [Google DeepMind launches Lyria 4, a music model that maps out a song from your own recordings so you can rework sections, genres or stems](https://x.com/GoogleDeepMind/status/2132898781733761348), Dec 15
+- [Google rolls out Gemini Helium globally, matching Gemini Hydrogen's top intelligence score with over 40% fewer output tokens and up to 2x faster coding turns at xhigh](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), Dec 18
+- [Meta releases Muse Glimmer 1.5, an Apache-2.0 30B dense multimodal model for local agentic coding on a single consumer GPU or Mac, alongside muse-inference](https://research.meta.ai/blog/muse-glimmer-1-5), Dec 18
+- [OpenAI and Etched show OpenAI's models writing a Kimi-K3 MLA kernel from scratch and optimizing it to 97% of its estimated ceiling in 28 hours on Etched's custom chip](https://openai.com/index/faster-inference-with-etched/), Dec 18
+- [Anthropic introduces self-hosted Claude Managed Agents to run autonomous agents in customers' own cloud or on-prem infrastructure with local sandboxes and session history](https://x.com/ClaudeDevs/status/2134007389573517371), Dec 18
+- [Anthropic updates FlashProve, its provable-inference prototype, making it up to 30x more efficient while verifying safeguards and keeping model architecture private](https://www.anthropic.com/research/progress-on-flashprove), Dec 18
+- [Epoch AI compares writing patterns across 131 models and finds stylistic evidence suggesting several Chinese models (including Kimi K3, GLM-5.3 and DeepSeek-V4-Pro) learned from U.S. frontier models](https://epoch.ai/publications/evidence-of-distillation), Dec 18
 
 ## :toolbox: Agentic Engineering Tools
 

@@ -23575,5 +23575,798 @@
       "repository",
       "model"
     ]
+  },
+  {
+    "full_name": "block/buzz",
+    "url": "https://github.com/block/buzz",
+    "description": "A hive mind communication platform",
+    "category": [
+      "orchestration",
+      "ade"
+    ],
+    "stars": 38158,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/writesdavid/status/2133282805778165818",
+    "source_note": "",
+    "summary": "Buzz is a self-hostable Rust workspace where humans and AI agents collaborate in the same rooms over a Nostr relay. Every message, reaction, workflow step, review approval, and git event is stored as a signed event in one shared log with a unified identity and audit model. Inside a Buzz community, agents can open repositories, send patches, review code, run workflows, edit canvases, orchestrate other agents, and join voice huddles.",
+    "novel": "Modeling an entire human-plus-agent engineering workspace as a signed Nostr event relay where humans and agents share identical event schemas, cryptographic identities, and audit trails.",
+    "strength": "High adoption (38k+ stars), Apache-2.0 license, clean self-hostable architecture in Rust, and a cohesive sovereign-workspace vision backed by Block.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1119",
+    "issue_note": "",
+    "repo_creation_date": "2026-03-06",
+    "labels": [
+      "repository",
+      "ADEs and orchestration"
+    ]
+  },
+  {
+    "full_name": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "category": [
+      "agent-application",
+      "agent-harness"
+    ],
+    "stars": 28630,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/zhiyan_ai/status/2133191732452032972",
+    "source_note": "",
+    "summary": "Freefall is an open-source voice and screen desktop agent positioned as an alternative to OpenAI Skydive, supporting macOS (Apple Silicon) with Windows and Linux in preview. It streams your screen and voice to any configured model (OpenAI, Anthropic, Gemini, OpenRouter, or local models) and begins acting while you are still speaking. Quick judgments are delegated to a fast decision model so the larger reasoning model focuses on planning.",
+    "novel": "Combining real-time simultaneous voice-and-screen streaming with a split fast-decision / slow-planner model loop so the agent can start acting before the user finishes speaking.",
+    "strength": "Explosive community adoption (28k+ stars within days of launch), MIT license, model-agnostic design, and signed/SHA-256-verified installer distribution.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1120",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-15",
+    "labels": [
+      "repository",
+      "agent-application",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "pipecat-ai/pipecat",
+    "url": "https://github.com/pipecat-ai/pipecat",
+    "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+    "category": [
+      "agent-sdk",
+      "orchestration"
+    ],
+    "stars": 17907,
+    "language": "Python",
+    "license": "BSD-2-Clause",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/pcgeek86/status/2133307278669590616",
+    "source_note": "",
+    "summary": "Pipecat is an open-source Python framework maintained by Daily for building real-time voice and multimodal conversational AI agents. It orchestrates audio, video, transports, AI services, and conversation pipelines, supporting both single voice agents and distributed multi-agent systems with handoffs, parallel fan-out, and a shared bus.",
+    "novel": "Nothing strictly unique in voice-agent orchestration overall, though its composable frame-pipeline abstraction tightly integrating real-time audio/video transports with multi-agent handoffs is notably cohesive.",
+    "strength": "Mature ecosystem (17.9k+ stars, BSD-2-Clause), active maintenance by Daily, broad provider/transport integrations, and thorough documentation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1121",
+    "issue_note": "",
+    "repo_creation_date": "2023-12-27",
+    "labels": [
+      "repository",
+      "agent-sdk",
+      "ADEs and orchestration"
+    ]
+  },
+  {
+    "full_name": "daijro/camoucat",
+    "url": "https://github.com/daijro/camoucat",
+    "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
+    "category": [
+      "agent-tools",
+      "sandbox"
+    ],
+    "stars": 14826,
+    "language": "C",
+    "license": "MPL-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/YanzhuT95936/status/2133525788230291683",
+    "source_note": "",
+    "summary": "Camoucat (formerly Camoufox) is an open-source anti-detect browser built on Mozilla Firefox specifically designed for web scraping and AI agent web automation. It provides C++-level browser fingerprint management, human-like interaction emulation, and Playwright compatibility so automated agents are less likely to be blocked by anti-bot checks.",
+    "novel": "Implementing fingerprint spoofing and anti-detection directly inside a custom-patched Firefox build rather than relying on fragile JavaScript injection layers.",
+    "strength": "Strong adoption (14.8k+ stars), MPL-2.0 license, drop-in Playwright workflow support, and deep browser-engine customization.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1122",
+    "issue_note": "",
+    "repo_creation_date": "2024-07-26",
+    "labels": [
+      "repository",
+      "agent-tools",
+      "sandbox"
+    ]
+  },
+  {
+    "full_name": "mrexodia/ida-pro-mcp",
+    "url": "https://github.com/mrexodia/ida-pro-mcp",
+    "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
+    "category": [
+      "mcp & protocols",
+      "security"
+    ],
+    "stars": 13796,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/AKhomssi/status/2133677113475772741",
+    "source_note": "",
+    "summary": "IDA Pro MCP is a community-built Model Context Protocol server that bridges the IDA Pro disassembler with LLMs for AI-assisted reverse engineering. It lets coding and security agents inspect binaries, decompile functions, and annotate disassembly directly from an MCP client.",
+    "novel": "One of the earliest widely adopted MCP bridges bringing interactive binary reverse-engineering workflows in IDA Pro directly to LLM agents.",
+    "strength": "High community traction (13.8k+ stars) and MIT license; caveat: the author's README now explicitly recommends using the official Hex-Rays IDA MCP Server instead.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1123",
+    "issue_note": "",
+    "repo_creation_date": "2025-03-25",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "security"
+    ]
+  },
+  {
+    "full_name": "LaurieWired/GhidraMCP",
+    "url": "https://github.com/LaurieWired/GhidraMCP",
+    "description": "MCP Server for Ghidra",
+    "category": [
+      "mcp & protocols",
+      "security"
+    ],
+    "stars": 12322,
+    "language": "Java",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/AKhomssi/status/2133677113475772741",
+    "source_note": "",
+    "summary": "GhidraMCP is a Model Context Protocol server paired with a Ghidra plugin that enables LLMs to autonomously reverse engineer binaries inside Ghidra. It exposes core Ghidra capabilities over MCP including decompilation, listing methods/classes/imports/exports, and renaming symbols and data.",
+    "novel": "Not uniquely novel compared to other reverse-engineering MCP bridges, but it brought full autonomous MCP tooling to the open-source Ghidra ecosystem.",
+    "strength": "Strong adoption (12.3k+ stars), Apache-2.0 license, straightforward plugin + Python/uv installation, and active updates tracking recent Ghidra releases.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1124",
+    "issue_note": "",
+    "repo_creation_date": "2025-03-23",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "security"
+    ]
+  },
+  {
+    "full_name": "cloudflare/agentic-inbox",
+    "url": "https://github.com/cloudflare/agentic-inbox",
+    "description": "A self-hosted email client with an AI agent, running entirely on Cloudflare Workers",
+    "category": [
+      "agent-application"
+    ],
+    "stars": 9120,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/DatHotFiya/status/2133285637662945527",
+    "source_note": "",
+    "summary": "Agentic Inbox is a self-hosted web email client with a built-in AI agent that runs entirely on Cloudflare Workers. Incoming mail arrives via Cloudflare Email Routing and each mailbox is isolated in its own Durable Object backed by SQLite, giving the agent per-mailbox state without managing external servers.",
+    "novel": "Isolating every mailbox and its AI agent state inside an individual Cloudflare Durable Object with embedded SQLite and native Cloudflare Email Routing.",
+    "strength": "Backed by Cloudflare (9.1k+ stars, Apache-2.0), clean serverless single-account deployment, and strong per-mailbox isolation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1125",
+    "issue_note": "",
+    "repo_creation_date": "2026-04-10",
+    "labels": [
+      "repository",
+      "agent-application"
+    ]
+  },
+  {
+    "full_name": "hardbeat920/monocode",
+    "url": "https://github.com/hardbeat920/monocode",
+    "description": "A GUI for your coding agents",
+    "category": [
+      "ade",
+      "agent-coding"
+    ],
+    "stars": 4444,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/1marccos/status/2133352802684711144",
+    "source_note": "",
+    "summary": "Monocode is an open-source desktop GUI for managing and driving coding agents using your existing CLI subscriptions. It supports Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity, Pi, omp, fx, Hermes Agent, and Devin, and includes an experimental native Rust + GPUI preview for macOS, Linux, and Windows.",
+    "novel": "Bringing a broad roster of subscription-backed CLI coding agents under a single native Rust + GPUI interface without requiring separate API keys.",
+    "strength": "Rapidly growing adoption (4.4k+ stars), MIT license, cross-platform native Rust/GPUI architecture, and wide agent compatibility.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1127",
+    "issue_note": "",
+    "repo_creation_date": "2026-08-20",
+    "labels": [
+      "repository",
+      "ADEs and orchestration",
+      "agent-coding"
+    ]
+  },
+  {
+    "full_name": "incoai/splash",
+    "url": "https://github.com/incoai/splash",
+    "description": "A local inference engine for Apple silicon, built around the model.",
+    "category": [
+      "inference engine"
+    ],
+    "stars": 4425,
+    "language": "C++",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/wushi123321/status/2133462865088827780",
+    "source_note": "",
+    "summary": "Splash is a local C++ inference engine for Apple Silicon designed to run coding agents and OpenAI- or Anthropic-compatible applications on a single Mac. It combines DFlash 2 speculative decoding, specialized Metal kernels, automatic memory planning, vision, tool calling, and a built-in chat interface.",
+    "novel": "Integrating DFlash 2 speculative decoding and specialized Metal kernels specifically tuned for coding-agent workloads on Apple Silicon with both OpenAI and Anthropic API compatibility.",
+    "strength": "Strong traction (4.4k+ stars), Apache-2.0 license, native Metal optimization, and first-class tool-calling support for agent workflows (any author speed/efficiency claims are unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1126",
+    "issue_note": "",
+    "repo_creation_date": "2026-09-18",
+    "labels": [
+      "repository",
+      "inference engine"
+    ]
+  },
+  {
+    "full_name": "ddalcu/mlx-serve",
+    "url": "https://github.com/ddalcu/mlx-serve",
+    "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+    "category": [
+      "inference engine"
+    ],
+    "stars": 2912,
+    "language": "Zig",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/ddalcu/status/2133819271226577203",
+    "source_note": "",
+    "summary": "MLX-Serve is a native Zig LLM inference server and macOS app for Apple Silicon that exposes OpenAI, Anthropic, and Ollama-compatible local APIs with zero Python dependencies. It supports running open models offline for chat, coding agents, images, video, music, speech, and 3D workflows.",
+    "novel": "Delivering an offline, Python-free Zig native Apple Silicon inference server that speaks OpenAI, Anthropic, and Ollama APIs while covering multimodal generation alongside coding agents.",
+    "strength": "Solid adoption (2.9k+ stars), zero-Python native binary footprint, and multi-API compatibility; note that GitHub reports NOASSERTION for the license metadata even though the README states MIT.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1128",
+    "issue_note": "",
+    "repo_creation_date": "2026-02-17",
+    "labels": [
+      "repository",
+      "inference engine"
+    ]
+  },
+  {
+    "full_name": "Zaneris/passenger",
+    "url": "https://github.com/Zaneris/passenger",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "category": [
+      "ade",
+      "mcp & protocols"
+    ],
+    "stars": 2277,
+    "language": "C#",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/TestedByAura/status/2133576352234160319",
+    "source_note": "Resolved from TestedByAura GitHub Radar infographic (https://x.com/TestedByAura/status/2133576352234160319)",
+    "summary": "Passenger is a free, MIT-licensed cross-platform IDE for C# and .NET (supporting .NET 11 / C# 15) with built-in step-back debugging, Hot Reload, profiling, database querying, XAML preview, and multi-service Docker Compose / Aspire debugging. It exposes its IDE, debugging, and Roslyn capabilities natively via MCP so coding agents can inspect and drive the same tools as the human developer.",
+    "novel": "Combining full step-back time-travel debugging and Hot Reload for .NET with native MCP exposure so coding agents can directly inspect live runtime execution and diagnostics.",
+    "strength": "Strong momentum (2.2k+ stars), MIT license with no account or telemetry, and rich native .NET developer tooling.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1129",
+    "issue_note": "",
+    "repo_creation_date": "2026-10-11",
+    "labels": [
+      "repository",
+      "ADEs and orchestration",
+      "mcp & protocols"
+    ]
+  },
+  {
+    "full_name": "razzant/ouroboros",
+    "url": "https://github.com/razzant/ouroboros",
+    "description": "Ouroboros — self-creating AI agent. Born Feb 16, 2026.",
+    "category": [
+      "agent-harness",
+      "orchestration"
+    ],
+    "stars": 1821,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/SolMorir/status/2133397501915078910",
+    "source_note": "",
+    "summary": "Ouroboros is an open-source general-purpose AI agent with persistent identity, durable local memory, and continuous history across tasks and restarts. Available as a native desktop app or headless CLI with remote APIs or local GGUF models, it coordinates a live swarm of specialist agents and can modify its own code, architecture, prompts, tools, and dependencies.",
+    "novel": "Treating self-modification of the agent's own runtime code, prompts, tools, and dependencies—while preserving continuous identity and durable memory—as a first-class architectural loop.",
+    "strength": "Notable community interest (1.8k+ stars), MIT license, zero default telemetry, local-first storage, and an accompanying arXiv paper (2608.08311).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1130",
+    "issue_note": "",
+    "repo_creation_date": "2026-02-11",
+    "labels": [
+      "repository",
+      "agent-harness",
+      "ADEs and orchestration"
+    ]
+  },
+  {
+    "full_name": "bitbonsai/mcpvault",
+    "url": "https://github.com/bitbonsai/mcpvault",
+    "description": "A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access",
+    "category": [
+      "mcp & protocols",
+      "agent-memory"
+    ],
+    "stars": 1767,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/AKhomssi/status/2133433256444117380",
+    "source_note": "",
+    "summary": "MCPVault is a lightweight local TypeScript MCP server that lets compatible AI clients read, search, and edit notes directly inside an Obsidian vault. It confines all file operations strictly to the configured vault root and preserves exact formatting for unchanged YAML frontmatter fields.",
+    "novel": "Nothing fundamentally unique among Obsidian MCP servers, though its strict vault-root sandboxing and non-destructive frontmatter preservation address common pain points when agents edit Markdown knowledge bases.",
+    "strength": "Solid adoption (1.7k+ stars), MIT license, clean local-only design, and careful handling of Obsidian note structure.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1132",
+    "issue_note": "",
+    "repo_creation_date": "2025-09-21",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "sarvarbekabdupattoyev/dictator-win",
+    "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+    "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+    "category": [
+      "agent-application",
+      "agent-coding"
+    ],
+    "stars": 1298,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/PythonHub/status/2133808296242888863",
+    "source_note": "",
+    "summary": "Dictator for Windows is an open-source Windows desktop wrapper around Hermes Agent that lets users automate desktop apps, Chrome, files, Telegram summaries, and scheduled tasks. Tasks can be issued from the local desktop chat UI or a personal Telegram bot, and the agent can run directly on the host or inside an isolated Docker environment.",
+    "novel": "Nothing strictly unique conceptually, as it packages Nous Research's Hermes Agent into a turnkey Windows desktop experience with Telegram remote control and optional Docker isolation.",
+    "strength": "Fast adoption (1.3k+ stars in two weeks), Apache-2.0 license, and practical Windows-first packaging with optional container isolation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1131",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-03",
+    "labels": [
+      "repository",
+      "agent-application",
+      "agent-coding"
+    ]
+  },
+  {
+    "full_name": "devvmhq/devvm",
+    "url": "https://github.com/devvmhq/devvm",
+    "description": "One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding",
+    "category": [
+      "sandbox",
+      "agent-coding"
+    ],
+    "stars": 922,
+    "language": "Go",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/ShadabLoveAi/status/2133412943505354948",
+    "source_note": "",
+    "summary": "devvm is a Go CLI that provisions one isolated Linux VM per project (backed by Lima/QEMU on macOS and Linux) preconfigured with that project's toolchain so developers or coding agents can safely run commands and edit code. It includes `devvm doctor` diagnostics and minisign-verified releases.",
+    "novel": "Focusing specifically on lightweight, per-project local VM isolation over Lima/QEMU tailored for safely giving coding agents full shell access without risking the host machine.",
+    "strength": "Growing adoption (922 stars), MIT license, signed releases via minisign, and simple Homebrew/script installation across macOS and Linux.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1133",
+    "issue_note": "",
+    "repo_creation_date": "2026-11-06",
+    "labels": [
+      "repository",
+      "sandbox",
+      "agent-coding"
+    ]
+  },
+  {
+    "full_name": "Graphicle-AI/graphicle",
+    "url": "https://github.com/Graphicle-AI/graphicle",
+    "description": "Code graph and memory for your coding agents, in one Rust program. For Claude Code, Codex, Cursor and any MCP client.",
+    "category": [
+      "agent-memory",
+      "context-engineering",
+      "mcp & protocols"
+    ],
+    "stars": 666,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/Pa3ck3/status/2133811009513295981",
+    "source_note": "",
+    "summary": "Graphicle is a single-binary Rust port of Graphify that adds persistent memory and exposes a live code graph to coding agents over MCP. Instead of repeatedly grepping a repository, agents query Graphicle for functions, callers, and past engineering decisions cited to exact file and line numbers, updated incrementally after every commit.",
+    "novel": "Unifying an incremental Rust-based commit-synced code graph with persistent decision memory in one zero-telemetry local binary for MCP coding clients.",
+    "strength": "Clean local Rust architecture (666 stars, Apache-2.0), broad client support (Claude Code, Codex, Grok Build, VS Code, OpenCode), and no API key or telemetry required (author speed comparisons against Graphify are single-machine self-reported benchmarks).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1134",
+    "issue_note": "",
+    "repo_creation_date": "2026-10-14",
+    "labels": [
+      "repository",
+      "agent-memory",
+      "context-engineering",
+      "mcp & protocols"
+    ]
+  },
+  {
+    "full_name": "ysunyang4/Nexus",
+    "url": "https://github.com/ysunyang4/Nexus",
+    "description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
+    "category": [
+      "agent-harness",
+      "mcp & protocols"
+    ],
+    "stars": 558,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/ShadabLoveAi/status/2133787072607470061",
+    "source_note": "",
+    "summary": "Nexus is a local TypeScript execution runtime that decouples AI model reasoning from tool execution across web AI assistants, local LLMs, and native MCP clients. It provides an action-ledger WAL, checkpoint rollback, persistent task state, token guardrails, and a 3-meta-tool discovery/execution architecture spanning terminals, Git, Playwright, Blender, Unity, ComfyUI, and external MCP servers.",
+    "novel": "Combining a write-ahead action ledger with checkpoint rollback and a compact 3-meta-tool surface over 330+ local capabilities so even browser-based AI chats can execute recoverable local workflows.",
+    "strength": "Ambitious local-first safety model (558 stars, AGPL-3.0) with explicit rollback and user-controlled security boundaries.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1135",
+    "issue_note": "",
+    "repo_creation_date": "2026-11-13",
+    "labels": [
+      "repository",
+      "agent-harness",
+      "mcp & protocols"
+    ]
+  },
+  {
+    "full_name": "PostHog/tastelab",
+    "url": "https://github.com/PostHog/tastelab",
+    "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+    "category": [
+      "mcp & protocols",
+      "agent-tools"
+    ],
+    "stars": 482,
+    "language": "Rust",
+    "license": null,
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/aiyoucanuse_/status/2133386619961139332",
+    "source_note": "",
+    "summary": "TasteLab is a Rust-based local web interface and MCP server built by PostHog for interactive UI, motion, and copy calibration between humans and AI coding agents. A coding agent sends HTML sketches, copy variants, or calibration questions to TasteLab; the user reviews, edits copy inline, or draws on a canvas in the browser, and structured feedback is returned before production code is written.",
+    "novel": "Creating a dedicated visual-and-copy human-in-the-loop calibration loop over MCP specifically for subjective design taste before an agent commits UI code.",
+    "strength": "Built by PostHog (482 stars), fast local Rust binary, and solves a real gap in agentic frontend development; note that no license file is currently declared on GitHub.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1136",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-09",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "Sentdex/minion",
+    "url": "https://github.com/Sentdex/minion",
+    "description": "A tiny single-file coding agent for self-hosted models (llama.cpp / vLLM / SGLang).",
+    "category": [
+      "agent-coding",
+      "context-engineering"
+    ],
+    "stars": 342,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/n0mad444/status/2133390234465562644",
+    "source_note": "",
+    "summary": "minion is a minimalist single-file Python coding agent built for self-hosted local models running on llama.cpp, vLLM, or SGLang. It is designed to avoid the 20K–50K token baseline context bloat common in larger agent frameworks so small or locally hosted models retain context budget for actual code.",
+    "novel": "Nothing uniquely novel in single-file agents, though its explicit anti-bloat focus on keeping initial prompt/tool overhead tiny for local LLM inference is a sharp, opinionated stance.",
+    "strength": "Extreme simplicity (single Python file, 342 stars, MIT license) and practical ergonomics for self-hosted model users.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1137",
+    "issue_note": "",
+    "repo_creation_date": "2026-06-13",
+    "labels": [
+      "repository",
+      "agent-coding",
+      "context-engineering"
+    ]
+  },
+  {
+    "full_name": "capoomgit/houdini-mcp",
+    "url": "https://github.com/capoomgit/houdini-mcp",
+    "description": "",
+    "category": [
+      "mcp & protocols",
+      "agent-tools"
+    ],
+    "stars": 320,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/achxvi/status/2133260873502457858",
+    "source_note": "",
+    "summary": "HoudiniMCP connects SideFX Houdini to Claude and other MCP-compatible LLMs via a local Python Houdini plugin and an MCP bridge script. Agents can inspect scenes, create and modify procedural nodes, and execute Python commands inside Houdini over a local socket.",
+    "novel": "Nothing uniquely novel beyond the MCP bridge pattern, though it extends agentic tool use into procedural 3D/VFX node graphs in Houdini.",
+    "strength": "Solid niche adoption (320 stars, MIT license) and simple two-piece plugin + uv bridge setup.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1138",
+    "issue_note": "",
+    "repo_creation_date": "2025-03-17",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "HU-xiaobai/xMemory",
+    "url": "https://github.com/HU-xiaobai/xMemory",
+    "description": "[NeurIPS 2026] xMemory: Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation",
+    "category": [
+      "agent-memory",
+      "retrieval-rag"
+    ],
+    "stars": 146,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/planetoftechs/status/2133421046774587793",
+    "source_note": "",
+    "summary": "xMemory is the official Python implementation of the NeurIPS 2026 paper 'Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation.' Rather than relying on flat top-k similarity retrieval over redundant dialogue streams, it disentangles conversational memories into latent semantic components organized in a hierarchy and aggregates them during retrieval.",
+    "novel": "Replacing flat top-k vector similarity with a decoupling-and-aggregation hierarchy specifically tailored to correlated, temporally dependent agent dialogue streams.",
+    "strength": "Peer-reviewed NeurIPS 2026 research backing (146 stars, MIT license) with full paper and reproducible code (benchmark gains are from the authors' paper evaluations).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1139",
+    "issue_note": "",
+    "repo_creation_date": "2026-02-24",
+    "labels": [
+      "repository",
+      "agent-memory",
+      "retrieval-rag"
+    ]
+  },
+  {
+    "full_name": "ParthJadhav/SpaceO",
+    "url": "https://github.com/ParthJadhav/SpaceO",
+    "description": "Give AI agents their own macOS displays. Keep your screen, cursor, and focus.",
+    "category": [
+      "sandbox",
+      "agent-tools"
+    ],
+    "stars": 144,
+    "language": "Swift",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/jaywcjlove/status/2133556736594485679",
+    "source_note": "",
+    "summary": "SpaceO is a Swift macOS utility that allocates dedicated headless virtual displays for AI computer-use agents. It allows agents to operate real macOS GUI applications concurrently without hijacking the user's active screen, cursor, or window focus.",
+    "novel": "Using macOS headless virtual displays as an ergonomic GUI isolation layer so computer-use agents and humans can share one Mac simultaneously.",
+    "strength": "Clean native Swift implementation (144 stars, MIT license), signed releases, and solves a concrete daily friction point for macOS computer-use agents.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1140",
+    "issue_note": "",
+    "repo_creation_date": "2026-07-30",
+    "labels": [
+      "repository",
+      "sandbox",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "AtomicBot-ai/atomic-engine",
+    "url": "https://github.com/AtomicBot-ai/atomic-engine",
+    "description": "Local inference engine for large MoE models on the PC you already own. Runs Qwen 4 35B on an 8 GB GPU with 16 GB RAM. On 8 to 12 GB cards it generates up to 3x faster than llama.cpp. Serves an OpenAI and Anthropic compatible API on localhost. Powers the Atomic Chat app.",
+    "category": [
+      "inference engine"
+    ],
+    "stars": 140,
+    "language": "C++",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/DatHotFiya/status/2133285637662945527",
+    "source_note": "",
+    "summary": "Atomic Engine is an open-source C++ local LLM inference engine focused on running large Mixture-of-Experts (MoE) models for coding and agents on consumer PCs with 8 GB VRAM and 16 GB RAM. It coordinates adaptive expert placement across GPU memory, CPU/RAM, and SSD-backed weights with CUDA/Metal paths, quantization, and multi-token prediction.",
+    "novel": "Targeting 8 GB VRAM consumer hardware for large MoE agent models via adaptive GPU/RAM/SSD expert placement combined with memory-pressure management and MTP.",
+    "strength": "Practical hardware accessibility focus (140 stars, MIT license) across CUDA and Metal; note that author performance/throughput benchmarks are self-reported and unverified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1141",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-02",
+    "labels": [
+      "repository",
+      "inference engine"
+    ]
+  },
+  {
+    "full_name": "perplexityai/hydra",
+    "url": "https://github.com/perplexityai/hydra",
+    "description": "An asynchronous multi-agent reinforcement learning system for research.",
+    "category": [
+      "orchestration",
+      "agent-harness"
+    ],
+    "stars": 102,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/d4rkm4tter/status/2133789091930210440",
+    "source_note": "",
+    "summary": "Hydra is Perplexity's open-source Rust harness for running a single research agent or an asynchronous team of peer agents that exchange messages, share files, and optionally execute shell commands. It supports interactive chat and single-shot multi-peer CLI runs backed by Perplexity's Hydra models and includes guidance for Docker sandboxing.",
+    "novel": "A peer-to-peer asynchronous multi-agent research harness in Rust paired with an accompanying RL technical report and open-weights/API Hydra research models.",
+    "strength": "Backed by Perplexity AI (102 stars in 2 days, Apache-2.0), fast native Rust CLI, and transparent technical documentation.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1142",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-16",
+    "labels": [
+      "repository",
+      "ADEs and orchestration",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "devohmycode/Skills-Atlas",
+    "url": "https://github.com/devohmycode/Skills-Atlas",
+    "description": "Browse every public Agent Skill grouped by theme, multi-select and install them through npx skills add.",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 61,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/CryptooGG_/status/2133834671465378023",
+    "source_note": "",
+    "summary": "Skills-Atlas is a TypeScript terminal TUI and local web interface for browsing public `SKILL.md` Agent Skills organized into 20 themes across registries like skills.sh, claude-plugins.dev, and Smithery. Users can multi-select skills to bulk-install or untick installed skills to remove them via `npx skills add`.",
+    "novel": "Nothing uniquely novel in skill registries, though its unified TUI + web multi-select installer/uninstaller across multiple public `SKILL.md` sources streamlines skill management.",
+    "strength": "MIT-licensed, convenient dual TUI/web workflow, and broad aggregation (author claims ~75,000 indexed skills, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1143",
+    "issue_note": "",
+    "repo_creation_date": "2026-09-26",
+    "labels": [
+      "repository",
+      "agent-skills"
+    ]
+  },
+  {
+    "full_name": "vladzima/bypane",
+    "url": "https://github.com/vladzima/bypane",
+    "description": "A companion terminal pane beside your coding agent for interactive plans, checklists, QuickLook files/images, tables, charts, decisions, and one-key feedback push-back.",
+    "category": [
+      "ade",
+      "agent-tools"
+    ],
+    "stars": 33,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/vladzima/status/2133665358904979946",
+    "source_note": "",
+    "summary": "bypane is a TypeScript companion terminal pane that sits alongside a coding agent so the agent can project interactive plans, checklists, code previews, charts, approval prompts, and custom TUI apps beside the chat. User interactions such as clicks, drag-quotes, and approvals are sent back into the agent prompt as structured feedback via CLI/MCP hooks.",
+    "novel": "Bringing rich interactive side-pane UI projections and structured human-to-agent feedback directly inside a terminal workflow rather than requiring a full GUI IDE.",
+    "strength": "MIT-licensed, one-command setup (`npx @bypane/cli setup`) installing CLI, skills, MCP servers, and hooks together.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1144",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-05",
+    "labels": [
+      "repository",
+      "ADEs and orchestration",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "oll4com/spaceapp",
+    "url": "https://github.com/oll4com/spaceapp",
+    "description": "Self-hosted workspace that runs several AI coding CLIs (OpenCode, Codex, Claude Code, Gemini) side by side in persistent rooms.",
+    "category": [
+      "ade",
+      "orchestration"
+    ],
+    "stars": 27,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/spaceapp_dev/status/2133865337615733228",
+    "source_note": "",
+    "summary": "SpaceApp is a self-hosted Docker web workspace that replaces scattered terminal windows with persistent 'rooms' containing panes for AI coding CLIs such as Claude Code, Codex, OpenCode, and Gemini CLI alongside copilots and browsers. Sessions continue running in the background after you close your laptop.",
+    "novel": "Organizing heterogeneous coding-agent CLIs into persistent, browser-accessible multi-pane rooms with continuous background execution.",
+    "strength": "MIT-licensed, easy self-hosted Docker deployment (`npx run-spaceapp@latest install`), and multi-CLI compatibility.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1145",
+    "issue_note": "",
+    "repo_creation_date": "2026-07-23",
+    "labels": [
+      "repository",
+      "ADEs and orchestration"
+    ]
+  },
+  {
+    "full_name": "aisecnomad/Nexus-ShadowScan",
+    "url": "https://github.com/aisecnomad/Nexus-ShadowScan",
+    "description": "ShadowScan discovers AI usage and agent evidence across code, runtime, network, endpoints, identity, gateways, low-code, SaaS and cloud.",
+    "category": [
+      "security",
+      "observability & Evaluation"
+    ],
+    "stars": 19,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/ImmaCloudSec/status/2133828407125291064",
+    "source_note": "",
+    "summary": "Nexus-ShadowScan is a Python security tool that discovers unapproved ('shadow') AI agent usage across an organization and reconciles findings against an approved agent inventory. It inspects nine surfaces: code repositories, identity providers, LLM gateway logs, low-code platforms, SaaS apps, cloud accounts, developer endpoints, network logs, and running processes.",
+    "novel": "Correlating agent-discovery evidence across nine distinct organizational surfaces—from code repos and endpoints to LLM gateways and IdPs—against an approved inventory.",
+    "strength": "Apache-2.0 license, clean `pipx` installation, and focused enterprise shadow-AI governance scope.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1146",
+    "issue_note": "",
+    "repo_creation_date": "2026-03-07",
+    "labels": [
+      "repository",
+      "security",
+      "observability & Evaluation"
+    ]
+  },
+  {
+    "full_name": "dennishavermans/agentfile",
+    "url": "https://github.com/dennishavermans/agentfile",
+    "description": "Find what is wrong with the AI agent configuration your repository already has.",
+    "category": [
+      "context-engineering",
+      "agent-coding"
+    ],
+    "stars": 14,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/ByChanzey/status/2133700455784214811",
+    "source_note": "",
+    "summary": "agentfile is a zero-setup TypeScript CLI (`npx @agentfile/cli doctor`) that audits the AI agent instruction and configuration files already present in a repository. It detects drift, contradictions, and wasted context across Claude Code, Copilot, Cursor, and Codex config formats without requiring teams to adopt a new wrapper format.",
+    "novel": "Auditing cross-agent instruction drift and context bloat directly across existing vendor-specific config files (`CLAUDE.md`, Cursor rules, Copilot, Codex) with zero migration overhead.",
+    "strength": "MIT-licensed, zero-config `npx` diagnostic workflow addressing a real multi-agent team maintenance problem.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1147",
+    "issue_note": "",
+    "repo_creation_date": "2026-03-12",
+    "labels": [
+      "repository",
+      "context-engineering",
+      "agent-coding"
+    ]
+  },
+  {
+    "full_name": "openspans/openspans",
+    "url": "https://github.com/openspans/openspans",
+    "description": "Open-source router for AI agent traces. Send OpenTelemetry spans once; OpenSpans delivers each to Langfuse, Braintrust, Datadog, LangSmith and 36 more, redacted, sampled and reshaped per destination",
+    "category": [
+      "observability & Evaluation",
+      "security"
+    ],
+    "stars": 7,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": "https://x.com/l361oy/status/2133886915376001290",
+    "source_note": "",
+    "summary": "OpenSpans is an open-source Rust router for AI agent OpenTelemetry traces that lets teams emit traces once and route them selectively to multiple destinations (such as full archives to S3 and sampled sessions to Braintrust or Langfuse). It supports PII redaction—hashing emails and API keys or stripping prompts—before traces leave your infrastructure.",
+    "novel": "Acting as a privacy-preserving OpenTelemetry trace router built specifically for AI agent telemetry with per-destination sampling and pre-vendor PII/prompt redaction.",
+    "strength": "Apache-2.0 license, fast native Rust implementation, vendor-neutral OTel foundation, and strong data-ownership controls.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1148",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-17",
+    "labels": [
+      "repository",
+      "observability & Evaluation",
+      "security"
+    ]
+  },
+  {
+    "full_name": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "description": null,
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 10415,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-18",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Rattle is Anthropic's research preview of a Rust-like, dependently typed systems language for end-to-end formal verification: functions carry `requires`/`ensures` contracts written in AnTT, its own cubical-type-theory proof assistant, and the proofs are carried through formally specified MIR and verified backends down to the bytes of an x86-64 Linux executable. The repo also contains AnTT (with a translated Mathlib of over 230,000 theorems), a formal x86/Linux processor model in Lean and AnTT, and two Agent Skills (`skills/rattle` and `skills/antt`) plus an AGENTS.md so AI coding models can write and prove Rattle and AnTT code. Anthropic frames it as infrastructure for when LLMs write most code, with smarter models expected to mechanize more of the proofs; it is marked \"not maintained and not accepting contributions\" and not security audited. Its performance claims (10x faster debug builds than Rust, sub-100 ms incremental builds, a verified zlib about 1.5x faster than libdeflate) are Anthropic's own and unverified.",
+    "novel": "Pairs a Rust-like systems language with dependent-type contracts and verified compilation all the way to executable bytes on a formal x86/Linux model, and ships Agent Skills that teach coding agents to write the specs, contracts and proofs, explicitly targeting AI-written software. Formal verification is not new (CompCert, Lean, RustBelt and others are acknowledged), and the agent angle is limited to the two bundled skills rather than an agent system of its own.",
+    "strength": "Backed by Anthropic, Apache-2.0 licensed, and already widely noticed (about 10.4k stars within a day of creation on Dec 17, 2026), with substantial artifacts: a self-hosted verified O3 backend, verified demos (compiler, zlib, ray tracer), an AnTT Mathlib port, and a processor model that boots Linux. Caveats: research preview that is explicitly unmaintained, has known soundness holes, trusts the unverified frontend and AnTT bootstrap, and only targets x86-64 Linux; the performance claims are self-reported and unverified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1149",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-17",
+    "labels": [
+      "repository"
+    ]
   }
 ]

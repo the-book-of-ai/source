@@ -1,11 +1,107 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 6a2ee03d973719668c68c48f9f9ee0996924793c43fcea1e1d078b9d4db4cfce -->
+<!-- GitHub repository index SHA-256: 050c9bcedc7c4eeda88e1aec08309c1501149162dbdff4f0f10465a190afe1db -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date and are snapshots that may differ from GitHub.
 
 ::: {.callout-note collapse="true"}
-## 1. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
+## 1. [anthropics/rattle](https://github.com/anthropics/rattle)
+
+**Description:** Not provided
+
+- **Stars:** 10,415
+- **Language:** Rust
+- **License:** Apache-2.0
+- **Repository created:** 2026-12-17
+- **Date found:** 2026-12-18
+- **Source post:** Not provided
+- **Source note:** submitted by David
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1149
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-skills
+
+**Summary:** Rattle is Anthropic's research preview of a Rust-like, dependently typed systems language for end-to-end formal verification: functions carry `requires`/`ensures` contracts written in AnTT, its own cubical-type-theory proof assistant, and the proofs are carried through formally specified MIR and verified backends down to the bytes of an x86-64 Linux executable. The repo also contains AnTT (with a translated Mathlib of over 230,000 theorems), a formal x86/Linux processor model in Lean and AnTT, and two Agent Skills (`skills/rattle` and `skills/antt`) plus an AGENTS.md so AI coding models can write and prove Rattle and AnTT code. Anthropic frames it as infrastructure for when LLMs write most code, with smarter models expected to mechanize more of the proofs; it is marked "not maintained and not accepting contributions" and not security audited. Its performance claims (10x faster debug builds than Rust, sub-100 ms incremental builds, a verified zlib about 1.5x faster than libdeflate) are Anthropic's own and unverified.
+
+**Novel:** Pairs a Rust-like systems language with dependent-type contracts and verified compilation all the way to executable bytes on a formal x86/Linux model, and ships Agent Skills that teach coding agents to write the specs, contracts and proofs, explicitly targeting AI-written software. Formal verification is not new (CompCert, Lean, RustBelt and others are acknowledged), and the agent angle is limited to the two bundled skills rather than an agent system of its own.
+
+**Strength:** Backed by Anthropic, Apache-2.0 licensed, and already widely noticed (about 10.4k stars within a day of creation on Dec 17, 2026), with substantial artifacts: a self-hosted verified O3 backend, verified demos (compiler, zlib, ray tracer), an AnTT Mathlib port, and a processor model that boots Linux. Caveats: research preview that is explicitly unmaintained, has known soundness holes, trusts the unverified frontend and AnTT bootstrap, and only targets x86-64 Linux; the performance claims are self-reported and unverified.
+:::
+
+::: {.callout-note collapse="true"}
+## 2. [openspans/openspans](https://github.com/openspans/openspans)
+
+**Description:** Open-source router for AI agent traces. Send OpenTelemetry spans once; OpenSpans delivers each to Langfuse, Braintrust, Datadog, LangSmith and 36 more, redacted, sampled and reshaped per destination
+
+- **Stars:** 7
+- **Language:** Rust
+- **License:** Apache-2.0
+- **Repository created:** 2026-12-17
+- **Date found:** 2026-12-18
+- **Source post:** https://x.com/l361oy/status/2133886915376001290
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1148
+- **Issue note:** 
+- **Labels:** repository, observability & Evaluation, security
+- **category:** observability & Evaluation, security
+
+**Summary:** OpenSpans is an open-source Rust router for AI agent OpenTelemetry traces that lets teams emit traces once and route them selectively to multiple destinations (such as full archives to S3 and sampled sessions to Braintrust or Langfuse). It supports PII redaction—hashing emails and API keys or stripping prompts—before traces leave your infrastructure.
+
+**Novel:** Acting as a privacy-preserving OpenTelemetry trace router built specifically for AI agent telemetry with per-destination sampling and pre-vendor PII/prompt redaction.
+
+**Strength:** Apache-2.0 license, fast native Rust implementation, vendor-neutral OTel foundation, and strong data-ownership controls.
+:::
+
+::: {.callout-note collapse="true"}
+## 3. [perplexityai/hydra](https://github.com/perplexityai/hydra)
+
+**Description:** An asynchronous multi-agent reinforcement learning system for research.
+
+- **Stars:** 102
+- **Language:** Rust
+- **License:** Apache-2.0
+- **Repository created:** 2026-12-16
+- **Date found:** 2026-12-18
+- **Source post:** https://x.com/d4rkm4tter/status/2133789091930210440
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1142
+- **Issue note:** 
+- **Labels:** repository, ADEs and orchestration, agent-harness
+- **category:** orchestration, agent-harness
+
+**Summary:** Hydra is Perplexity's open-source Rust harness for running a single research agent or an asynchronous team of peer agents that exchange messages, share files, and optionally execute shell commands. It supports interactive chat and single-shot multi-peer CLI runs backed by Perplexity's Hydra models and includes guidance for Docker sandboxing.
+
+**Novel:** A peer-to-peer asynchronous multi-agent research harness in Rust paired with an accompanying RL technical report and open-weights/API Hydra research models.
+
+**Strength:** Backed by Perplexity AI (102 stars in 2 days, Apache-2.0), fast native Rust CLI, and transparent technical documentation.
+:::
+
+::: {.callout-note collapse="true"}
+## 4. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+
+**Description:** The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+- **Stars:** 28,630
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-15
+- **Date found:** 2026-12-18
+- **Source post:** https://x.com/zhiyan_ai/status/2133191732452032972
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1120
+- **Issue note:** 
+- **Labels:** repository, agent-application, agent-harness
+- **category:** agent-application, agent-harness
+
+**Summary:** Freefall is an open-source voice and screen desktop agent positioned as an alternative to OpenAI Skydive, supporting macOS (Apple Silicon) with Windows and Linux in preview. It streams your screen and voice to any configured model (OpenAI, Anthropic, Gemini, OpenRouter, or local models) and begins acting while you are still speaking. Quick judgments are delegated to a fast decision model so the larger reasoning model focuses on planning.
+
+**Novel:** Combining real-time simultaneous voice-and-screen streaming with a split fast-decision / slow-planner model loop so the agent can start acting before the user finishes speaking.
+
+**Strength:** Explosive community adoption (28k+ stars within days of launch), MIT license, model-agnostic design, and signed/SHA-256-verified installer distribution.
+:::
+
+::: {.callout-note collapse="true"}
+## 5. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
 
 **Description:** Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 
@@ -29,7 +125,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 2. [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)
+## 6. [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)
 
 **Description:** Open-source MIT voice + screen desktop agent built with TypeScript, Node and Electron. Validated on Linux GNOME Wayland; macOS and Windows builds are experimental.
 
@@ -53,7 +149,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 3. [1510207073/skydive-bridge](https://github.com/1510207073/skydive-bridge)
+## 7. [1510207073/skydive-bridge](https://github.com/1510207073/skydive-bridge)
 
 **Description:** Let Codex hand a UI task to Skydive on macOS and check the result. An unofficial MCP server with a live verification demo.
 
@@ -77,7 +173,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 4. [arman1o1/nocompact](https://github.com/arman1o1/nocompact)
+## 8. [arman1o1/nocompact](https://github.com/arman1o1/nocompact)
 
 **Description:** 
 
@@ -101,7 +197,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 5. [kamal20122012/paper-explainer](https://github.com/kamal20122012/paper-explainer)
+## 9. [kamal20122012/paper-explainer](https://github.com/kamal20122012/paper-explainer)
 
 **Description:** Claude Code plugin: turn any research paper into a narrated, animated explainer video
 
@@ -125,7 +221,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 6. [ronert2640/gemini_web_mcp](https://github.com/ronert2640/gemini_web_mcp)
+## 10. [ronert2640/gemini_web_mcp](https://github.com/ronert2640/gemini_web_mcp)
 
 **Description:** 
 
@@ -146,100 +242,4 @@ These repositories are ranked by creation date in the [agentic repositories inde
 **Novel:** Subscription-to-API bridges exist; its angle is avoiding cookie extraction. Use may violate provider terms of service.
 
 **Strength:** Single binary exposing multiple API dialects (MIT); created Dec 14.
-:::
-
-::: {.callout-note collapse="true"}
-## 7. [lucifertrj/xqcstack](https://github.com/lucifertrj/xqcstack)
-
-**Description:** Prompt like xQc with Coding Agents using these Agent Skills. We call it SWAARRRMM xQc Agent Skills
-
-- **Stars:** 11
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-13
-- **Date found:** 2026-12-14
-- **Source post:** https://x.com/TRJ_0751/status/2132459963633332595
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/967
-- **Issue note:** 
-- **Labels:** repository
-- **category:** agent-skills
-
-**Summary:** xqcstack is a small set of Agent Skills derived from the streamer xQc's vibe-coding sessions, where he builds Roblox games by directing swarms of subagents. Skills such as 'swarm' split a task into parallel subagents and merge the results into one report, triggered by short spoken-style phrases.
-
-**Novel:** Its novelty is packaging a particular streamer's prompting style as trigger-phrase skills; the underlying swarm/fan-out pattern is common elsewhere.
-
-**Strength:** Simple, fun and easy to install; a lightweight illustration of fan-out subagent skills. Very new (created Dec 13, 2026) with little adoption.
-:::
-
-::: {.callout-note collapse="true"}
-## 8. [sidebandstudio/gossip](https://github.com/sidebandstudio/gossip)
-
-**Description:** novel way to unblock your and your teammate's agents
-
-- **Stars:** 2
-- **Language:** TypeScript
-- **License:** MIT
-- **Repository created:** 2026-12-13
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/namanrusia1/status/2132264891167719789
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1042
-- **Issue note:** 
-- **Labels:** repository
-- **category:** orchestration, agent-tools
-
-**Summary:** Gossip is a self-hosted shared workspace for people and their coding agents: an agent can ask a teammate's agent a question, see who is working on what, and find past decisions. Agents connect to it so cross-team questions no longer have to be relayed by humans.
-
-**Novel:** Agent-to-agent communication across different people's agents on a team (rather than within one user's swarm) is a relatively novel angle.
-
-**Strength:** Directly targets the human-relay bottleneck between teammates' agents; MIT and self-hostable (very early, Dec 2026).
-:::
-
-::: {.callout-note collapse="true"}
-## 9. [kurojack-jp/SoraCommander-Rust](https://github.com/kurojack-jp/SoraCommander-Rust)
-
-**Description:** MCP server to use your Windows PC from ChatGPT, with local approval (Rust)
-
-- **Stars:** 0
-- **Language:** Rust
-- **License:** AGPL-3.0
-- **Repository created:** 2026-12-13
-- **Date found:** 2026-12-14
-- **Source post:** https://x.com/kurojack_jp/status/2132446985093607905
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/984
-- **Issue note:** 
-- **Labels:** repository
-- **category:** mcp & protocols, agent-tools
-
-**Summary:** Sora Commander is an open-source Windows MCP server that lets ChatGPT (including its always-on agent) work on your own PC: read allowed folders, see one chosen app window, and click, scroll, type or run commands only after you press Approve locally. It is a Rust rewrite of an earlier project.
-
-**Novel:** Per-action local approval window for every computer-use action driven from ChatGPT over MCP.
-
-**Strength:** Strong safety model for computer use; new with no stars yet.
-:::
-
-::: {.callout-note collapse="true"}
-## 10. [omni-wellness/roleplay-harness](https://github.com/omni-wellness/roleplay-harness)
-
-**Description:** Let a coding agent step inside your agent's model boundary to debug and optimize its harness.
-
-- **Stars:** 0
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-13
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/tybersigma/status/2132257735970378193
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1050
-- **Issue note:** 
-- **Labels:** repository, agent-harness
-- **category:** agent-harness, agent-evaluation
-
-**Summary:** roleplay-harness lets a coding agent step inside your application agent's model boundary: it receives the real instructions, context and tools your app sends to its model, chooses the replies while the app executes its own tools, then inspects and patches the repository. Re-running the task verifies the fix, surfacing missing context, confusing instructions, broken tool results and wasted steps.
-
-**Novel:** Having a coding agent role-play as the model inside another agent's harness to debug it is a genuinely unusual debugging technique.
-
-**Strength:** Turns harness debugging into an interactive, reproducible loop instead of reading dead logs (MIT); brand new.
 :::

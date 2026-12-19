@@ -24368,5 +24368,29 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "chloecaffeinexo/swarm-finder",
+    "url": "https://github.com/chloecaffeinexo/swarm-finder",
+    "description": "Browse open-weight model torrents by infohash, compare dated tracker reports, find popular or unseeded swarms across public sources, and see Worth saving picks for new seeders.",
+    "category": [
+      "model",
+      "inference engine"
+    ],
+    "stars": 4,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-19",
+    "source_post_url": null,
+    "source_note": "",
+    "summary": "Swarm Finder is a browser-only catalogue of open-weight model torrents (live at swarm.qcai.uk) that answers one question: where is a given model actually seeded, and by which pack? It indexes public listings and tracker reports from ten sources — including OpenFace, Pirate Face, NostrFace, Model Registry, AI Seedbank, LibreAGI, Atomic Chat and drforbin.ai — refreshes every 15 minutes via a Vercel schedule, and groups listings by infohash so identical packs share a row while differently packed copies stay separate. Its views rank models by real 24-hour interest, list popular swarms from a single complete dated report per hash, and flag at-risk packs (explicit zero seeders, no recent positives) for people who want to preserve endangered models, plus a Worth saving page mirroring Pirate Face's rescue picks. Copy magnet merges matching listings' trackers and webseeds and hands the link to the user's torrent client; the site never accepts licence terms on the user's behalf. Zero-seeder reports are treated as 'check this pack', not proof of disappearance, since trackers miss DHT-only peers.",
+    "novel": "A model-, not file-, oriented swarm index: it joins torrent listings to dated tracker evidence across ten independent public catalogues, deduplicates by infohash, and surfaces preservation candidates (unseeded packs worth saving) rather than only search results. Most torrent indexes rank by seeder count alone; this one distinguishes pack identity, report freshness and measurement provenance, and is explicit that a zero tracker report is not evidence a model is gone.",
+    "strength": "MIT-licensed, no install and no database required; Node 22, no frontend build step, with tests, a contrast audit and hourly compressed backups on a rolling GitHub release. It is already live and refreshed every 15 minutes. Caveats: it is a week old with 4 stars, coverage depends on what public catalogues publish (Pirate Face is sampled at up to 16 repositories per run and has no complete bulk feed), tracker views are partial by nature, and the self-reported live numbers should be taken as the site's own claims.",
+    "issue_url": null,
+    "issue_note": "",
+    "repo_creation_date": "2026-12-12",
+    "labels": [
+      "repository"
+    ]
   }
 ]

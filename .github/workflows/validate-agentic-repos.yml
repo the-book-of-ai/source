@@ -1,0 +1,38 @@
+name: Validate agentic repos index
+
+on:
+  pull_request:
+    paths:
+      - "sources/github/**"
+      - "scripts/agentic-repos-validate*.ts"
+      - "scripts/github-*.ts"
+      - ".github/workflows/validate-agentic-repos.yml"
+  push:
+    branches: [main]
+    paths:
+      - "sources/github/**"
+      - "scripts/agentic-repos-validate*.ts"
+      - "scripts/github-*.ts"
+      - ".github/workflows/validate-agentic-repos.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Validate index
+        run: deno run --allow-read scripts/agentic-repos-validate.ts
+
+      - name: Type-check and test scripts
+        run: |
+          deno check scripts/agentic-repos-validate.ts scripts/github-repo-list.ts scripts/github-top-10.ts scripts/github-top-10-new.ts
+          deno test --allow-read scripts/agentic-repos-validate_test.ts scripts/github-repo-list_test.ts

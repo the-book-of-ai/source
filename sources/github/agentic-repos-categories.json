@@ -1,11 +1,11 @@
 [
   {
     "id": "ade",
-    "description": "Agentic development environment"
+    "description": "Agentic development environments: IDEs and desktop or web workspaces built around running coding agents."
   },
   {
     "id": "orchestration",
-    "description": "managing many agents and their interactions, I.e. swarms, teams, and multi-agent systems."
+    "description": "Managing many agents and their interactions, i.e. swarms, teams, task boards, and multi-agent systems."
   },
   {
     "id": "agent-application",
@@ -17,7 +17,7 @@
   },
   {
     "id": "agent-evaluation",
-    "description": "Testing agent behavior, tool use, and execution trajectories."
+    "description": "Testing an agent's behavior, tool use, and execution trajectories."
   },
   {
     "id": "agent-harness",
@@ -45,39 +45,51 @@
   },
   {
     "id": "benchmark",
-    "description": "all things related to benchmarking"
+    "description": "Published benchmarks, leaderboards, and datasets that score models or agents."
   },
   {
     "id": "context-engineering",
     "description": "Design and management of context provided to AI systems and agents."
   },
   {
-    "id": "hardware & drivers",
-    "description": "anything hardware"
+    "id": "hardware-drivers",
+    "description": "Hardware, drivers, and accelerator support for running AI workloads.",
+    "aliases": [
+      "hardware & drivers"
+    ]
   },
   {
-    "id": "inference engine",
-    "description": "Local serving and model execution"
+    "id": "inference-engine",
+    "description": "Local model serving and model execution runtimes.",
+    "aliases": [
+      "inference engine"
+    ]
   },
   {
     "id": "learning-resource",
     "description": "Courses, examples, curated lists, and books for learning about AI."
   },
   {
-    "id": "mcp & protocols",
-    "description": "Model Context Protocol"
+    "id": "mcp-protocols",
+    "description": "Model Context Protocol servers and clients, and other agent interoperability protocols.",
+    "aliases": [
+      "mcp & protocols"
+    ]
   },
   {
     "id": "model",
-    "description": "models et al"
+    "description": "Model weights, model families, and model training code."
   },
   {
     "id": "model-gateway",
     "description": "Model routing, provider gateways, and API proxies."
   },
   {
-    "id": "observability & Evaluation",
-    "description": "Tracing, monitoring, debugging, and evaluating AI systems and agents."
+    "id": "observability-evaluation",
+    "description": "Tracing, monitoring, debugging, and evaluating AI systems and agents in development or production.",
+    "aliases": [
+      "observability & Evaluation"
+    ]
   },
   {
     "id": "retrieval-rag",
@@ -89,6 +101,6 @@
   },
   {
     "id": "security",
-    "description": "security-related"
+    "description": "Securing agents and AI systems: scanners, guardrails, permission controls, and red-teaming."
   }
 ]

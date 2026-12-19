@@ -1,6 +1,6 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 40d0e52ecdd0438f5d987a6c6f99f2f071667d1ba44985d8daf3b4d76f16ac62 -->
+<!-- GitHub repository index SHA-256: e318e9de27cde5d272096c7089a18b67518a1a395ce2d096e96cc0d613543758 -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date and are snapshots that may differ from GitHub.
 
@@ -67,7 +67,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1148
 - **Issue note:** 
 - **Labels:** repository, observability & Evaluation, security
-- **category:** observability & Evaluation, security
+- **category:** observability-evaluation, security
 
 **Summary:** OpenSpans is an open-source Rust router for AI agent OpenTelemetry traces that lets teams emit traces once and route them selectively to multiple destinations (such as full archives to S3 and sampled sessions to Braintrust or Langfuse). It supports PII redaction—hashing emails and API keys or stripping prompts—before traces leave your infrastructure.
 
@@ -79,7 +79,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 ::: {.callout-note collapse="true"}
 ## 4. [hoeeem/become-agent-engineer-in-30-days](https://github.com/hoeeem/become-agent-engineer-in-30-days)
 
-**Description:** 
+**Description:** Not provided
 
 - **Stars:** 4
 - **Language:** Python
@@ -107,7 +107,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 
 - **Stars:** 0
 - **Language:** Python
-- **License:** CC0-1.0 or OWFa-1.0 (dual, per repo LICENSE; GitHub reports NOASSERTION)
+- **License:** CC0-1.0 OR LicenseRef-OWFa-1.0
 - **Repository created:** 2026-12-17
 - **Date found:** 2026-12-19
 - **Source post:** Not provided
@@ -115,7 +115,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** Not provided
 - **Issue note:** 
 - **Labels:** repository
-- **category:** mcp & protocols, model
+- **category:** mcp-protocols, model
 
 **Summary:** Open Archive Protocol (OAP) is a domain-neutral specification for decentralized publication, discovery and preservation of archived content. Its core defines signed JSON/CBOR records with deterministic content IDs, canonical serialization (RFC 8785 JCS, RFC 8949 deterministic CBOR), hybrid post-quantum signatures, lifecycle events and portable checkpoints — with no assumption about what the content is. Digital libraries (oap.library) and AI models (oap.ai-models: weights, quantizations, LoRA adapters, datasets, provenance) are peer domain profiles, and discovery transport (Nostr kinds 3420/33420, HTTP NDJSON delta-sync), byte distribution (canonical hybrid v1+v2 BitTorrent packing, IPFS CARv1, HTTPS mirrors, Blossom) and durable anchoring (Bitcoin OP_RETURN with a UTXO baton) are strictly orthogonal and independently replaceable. The repo holds the v0.5 frozen baseline plus v0.6-draft.4 working drafts, JSON schemas, positive and negative conformance vectors, and offline verifiers in both Python and Node.js. Its stated goal is cold recovery: reconstruct a catalog from a Bitcoin anchor plus surviving mirrors after the original website, database and Nostr relays are gone.
 
@@ -163,7 +163,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1190
 - **Issue note:** 
 - **Labels:** repository, observability & Evaluation, agent-evaluation
-- **category:** observability & Evaluation, agent-evaluation
+- **category:** observability-evaluation, agent-evaluation
 
 **Summary:** Traces is an open-source Python forensic analysis tool for reconstructing causal interactions across multi-agent workflows. It feeds a complete ordered execution trace into a long-context model (demonstrated on SubQ Savant 1.4 with the AI Village dataset), links causal claims back to source event records, and supports checkpoint replay with policy interventions.
 

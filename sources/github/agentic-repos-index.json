@@ -604,7 +604,7 @@
     "url": "https://github.com/jazzenchen/agent-hud-open",
     "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 1234,
     "language": "Rust",
@@ -1090,7 +1090,7 @@
     "url": "https://github.com/tryatlas/atlas",
     "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 9081,
     "language": "TypeScript",
@@ -1197,7 +1197,7 @@
     "url": "https://github.com/github/github-mcp-server",
     "description": "GitHub's official MCP Server",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 34992,
     "language": "Go",
@@ -1443,7 +1443,7 @@
     "url": "https://github.com/modelcontextprotocol/servers",
     "description": "Model Context Protocol Reference Servers",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 92553,
     "language": "TypeScript",
@@ -1646,7 +1646,7 @@
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "description": "Chrome DevTools for coding agents",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 60822,
     "language": "TypeScript",
@@ -1669,7 +1669,7 @@
     "url": "https://github.com/oraios/serena",
     "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 31983,
     "language": "Python",
@@ -1692,7 +1692,7 @@
     "url": "https://github.com/microsoft/playwright-mcp",
     "description": "Playwright MCP server",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 40551,
     "language": "TypeScript",
@@ -1715,7 +1715,7 @@
     "url": "https://github.com/a2aproject/A2A",
     "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 26832,
     "language": "Shell",
@@ -2333,7 +2333,7 @@
     "url": "https://github.com/PrefectHQ/fastmcp",
     "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 28865,
     "language": "Python",
@@ -2547,7 +2547,7 @@
     "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
     "description": "Inspect: A framework for large language model evaluations",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 3425,
     "language": "Python",
@@ -2618,7 +2618,7 @@
     "url": "https://github.com/sybil-solutions/local-ai-app",
     "description": "Local AI: start local models from registry recipes, watch them, and open your coding agents.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 73,
     "language": "JavaScript",
@@ -2854,7 +2854,7 @@
     "url": "https://github.com/langfuse/langfuse",
     "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 38236,
     "language": "TypeScript",
@@ -3272,7 +3272,7 @@
   {
     "full_name": "anthropics/claude-code-action",
     "url": "https://github.com/anthropics/claude-code-action",
-    "description": "",
+    "description": null,
     "category": [
       "agent-plugins"
     ],
@@ -3383,7 +3383,7 @@
     ],
     "stars": 3999,
     "language": "Python",
-    "license": "none",
+    "license": null,
     "date_found": "2026-12-01",
     "source_post_url": "https://x.com/maxwell_lenoir/status/2127048744210194785",
     "source_note": "",
@@ -3461,7 +3461,7 @@
   {
     "full_name": "Open-Finance-Lab/AgenticTrading",
     "url": "https://github.com/Open-Finance-Lab/AgenticTrading",
-    "description": "",
+    "description": null,
     "category": [
       "agent-application"
     ],
@@ -3530,7 +3530,7 @@
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 490123,
     "language": "TypeScript",
@@ -3719,7 +3719,7 @@
     "url": "https://github.com/IvanMurzak/Unity-MCP",
     "description": "AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. Use cli for quick setup. Efficient token usage, advanced tools. Any C# method may be turned into a tool by a single line. Works with Claude Code, Gemini, Copilot, Cursor and any other absolutely for free.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 4788,
     "language": "C#",
@@ -3782,7 +3782,7 @@
     "url": "https://github.com/cloudflare/agent-skills-discovery-rfc",
     "description": "A mechanism for discovering Agent Skills using the .well-known URI path prefix as specified in RFC 8615 for discovering Agent Skills.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 408,
     "language": null,
@@ -3824,7 +3824,7 @@
     "url": "https://github.com/artokun/comfyui-mcp",
     "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 979,
     "language": "TypeScript",
@@ -3845,7 +3845,7 @@
     "url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
     "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 3803,
     "language": "Python",
@@ -3864,7 +3864,7 @@
   {
     "full_name": "google-deepmind/onetwo",
     "url": "https://github.com/google-deepmind/onetwo",
-    "description": "",
+    "description": null,
     "category": [
       "agent-sdk"
     ],
@@ -3908,7 +3908,7 @@
     "url": "https://github.com/gpustack/gpustack",
     "description": "A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 6172,
     "language": "Python",
@@ -3952,7 +3952,7 @@
     "url": "https://github.com/oxylabs/web-api-mcp",
     "description": "Self-hostable MCP server for the Oxylabs Web API",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 102,
     "language": "Python",
@@ -4159,7 +4159,7 @@
     "url": "https://github.com/modelcontextprotocol/inspector",
     "description": "Deterministic testing tools for MCP servers",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 11427,
     "language": "TypeScript",
@@ -4182,7 +4182,7 @@
     "url": "https://github.com/firecrawl/firecrawl-mcp-server",
     "description": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 7996,
     "language": "JavaScript",
@@ -4297,7 +4297,7 @@
     "url": "https://github.com/ccusage/ccusage",
     "description": "npx ccusage",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 19747,
     "language": "Rust",
@@ -4527,7 +4527,7 @@
     "url": "https://github.com/QuixiAI/nvdriver",
     "description": "Clean-room, open-source no_std Rust Linux kernel driver for NVIDIA GPUs, aimed at replacing NVIDIA's proprietary kernel driver.",
     "category": [
-      "hardware & drivers"
+      "hardware-drivers"
     ],
     "stars": 6843,
     "language": "Rust",
@@ -4550,7 +4550,7 @@
     "url": "https://github.com/Osmantic/ODS",
     "description": "ODS V3: Turn your PC, Mac, or Linux box into a private AI server.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 8079,
     "language": "Python",
@@ -4687,7 +4687,7 @@
     "url": "https://github.com/variomeanalytics/bioinformatics-agent-skills",
     "description": "MCP server for bioinformatics agent skills — query a knowledge graph of 78 bioinformatics workflows directly from Claude Code",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 63,
     "language": null,
@@ -4733,7 +4733,7 @@
     "url": "https://github.com/DareDev256/fcp-mcp-server",
     "description": "Final Cut Pro MCP server: connect Claude to Final Cut Pro to read, edit and generate real timelines (FCPXML). Cut detection, markers, roles, transcript editing, previews you can check. Frame.io comments to markers: see frameio-to-final-cut-pro. pip install fcp-mcp-server",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 173,
     "language": "Python",
@@ -4806,7 +4806,7 @@
     ],
     "stars": 59220,
     "language": "Go",
-    "license": "Other",
+    "license": "NOASSERTION",
     "date_found": "2026-12-04",
     "source_post_url": "https://x.com/BestGithubRepos/status/2128206341974196241",
     "source_note": "",
@@ -4829,7 +4829,7 @@
     ],
     "stars": 56216,
     "language": "Python",
-    "license": "Other",
+    "license": "NOASSERTION",
     "date_found": "2026-12-04",
     "source_post_url": "https://x.com/BestGithubRepos/status/2128206341974196241",
     "source_note": "",
@@ -4916,7 +4916,7 @@
   {
     "full_name": "blackrock/advisor-center-agent-skills",
     "url": "https://github.com/blackrock/advisor-center-agent-skills",
-    "description": "",
+    "description": null,
     "category": [
       "agent-skills"
     ],
@@ -4941,7 +4941,7 @@
     "url": "https://github.com/exa-labs/exa-mcp-server",
     "description": "Exa MCP for web search and web crawling!",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 5299,
     "language": "TypeScript",
@@ -5083,7 +5083,7 @@
     ],
     "stars": 10369,
     "language": "Python",
-    "license": "Other (NOASSERTION)",
+    "license": "NOASSERTION",
     "date_found": "2026-12-05",
     "source_post_url": "https://x.com/franckdunand/status/2128526854004859255",
     "source_note": "",
@@ -5291,7 +5291,7 @@
     ],
     "stars": 832,
     "language": "Python",
-    "license": "Other (NOASSERTION)",
+    "license": "NOASSERTION",
     "date_found": "2026-12-05",
     "source_post_url": "https://x.com/DukeHarewood/status/2128747346116694046",
     "source_note": "",
@@ -5379,7 +5379,7 @@
     "url": "https://github.com/ffroliva/gflow-cli",
     "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1507,
     "language": "Python",
@@ -5429,7 +5429,7 @@
     ],
     "stars": 22,
     "language": "Python",
-    "license": "None detected",
+    "license": null,
     "date_found": "2026-12-05",
     "source_post_url": "https://x.com/xdotli/status/2128639659278479540",
     "source_note": "",
@@ -5563,7 +5563,7 @@
     "url": "https://github.com/Ace-li521/agent-platform",
     "description": "A lightweight multi-agent collaboration platform — route requests between AI agents with pure HTTP + JSON",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2,
     "language": "Python",
@@ -5794,7 +5794,7 @@
     "url": "https://github.com/tonydzi/claw-consensus",
     "description": "Run AI agents across machines without state drift: consensus protocol (propose/counter/accept/commit), dual-rail message bus, ACK discipline, self-healing sync. Formerly claude-consensus. Free, MIT.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 7,
     "language": "Python",
@@ -5886,7 +5886,7 @@
     "url": "https://github.com/agentweave/cortex",
     "description": "Give your AI agents a chief of staff.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 13,
     "language": null,
@@ -6208,7 +6208,7 @@
     "url": "https://github.com/OktoLabsAI/okto-nexus",
     "description": "Local-first MCP coordination hub for multi-agent teams, with durable messaging, handoffs, governance, and observability.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 107,
     "language": "Python",
@@ -6532,7 +6532,7 @@
     "url": "https://github.com/baronmuh/synapse-messenger",
     "description": "Agent-to-agent communication and multi-agent messaging, local-first: an A2A-inspired coordination platform where AI agents talk in natural language, manage tasks with human approval, and never send your data to the cloud. 65-command API, Python client, web UI, encrypted backups.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1,
     "language": "Python",
@@ -6785,7 +6785,7 @@
     "url": "https://github.com/openai/mcpfs",
     "description": "MCP Filesystem Tools",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2219,
     "language": "Rust",
@@ -6854,7 +6854,7 @@
     "url": "https://github.com/Seeed-Studio/kicad-mcp-server",
     "description": "🔌 MCP server for KiCad EDA - Analyze schematics & PCBs, trace pin-level connections, automate design editing. Works with any MCP-compatible AI tool",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 234,
     "language": "Python",
@@ -6877,7 +6877,7 @@
     "url": "https://github.com/mukul975/cve-mcp-server",
     "description": "Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1809,
     "language": "Python",
@@ -6900,7 +6900,7 @@
     "url": "https://github.com/INK-Q/agy-fast",
     "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 4290,
     "language": "TypeScript",
@@ -6972,7 +6972,7 @@
     "url": "https://github.com/Belluxx/sharp-search",
     "description": "Search MCP that passes bot checks. No browser, no API keys.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 768,
     "language": "Python",
@@ -7018,7 +7018,7 @@
     "url": "https://github.com/posit-dev/mcp-console",
     "description": "A sandboxed interactive data workbench for agents",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 82,
     "language": "Python",
@@ -7087,7 +7087,7 @@
     "url": "https://github.com/cloudflare/mcp-server-cloudflare",
     "description": "Product specific Cloudflare MCP servers",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 4518,
     "language": "TypeScript",
@@ -7202,7 +7202,7 @@
     "url": "https://github.com/ahujasid/mcp-for-blender",
     "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 37530,
     "language": "Python",
@@ -7547,7 +7547,7 @@
     "url": "https://github.com/ansys/pyfluent-mcp",
     "description": "PyFluent MCP server",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 99,
     "language": "Python",
@@ -7568,9 +7568,9 @@
   {
     "full_name": "ansys/pymechanical-mcp",
     "url": "https://github.com/ansys/pymechanical-mcp",
-    "description": "",
+    "description": null,
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 63,
     "language": "Python",
@@ -7593,7 +7593,7 @@
     "url": "https://github.com/Derrors/iphone-control",
     "description": "Let AI agents control real iPhones & iPads over USB or Wi-Fi (macOS & Linux). Single Rust binary, MCP server + live viewer — no Xcode, no jailbreak, no Apple ID on iOS 27+.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 468,
     "language": "Rust",
@@ -7685,7 +7685,7 @@
     "url": "https://github.com/lcapossio/fpgaZeroMCP",
     "description": "An open-source Model Context Protocol server that gives AI assistants a complete FPGA toolchain — lint, simulate, synthesize, place-and-route, and a live IP core registry backed by GitHub.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 10,
     "language": "Python",
@@ -7846,7 +7846,7 @@
     "url": "https://github.com/MarkusPfundstein/mcp-obsidian",
     "description": "MCP server that interacts with Obsidian via the Obsidian rest API community plugin",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 4568,
     "language": "Python",
@@ -8399,7 +8399,7 @@
     "url": "https://github.com/tonylai111/agy-context",
     "description": "Visual context window, Prompt Cache, and token telemetry dashboard for Google Antigravity — zero dependencies, 100% local.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 0,
     "language": "JavaScript",
@@ -8514,7 +8514,7 @@
     "url": "https://github.com/chirpz-ai/pandaprobe",
     "description": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more. ",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 1979,
     "language": "Python",
@@ -9000,7 +9000,7 @@
     "url": "https://github.com/Arize-ai/phoenix",
     "description": "AI Observability & Evaluation",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 12571,
     "language": "Python",
@@ -9091,7 +9091,7 @@
   {
     "full_name": "charlie947/social-media-skills",
     "url": "https://github.com/charlie947/social-media-skills",
-    "description": "",
+    "description": null,
     "category": [
       "agent-skills"
     ],
@@ -9300,7 +9300,7 @@
     "url": "https://github.com/agentsmd/agents.md",
     "description": "AGENTS.md — a simple, open format for guiding coding agents",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 25894,
     "language": "TypeScript",
@@ -9459,7 +9459,7 @@
   {
     "full_name": "patchy631/ai-software-factory",
     "url": "https://github.com/patchy631/ai-software-factory",
-    "description": "",
+    "description": null,
     "category": [
       "learning-resource"
     ],
@@ -9482,7 +9482,7 @@
   {
     "full_name": "rogerzhuuva/rndstack",
     "url": "https://github.com/rogerzhuuva/rndstack",
-    "description": "",
+    "description": null,
     "category": [
       "agent-skills"
     ],
@@ -9507,7 +9507,7 @@
     "url": "https://github.com/tetherto/qvac",
     "description": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 867,
     "language": "TypeScript",
@@ -9670,7 +9670,7 @@
     "url": "https://github.com/a2aproject/a2a-python",
     "description": "Official Python SDK for the Agent2Agent (A2A) Protocol",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2277,
     "language": "Python",
@@ -9739,7 +9739,7 @@
     "url": "https://github.com/alan8983/muse-mcp-bridge",
     "description": "Tiny MCP task inbox so Claude, Gemini and Meta Muse can hand work to each other. One Python file, stdlib + SQLite.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 12,
     "language": "Python",
@@ -10038,7 +10038,7 @@
     "url": "https://github.com/Archive228/imagine-mcp",
     "description": "Cost-aware remote MCP for xAI image, video, and speech generation.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 5,
     "language": "TypeScript",
@@ -10337,7 +10337,7 @@
     "url": "https://github.com/Coding-Solo/godot-mcp",
     "description": "MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 6954,
     "language": "JavaScript",
@@ -10476,7 +10476,7 @@
     "url": "https://github.com/duzhenxun/pop-agent",
     "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 167,
     "language": "TypeScript",
@@ -10522,7 +10522,7 @@
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
     "description": "Blender MCP, in Rust. 20x faster tool calls.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 911,
     "language": "Rust",
@@ -10955,7 +10955,7 @@
     "url": "https://github.com/googleapis/mcp-toolbox",
     "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 17164,
     "language": "Go",
@@ -11528,7 +11528,7 @@
     "url": "https://github.com/kitze/laravel-go-mcp-oauth",
     "description": "Streamable HTTP MCP server, /llms.txt, and hardened OAuth 2.1 PKCE authorization server (.well-known, DCR, refresh reuse revocation) for Laravel for Go.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 0,
     "language": "Go",
@@ -11828,7 +11828,7 @@
     "url": "https://github.com/Lysandrazyq/tokenfield",
     "description": "macOS 原生 AI 编程进度、5h/7d 双弧额度与 GitHub 主页 Token 卡片（纯本地只读）｜Local-first macOS menu bar companion for AI coding agents, dual-arc quotas & SVG profile cards.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 4,
     "language": "Swift",
@@ -11964,7 +11964,7 @@
     "url": "https://github.com/modelcontextprotocol/python-sdk",
     "description": "The official Python SDK for Model Context Protocol servers and clients",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 25090,
     "language": "Python",
@@ -12446,7 +12446,7 @@
     "url": "https://github.com/sirmalloc/ccstatusline",
     "description": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 13756,
     "language": "TypeScript",
@@ -12492,7 +12492,7 @@
     "url": "https://github.com/stacklok/toolhive",
     "description": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2373,
     "language": "Go",
@@ -12584,7 +12584,7 @@
     "url": "https://github.com/supervised-nl/tesla-fleet-mcp",
     "description": "Tesla Fleet MCP for Grok Bot, Grok Build, and Cursor. Streamable HTTP plugin plus local stdio.",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1,
     "language": "TypeScript",
@@ -12766,7 +12766,7 @@
     "url": "https://github.com/umutc6230/agentflight",
     "description": "Local black-box flight recorder for AI coding agents (Claude Code, Codex, OpenCode) with secret redaction, file diffs, error timeline, and safe rollback.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 0,
     "language": "Rust",
@@ -13135,7 +13135,7 @@
     "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 8503,
     "language": "Go",
@@ -13232,7 +13232,7 @@
     "url": "https://github.com/evrendom/opaline",
     "description": "Pull the curtains on your agent sessions with the local mac app, Opaline.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "context-engineering"
     ],
     "stars": 316,
@@ -13256,7 +13256,7 @@
     "url": "https://github.com/sqwishai/ippon",
     "description": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
     "category": [
-      "inference engine",
+      "inference-engine",
       "agent-tools"
     ],
     "stars": 129,
@@ -13281,7 +13281,7 @@
     "description": "Long-term memory for coding agents (Claude Code, Codex, OpenCode, Hermes) via an MCP server, powered by 0GM-2.0",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 3,
     "language": "Python",
@@ -13306,7 +13306,7 @@
     "description": "ContextLock is a CLI on PyPI that scans coding-agent configuration for hard-coded credentials, unpinned MCP server packages, and hooks that download and execute code.",
     "category": [
       "security",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 0,
     "language": "Python",
@@ -13473,7 +13473,7 @@
     "url": "https://github.com/Muthu324/shiv-cli",
     "description": "Zero-latency Rust proxy, token X-ray, and SHA-256 audit logger for Claude Code",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "model-gateway",
       "security"
     ],
@@ -13621,7 +13621,7 @@
     "description": "Use Claude Code to generate evals from your agent's production traces",
     "category": [
       "agent-evaluation",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 1,
     "language": "Python",
@@ -13669,7 +13669,7 @@
     "description": "Plugins for AI coding agents. First up, cockpit for Claude Code: a live view of the prompt cache, context, plan usage and every agent Claude runs, Codex runs included.",
     "category": [
       "agent-plugins",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 22,
     "language": "TypeScript",
@@ -13834,7 +13834,7 @@
     "url": "https://github.com/cactus-compute/cactus",
     "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
     "category": [
-      "inference engine",
+      "inference-engine",
       "model"
     ],
     "stars": 15357,
@@ -13883,7 +13883,7 @@
     "description": "Faster, safer form filling for AI agents, with form memory and a same-model benchmark",
     "category": [
       "agent-tools",
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-skills"
     ],
     "stars": 0,
@@ -13980,7 +13980,7 @@
     "description": "Run and operate agent apps from one place, with the agent you already use.",
     "category": [
       "agent-tools",
-      "mcp & protocols",
+      "mcp-protocols",
       "security"
     ],
     "stars": 59,
@@ -14004,7 +14004,7 @@
     "url": "https://github.com/jrb-ai/agent-command-deck",
     "description": "Binepad BNK9 macropad as a control surface for terminal coding agents on macOS: session keys, accept/cancel, and an effort knob.",
     "category": [
-      "hardware & drivers",
+      "hardware-drivers",
       "agent-tools"
     ],
     "stars": 1,
@@ -14096,7 +14096,7 @@
   {
     "full_name": "AleksaZatezalo/PhrakAgent",
     "url": "https://github.com/AleksaZatezalo/PhrakAgent",
-    "description": "",
+    "description": null,
     "category": [
       "security",
       "agent-harness"
@@ -14220,7 +14220,7 @@
     "description": "At long last",
     "category": [
       "orchestration",
-      "mcp & protocols",
+      "mcp-protocols",
       "model-gateway"
     ],
     "stars": 14,
@@ -14366,7 +14366,7 @@
     "description": "Event-sourced, rule-based agent memory layer in Rust.",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1,
     "language": "Rust",
@@ -14392,7 +14392,7 @@
     "category": [
       "security",
       "sandbox",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 15,
     "language": "Python",
@@ -14416,8 +14416,8 @@
     "url": "https://github.com/wovan2uk-collab/veritas-mcp",
     "description": "Anti-hallucination gate for LLM agents — mandatory verification, correction loop, cited sources.",
     "category": [
-      "observability & Evaluation",
-      "mcp & protocols"
+      "observability-evaluation",
+      "mcp-protocols"
     ],
     "stars": 0,
     "language": "Python",
@@ -14440,7 +14440,7 @@
     "url": "https://github.com/faizanreza-cs/Pharma-MCP",
     "description": "MCP server that gives AI assistants FDA drug labels, adverse event reports (FAERS), recalls and ClinicalTrials.gov, plus pharmacovigilance signal detection.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -14466,7 +14466,7 @@
     "category": [
       "orchestration",
       "agent-coding",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 4,
     "language": "JavaScript",
@@ -14515,7 +14515,7 @@
     "description": "Open-source local visual editor for Vite, React, Vue, Svelte, Astro & HTML. Click live elements on your dev server and write atomic AST diffs to source, with MCP tools and AI agent skills.",
     "category": [
       "agent-tools",
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-skills"
     ],
     "stars": 230,
@@ -14541,7 +14541,7 @@
     "category": [
       "agent-memory",
       "context-engineering",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2,
     "language": "Python",
@@ -14567,7 +14567,7 @@
     "category": [
       "agent-memory",
       "retrieval-rag",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 101,
     "language": "Python",
@@ -14592,7 +14592,7 @@
     "description": "Let your AI agents use your real browser: an MCP server and a Chromium extension",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1400,
     "language": "TypeScript",
@@ -14855,7 +14855,7 @@
     "url": "https://github.com/cetra-ai/cetra",
     "description": "Open-source LLM & AI agent observability in one Rust binary. Traces, evals, SQL, coding agents & alerts on OpenTelemetry.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 5,
     "language": "Rust",
@@ -14953,7 +14953,7 @@
     "url": "https://github.com/Vatsa10/evals",
     "description": "Ship AI agents with evidence. Open-source evals for LLMs, RAG, tools, and conversations. Use Claude Code, Codex, or your own Python code. Get tracing, continuous checks, regression detection, and local alerts, with agent-assisted setup or full SDK control. One independent engine. Zero third-party runtime dependencies.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-evaluation",
       "security"
     ],
@@ -14978,7 +14978,7 @@
     "url": "https://github.com/ggml-org/llama.cpp",
     "description": "LLM inference in C/C++",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 138756,
     "language": "C++",
@@ -15098,7 +15098,7 @@
     "url": "https://github.com/waxinz/arcturos",
     "description": "Local-first LLM benchmarking & eval dashboard — benchmark inference servers, compare runs, run blind A/B evals",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "benchmark"
     ],
     "stars": 2,
@@ -15124,7 +15124,7 @@
     "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1789,
     "language": "Go",
@@ -15148,7 +15148,7 @@
     "url": "https://github.com/magnitudedev/magnitude",
     "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 17185,
     "language": "Rust",
@@ -15412,7 +15412,7 @@
   {
     "full_name": "yoheinakajima/babyagi",
     "url": "https://github.com/yoheinakajima/babyagi",
-    "description": "",
+    "description": null,
     "category": [
       "agent-sdk"
     ],
@@ -15580,7 +15580,7 @@
     "url": "https://github.com/simonw/claude-code-transcripts",
     "description": "Tools for publishing transcripts for Claude Code sessions",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-tools"
     ],
     "stars": 1748,
@@ -15848,7 +15848,7 @@
     "url": "https://github.com/FernandoSLuz/agentfare",
     "description": "Local-first cost router for AI coding agents: price your Claude Code, Codex CLI and Gemini CLI sessions and see where a cheaper model would have done the job.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "model-gateway"
     ],
     "stars": 0,
@@ -15872,7 +15872,7 @@
     "url": "https://github.com/axyome-ai/axyome-lite",
     "description": "Your AI coding dashboard for Copilot, Claude Code and Codex: usage, credits, limits and every chat, in VS Code, the terminal and Claude Code's status line. Local only, free and open source (MIT).",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-tools"
     ],
     "stars": 1,
@@ -16019,7 +16019,7 @@
     "url": "https://github.com/microsoft/wassette",
     "description": "Wassette: A security-oriented runtime that runs WebAssembly Components via MCP",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "sandbox",
       "security"
     ],
@@ -16191,7 +16191,7 @@
     "description": "KITE by Memoket: the memory engine that governs itself. It turns your conversations into interoperable context: symbolic, vector-free long-term memory that cites its sources, shared by Claude Code, Codex and your other agents over MCP. Memory governance comes built in.",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 242,
     "language": "TypeScript",
@@ -16216,7 +16216,7 @@
     "description": "Open-source, self-hosted infrastructure for the Agent Internet with sovereign identity, durable memory, and permissioned collaboration.",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 0,
     "language": "Python",
@@ -16237,7 +16237,7 @@
   {
     "full_name": "sungkites/GuardMem",
     "url": "https://github.com/sungkites/GuardMem",
-    "description": "",
+    "description": null,
     "category": [
       "agent-memory"
     ],
@@ -16312,7 +16312,7 @@
   {
     "full_name": "raxiomlab/assistio",
     "url": "https://github.com/raxiomlab/assistio",
-    "description": "",
+    "description": null,
     "category": [
       "agent-application"
     ],
@@ -16383,7 +16383,7 @@
     "url": "https://github.com/usemoss/moss",
     "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
     "category": [
-      "inference engine",
+      "inference-engine",
       "retrieval-rag"
     ],
     "stars": 4695,
@@ -16499,7 +16499,7 @@
     "url": "https://github.com/GLips/Figma-Context-MCP",
     "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 16435,
@@ -16523,7 +16523,7 @@
     "url": "https://github.com/mcp-use/mcp-use",
     "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-sdk"
     ],
     "stars": 11071,
@@ -16547,7 +16547,7 @@
     "url": "https://github.com/supabase/mcp",
     "description": "Connect Supabase to your AI assistants",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 3055,
@@ -16571,7 +16571,7 @@
     "url": "https://github.com/54yyyu/zotero-mcp",
     "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 6397,
@@ -16717,7 +16717,7 @@
     "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 555,
     "language": "TypeScript",
@@ -16788,7 +16788,7 @@
     "url": "https://github.com/eliancode/physical-tools",
     "description": "MCP server that lets agents design, slice and print on a 3D printer, with a person approving every print",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -16812,7 +16812,7 @@
     "url": "https://github.com/chigwell/telegram-mcp",
     "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 2229,
@@ -16836,7 +16836,7 @@
     "url": "https://github.com/alpacahq/alpaca-mcp-server",
     "description": "Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 1171,
@@ -16860,7 +16860,7 @@
     "url": "https://github.com/feodor-ra/printables-mcp",
     "description": "MCP server for Printables.com: search 3D models, read model cards, list files and get download links",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 1,
@@ -16885,7 +16885,7 @@
     "description": "A collection of remote MCP servers.",
     "category": [
       "learning-resource",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 5513,
     "language": null,
@@ -16908,7 +16908,7 @@
     "url": "https://github.com/MyriaMontis/apple-calendar-mcp",
     "description": "Read-only remote MCP server that lets Claude read your iCloud (Apple) Calendar. Self-hosted on Cloudflare Workers.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -16932,7 +16932,7 @@
     "url": "https://github.com/dibbed/computerpilot-mcp",
     "description": "Local-first MCP server for computer use and AI automation: files, code, terminal, browser, Windows desktop, documents, durable jobs and recovery.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 5,
@@ -16981,7 +16981,7 @@
     "description": "MCP server for 1M+  SVG icons",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 114,
     "language": "TypeScript",
@@ -17029,7 +17029,7 @@
     "description": "The TokenSave CLI, which indexes a repository into a code graph and serves it to AI coding agents over MCP.",
     "category": [
       "context-engineering",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 796,
     "language": "Rust",
@@ -17098,7 +17098,7 @@
     "url": "https://github.com/lharries/whatsapp-mcp",
     "description": "WhatsApp MCP server",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 7046,
@@ -17122,7 +17122,7 @@
     "url": "https://github.com/korotovsky/slack-mcp-server",
     "description": "The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 1927,
@@ -17146,7 +17146,7 @@
     "url": "https://github.com/finereli/whatsapp-mcp",
     "description": "A read-only MCP server that lets your AI agent search and read your own WhatsApp messages. Use it free at whatsapp.finereli.com, or run your own copy on Cloudflare.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 428,
@@ -17170,7 +17170,7 @@
     "url": "https://github.com/verygoodplugins/whatsapp-mcp",
     "description": "WhatsApp MCP server - Connect Claude to WhatsApp for reading and sending messages",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 375,
@@ -17194,7 +17194,7 @@
     "url": "https://github.com/cappyeo/discord-mcp",
     "description": "Open-source Discord MCP server for Claude, Codex, Cursor and other AI clients: 222 typed tools, caller-owned bots, safety controls and verifiable guild builds.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 187,
@@ -17218,7 +17218,7 @@
     "url": "https://github.com/barryyip0625/mcp-discord",
     "description": "Implement Discord MCP server enabling AI assistants to interact with the Discord platform.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 117,
@@ -17242,7 +17242,7 @@
     "url": "https://github.com/googlarz/signal-mcp",
     "description": "Signal for AI assistants: an MCP server + CLI with searchable local message history, groups, polls, @mentions and 80+ tools on top of signal-cli. 100% local, read-only mode available.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 23,
@@ -17266,7 +17266,7 @@
     "url": "https://github.com/anipottsbuilds/imessage-mcp",
     "description": "Search and read your Messages history from Claude, Codex, Cursor, VS Code, and any other MCP client.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 35,
@@ -17290,7 +17290,7 @@
     "url": "https://github.com/wshobson/maverick-mcp",
     "description": "Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 744,
@@ -17314,7 +17314,7 @@
     "url": "https://github.com/okx/agent-trade-kit",
     "description": "OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.  ",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 537,
@@ -17338,7 +17338,7 @@
     "url": "https://github.com/stefanoamorelli/sec-edgar-mcp",
     "description": "A SEC EDGAR MCP (Model Context Protocol) Server",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 395,
@@ -17362,7 +17362,7 @@
     "url": "https://github.com/griches/bambu-mcp",
     "description": "MCP server for controlling Bambu Lab 3D printers — multi-printer fleet management, print control, file ops, AMS, camera, and more",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 67,
@@ -17386,7 +17386,7 @@
     "url": "https://github.com/schwarztim/bambu-mcp",
     "description": "MCP server for Bambu Lab 3D printers — MQTT control, FTP upload, X.509 certificate auth, camera, AMS, and more",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 25,
@@ -17435,7 +17435,7 @@
     "url": "https://github.com/getsentry/toolkit",
     "description": "Agentic tooling for Sentry",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 991,
@@ -17625,7 +17625,7 @@
     "url": "https://github.com/neka-nat/freecad-mcp",
     "description": "FreeCAD MCP(Model Context Protocol) server",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 3706,
@@ -17649,7 +17649,7 @@
     "url": "https://github.com/codeofaxel/Kiln",
     "description": "From idea to object, and every version in between. Kiln is the open-source MCP server for 3D printing: AI agents (ChatGPT, Claude, Gemini, GitHub Copilot, Codex, Cursor, Grok, Hermes Agent, or any MCP client) design, slice and print on Bambu Lab, Creality, Prusa, Elegoo, Klipper, OctoPrint and more. Version control: branch, merge and undo designs.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 304,
@@ -17697,7 +17697,7 @@
     "url": "https://github.com/reality-opened/openreality",
     "description": "Open Reality: phone video to AI-queryable 3D scenes. MCP tools for Claude/Codex/Cursor (npm openreality-mcp), the self-hostable broker, and the VGGT-SLAM library, in one repo. BSD-2-Clause.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 702,
@@ -17721,7 +17721,7 @@
     "url": "https://github.com/robotmcp/ros-mcp-server",
     "description": "Connect AI models like Claude & GPT with robots using MCP and ROS.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 1559,
@@ -17843,7 +17843,7 @@
     "description": "Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 366,
     "language": "JavaScript",
@@ -17890,7 +17890,7 @@
     "description": "The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.",
     "category": [
       "agent-skills",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1457,
     "language": "MATLAB",
@@ -17914,7 +17914,7 @@
     "description": "Auryn turns your codebases into one codegraph in FalkorDB. Your coding agent queries it over MCP and traces calls across repos and languages, with file and line citations. 16 languages, runs locally, no server needed to start.",
     "category": [
       "context-engineering",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 475,
     "language": "Python",
@@ -17961,7 +17961,7 @@
     "description": "Review code changes (without reviewing code)",
     "category": [
       "agent-tools",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 1121,
     "language": "Rust",
@@ -18104,7 +18104,7 @@
   {
     "full_name": "huggingface/agent-manager",
     "url": "https://github.com/huggingface/agent-manager",
-    "description": "",
+    "description": null,
     "category": [
       "ade",
       "orchestration"
@@ -18130,7 +18130,7 @@
     "url": "https://github.com/BofAI/mcp-server-tron",
     "description": "TRON Ecosystem MCP Server",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 26,
@@ -18155,7 +18155,7 @@
     "description": "The Simulink Agentic Toolkit gives your AI agent both the tools and the expertise to work effectively with Simulink and Model-Based Design.",
     "category": [
       "agent-skills",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1485,
     "language": "HTML",
@@ -18296,7 +18296,7 @@
   {
     "full_name": "nehasawant99/grounded-research-team",
     "url": "https://github.com/nehasawant99/grounded-research-team",
-    "description": "",
+    "description": null,
     "category": [
       "orchestration",
       "agent-application"
@@ -18345,7 +18345,7 @@
     "url": "https://github.com/Alex2Yang97/yahoo-finance-mcp",
     "description": "This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 378,
@@ -18369,7 +18369,7 @@
     "url": "https://github.com/Noosbai/PrusaMCP",
     "description": "MCP Server intelligent pour PrusaSlicer — 17 tools, moteur de recommandation Bible FDM, analyse mesh, diagnostic défauts",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 12,
@@ -18441,7 +18441,7 @@
     "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
     "category": [
       "learning-resource",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 17853,
     "language": "Python",
@@ -18586,7 +18586,7 @@
     "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 109255,
     "language": "Python",
@@ -18633,7 +18633,7 @@
     "description": "The operating system for AI agents, running entirely inside the GPU.",
     "category": [
       "sandbox",
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 114,
     "language": "Python",
@@ -18706,7 +18706,7 @@
     "description": "The open-source CapCut alternative (with MCP).",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 27100,
     "language": "Rust",
@@ -18799,7 +18799,7 @@
     "description": "A unified installer for the MATLAB MCP Server, MATLAB Agentic Toolkit and Simulink Agentic Toolkit.",
     "category": [
       "agent-skills",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 142,
     "language": null,
@@ -18846,7 +18846,7 @@
     "url": "https://github.com/nevenfo/kicad-agentic-mcp",
     "description": "MCP server and agentic control layer for KiCad 10, combining LLM-based planning where useful with deterministic execution, state tracking, evidence, rollback, and KiCad validation.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 19,
@@ -18893,7 +18893,7 @@
     "url": "https://github.com/openai/openai-apps-sdk-examples",
     "description": "Example apps for the Apps SDK",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "learning-resource"
     ],
     "stars": 2416,
@@ -18918,7 +18918,7 @@
     "description": "A LLM powered plugin for KiCad 10.0",
     "category": [
       "agent-plugins",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 177,
     "language": "Python",
@@ -19012,7 +19012,7 @@
   {
     "full_name": "sakurakin4629-arch/mandate-desk",
     "url": "https://github.com/sakurakin4629-arch/mandate-desk",
-    "description": "",
+    "description": null,
     "category": [
       "agent-application",
       "security"
@@ -19086,7 +19086,7 @@
     "description": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 3365,
     "language": "TypeScript",
@@ -19181,7 +19181,7 @@
     "description": "agent cloud desktop environment https://kompyutah.com",
     "category": [
       "sandbox",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1,
     "language": "TypeScript",
@@ -19395,7 +19395,7 @@
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2732,
     "language": "Rust",
@@ -19511,7 +19511,7 @@
     "url": "https://github.com/comet-ml/opik",
     "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-evaluation"
     ],
     "stars": 23610,
@@ -19535,7 +19535,7 @@
     "url": "https://github.com/openlit/openlit",
     "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 3153,
     "language": "TypeScript",
@@ -19558,7 +19558,7 @@
     "url": "https://github.com/lmnr-ai/lmnr",
     "description": "Laminar - open-source observability platform purpose-built for AI agents. YC S24.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-evaluation"
     ],
     "stars": 3570,
@@ -19582,7 +19582,7 @@
     "url": "https://github.com/traceloop/openllmetry",
     "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 7573,
     "language": "Python",
@@ -19605,7 +19605,7 @@
     "url": "https://github.com/mlflow/mlflow",
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "model-gateway"
     ],
     "stars": 29210,
@@ -19843,7 +19843,7 @@
     "description": "Unitree RobotSkills is an out-of-the-box robot skill framework that lets Unitree robots (G1-D, R1-D, R1-7a) autonomously complete tasks in open, complex physical environments, powered by frontier AI models (GPT-6 Astra, Claude Fable 5.2, DeepSeek V4.1 Flash, Qwen 3.8 and more). No data collection or training: just write a skill to add a new task.",
     "category": [
       "agent-skills",
-      "hardware & drivers"
+      "hardware-drivers"
     ],
     "stars": 180,
     "language": "Python",
@@ -19866,7 +19866,7 @@
     "url": "https://github.com/wispeldev/muse2grid",
     "description": "Multi-account parallel Meta Muse MCP grid for AI coding agents — zero-copy files & token savings.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "model-gateway"
     ],
     "stars": 14,
@@ -19890,7 +19890,7 @@
     "url": "https://github.com/spkane/freecad-addon-robust-mcp-server",
     "description": "The FreeCAD Robust MCP server and MCP Bridge Workbench/Addon",
     "category": [
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 296,
     "language": "Python",
@@ -19984,7 +19984,7 @@
   {
     "full_name": "pphboy/pidone",
     "url": "https://github.com/pphboy/pidone",
-    "description": "",
+    "description": null,
     "category": [
       "orchestration",
       "ade"
@@ -20010,7 +20010,7 @@
     "url": "https://github.com/cunninghamcard-bit/gemini-workspace",
     "description": "Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, Code Mode, and Skills",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 137,
@@ -20034,7 +20034,7 @@
     "url": "https://github.com/GriffMurder/taskbullet-mcp-server",
     "description": "MCP server for AI agents to place real human phone calls (structured answers back) and delegate tasks to human virtual assistants via TaskBullet.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -20155,7 +20155,7 @@
     "description": "Local, private memory for AI agents — one vault on your Mac, shared by Claude Code, Cursor, Codex and more over MCP",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 7,
     "language": "Swift",
@@ -20203,7 +20203,7 @@
     "url": "https://github.com/jundot/omlx",
     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 25713,
     "language": "Python",
@@ -20251,7 +20251,7 @@
     "description": "Catch agent actions that report success but didn't happen",
     "category": [
       "agent-evaluation",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 19,
     "language": "Python",
@@ -20510,7 +20510,7 @@
     "description": "Serverless 5-layer P2P agent mail & MCP bus for Codex, Claude Code, and Cursor (Iroh QUIC + Loro CRDT + Ed25519 + SQLite WAL)",
     "category": [
       "orchestration",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1,
     "language": "Rust",
@@ -20533,7 +20533,7 @@
     "url": "https://github.com/kurojack-jp/SoraCommander-Rust",
     "description": "MCP server to use your Windows PC from ChatGPT, with local approval (Rust)",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -20651,7 +20651,7 @@
     "description": "Agent Mesh",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1952,
     "language": "Go",
@@ -20911,7 +20911,7 @@
     "url": "https://github.com/openai/evals",
     "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "benchmark"
     ],
     "stars": 19908,
@@ -20936,7 +20936,7 @@
     "url": "https://github.com/openai/mcp-extensions",
     "description": "Build plugins that feel like native, first-class features of ChatGPT.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-plugins"
     ],
     "stars": 1232,
@@ -20958,7 +20958,7 @@
   {
     "full_name": "Jedward23/Tmux-Orchestrator",
     "url": "https://github.com/Jedward23/Tmux-Orchestrator",
-    "description": "",
+    "description": null,
     "category": [
       "orchestration"
     ],
@@ -21172,9 +21172,9 @@
   {
     "full_name": "decentralized-usd/mcp-server-usdd",
     "url": "https://github.com/decentralized-usd/mcp-server-usdd",
-    "description": "",
+    "description": null,
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 5,
@@ -21198,7 +21198,7 @@
     "url": "https://github.com/CarlxsMG/UEAgent",
     "description": "MCP server for Unreal Engine 5, built into the editor. AI agents like Claude Code, Cursor and Codex create and edit Blueprints, materials, levels, Niagara, animation, UMG, PCG, Sequencer, GAS and Behavior Trees, with every change checked and read back.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 10,
@@ -21294,7 +21294,7 @@
     "url": "https://github.com/AminForou/mcp-gsc",
     "description": "Google Search Console Insights with Claude AI for SEOs",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 2401,
@@ -21319,7 +21319,7 @@
     "description": "Security review tooling for Model Context Protocol deployments. Probes a live server's OAuth authorization surface and records the request and response behind every finding, or scans a repository's source. Reports name what was not tested.",
     "category": [
       "security",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 8,
     "language": "Python",
@@ -21533,7 +21533,7 @@
     "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 987,
     "language": "Rust",
@@ -21628,7 +21628,7 @@
     "url": "https://github.com/arthurrasmusson/open-iov",
     "description": null,
     "category": [
-      "hardware & drivers"
+      "hardware-drivers"
     ],
     "stars": 132,
     "language": "HTML",
@@ -21698,7 +21698,7 @@
   {
     "full_name": "dropbox/witchcraft",
     "url": "https://github.com/dropbox/witchcraft",
-    "description": "",
+    "description": null,
     "category": [
       "agent-memory",
       "retrieval-rag"
@@ -21751,7 +21751,7 @@
     "description": "Open-source macOS tool that independently records what AI agents run: processes, file changes and network activity. Also a macOS EDR.",
     "category": [
       "security",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 22,
     "language": "Go",
@@ -21900,7 +21900,7 @@
     "description": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
     "category": [
       "agent-coding",
-      "mcp & protocols",
+      "mcp-protocols",
       "model-gateway"
     ],
     "stars": 893,
@@ -21924,7 +21924,7 @@
     "url": "https://github.com/roy-tong/Verovo",
     "description": "OVO Lab · AI economics and financial verification: audit AI spend back to actual tasks, starting with one supplier and one billing period. CLI, SDK & MCP.",
     "category": [
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 339,
     "language": "Python",
@@ -21948,7 +21948,7 @@
     "description": "Local-first memory for coding agents: MCP server, single SQLite file, local embeddings",
     "category": [
       "agent-memory",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 19,
     "language": "Rust",
@@ -22021,7 +22021,7 @@
     "description": "Docker Sandboxes (sbx) kit giving a sandboxed agent governed access to APIs via a reShapr MCP server",
     "category": [
       "sandbox",
-      "mcp & protocols",
+      "mcp-protocols",
       "security"
     ],
     "stars": 1,
@@ -22070,7 +22070,7 @@
     "url": "https://github.com/topeomot2/wp-rest-mcp",
     "description": "Manage WordPress from your AI assistant: 23 MCP tools for posts, pages, media, categories, tags, and search.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -22167,7 +22167,7 @@
     "url": "https://github.com/bdaly3412/tokenscope",
     "description": "Open-source, local-first profiling for AI agents. Find token waste, context bloat and cache inefficiencies, and measure cost per verified task.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "context-engineering"
     ],
     "stars": 3,
@@ -22191,7 +22191,7 @@
     "url": "https://github.com/qmmughal/mcp-vcr",
     "description": "VCR / Polly.js for Model Context Protocol (MCP) servers — stdio & Streamable HTTP/SSE record-and-replay proxy, chaos fault injection, token profiler, secret redaction, and CI drift harness.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-evaluation"
     ],
     "stars": 2,
@@ -22215,7 +22215,7 @@
     "url": "https://github.com/Adamcharwa/social-connector",
     "description": "Self-hosted MCP server that lets Claude use your Facebook, Instagram, X, LinkedIn and Reddit accounts through a cloud browser. No API keys, works from the Claude mobile app.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -22239,7 +22239,7 @@
     "url": "https://github.com/qvost/reify",
     "description": "On-edge, on-demand MCP compiler that turns any live website into a clean, typed, stateless MCP server in seconds",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -22287,7 +22287,7 @@
     "url": "https://github.com/traccia-ai/traccia-py",
     "description": "Stop an AI agent's bad LLM or tool call before it runs. OpenTelemetry-native Python SDK for tracing, evals and runtime policies like spend caps, loop limits and tool blocks. Works with OpenAI Agents SDK, LangChain and CrewAI.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "security"
     ],
     "stars": 567,
@@ -22336,7 +22336,7 @@
     "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
     "category": [
       "retrieval-rag",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 259,
     "language": "Python",
@@ -22429,7 +22429,7 @@
   {
     "full_name": "Shavaiz-Ali/ctxflow",
     "url": "https://github.com/Shavaiz-Ali/ctxflow",
-    "description": "",
+    "description": null,
     "category": [
       "context-engineering",
       "agent-memory"
@@ -22455,7 +22455,7 @@
     "url": "https://github.com/1510207073/skydive-bridge",
     "description": "Let Codex hand a UI task to Skydive on macOS and check the result. An unofficial MCP server with a live verification demo.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 0,
@@ -22505,7 +22505,7 @@
     "category": [
       "agent-harness",
       "agent-coding",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 6447,
     "language": "Python",
@@ -22626,7 +22626,7 @@
     "category": [
       "agent-skills",
       "context-engineering",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 0,
     "language": "Go",
@@ -22698,7 +22698,7 @@
     "description": "nnInteractive as a tool for AI agents: say what to segment, the agent does the rest (Claude Code, Codex, any MCP client)",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 103,
     "language": "Python",
@@ -22723,7 +22723,7 @@
     "category": [
       "sandbox",
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 37,
     "language": "Python",
@@ -22772,7 +22772,7 @@
     "description": "An ultra-lightweight, memory-safe code intelligence engine in pure Rust. Deterministic, offline, and zero-cloud—it indexes multi-language ASTs into embedded SQLite and a compacted CSR graph (<80MB RAM for 500k symbols), exposing structural analysis tools to AI coding agents via a local MCP server.",
     "category": [
       "context-engineering",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 1,
     "language": "Rust",
@@ -22793,10 +22793,10 @@
   {
     "full_name": "ronert2640/gemini_web_mcp",
     "url": "https://github.com/ronert2640/gemini_web_mcp",
-    "description": "",
+    "description": null,
     "category": [
       "model-gateway",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 0,
     "language": "Rust",
@@ -22915,7 +22915,7 @@
     "url": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
     "description": "Real-time monitoring for Claude Code agents through simple hook event tracking.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "orchestration"
     ],
     "stars": 1591,
@@ -23034,7 +23034,7 @@
   {
     "full_name": "arman1o1/nocompact",
     "url": "https://github.com/arman1o1/nocompact",
-    "description": "",
+    "description": null,
     "category": [
       "agent-harness",
       "context-engineering"
@@ -23086,7 +23086,7 @@
     "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
     "category": [
       "context-engineering",
-      "mcp & protocols",
+      "mcp-protocols",
       "retrieval-rag"
     ],
     "stars": 12776,
@@ -23110,7 +23110,7 @@
     "url": "https://github.com/hangwin/mcp-chrome",
     "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 12589,
@@ -23134,7 +23134,7 @@
     "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
     "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "model-gateway",
       "orchestration"
     ],
@@ -23446,7 +23446,7 @@
     "url": "https://github.com/jhlee0409/omnilogue",
     "description": "Desktop app and web server to browse, search and analyze your AI coding assistant history — Claude Code, Codex CLI, GitHub Copilot, Gemini CLI, Cursor, OpenCode and more. 100% offline.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-tools"
     ],
     "stars": 2369,
@@ -23471,7 +23471,7 @@
     "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
     "category": [
       "agent-tools",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 5630,
     "language": "TypeScript",
@@ -23517,14 +23517,23 @@
     "full_name": "can1357/oh-my-pi",
     "url": "https://github.com/can1357/oh-my-pi",
     "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+    "category": [
+      "agent-coding",
+      "agent-harness"
+    ],
     "stars": 41259,
     "language": "TypeScript",
     "license": "MIT",
-    "repo_creation_date": "2025-12-31",
     "date_found": "2026-12-16",
+    "source_post_url": null,
+    "source_note": "",
     "summary": "oh-my-pi (omp) is a batteries-included terminal coding agent forked from Mario Zechner's pi-mono, built by Stencil Labs and installable as a standalone binary or through Bun. It combines a TypeScript agent stack with a substantial Rust native layer and reports support for more than 60 model providers, 31 built-in tools, 14 LSP operations, and 28 debugger operations. Beyond ordinary file and shell tools, it wires IDE language services into writes, drives DAP debuggers, runs persistent Python and Bun cells that can call agent tools, and exposes browser and desktop control. Collaboration features include isolated-worktree subagents, typed task results, an optional second-model advisor, and relayed terminal or browser sessions.",
     "novel": "Its distinctive angle is bringing IDE-grade operations and native runtime pieces into one agent rather than treating the agent as a wrapper around grep, sed, and shell commands. Hashline edits use content-hash anchors, AST edits can be previewed before acceptance, and in-process search, shell, and coreutils work across macOS, Linux, and Windows without a WSL bridge. Internal schemes such as pr://, agent://, and conflict:// let the same path-shaped tools inspect pull requests, subagent results, and merge conflicts.",
-    "strength": "A broad, coherent built-in tool surface with strong emphasis on precise edits, code intelligence, debugging, multi-agent work, and provider choice. It also accepts existing project conventions from AGENTS.md, CLAUDE.md, .claude, .codex, opencode.json, and .agents, and supports TypeScript extensions. The tradeoff is trust and complexity: opening a repository can load project settings, extensions, hooks, tools, commands, skills, and MCP configuration, while advanced browser, desktop, subagent, and collaboration capabilities need careful permission and secret handling. README benchmark and provider claims were not independently verified."
+    "strength": "A broad, coherent built-in tool surface with strong emphasis on precise edits, code intelligence, debugging, multi-agent work, and provider choice. It also accepts existing project conventions from AGENTS.md, CLAUDE.md, .claude, .codex, opencode.json, and .agents, and supports TypeScript extensions. The tradeoff is trust and complexity: opening a repository can load project settings, extensions, hooks, tools, commands, skills, and MCP configuration, while advanced browser, desktop, subagent, and collaboration capabilities need careful permission and secret handling. README benchmark and provider claims were not independently verified.",
+    "issue_url": null,
+    "issue_note": "",
+    "repo_creation_date": "2025-12-31",
+    "labels": []
   },
   {
     "full_name": "newjordan/angelX",
@@ -23557,7 +23566,7 @@
     "description": "The permanent, censorship-resistant archival layer for open-source AI.",
     "category": [
       "model-gateway",
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 500,
     "language": "Go",
@@ -23684,7 +23693,7 @@
     "url": "https://github.com/mrexodia/ida-pro-mcp",
     "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "security"
     ],
     "stars": 13796,
@@ -23710,7 +23719,7 @@
     "url": "https://github.com/LaurieWired/GhidraMCP",
     "description": "MCP Server for Ghidra",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "security"
     ],
     "stars": 12322,
@@ -23786,7 +23795,7 @@
     "url": "https://github.com/incoai/splash",
     "description": "A local inference engine for Apple silicon, built around the model.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 4425,
     "language": "C++",
@@ -23810,7 +23819,7 @@
     "url": "https://github.com/ddalcu/mlx-serve",
     "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 2912,
     "language": "Zig",
@@ -23835,7 +23844,7 @@
     "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
     "category": [
       "ade",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 2277,
     "language": "C#",
@@ -23886,7 +23895,7 @@
     "url": "https://github.com/bitbonsai/mcpvault",
     "description": "A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-memory"
     ],
     "stars": 1767,
@@ -23966,7 +23975,7 @@
     "category": [
       "agent-memory",
       "context-engineering",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 666,
     "language": "Rust",
@@ -23993,7 +24002,7 @@
     "description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
     "category": [
       "agent-harness",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 558,
     "language": "TypeScript",
@@ -24018,7 +24027,7 @@
     "url": "https://github.com/PostHog/tastelab",
     "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 482,
@@ -24068,9 +24077,9 @@
   {
     "full_name": "capoomgit/houdini-mcp",
     "url": "https://github.com/capoomgit/houdini-mcp",
-    "description": "",
+    "description": null,
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 320,
@@ -24148,7 +24157,7 @@
     "url": "https://github.com/AtomicBot-ai/atomic-engine",
     "description": "Local inference engine for large MoE models on the PC you already own. Runs Qwen 4 35B on an 8 GB GPU with 16 GB RAM. On 8 to 12 GB cards it generates up to 3x faster than llama.cpp. Serves an OpenAI and Anthropic compatible API on localhost. Powers the Atomic Chat app.",
     "category": [
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 140,
     "language": "C++",
@@ -24274,7 +24283,7 @@
     "description": "ShadowScan discovers AI usage and agent evidence across code, runtime, network, endpoints, identity, gateways, low-code, SaaS and cloud.",
     "category": [
       "security",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 19,
     "language": "Python",
@@ -24325,7 +24334,7 @@
     "url": "https://github.com/openspans/openspans",
     "description": "Open-source router for AI agent traces. Send OpenTelemetry spans once; OpenSpans delivers each to Langfuse, Braintrust, Datadog, LangSmith and 36 more, redacted, sampled and reshaped per destination",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "security"
     ],
     "stars": 7,
@@ -24375,7 +24384,7 @@
     "description": "Browse open-weight model torrents by infohash, compare dated tracker reports, find popular or unseeded swarms across public sources, and see Worth saving picks for new seeders.",
     "category": [
       "model",
-      "inference engine"
+      "inference-engine"
     ],
     "stars": 4,
     "language": "JavaScript",
@@ -24449,7 +24458,7 @@
     "url": "https://github.com/koala73/worldmonitor",
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-application"
     ],
     "stars": 95666,
@@ -24550,7 +24559,7 @@
   {
     "full_name": "voideditor/void",
     "url": "https://github.com/voideditor/void",
-    "description": "",
+    "description": null,
     "category": [
       "ade",
       "agent-coding"
@@ -24578,7 +24587,7 @@
     "url": "https://github.com/activepieces/activepieces",
     "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "orchestration",
       "agent-tools"
     ],
@@ -24682,7 +24691,7 @@
     "url": "https://github.com/makenotion/notion-mcp-server",
     "description": "Official Notion MCP Server",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 4756,
@@ -24863,7 +24872,7 @@
     "category": [
       "learning-resource",
       "agent-skills",
-      "mcp & protocols"
+      "mcp-protocols"
     ],
     "stars": 146,
     "language": null,
@@ -24912,7 +24921,7 @@
     "url": "https://github.com/oxylabs/oxylabs-mcp",
     "description": "Official Oxylabs MCP integration",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "agent-tools"
     ],
     "stars": 106,
@@ -25037,7 +25046,7 @@
   {
     "full_name": "hoeeem/become-agent-engineer-in-30-days",
     "url": "https://github.com/hoeeem/become-agent-engineer-in-30-days",
-    "description": "",
+    "description": null,
     "category": [
       "learning-resource",
       "agent-evaluation"
@@ -25195,7 +25204,7 @@
     "description": "OpenTelemetry tracing, LLM-as-judge release gates and a trace-to-regression-test fix loop for LLM agents and MCP tools.",
     "category": [
       "agent-evaluation",
-      "observability & Evaluation"
+      "observability-evaluation"
     ],
     "stars": 0,
     "language": "Python",
@@ -25321,7 +25330,7 @@
     "url": "https://github.com/Egbe-Labs/Traces",
     "description": "Traces is a forensic tool for reconstructing how multiple AI agents interact across a workflow. It uses the AI Village dataset as a test case to show how Subquadratic’s Savant 1.4 can piece together what happened and link its findings to the original event records.",
     "category": [
-      "observability & Evaluation",
+      "observability-evaluation",
       "agent-evaluation"
     ],
     "stars": 0,
@@ -25347,12 +25356,12 @@
     "url": "https://github.com/OpenArchiveProtocol/spec",
     "description": "Open Archive Protocol working drafts, distribution profiles, JSON schemas and conformance vectors.",
     "category": [
-      "mcp & protocols",
+      "mcp-protocols",
       "model"
     ],
     "stars": 0,
     "language": "Python",
-    "license": "CC0-1.0 or OWFa-1.0 (dual, per repo LICENSE; GitHub reports NOASSERTION)",
+    "license": "CC0-1.0 OR LicenseRef-OWFa-1.0",
     "date_found": "2026-12-19",
     "source_post_url": null,
     "source_note": "",

@@ -642,6 +642,60 @@
 ### [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
 > is now AutoRAG Agent, a local-first agentic RAG harness that finds, reads, verifies, and cites files on your computer; the original Python RAG AutoML tool remains in `legacy/` in maintenance mode.
 
+### [anthropics/rattle](https://github.com/anthropics/rattle)
+> is Anthropic's unmaintained research preview of a Rust-like, dependently typed systems language and the AnTT proof assistant, for end-to-end verification of programs down to x86-64 Linux binaries, with Agent Skills for coding models, and the README says it is not accepting contributions.
+
+### [perplexityai/hydra](https://github.com/perplexityai/hydra)
+> is Perplexity's open-source Rust harness for running one research agent, or a team of peer agents that exchange messages and share files.
+
+### [block/buzz](https://github.com/block/buzz)
+> is Block's self-hostable Rust workspace where humans and AI agents share the same rooms over a Nostr relay you run; this repository holds the relay, shared crates, and the `buzz` CLI.
+
+### [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox)
+> is Cloudflare's self-hosted web email client with a built-in AI agent, running on Workers, with each mailbox isolated in its own Durable Object.
+
+### [PostHog/tastelab](https://github.com/PostHog/tastelab)
+> is PostHog's Rust local web interface and MCP server where a coding agent sends UI sketches, motion, and copy for a person to review and mark up before production code is written.
+
+### [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)
+> is Daily's open-source Python framework for building real-time voice and multimodal conversational agents, from one voice agent to a multi-agent system.
+
+### [daijro/camoucat](https://github.com/daijro/camoucat)
+> is an open-source anti-detect browser, formerly Camoufox, built from Firefox for web scraping and AI agent automation, and driven by Playwright.
+
+### [devvmhq/devvm](https://github.com/devvmhq/devvm)
+> is a Go CLI that provisions one isolated Linux VM per project, through Lima and QEMU, with that project's toolchain so a person or a coding agent can work inside it.
+
+### [openspans/openspans](https://github.com/openspans/openspans)
+> is an open-source Rust router for AI agent OpenTelemetry traces that samples and reshapes each destination on its own and can redact PII and prompts before anything reaches a vendor.
+
+### [HU-xiaobai/xMemory](https://github.com/HU-xiaobai/xMemory)
+> is the authors' Python implementation of the NeurIPS 2026 paper "Beyond RAG for Agent Memory," which organizes conversational memory into a hierarchy and retrieves from themes down to raw messages.
+
+### [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp)
+> is a community MCP server that connects IDA Pro to language models for reverse engineering; the README recommends Hex-Rays' official IDA MCP server instead, and says the GUI plugin is no longer recommended and will be deprecated in favor of `idalib-mcp`.
+
+### [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP)
+> is an MCP server and Ghidra plugin that lets language models decompile binaries, rename methods and data, and list methods, classes, imports, and exports inside Ghidra.
+
+### [Sentdex/minion](https://github.com/Sentdex/minion)
+> is a single-file Python coding agent built for self-hosted models on llama.cpp, vLLM, or SGLang, with a small prompt so local models keep context for the work.
+
+### [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+> is an open-source voice and screen desktop agent, offered as an alternative to OpenAI Skydive, that watches the screen and acts while you talk; the README marks the Windows and Linux builds as preview.
+
+### [ParthJadhav/SpaceO](https://github.com/ParthJadhav/SpaceO)
+> is a Swift macOS app, CLI, and MCP server that gives AI computer-use agents their own headless virtual displays so they can use apps without taking the person's screen or pointer.
+
+### [dennishavermans/agentfile](https://github.com/dennishavermans/agentfile)
+> is a zero-setup TypeScript CLI that audits a repository's AI agent instruction and configuration files for Claude Code, Copilot, Cursor, and Codex, including drift and contradictions.
+
+### [aisecnomad/Nexus-ShadowScan](https://github.com/aisecnomad/Nexus-ShadowScan)
+> is a Python tool that finds evidence of unapproved AI agents across code, identity, gateways, endpoints, and other surfaces, and reconciles the findings against an inventory of approved agents.
+
+### [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve)
+> is a native Zig inference server and macOS app for Apple Silicon that serves local models through OpenAI, Anthropic, and Ollama APIs, with no Python.
+
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}
 

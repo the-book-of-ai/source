@@ -81,6 +81,11 @@
 - [Anthropic introduces self-hosted Claude Managed Agents to run autonomous agents in customers' own cloud or on-prem infrastructure with local sandboxes and session history](https://x.com/ClaudeDevs/status/2134007389573517371), Dec 18
 - [Anthropic updates FlashProve, its provable-inference prototype, making it up to 30x more efficient while verifying safeguards and keeping model architecture private](https://www.anthropic.com/research/progress-on-flashprove), Dec 18
 - [Epoch AI compares writing patterns across 131 models and finds stylistic evidence suggesting several Chinese models (including Kimi K3, GLM-5.3 and DeepSeek-V4-Pro) learned from U.S. frontier models](https://epoch.ai/publications/evidence-of-distillation), Dec 18
+- [NVIDIA open-sources NOCA (NVIDIA-Labs Open Computer Agent), an Apache-2.0 framework with five harness-level controls outside the model to keep computer-use agents within scope across isolated machines](https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope), Dec 18
+- [Anthropic says its next Claude Opus model will block LLM pretraining research, aiming to keep public models near Claude Opus 5.5 on LLM R&D while falling back to earlier models](https://www.anthropic.com/news/expanding-safeguards-ai-research), Dec 18
+- [NVIDIA releases Nemotron-Labs Cascade-3, an open 30B MoE (3B active) agentic coding model trained across nearly 1M environments and tasks with Cascade RL and multi-domain on-policy distillation](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/), Dec 18
+- [OpenAI publishes an internal oversight study of 150,000 Codex sessions finding agent research-design decisions rose 16x from April to November while researchers correctly identified only 51% of their agents' most important choices](https://openai.com/index/human-oversight-of-ai-research/), Dec 18
+- [Tether AI Research open-sources QVAC Grid, an Apache-2.0 pure C++ inference engine for on-prem NVIDIA H100 and B300 GPUs claiming up to 2.6x faster responses than SGLang and vLLM](https://tether.io/news/tether-introduces-qvac-grid-the-fastest-inference-engine-for-on-prem-ai/), Dec 18
 
 ## :toolbox: Agentic Engineering Tools
 

@@ -5,7 +5,11 @@ export type Repository = Record<string, unknown> & {
 };
 
 export function parseRepositories(indexText: string): Repository[] {
-  const parsed: unknown = JSON.parse(indexText);
+  return toRepositories(JSON.parse(indexText));
+}
+
+/** Check entries (raw index entries or mergeRepositories() output) have a name, URL and star count. */
+export function toRepositories(parsed: unknown): Repository[] {
   if (!Array.isArray(parsed)) {
     throw new Error("The GitHub repository index must be an array");
   }
@@ -78,11 +82,25 @@ export function renderRepositoryList(
     ["novel", "Novel"],
     ["strength", "Strength"],
   ];
+  // Fields added by mergeRepositories(). Shown only when they say something; the rest stay hidden.
+  const liveFields: [string, string][] = [
+    ["stars_at_found", "Stars when found"],
+    ["forks", "Forks"],
+    ["last_push_date", "Last push"],
+    ["archived", "Archived"],
+    ["is_fork", "Fork"],
+    ["github_status", "GitHub status"],
+    ["topics", "Topics"],
+    ["homepage", "Homepage"],
+  ];
+  const hiddenFields = ["github_full_name", "metadata_checked_on"];
   const knownFields = new Set([
     "full_name",
     "url",
     ...metadataFields.map(([key]) => key),
     ...paragraphs.map(([key]) => key),
+    ...liveFields.map(([key]) => key),
+    ...hiddenFields,
   ]);
   const lines = [
     `# ${title} {.unnumbered}`,
@@ -109,6 +127,10 @@ export function renderRepositoryList(
         lines.push(`- **${label}:** ${value}`);
       }
     }
+    for (const [key, label] of liveFields) {
+      const value = formatLiveValue(key, repo);
+      if (value !== null) lines.push(`- **${label}:** ${value}`);
+    }
     for (const [key, value] of Object.entries(repo)) {
       if (!knownFields.has(key)) {
         lines.push(`- **${key}:** ${formatValue(value)}`);
@@ -122,6 +144,30 @@ export function renderRepositoryList(
     lines.push(":::", "");
   }
   return lines.join("\n");
+}
+
+/** Rendered value for a mergeRepositories() field, or null when there is nothing worth showing. */
+function formatLiveValue(key: string, repo: Repository): string | null {
+  const value = repo[key];
+  switch (key) {
+    case "stars_at_found":
+      // Only interesting once the refresh has a newer count.
+      return typeof value === "number" && value !== repo.stars ? value.toLocaleString("en-US") : null;
+    case "forks":
+      return typeof value === "number" ? value.toLocaleString("en-US") : null;
+    case "archived":
+    case "is_fork":
+      return value === true ? "Yes" : null;
+    case "github_status":
+      if (value === "moved" && typeof repo.github_full_name === "string") {
+        return `Moved to [${repo.github_full_name}](https://github.com/${repo.github_full_name})`;
+      }
+      return value === "missing" ? "Not found on GitHub" : null;
+    case "topics":
+      return Array.isArray(value) && value.length ? value.map(formatValue).join(", ") : null;
+    default:
+      return typeof value === "string" && value !== "" ? value : null;
+  }
 }
 
 function formatValue(value: unknown): string {

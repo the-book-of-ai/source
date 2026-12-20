@@ -5,7 +5,10 @@
 //   deno run --allow-read scripts/agentic-repos-validate.ts --strict  # warnings fail too
 //
 // Field rules are documented in sources/github/README.md and mirrored in
-// sources/github/agentic-repos-index.schema.json.
+// sources/github/agentic-repos-index.schema.json. The same run also checks the GitHub
+// metadata file (sources/github/agentic-repos-github.json, see agentic-repos-live.ts).
+
+import { formatLive, livePath, normalizeLive, readLive, validateLive } from "./agentic-repos-live.ts";
 
 export const indexPath = "sources/github/agentic-repos-index.json";
 export const categoriesPath = "sources/github/agentic-repos-categories.json";
@@ -36,7 +39,7 @@ export type Entry = Record<string, unknown>;
 export type Report = { errors: string[]; warnings: string[] };
 
 const FIX_HINT = "run with --fix";
-const FULL_NAME = /^[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?\/[A-Za-z0-9._-]+$/;
+export const FULL_NAME = /^[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?\/[A-Za-z0-9._-]+$/;
 const ISSUE_URL = /^https:\/\/github\.com\/the-book-of-ai\/source\/issues\/[1-9]\d*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const LICENSE_ID = /^(?:LicenseRef-[A-Za-z0-9.-]+|[A-Za-z0-9][A-Za-z0-9.+-]*)$/;
@@ -114,7 +117,7 @@ function isHttpsUrl(value: unknown): boolean {
   }
 }
 
-function isNonEmptyString(value: unknown): value is string {
+export function isNonEmptyString(value: unknown): value is string {
   return typeof value === "string" && value.trim() !== "";
 }
 
@@ -343,6 +346,37 @@ if (import.meta.main) {
   const finalText = fix ? Deno.readTextFileSync(indexPath) : text;
   if (finalText !== formatIndex(entries)) {
     report.errors.push(`${indexPath} is not formatted as 2-space JSON with a final newline (${FIX_HINT})`);
+  }
+
+  // GitHub metadata file (written by scripts/agentic-repos-refresh.ts).
+  const indexEntries = Array.isArray(entries) ? entries as Entry[] : [];
+  let { live, text: liveText } = readLive();
+  if (live === null) {
+    console.log(`note: ${livePath} not found; run scripts/agentic-repos-refresh.ts to create it`);
+  } else {
+    if (fix && typeof live === "object" && live.repositories && typeof live.repositories === "object") {
+      live = normalizeLive(live, indexEntries);
+      const formatted = formatLive(live);
+      if (formatted !== liveText) {
+        Deno.writeTextFileSync(livePath, formatted);
+        liveText = formatted;
+        console.log(`Normalized ${livePath}`);
+      }
+    }
+    const liveReport = validateLive(live, indexEntries);
+    report.errors.push(...liveReport.errors);
+    report.warnings.push(...liveReport.warnings);
+    if (liveText !== formatLive(live)) {
+      report.errors.push(`${livePath} is not formatted as 2-space JSON with a final newline (${FIX_HINT})`);
+    }
+    const repositories = live && typeof live === "object" && live.repositories ? live.repositories : {};
+    const pending = indexEntries.filter((entry) => !(String(entry.full_name) in repositories)).length;
+    if (pending) {
+      console.log(
+        `note: ${pending} entr${pending === 1 ? "y has" : "ies have"} no GitHub metadata yet ` +
+          "(the weekly refresh adds it; or run scripts/agentic-repos-refresh.ts --missing-only)",
+      );
+    }
   }
 
   for (const message of report.warnings) console.warn(`warning: ${message}`);

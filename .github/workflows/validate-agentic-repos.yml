@@ -34,5 +34,5 @@ jobs:
 
       - name: Type-check and test scripts
         run: |
-          deno check scripts/agentic-repos-validate.ts scripts/github-repo-list.ts scripts/github-top-10.ts scripts/github-top-10-new.ts
-          deno test --allow-read scripts/agentic-repos-validate_test.ts scripts/github-repo-list_test.ts
+          deno check scripts/agentic-repos-validate.ts scripts/agentic-repos-live.ts scripts/agentic-repos-refresh.ts scripts/github-repo-list.ts scripts/github-top-10.ts scripts/github-top-10-new.ts
+          deno test --allow-read scripts/agentic-repos-validate_test.ts scripts/agentic-repos-live_test.ts scripts/github-repo-list_test.ts

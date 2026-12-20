@@ -1,22 +1,14 @@
-import { parseRepositories, renderRepositoryList } from "./github-repo-list.ts";
+import { renderRepositoryList, toRepositories } from "./github-repo-list.ts";
+import { loadMergedRepositories } from "./agentic-repos-live.ts";
 
-// Prefer the published index; a fresh checkout may not have its generated copy.
-const generatedIndexPath = "docs/sources/github/agentic-repos-index.json";
-const sourceIndexPath = "sources/github/agentic-repos-index.json";
 const outputPath = "digest/_github_top_10_repo.qmd";
 
-let indexText: string;
-try {
-  indexText = Deno.readTextFileSync(generatedIndexPath);
-} catch (error) {
-  if (!(error instanceof Deno.errors.NotFound)) throw error;
-  console.warn(`${generatedIndexPath} not found; using ${sourceIndexPath}`);
-  indexText = Deno.readTextFileSync(sourceIndexPath);
-}
+// Curated index merged with the weekly GitHub metadata, so star counts are current.
+const { repositories: merged, sourceText, checkedOn } = loadMergedRepositories();
 
 const hashBytes = await crypto.subtle.digest(
   "SHA-256",
-  new TextEncoder().encode(indexText),
+  new TextEncoder().encode(sourceText),
 );
 const hash = Array.from(new Uint8Array(hashBytes), (byte) =>
   byte.toString(16).padStart(2, "0")
@@ -32,7 +24,8 @@ try {
 if (previous?.includes(marker)) {
   console.log(`${outputPath} unchanged`);
 } else {
-  const repositories = parseRepositories(indexText);
+  // Repositories GitHub can no longer find stay in the index for review but aren't ranked.
+  const repositories = toRepositories(merged).filter((repo) => repo.github_status !== "missing");
   repositories.sort((a, b) => {
     const stars = b.stars - a.stars;
     if (stars !== 0) return stars;
@@ -41,11 +34,19 @@ if (previous?.includes(marker)) {
     return aName < bName ? -1 : aName > bName ? 1 : 0;
   });
 
+  const index = "[agentic repositories index](../sources/github/agentic-repos-index.json)";
+  const metadata = "[GitHub metadata](../sources/github/agentic-repos-github.json)";
+  const introduction = checkedOn
+    ? `This ranking uses star counts from the weekly ${metadata} refresh, last checked on ${checkedOn}. ` +
+      `Repositories added to the ${index} since then use the count recorded when they were added. ` +
+      "Repositories GitHub can no longer find are left out."
+    : `This ranking uses the star counts recorded in the ${index}. Counts are a snapshot and may differ from GitHub.`;
+
   const output = renderRepositoryList(
     repositories,
     "Top 10 GitHub Repositories by Stars",
     marker,
-    "This ranking uses the star counts recorded in the [agentic repositories index](../sources/github/agentic-repos-index.json). Counts are a snapshot and may differ from GitHub.",
+    introduction,
   );
   Deno.writeTextFileSync(outputPath, output);
   console.log(`Updated ${outputPath} from the GitHub repository index`);

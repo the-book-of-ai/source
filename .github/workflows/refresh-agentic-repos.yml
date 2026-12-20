@@ -1,0 +1,58 @@
+name: Refresh GitHub metadata
+
+on:
+  schedule:
+    # Mondays at 06:00 UTC.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Refresh GitHub metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          deno run --allow-read --allow-write --allow-net=api.github.com --allow-env=GITHUB_TOKEN \
+            scripts/agentic-repos-refresh.ts --report "$RUNNER_TEMP/refresh-report.md"
+          cat "$RUNNER_TEMP/refresh-report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate and regenerate digest lists
+        run: |
+          deno run --allow-read scripts/agentic-repos-validate.ts
+          deno run --allow-read --allow-write scripts/github-top-10.ts
+          deno run --allow-read --allow-write scripts/github-top-10-new.ts
+
+      - name: Open or update pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- sources/github/agentic-repos-github.json digest/; then
+            echo "No changes."
+            exit 0
+          fi
+          branch="github-metadata/refresh"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add sources/github/agentic-repos-github.json digest/_github_top_10_repo.qmd digest/_github_top_10_new_repo.qmd
+          git commit -m "refs: refresh agentic repos GitHub metadata"
+          git push --force-with-lease origin "$branch"
+          if gh pr view "$branch" --json number >/dev/null 2>&1; then
+            gh pr edit "$branch" --body-file "$RUNNER_TEMP/refresh-report.md"
+          else
+            gh pr create --base main --head "$branch" \
+              --title "refs: refresh agentic repos GitHub metadata" \
+              --body-file "$RUNNER_TEMP/refresh-report.md"
+          fi

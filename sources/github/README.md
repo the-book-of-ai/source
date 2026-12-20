@@ -6,7 +6,8 @@ and anyone can download it.
 
 | File | Purpose |
 | --- | --- |
-| `agentic-repos-index.json` | The index: one object per repository. Edit this. |
+| `agentic-repos-index.json` | The curated index: one object per repository. Edit this. |
+| `agentic-repos-github.json` | Volatile GitHub metadata (stars, forks, last push, archived, topics, moves, missing repos). Generated weekly — don't edit by hand. |
 | `agentic-repos-categories.json` | The allowed category ids, with definitions and renamed (alias) ids. |
 | `agentic-repos-index.template.json` | A blank entry with every field in canonical order. |
 | `agentic-repos-index.schema.json` | JSON Schema for editors and external consumers. |
@@ -56,8 +57,27 @@ empty string, except in the two `*_note` fields, where `""` means "no note".
 | `repo_creation_date` | `YYYY-MM-DD` \| null | GitHub creation date. A date after `date_found` is a warning. |
 | `labels` | string[] | The labels on the tracking issue, mirrored here. No duplicates. |
 
-`stars`, `description`, `language`, `license` and `repo_creation_date` come from GitHub and
-go stale. The digest pages say the counts are snapshots.
+`stars`, `description`, `language`, `license` and `repo_creation_date` in this file are
+the values recorded when the entry was added. The digest pages replace them with the current
+values from `agentic-repos-github.json` (except that a specific licence here beats GitHub's
+`NOASSERTION` or `null`).
+
+## GitHub metadata refresh
+
+`.github/workflows/refresh-agentic-repos.yml` runs every Monday (and on demand) and opens a
+PR updating `agentic-repos-github.json` and the two digest lists. It also reports moved
+repositories, missing ones (deleted, private or disabled), newly archived ones, repositories
+with no push in 180+ days, and the largest star changes. Run it locally with:
+
+```sh
+GITHUB_TOKEN=$(gh auth token) deno run --allow-read --allow-write \
+  --allow-net=api.github.com --allow-env=GITHUB_TOKEN \
+  scripts/agentic-repos-refresh.ts --report refresh-report.md
+```
+
+Pass `--missing-only` to fetch only entries added since the last run. Any failed API request
+aborts the run before anything is written. The workflow needs *Settings → Actions → General →
+Allow GitHub Actions to create and approve pull requests* turned on to open the PR.
 
 ### Licences
 

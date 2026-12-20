@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://the-book-of-ai.github.io/source/sources/github/agentic-repos-index.schema.json",
+  "title": "Agentic repositories index",
+  "description": "Curated GitHub repositories for agentic engineering. Field rules: sources/github/README.md. Checks this schema cannot express (unique full_name, url matching full_name, SPDX expressions, date ranges, category aliases) are enforced by scripts/agentic-repos-validate.ts.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "full_name",
+      "url",
+      "description",
+      "category",
+      "stars",
+      "language",
+      "license",
+      "date_found",
+      "source_post_url",
+      "source_note",
+      "summary",
+      "novel",
+      "strength",
+      "issue_url",
+      "issue_note",
+      "repo_creation_date",
+      "labels"
+    ],
+    "properties": {
+      "full_name": {
+        "description": "GitHub owner/repo.",
+        "type": "string",
+        "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?/[A-Za-z0-9._-]+$"
+      },
+      "url": {
+        "description": "https://github.com/<full_name> (case-insensitive match).",
+        "type": "string",
+        "pattern": "^https://github\\.com/[^/]+/[^/]+$"
+      },
+      "description": {
+        "description": "GitHub repository description, or null when the repository has none.",
+        "type": ["string", "null"],
+        "minLength": 1
+      },
+      "category": {
+        "description": "One or more ids from agentic-repos-categories.json. Use miscellaneous when no existing category fits; an empty list is a warning and --fix replaces it with miscellaneous.",
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "ade",
+            "orchestration",
+            "agent-application",
+            "agent-coding",
+            "agent-evaluation",
+            "agent-harness",
+            "agent-memory",
+            "agent-plugins",
+            "agent-sdk",
+            "agent-skills",
+            "agent-tools",
+            "benchmark",
+            "context-engineering",
+            "hardware-drivers",
+            "inference-engine",
+            "learning-resource",
+            "mcp-protocols",
+            "model",
+            "model-gateway",
+            "miscellaneous",
+            "observability-evaluation",
+            "retrieval-rag",
+            "sandbox",
+            "security"
+          ]
+        }
+      },
+      "stars": {
+        "description": "GitHub stargazer count when the entry was last updated (a snapshot).",
+        "type": "integer",
+        "minimum": 0
+      },
+      "language": {
+        "description": "GitHub primary language, or null when GitHub reports none.",
+        "type": ["string", "null"],
+        "minLength": 1
+      },
+      "license": {
+        "description": "SPDX license expression (use LicenseRef-<name> for licences outside the SPDX list), \"NOASSERTION\" when a licence exists but GitHub cannot identify it, or null when no licence was found.",
+        "type": ["string", "null"],
+        "minLength": 1
+      },
+      "date_found": {
+        "description": "Date the repository was added to the index.",
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "source_post_url": {
+        "description": "Where the repository was discovered (post, article, thread), or null.",
+        "type": ["string", "null"],
+        "pattern": "^https://"
+      },
+      "source_note": {
+        "description": "Free-text note about the source; empty string when none.",
+        "type": "string"
+      },
+      "summary": {
+        "description": "What the project is and does, in a few plain sentences.",
+        "type": "string",
+        "minLength": 1
+      },
+      "novel": {
+        "description": "What, if anything, is distinctive compared with similar projects.",
+        "type": "string",
+        "minLength": 1
+      },
+      "strength": {
+        "description": "Why someone would pick it.",
+        "type": "string",
+        "minLength": 1
+      },
+      "issue_url": {
+        "description": "Tracking issue in the-book-of-ai/source, or null.",
+        "type": ["string", "null"],
+        "pattern": "^https://github\\.com/the-book-of-ai/source/issues/[1-9][0-9]*$"
+      },
+      "issue_note": {
+        "description": "Free-text note about the tracking issue; empty string when none.",
+        "type": "string"
+      },
+      "repo_creation_date": {
+        "description": "GitHub repository creation date, or null when unknown.",
+        "type": ["string", "null"],
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "labels": {
+        "description": "Labels on the tracking issue, mirrored here.",
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

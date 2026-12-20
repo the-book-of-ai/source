@@ -2,7 +2,7 @@
   {
     "full_name": "",
     "url": "",
-    "description": "",
+    "description": null,
     "category": [],
     "stars": 0,
     "language": null,
@@ -13,9 +13,9 @@
     "summary": "",
     "novel": "",
     "strength": "",
-    "issue_url": "",
+    "issue_url": null,
     "issue_note": "",
-    "repo_creation_date": "",
+    "repo_creation_date": null,
     "labels": []
   }
 ]

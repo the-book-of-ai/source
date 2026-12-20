@@ -81,6 +81,11 @@
 - [Anthropic introduces self-hosted Claude Managed Agents to run autonomous agents in customers' own cloud or on-prem infrastructure with local sandboxes and session history](https://x.com/ClaudeDevs/status/2134007389573517371), Dec 18
 - [Anthropic updates FlashProve, its provable-inference prototype, making it up to 30x more efficient while verifying safeguards and keeping model architecture private](https://www.anthropic.com/research/progress-on-flashprove), Dec 18
 - [Epoch AI compares writing patterns across 131 models and finds stylistic evidence suggesting several Chinese models (including Kimi K3, GLM-5.3 and DeepSeek-V4-Pro) learned from U.S. frontier models](https://epoch.ai/publications/evidence-of-distillation), Dec 18
+- [NVIDIA open-sources NOCA (NVIDIA-Labs Open Computer Agent), an Apache-2.0 framework with five harness-level controls outside the model to keep computer-use agents within scope across isolated machines](https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope), Dec 18
+- [Anthropic says its next Claude Opus model will block LLM pretraining research, aiming to keep public models near Claude Opus 5.5 on LLM R&D while falling back to earlier models](https://www.anthropic.com/news/expanding-safeguards-ai-research), Dec 18
+- [NVIDIA releases Nemotron-Labs Cascade-3, an open 30B MoE (3B active) agentic coding model trained across nearly 1M environments and tasks with Cascade RL and multi-domain on-policy distillation](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/), Dec 18
+- [OpenAI publishes an internal oversight study of 150,000 Codex sessions finding agent research-design decisions rose 16x from April to November while researchers correctly identified only 51% of their agents' most important choices](https://openai.com/index/human-oversight-of-ai-research/), Dec 18
+- [Tether AI Research open-sources QVAC Grid, an Apache-2.0 pure C++ inference engine for on-prem NVIDIA H100 and B300 GPUs claiming up to 2.6x faster responses than SGLang and vLLM](https://tether.io/news/tether-introduces-qvac-grid-the-fastest-inference-engine-for-on-prem-ai/), Dec 18
 
 ## :toolbox: Agentic Engineering Tools
 
@@ -695,6 +700,54 @@
 
 ### [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve)
 > is a native Zig inference server and macOS app for Apple Silicon that serves local models through OpenAI, Anthropic, and Ollama APIs, with no Python.
+
+### [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)
+> is Stanford NLP's open-source Python framework for programming language models instead of prompting them, used to build modular systems such as classifiers, RAG pipelines, and agent loops, with algorithms that optimize prompts and weights.
+
+### [e2b-dev/E2B](https://github.com/e2b-dev/E2B)
+> is an open-source cloud sandbox infrastructure for running AI-generated code in isolated sandboxes, with JavaScript and Python SDKs for shell commands, code interpretation, and a desktop computer-use API; self-hosting is documented through the separate `e2b-dev/runtime` repository.
+
+### [zed-industries/zed](https://github.com/zed-industries/zed)
+> is a high-performance multiplayer code editor, written in Rust, from the creators of Atom and Tree-sitter, for macOS, Linux, and Windows.
+
+### [TabbyML/tabby](https://github.com/TabbyML/tabby)
+> is an archived self-hosted open-source Rust AI coding assistant, an on-premises alternative to GitHub Copilot, with code completion and a repository-context answer engine, and with no required database or cloud service.
+
+### [voideditor/void](https://github.com/voideditor/void)
+> is an open-source AI IDE for swarms, review bots, and manager agents, with realtime sync of a team's chats and memories and support for any model or a local host; the README says Void was previously built on VS Code, and that version remains on the `legacy` branch and in `voideditor/void-legacy`.
+
+### [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy)
+> is an open-source TypeScript workspace for building full-stack web applications in the browser with a choice of LLM providers, including OpenAI, Anthropic, Gemini, Groq, Ollama, and LM Studio; GitHub lists it as a fork of `stackblitz/bolt.new`.
+
+### [plandex-ai/plandex](https://github.com/plandex-ai/plandex)
+> is an open-source terminal-based Go AI coding agent for large projects, planning and executing multi-step changes across many files while keeping generated diffs in a review sandbox until they are applied.
+
+### [activepieces/activepieces](https://github.com/activepieces/activepieces)
+> is an open-source TypeScript workflow-automation platform, described in the README as an open-source Zapier replacement, whose integration pieces are also exposed as MCP servers; the README counts 280+ pieces.
+
+### [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server)
+> is Notion's official open-source TypeScript MCP server for the Notion API; the README says this self-hosted repository is no longer actively maintained or supported, directs people to Remote Notion MCP, and says the local server may be sunset.
+
+### [oxylabs/oxylabs-mcp](https://github.com/oxylabs/oxylabs-mcp)
+> is Oxylabs' official open-source Python MCP server for scraping any URL, Google Search, and Amazon through the Web Scraper API; the README says this repository remains supported for existing Web Scraper API customers and points new integrations to `oxylabs/web-api-mcp`.
+
+### [baidu/assayer](https://github.com/baidu/assayer)
+> is Baidu's open-source TypeScript runtime for evolving multi-agent systems, where a procedure is a graph in the portable `iter` format that the runtime executes and records, and the Touchstone evolver, itself an iter, derives new versions.
+
+### [LazyAGI/LazyLLM](https://github.com/LazyAGI/LazyLLM)
+> is an open-source Python low-code tool for building, deploying, and iterating multi-agent LLM applications, including retrieval-augmented generation pipelines.
+
+### [gemini-cli-extensions/ralph](https://github.com/gemini-cli-extensions/ralph)
+> is an open-source Gemini CLI extension that runs a self-referential development loop across agent turns: an AfterAgent hook starts a new turn from the original prompt and clears the previous turn's conversation.
+
+### [r28ai/charter](https://github.com/r28ai/charter)
+> is an open-source Python library for shipping agents to production, covering OAuth, typed tool inputs, rules checked before each call is sent, and a filter so the agent sees only chosen fields, with tools drafted from an OpenAPI or GraphQL spec.
+
+### [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+> is an open-source TypeScript real-time global intelligence dashboard, with a REST API and an MCP server, for geopolitical monitoring, live conflict and news, and infrastructure tracking, and it can be self-hosted under AGPL-3.0.
+
+### [webxos/phalanx](https://github.com/webxos/phalanx)
+> is an open-source Python autonomous penetration-testing framework, marked under development, for Kali Linux and other systems; the README says to use it only on systems you own or have written permission to test.
 
 ## Top 10 GitHub Repositories by Stars
 {{< include "/digest/_github_top_10_repo.qmd" >}}

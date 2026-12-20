@@ -7,13 +7,16 @@ project:
     - "!AGENTS.md"
     - "!appendices/_ai-tools-static.md"
   resources:
+    - "appendices/ai-tools-data.json"
+    - "appendices/ai-tools.js"
+    - "appendices/ai-tools.css"
     - "sources/github/dist/*"
     - "digest/github-catalog.js"
     - "digest/github-catalog.css"
   pre-render:
     - quarto run scripts/generate-glossary.ts
     - quarto run scripts/latest-digest.ts
-    - quarto run scripts/ai-tools-static.ts
+    - quarto run scripts/ai-tools-build.ts
     - quarto run scripts/github-top-10.ts
     - quarto run scripts/github-top-10-new.ts
     - quarto run scripts/github-dist.ts

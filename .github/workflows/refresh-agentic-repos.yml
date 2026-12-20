@@ -28,17 +28,27 @@ jobs:
             scripts/agentic-repos-refresh.ts --report "$RUNNER_TEMP/refresh-report.md"
           cat "$RUNNER_TEMP/refresh-report.md" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Refresh AI tools metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          deno run --allow-read --allow-write --allow-net --allow-env=GITHUB_TOKEN \
+            scripts/ai-tools-refresh.ts --report "$RUNNER_TEMP/ai-tools-report.md"
+          cat "$RUNNER_TEMP/ai-tools-report.md" >> "$RUNNER_TEMP/refresh-report.md"
+          cat "$RUNNER_TEMP/ai-tools-report.md" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Validate and regenerate digest lists
         run: |
           deno run --allow-read scripts/agentic-repos-validate.ts
           deno run --allow-read --allow-write scripts/github-top-10.ts
           deno run --allow-read --allow-write scripts/github-top-10-new.ts
+          deno run --allow-read --allow-write scripts/ai-tools-build.ts
 
       - name: Open or update pull request
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- sources/github/agentic-repos-github.json digest/; then
+          if git diff --quiet -- sources/github/agentic-repos-github.json appendices/ai-tools-github.json appendices/ai-tools-data.json digest/; then
             echo "No changes."
             exit 0
           fi
@@ -46,7 +56,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add sources/github/agentic-repos-github.json digest/_github_top_10_repo.qmd digest/_github_top_10_new_repo.qmd
+          git add sources/github/agentic-repos-github.json digest/_github_top_10_repo.qmd digest/_github_top_10_new_repo.qmd \
+            appendices/ai-tools-github.json appendices/ai-tools-data.json appendices/_ai-tools-static.md
           git commit -m "refs: refresh agentic repos GitHub metadata"
           git push --force-with-lease origin "$branch"
           if gh pr view "$branch" --json number >/dev/null 2>&1; then

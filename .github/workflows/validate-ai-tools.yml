@@ -1,0 +1,32 @@
+name: Validate AI tools catalog
+
+on:
+  pull_request:
+    paths:
+      - "appendices/ai-tools.json"
+      - "appendices/ai-tools-github.json"
+      - "appendices/ai-tools-data.json"
+      - "appendices/_ai-tools-static.md"
+      - "sources/github/agentic-repos-categories.json"
+      - "scripts/ai-tools-build.ts"
+      - "scripts/ai-tools-build_test.ts"
+      - "scripts/ai-tools-refresh.ts"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Check generated artifacts are up to date
+        run: deno run --allow-read scripts/ai-tools-build.ts --check
+
+      - name: Type-check and test scripts
+        run: |
+          deno check scripts/ai-tools-build.ts scripts/ai-tools-refresh.ts
+          deno test --allow-read scripts/ai-tools-build_test.ts

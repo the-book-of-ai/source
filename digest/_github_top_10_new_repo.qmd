@@ -1,8 +1,8 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: e9389525510e95d0ea1a68a7e4271d686f313a856534d8caeb0ec35dd3fc9063 -->
+<!-- GitHub repository index SHA-256: 5681f30eef4d5d43ada42675d3d409ad5b233b70614be3af2d405f088d5de6b3 -->
 
-These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date and are snapshots that may differ from GitHub.
+These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date; they come from the weekly [GitHub metadata](../sources/github/agentic-repos-github.json) refresh, last checked on 2026-12-20, or from when the repository was added if it was added since.
 
 ::: {.callout-note collapse="true"}
 ## 1. [Candaroglu-Ahmet-Yavuz/Savant-Harness](https://github.com/Candaroglu-Ahmet-Yavuz/Savant-Harness)
@@ -19,6 +19,9 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1189
 - **Issue note:** 
 - **Labels:** repository, agent-harness
+- **Forks:** 0
+- **Last push:** 2026-12-20
+- **Topics:** agent-orchestration, ai-agents, cli, desktop-app, llm, long-context, rust, savant-harness, subq, svelte, tauri, terminal-ui
 - **category:** agent-harness, orchestration
 
 **Summary:** Savant-Harness is an open-source Rust desktop and CLI agent harness for orchestrating specialist profiles over long-context engines (currently targeting SubQ Savant 1.4 via an OpenAI-compatible API). The harness owns context management, profile routing, handoffs, and token/cost accounting across both GUI and terminal surfaces.
@@ -33,7 +36,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 
 **Description:** Not provided
 
-- **Stars:** 10,415
+- **Stars:** 21,156
 - **Language:** Rust
 - **License:** Apache-2.0
 - **Repository created:** 2026-12-17
@@ -43,6 +46,9 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1149
 - **Issue note:** 
 - **Labels:** repository
+- **Stars when found:** 10,415
+- **Forks:** 1,490
+- **Last push:** 2026-12-17
 - **category:** agent-skills
 
 **Summary:** Rattle is Anthropic's research preview of a Rust-like, dependently typed systems language for end-to-end formal verification: functions carry `requires`/`ensures` contracts written in AnTT, its own cubical-type-theory proof assistant, and the proofs are carried through formally specified MIR and verified backends down to the bytes of an x86-64 Linux executable. The repo also contains AnTT (with a translated Mathlib of over 230,000 theorems), a formal x86/Linux processor model in Lean and AnTT, and two Agent Skills (`skills/rattle` and `skills/antt`) plus an AGENTS.md so AI coding models can write and prove Rattle and AnTT code. Anthropic frames it as infrastructure for when LLMs write most code, with smarter models expected to mechanize more of the proofs; it is marked "not maintained and not accepting contributions" and not security audited. Its performance claims (10x faster debug builds than Rust, sub-100 ms incremental builds, a verified zlib about 1.5x faster than libdeflate) are Anthropic's own and unverified.
@@ -67,6 +73,10 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1148
 - **Issue note:** 
 - **Labels:** repository, observability & Evaluation, security
+- **Forks:** 0
+- **Last push:** 2026-12-19
+- **Topics:** agent-observability, ai-agents, arize-phoenix, braintrust, langfuse, langsmith, llm-observability, llmops, opentelemetry, otlp, pii-redaction
+- **Homepage:** https://openspans.com
 - **category:** observability-evaluation, security
 
 **Summary:** OpenSpans is an open-source Rust router for AI agent OpenTelemetry traces that lets teams emit traces once and route them selectively to multiple destinations (such as full archives to S3 and sampled sessions to Braintrust or Langfuse). It supports PII redaction—hashing emails and API keys or stripping prompts—before traces leave your infrastructure.
@@ -91,6 +101,8 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1179
 - **Issue note:** 
 - **Labels:** repository, learning-resource, agent-evaluation
+- **Forks:** 3
+- **Last push:** 2026-12-17
 - **category:** learning-resource, agent-evaluation
 
 **Summary:** A self-contained 30-day hands-on curriculum repository that guides learners through building three working Python AI agents, each equipped with deterministic code guardrails ('hard locks') and a pass/fail evaluation suite. The repository bundles the syllabus, synthetic datasets, diagnostics, grading rubric, and one-command eval runner.
@@ -105,7 +117,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 
 **Description:** Open Archive Protocol working drafts, distribution profiles, JSON schemas and conformance vectors.
 
-- **Stars:** 0
+- **Stars:** 1
 - **Language:** Python
 - **License:** CC0-1.0 OR LicenseRef-OWFa-1.0
 - **Repository created:** 2026-12-17
@@ -115,6 +127,10 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** Not provided
 - **Issue note:** 
 - **Labels:** repository
+- **Stars when found:** 0
+- **Forks:** 0
+- **Last push:** 2026-12-18
+- **Topics:** bittorrent, content-addressing, digital-preservation, nostr, open-archive-protocol, protocol, specification
 - **category:** mcp-protocols, model
 
 **Summary:** Open Archive Protocol (OAP) is a domain-neutral specification for decentralized publication, discovery and preservation of archived content. Its core defines signed JSON/CBOR records with deterministic content IDs, canonical serialization (RFC 8785 JCS, RFC 8949 deterministic CBOR), hybrid post-quantum signatures, lifecycle events and portable checkpoints — with no assumption about what the content is. Digital libraries (oap.library) and AI models (oap.ai-models: weights, quantizations, LoRA adapters, datasets, provenance) are peer domain profiles, and discovery transport (Nostr kinds 3420/33420, HTTP NDJSON delta-sync), byte distribution (canonical hybrid v1+v2 BitTorrent packing, IPFS CARv1, HTTPS mirrors, Blossom) and durable anchoring (Bitcoin OP_RETURN with a UTXO baton) are strictly orthogonal and independently replaceable. The repo holds the v0.5 frozen baseline plus v0.6-draft.4 working drafts, JSON schemas, positive and negative conformance vectors, and offline verifiers in both Python and Node.js. Its stated goal is cold recovery: reconstruct a catalog from a Bitcoin anchor plus surviving mirrors after the original website, database and Nostr relays are gone.
@@ -129,7 +145,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 
 **Description:** An asynchronous multi-agent reinforcement learning system for research.
 
-- **Stars:** 102
+- **Stars:** 128
 - **Language:** Rust
 - **License:** Apache-2.0
 - **Repository created:** 2026-12-16
@@ -139,6 +155,9 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1142
 - **Issue note:** 
 - **Labels:** repository, ADEs and orchestration, agent-harness
+- **Stars when found:** 102
+- **Forks:** 8
+- **Last push:** 2026-12-16
 - **category:** orchestration, agent-harness
 
 **Summary:** Hydra is Perplexity's open-source Rust harness for running a single research agent or an asynchronous team of peer agents that exchange messages, share files, and optionally execute shell commands. It supports interactive chat and single-shot multi-peer CLI runs backed by Perplexity's Hydra models and includes guidance for Docker sandboxing.
@@ -163,6 +182,8 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1190
 - **Issue note:** 
 - **Labels:** repository, observability & Evaluation, agent-evaluation
+- **Forks:** 0
+- **Last push:** 2026-12-16
 - **category:** observability-evaluation, agent-evaluation
 
 **Summary:** Traces is an open-source Python forensic analysis tool for reconstructing causal interactions across multi-agent workflows. It feeds a complete ordered execution trace into a long-context model (demonstrated on SubQ Savant 1.4 with the AI Village dataset), links causal claims back to source event records, and supports checkpoint replay with policy interventions.
@@ -177,7 +198,7 @@ These repositories are ranked by creation date in the [agentic repositories inde
 
 **Description:** The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **Stars:** 28,630
+- **Stars:** 33,898
 - **Language:** Python
 - **License:** MIT
 - **Repository created:** 2026-12-15
@@ -187,6 +208,11 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1120
 - **Issue note:** 
 - **Labels:** repository, agent-application, agent-harness
+- **Stars when found:** 28,630
+- **Forks:** 5,789
+- **Last push:** 2026-12-18
+- **Topics:** ai-agent, claude, computer-use, desktop-agent, gemini, linux, llm, macos, mcp, open-source, openai, screen-agent, skydive-alternative, swift, swiftui, voice-assistant, voice-control, windows
+- **Homepage:** freefall.run
 - **category:** agent-application, agent-harness
 
 **Summary:** Freefall is an open-source voice and screen desktop agent positioned as an alternative to OpenAI Skydive, supporting macOS (Apple Silicon) with Windows and Linux in preview. It streams your screen and voice to any configured model (OpenAI, Anthropic, Gemini, OpenRouter, or local models) and begins acting while you are still speaking. Quick judgments are delegated to a fast decision model so the larger reasoning model focuses on planning.
@@ -199,9 +225,9 @@ These repositories are ranked by creation date in the [agentic repositories inde
 ::: {.callout-note collapse="true"}
 ## 9. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
 
-**Description:** Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+**Description:** Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 
-- **Stars:** 6
+- **Stars:** 4,029
 - **Language:** Rust
 - **License:** Apache-2.0
 - **Repository created:** 2026-12-15
@@ -211,6 +237,11 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1047
 - **Issue note:** 
 - **Labels:** repository
+- **Stars when found:** 6
+- **Forks:** 434
+- **Last push:** 2026-12-20
+- **Topics:** codex, computer-use, computer-use-agent, deepseek, desktop-agent, desktop-automation, gemini-live, gui-agent, linux, macos, mcp, ollama, openai-skydive, rust, skydive, skydive-alternative, voice-control, windows
+- **Homepage:** https://lymvista.github.io/DeskDive/
 - **category:** agent-application, agent-tools
 
 **Summary:** DeskDive is an open-source 16 MB native Rust desktop computer-use agent positioned as an alternative to OpenAI Skydive for Linux, Windows and macOS. It works with any model (DeepSeek, Gemini Live, Ollama, local CUDA workers, OpenAI-compatible endpoints) and exposes a stdio MCP server, with confirmation gates and an emergency stop.
@@ -223,9 +254,9 @@ These repositories are ranked by creation date in the [agentic repositories inde
 ::: {.callout-note collapse="true"}
 ## 10. [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)
 
-**Description:** Open-source MIT voice + screen desktop agent built with TypeScript, Node and Electron. Validated on Linux GNOME Wayland; macOS and Windows builds are experimental.
+**Description:** Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.
 
-- **Stars:** 4
+- **Stars:** 117
 - **Language:** TypeScript
 - **License:** MIT
 - **Repository created:** 2026-12-15
@@ -235,6 +266,11 @@ These repositories are ranked by creation date in the [agentic repositories inde
 - **Issue:** https://github.com/the-book-of-ai/source/issues/1063
 - **Issue note:** 
 - **Labels:** repository
+- **Stars when found:** 4
+- **Forks:** 24
+- **Last push:** 2026-12-19
+- **Topics:** computer-use, computer-use-agent, desktop-agent, desktop-automation, electron, gemini-live, gnome-wayland, linux, local-whisper, open-source, openai-realtime, openai-skydive, screen-agent, skydive, skydive-alternative, skydive-alternatives, skydive-openai, typescript, voice-agent, windows
+- **Homepage:** https://bot-hari-01.github.io/opendive/
 - **category:** agent-application
 
 **Summary:** Opendive is an open-source real-time voice and screen desktop agent built with TypeScript, Node and Electron. It listens continuously, watches changed screen frames, and acts through XDG desktop portals, validated on GNOME Wayland (Ubuntu 24.04) with experimental macOS/Windows builds.

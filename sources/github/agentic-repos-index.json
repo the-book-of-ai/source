@@ -666,7 +666,9 @@
     "full_name": "agentnativeinc/v2",
     "url": "https://github.com/agentnativeinc/v2",
     "description": "Version control for video projects made with coding agents",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 692,
     "language": "Go",
     "license": "MIT",
@@ -1487,7 +1489,9 @@
     "full_name": "maziyarpanahi/openmed",
     "url": "https://github.com/maziyarpanahi/openmed",
     "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 5899,
     "language": "Python",
     "license": "Apache-2.0",
@@ -1532,7 +1536,9 @@
     "full_name": "baairon/torlink",
     "url": "https://github.com/baairon/torlink",
     "description": "A sleek, zero-setup torrent finder and downloader that lives right in your terminal.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 6739,
     "language": "TypeScript",
     "license": "MIT",
@@ -1878,7 +1884,9 @@
     "full_name": "immich-app/immich",
     "url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 120887,
     "language": "TypeScript",
     "license": "AGPL-3.0",
@@ -1899,7 +1907,9 @@
     "full_name": "blakeblackshear/frigate",
     "url": "https://github.com/blakeblackshear/frigate",
     "description": "NVR with realtime local object detection for IP cameras",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 38237,
     "language": "Python",
     "license": "MIT",
@@ -1920,7 +1930,9 @@
     "full_name": "upscayl/upscayl",
     "url": "https://github.com/upscayl/upscayl",
     "description": "Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 53716,
     "language": "TypeScript",
     "license": "AGPL-3.0",
@@ -1964,7 +1976,9 @@
     "full_name": "Comfy-Org/ComfyUI",
     "url": "https://github.com/Comfy-Org/ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 150054,
     "language": "Python",
     "license": "GPL-3.0",
@@ -1985,7 +1999,9 @@
     "full_name": "danielgatis/rembg",
     "url": "https://github.com/danielgatis/rembg",
     "description": "Rembg is a tool to remove images background",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 25974,
     "language": "Python",
     "license": "MIT",
@@ -2006,7 +2022,9 @@
     "full_name": "paperless-ngx/paperless-ngx",
     "url": "https://github.com/paperless-ngx/paperless-ngx",
     "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 48980,
     "language": "Python",
     "license": "GPL-3.0",
@@ -2027,7 +2045,9 @@
     "full_name": "LibreTranslate/LibreTranslate",
     "url": "https://github.com/LibreTranslate/LibreTranslate",
     "description": "Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 17923,
     "language": "Python",
     "license": "AGPL-3.0",
@@ -3483,7 +3503,9 @@
     "full_name": "NVIDIA-NeMo/DataDesigner",
     "url": "https://github.com/NVIDIA-NeMo/DataDesigner",
     "description": "🎨 NeMo Data Designer: Generate high-quality synthetic data from scratch or from seed data.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 2444,
     "language": "Python",
     "license": "Apache-2.0",
@@ -3930,7 +3952,9 @@
     "full_name": "juanfont/headscale",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 46477,
     "language": "Go",
     "license": "BSD-3-Clause",
@@ -4596,7 +4620,9 @@
     "full_name": "HKUDS/CatchMe",
     "url": "https://github.com/HKUDS/CatchMe",
     "description": "\"CatchMe: Make Your AI Agents Truly Personal\"",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 529,
     "language": "Python",
     "license": "Apache-2.0",
@@ -9601,7 +9627,9 @@
     "full_name": "velox-foundation/velox",
     "url": "https://github.com/velox-foundation/velox",
     "description": "A composable and fully extensible C++ execution engine library for data management systems.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 4292,
     "language": "C++",
     "license": "Apache-2.0",
@@ -10636,7 +10664,9 @@
     "full_name": "facebookresearch/HyperAgents",
     "url": "https://github.com/facebookresearch/HyperAgents",
     "description": "Self-referential self-improving agents that can optimize for any computable task",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 2961,
     "language": "Python",
     "license": "NOASSERTION",
@@ -10749,7 +10779,9 @@
     "full_name": "gepa-ai/gepa",
     "url": "https://github.com/gepa-ai/gepa",
     "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 7745,
     "language": "Jupyter Notebook",
     "license": "MIT",
@@ -11437,7 +11469,9 @@
     "full_name": "jennyzzt/dgm",
     "url": "https://github.com/jennyzzt/dgm",
     "description": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 2590,
     "language": "Python",
     "license": "Apache-2.0",
@@ -11896,7 +11930,9 @@
     "full_name": "microsoft/agent-lightning",
     "url": "https://github.com/microsoft/agent-lightning",
     "description": "The absolute trainer to light up AI agents.",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 19050,
     "language": "Python",
     "license": "MIT",
@@ -12332,7 +12368,9 @@
     "full_name": "SakanaAI/ShinkaEvolve",
     "url": "https://github.com/SakanaAI/ShinkaEvolve",
     "description": "ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution 🧬",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 1588,
     "language": "Python",
     "license": "Apache-2.0",
@@ -12652,7 +12690,9 @@
     "full_name": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "description": "The Open Standard for Generative UI",
-    "category": [],
+    "category": [
+      "miscellaneous"
+    ],
     "stars": 21193,
     "language": "TypeScript",
     "license": "MIT",

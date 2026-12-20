@@ -43,7 +43,7 @@
         "minLength": 1
       },
       "category": {
-        "description": "One or more ids from agentic-repos-categories.json. Empty is allowed but reported as a warning.",
+        "description": "One or more ids from agentic-repos-categories.json. Use miscellaneous when no existing category fits; an empty list is a warning and --fix replaces it with miscellaneous.",
         "type": "array",
         "uniqueItems": true,
         "items": {
@@ -67,6 +67,7 @@
             "mcp-protocols",
             "model",
             "model-gateway",
+            "miscellaneous",
             "observability-evaluation",
             "retrieval-rag",
             "sandbox",

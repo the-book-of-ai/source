@@ -85,6 +85,13 @@
     "description": "Model routing, provider gateways, and API proxies."
   },
   {
+    "id": "miscellaneous",
+    "description": "Repositories that do not fit another category. Use this fallback rather than leaving the category empty.",
+    "aliases": [
+      "misc"
+    ]
+  },
+  {
     "id": "observability-evaluation",
     "description": "Tracing, monitoring, debugging, and evaluating AI systems and agents in development or production.",
     "aliases": [

@@ -27,8 +27,8 @@ deno run --allow-read --allow-write scripts/agentic-repos-validate.ts --fix
 
 `--fix` maps renamed categories to their current ids, turns empty strings into `null`,
 normalizes known licence spellings, fills missing optional fields, puts fields in canonical
-order and formats the file (2-space JSON, final newline). It never writes curated content
-such as summaries or categories. Warnings, for example an entry with no category, do not
+order and formats the file (2-space JSON, final newline). It never writes curated prose
+such as summaries. An empty category list becomes `miscellaneous`; other warnings do not
 fail the check unless you pass `--strict`.
 
 ## Fields
@@ -41,7 +41,7 @@ empty string, except in the two `*_note` fields, where `""` means "no note".
 | `full_name` | string | GitHub `owner/repo`. Unique, compared case-insensitively. |
 | `url` | string | `https://github.com/<full_name>` (case-insensitive). |
 | `description` | string \| null | GitHub description; `null` if the repository has none. |
-| `category` | string[] | One or more ids from `agentic-repos-categories.json`, no duplicates. An empty list is a warning. |
+| `category` | string[] | One or more ids from `agentic-repos-categories.json`, no duplicates. Use `miscellaneous` when no existing category fits. |
 | `stars` | integer ≥ 0 | Stargazer count when the entry was last updated. A snapshot: `0` means zero stars, not "unknown". |
 | `language` | string \| null | GitHub primary language. |
 | `license` | string \| null | See [Licences](#licences). |
@@ -80,6 +80,7 @@ id to the new category's `aliases`: the validator then points at `--fix`, which 
 | traces, monitors or debugs AI systems while they run | `observability-evaluation` |
 | is an IDE or workspace built around coding agents | `ade` |
 | coordinates several agents (swarms, teams, task boards) | `orchestration` |
+| does not fit any existing category | `miscellaneous` |
 
 The full list with definitions is in `agentic-repos-categories.json`. Adding a category means
 adding it there and to the `category` enum in `agentic-repos-index.schema.json`, in the same

@@ -15,6 +15,7 @@ import {
 const categories: Category[] = [
   { id: "agent-tools", description: "Tools." },
   { id: "mcp-protocols", description: "MCP.", aliases: ["mcp & protocols"] },
+  { id: "miscellaneous", description: "Fallback.", aliases: ["misc"] },
 ];
 
 function entry(overrides: Entry = {}): Entry {
@@ -147,9 +148,10 @@ Deno.test("normalizeIndex fixes everything it flags as fixable", () => {
   assert(JSON.stringify(normalizeIndex(fixed, categories)) === JSON.stringify(fixed), "idempotent");
 });
 
-Deno.test("normalizeIndex never invents curated content", () => {
+Deno.test("normalizeIndex preserves curated prose and applies the miscellaneous fallback", () => {
   const fixed = normalizeIndex([entry({ summary: "", category: [] })], categories);
-  assert(fixed[0].summary === "" && JSON.stringify(fixed[0].category) === "[]", "curated fields untouched");
+  assert(fixed[0].summary === "", "curated prose untouched");
+  assert(JSON.stringify(fixed[0].category) === '["miscellaneous"]', "empty category becomes miscellaneous");
 });
 
 Deno.test("category file validation", () => {

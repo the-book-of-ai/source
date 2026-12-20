@@ -282,7 +282,7 @@ export function validateIndex(entries: unknown, categories: Category[], today = 
   return report;
 }
 
-/** Apply the mechanical fixes flagged "(run with --fix)". Never invents curated content. */
+/** Apply mechanical fixes. Empty categories fall back to "miscellaneous"; curated prose is never invented. */
 export function normalizeIndex(entries: Entry[], categories: Category[]): Entry[] {
   const aliases = aliasMap(categories);
   return entries.map((entry) => {
@@ -297,9 +297,12 @@ export function normalizeIndex(entries: Entry[], categories: Category[]): Entry[
       next.license = LICENSE_FIXES[next.license];
     }
     if (Array.isArray(next.category)) {
-      next.category = [...new Set(next.category.map((value) =>
+      const normalized = [...new Set(next.category.map((value) =>
         typeof value === "string" ? aliases.get(value) ?? value : value
       ))];
+      next.category = normalized.length === 0 && categories.some((category) => category.id === "miscellaneous")
+        ? ["miscellaneous"]
+        : normalized;
     }
     if (Array.isArray(next.labels)) next.labels = [...new Set(next.labels)];
     // Canonical order first, unknown keys kept at the end so they still get reported.

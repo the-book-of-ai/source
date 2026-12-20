@@ -273,6 +273,44 @@ export function readLive(path = livePath): { live: LiveFile | null; text: string
   }
 }
 
+export type MergedRepository = {
+  full_name: string;
+  url: string;
+  description: string | null;
+  category: string[];
+  stars: number;
+  language: string | null;
+  license: string | null;
+  date_found: string;
+  source_post_url: string | null;
+  source_note: string;
+  summary: string;
+  novel: string;
+  strength: string;
+  issue_url: string | null;
+  issue_note: string;
+  repo_creation_date: string | null;
+  labels: string[];
+  stars_at_found: number;
+  forks: number | null;
+  last_push_date: string | null;
+  archived: boolean | null;
+  is_fork: boolean | null;
+  homepage: string | null;
+  topics: string[];
+  github_full_name: string | null;
+  github_status: LiveStatus | null;
+  metadata_checked_on: string | null;
+};
+
+export type CategoryDefinition = {
+  id: string;
+  description: string;
+  aliases?: string[];
+};
+
+export const categoriesPath = "sources/github/agentic-repos-categories.json";
+
 /** Read the index and GitHub metadata and merge them. sourceText covers both files, for change hashes. */
 export function loadMergedRepositories(): {
   repositories: Entry[];
@@ -288,5 +326,33 @@ export function loadMergedRepositories(): {
     repositories: mergeRepositories(entries, live),
     sourceText: `${indexText}\n${text}`,
     checkedOn: live?.checked_on ?? null,
+  };
+}
+
+export async function sha256Hex(text: string): Promise<string> {
+  const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(bytes), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/**
+ * Typed merged repositories, category definitions, and a combined SHA-256 over the
+ * index, GitHub metadata, and categories files for deterministic artifact generation.
+ */
+export async function loadCatalogData(): Promise<{
+  repositories: MergedRepository[];
+  categories: CategoryDefinition[];
+  checkedOn: string | null;
+  sourceHash: string;
+}> {
+  const { repositories, sourceText, checkedOn } = loadMergedRepositories();
+  const categoriesText = Deno.readTextFileSync(categoriesPath);
+  const categories = JSON.parse(categoriesText) as CategoryDefinition[];
+  if (!Array.isArray(categories)) throw new Error(`${categoriesPath} must be a JSON array`);
+  const sourceHash = await sha256Hex(`${sourceText}\n${categoriesText}`);
+  return {
+    repositories: repositories as MergedRepository[],
+    categories,
+    checkedOn,
+    sourceHash,
   };
 }

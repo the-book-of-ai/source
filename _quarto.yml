@@ -6,12 +6,18 @@ project:
     - "!CONTRIBUTING.md"
     - "!AGENTS.md"
     - "!appendices/_ai-tools-static.md"
+  resources:
+    - "sources/github/dist/*"
+    - "digest/github-catalog.js"
+    - "digest/github-catalog.css"
   pre-render:
     - quarto run scripts/generate-glossary.ts
     - quarto run scripts/latest-digest.ts
     - quarto run scripts/ai-tools-static.ts
     - quarto run scripts/github-top-10.ts
     - quarto run scripts/github-top-10-new.ts
+    - quarto run scripts/github-dist.ts
+    - quarto run scripts/github-catalog.ts
     - quarto run scripts/ai-sources-directory-json.ts
   preview:
     browser: true
@@ -98,6 +104,7 @@ book:
     - appendices/prompt-engineering-notes.qmd
     - part: "Digests"
     - digest/digest_index.qmd
+    - digest/github-catalog.qmd
     - digest/2026-12-December-digest.qmd
     - digest/2026-11-November-digest.qmd
     - digest/2026-10-October-digest.qmd

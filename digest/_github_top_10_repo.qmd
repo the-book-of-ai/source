@@ -1,15 +1,15 @@
 # Top 10 GitHub Repositories by Stars {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 5681f30eef4d5d43ada42675d3d409ad5b233b70614be3af2d405f088d5de6b3 -->
+<!-- GitHub repository index SHA-256: 1de2a1147c72ae411acd7c40a9baff8bd169820e2940102fd33c964774a6cb4d -->
 
-This ranking uses star counts from the weekly [GitHub metadata](../sources/github/agentic-repos-github.json) refresh, last checked on 2026-12-20. Repositories added to the [agentic repositories index](../sources/github/agentic-repos-index.json) since then use the count recorded when they were added. Repositories GitHub can no longer find are left out.
+This ranking uses star counts from the weekly [GitHub metadata](../sources/github/agentic-repos-github.json) refresh, last checked on 2026-12-21. Repositories added to the [agentic repositories index](../sources/github/agentic-repos-index.json) since then use the count recorded when they were added. Repositories GitHub can no longer find are left out.
 
 ::: {.callout-note collapse="true"}
 ## 1. [morluto/rea](https://github.com/morluto/rea)
 
 **Description:** Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
-- **Stars:** 504,838
+- **Stars:** 506,357
 - **Language:** TypeScript
 - **License:** MIT
 - **Repository created:** 2026-04-14
@@ -20,8 +20,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** 
 - **Stars when found:** 490,123
-- **Forks:** 120,683
-- **Last push:** 2026-12-19
+- **Forks:** 120,879
+- **Last push:** 2026-12-21
 - **Topics:** agent-skills, ai, android, claude-code, cli, cpp, dsh-plugin, html, java, javascript, linux, mcp, nodejs, python, rea, react, rust, security, touhou, typescript
 - **Homepage:** https://rea.tools
 - **category:** mcp-protocols
@@ -38,7 +38,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 
-- **Stars:** 396,475
+- **Stars:** 396,562
 - **Language:** TypeScript
 - **License:** MIT
 - **Repository created:** 2025-11-24
@@ -49,8 +49,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** repository, agent-harness
 - **Stars when found:** 395,661
-- **Forks:** 83,254
-- **Last push:** 2026-12-20
+- **Forks:** 83,250
+- **Last push:** 2026-12-21
 - **Topics:** ai, assistant, crustacean, molty, openclaw, own-your-data, personal
 - **Homepage:** https://openclaw.ai
 - **category:** agent-application, agent-harness
@@ -67,7 +67,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** Skills for Real Engineers. Straight from my .agents directory.
 
-- **Stars:** 353,086
+- **Stars:** 354,356
 - **Language:** Shell
 - **License:** MIT
 - **Repository created:** 2026-02-03
@@ -78,8 +78,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** 
 - **Stars when found:** 340,092
-- **Forks:** 29,930
-- **Last push:** 2026-12-19
+- **Forks:** 30,035
+- **Last push:** 2026-12-21
 - **Homepage:** https://aihero.dev/skills
 - **category:** agent-skills
 
@@ -95,7 +95,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** An agentic skills framework & software development methodology that works.
 
-- **Stars:** 340,911
+- **Stars:** 341,615
 - **Language:** Shell
 - **License:** MIT
 - **Repository created:** 2025-10-09
@@ -106,7 +106,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** 
 - **Stars when found:** 333,109
-- **Forks:** 30,336
+- **Forks:** 30,392
 - **Last push:** 2026-12-18
 - **Topics:** ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-development, superpowers
 - **category:** agent-skills
@@ -123,7 +123,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-- **Stars:** 325,176
+- **Stars:** 326,063
 - **Language:** JavaScript
 - **License:** MIT
 - **Repository created:** 2026-01-18
@@ -134,8 +134,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** Pre-existing issue #43 'ECC' (https://ecc.tools/) already covers this project; no new issue created.
 - **Labels:** 
 - **Stars when found:** 316,864
-- **Forks:** 47,552
-- **Last push:** 2026-12-19
+- **Forks:** 47,650
+- **Last push:** 2026-12-21
 - **Topics:** ai-agents, anthropic, claude, claude-code, developer-tools, llm, mcp, productivity
 - **Homepage:** https://ecc.tools
 - **category:** agent-harness
@@ -152,7 +152,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** DeepSeek Harness: Everything is a Plugin.
 
-- **Stars:** 297,624
+- **Stars:** 298,220
 - **Language:** TypeScript
 - **License:** MIT
 - **Repository created:** 2026-08-13
@@ -163,7 +163,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** 
 - **Stars when found:** 291,174
-- **Forks:** 37,472
+- **Forks:** 37,579
 - **Last push:** 2026-12-17
 - **Topics:** ai-agents, cordis, dsh, dsh-plugin
 - **Homepage:** https://deepseek.com/harness
@@ -181,7 +181,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** The agent that grows with you
 
-- **Stars:** 274,608
+- **Stars:** 275,082
 - **Language:** Python
 - **License:** MIT
 - **Repository created:** 2025-07-22
@@ -192,8 +192,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** repository, agent-harness
 - **Stars when found:** 268,468
-- **Forks:** 62,736
-- **Last push:** 2026-12-20
+- **Forks:** 62,894
+- **Last push:** 2026-12-21
 - **Topics:** ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai
 - **Homepage:** https://hermesagent.com
 - **category:** agent-application, agent-harness
@@ -210,7 +210,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 
-- **Stars:** 242,072
+- **Stars:** 242,365
 - **Language:** Not provided
 - **License:** Not provided
 - **Repository created:** 2026-01-27
@@ -221,7 +221,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** repository
 - **Stars when found:** 239,359
-- **Forks:** 24,094
+- **Forks:** 24,119
 - **Last push:** 2026-04-20
 - **category:** context-engineering
 
@@ -237,7 +237,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** The open source coding agent.
 
-- **Stars:** 234,550
+- **Stars:** 234,973
 - **Language:** Rust
 - **License:** MIT
 - **Repository created:** 2025-04-30
@@ -248,8 +248,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** 
 - **Stars when found:** 231,184
-- **Forks:** 32,261
-- **Last push:** 2026-12-20
+- **Forks:** 32,351
+- **Last push:** 2026-12-21
 - **Homepage:** https://opencode.ai
 - **category:** agent-coding, agent-application, agent-harness
 
@@ -265,7 +265,7 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 
 **Description:** Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
-- **Stars:** 222,016
+- **Stars:** 222,576
 - **Language:** TypeScript
 - **License:** AGPL-3.0
 - **Repository created:** 2024-04-15
@@ -276,8 +276,8 @@ This ranking uses star counts from the weekly [GitHub metadata](../sources/githu
 - **Issue note:** 
 - **Labels:** 
 - **Stars when found:** 217,039
-- **Forks:** 11,688
-- **Last push:** 2026-12-18
+- **Forks:** 11,705
+- **Last push:** 2026-12-21
 - **Topics:** ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping
 - **Homepage:** https://firecrawl.dev
 - **category:** retrieval-rag

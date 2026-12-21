@@ -1,66 +1,59 @@
 {
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-21",
   "repositories": {
     "MoonshotAI/kimi-code": {
-      "stars": 8467,
-      "forks": 1469,
-      "pushed_at": "2026-12-20T16:12:30Z",
-      "archived": false,
-      "status": "ok"
-    },
-    "LostRuins/koboldcpp": {
-      "stars": 12578,
-      "forks": 847,
-      "pushed_at": "2026-12-20T02:52:07Z",
+      "stars": 8470,
+      "forks": 1470,
+      "pushed_at": "2026-12-21T14:03:24Z",
       "archived": false,
       "status": "ok"
     },
     "BloopAI/vibe-kanban": {
-      "stars": 29062,
-      "forks": 3101,
+      "stars": 29066,
+      "forks": 3100,
       "pushed_at": "2026-12-05T10:39:54Z",
       "archived": false,
       "status": "ok"
     },
     "NVIDIA/NemoClaw": {
-      "stars": 23242,
-      "forks": 3266,
-      "pushed_at": "2026-12-20T15:21:17Z",
+      "stars": 23253,
+      "forks": 3267,
+      "pushed_at": "2026-12-21T12:25:28Z",
+      "archived": false,
+      "status": "ok"
+    },
+    "LostRuins/koboldcpp": {
+      "stars": 12587,
+      "forks": 849,
+      "pushed_at": "2026-12-21T13:35:08Z",
       "archived": false,
       "status": "ok"
     },
     "NVIDIA/TensorRT-LLM": {
-      "stars": 15311,
-      "forks": 3050,
-      "pushed_at": "2026-12-20T16:09:38Z",
+      "stars": 15325,
+      "forks": 3055,
+      "pushed_at": "2026-12-21T14:14:38Z",
       "archived": false,
       "status": "ok"
     },
     "Niko1221/Strata": {
-      "stars": 66725,
-      "forks": 7448,
-      "pushed_at": "2026-12-20T15:06:02Z",
+      "stars": 67176,
+      "forks": 7520,
+      "pushed_at": "2026-12-20T23:42:34Z",
       "archived": false,
       "status": "ok"
     },
     "QwenLM/qwen-code": {
-      "stars": 31496,
-      "forks": 3671,
-      "pushed_at": "2026-12-20T16:05:01Z",
+      "stars": 31508,
+      "forks": 3674,
+      "pushed_at": "2026-12-21T14:05:14Z",
       "archived": false,
       "status": "ok"
     },
     "agent0ai/agent-zero": {
-      "stars": 20192,
-      "forks": 3931,
+      "stars": 20204,
+      "forks": 3929,
       "pushed_at": "2026-12-20T14:03:03Z",
-      "archived": false,
-      "status": "ok"
-    },
-    "agent0ai/dox": {
-      "stars": 1561,
-      "forks": 207,
-      "pushed_at": "2026-09-01T19:05:38Z",
       "archived": false,
       "status": "ok"
     },
@@ -71,44 +64,51 @@
       "archived": false,
       "status": "ok"
     },
+    "agent0ai/dox": {
+      "stars": 1561,
+      "forks": 207,
+      "pushed_at": "2026-09-01T19:05:38Z",
+      "archived": false,
+      "status": "ok"
+    },
     "agent0ai/tuxee": {
-      "stars": 554,
-      "forks": 34,
-      "pushed_at": "2026-12-20T16:17:09Z",
+      "stars": 557,
+      "forks": 35,
+      "pushed_at": "2026-12-21T13:23:00Z",
       "archived": false,
       "status": "ok"
     },
     "ai-openshell/openshell": {
-      "stars": 22600,
-      "forks": 2204,
-      "pushed_at": "2026-12-19T16:12:56Z",
-      "archived": false,
-      "status": "ok"
-    },
-    "ashhart/TensorFold": {
-      "stars": 2814,
-      "forks": 616,
-      "pushed_at": "2026-12-20T16:16:44Z",
+      "stars": 22642,
+      "forks": 2211,
+      "pushed_at": "2026-12-21T09:52:25Z",
       "archived": false,
       "status": "ok"
     },
     "basecamp/basecamp-cli": {
       "stars": 305,
       "forks": 24,
-      "pushed_at": "2026-12-19T15:13:59Z",
+      "pushed_at": "2026-12-21T12:08:32Z",
+      "archived": false,
+      "status": "ok"
+    },
+    "ashhart/TensorFold": {
+      "stars": 2826,
+      "forks": 620,
+      "pushed_at": "2026-12-21T14:08:31Z",
       "archived": false,
       "status": "ok"
     },
     "basecamp/hey-cli": {
       "stars": 436,
       "forks": 58,
-      "pushed_at": "2026-12-20T06:14:49Z",
+      "pushed_at": "2026-12-21T07:11:56Z",
       "archived": false,
       "status": "ok"
     },
     "daytonaio/daytona": {
-      "stars": 71096,
-      "forks": 5632,
+      "stars": 71092,
+      "forks": 5631,
       "pushed_at": "2026-07-24T07:12:07Z",
       "archived": true,
       "status": "ok"
@@ -116,77 +116,70 @@
     "containers/ramalama": {
       "stars": 3143,
       "forks": 393,
-      "pushed_at": "2026-12-19T00:05:13Z",
+      "pushed_at": "2026-12-21T00:05:05Z",
       "archived": false,
       "status": "ok"
     },
     "containers/podman": {
-      "stars": 33549,
-      "forks": 3513,
-      "pushed_at": "2026-12-20T15:45:22Z",
+      "stars": 33554,
+      "forks": 3515,
+      "pushed_at": "2026-12-21T11:28:14Z",
       "archived": false,
       "status": "ok"
     },
     "deepseek-ai/dsh-superagent-prototype": {
-      "stars": 25629,
-      "forks": 3270,
+      "stars": 25648,
+      "forks": 3273,
       "pushed_at": "2026-11-03T09:29:14Z",
       "archived": false,
       "status": "ok"
     },
-    "docker/cli": {
-      "stars": 6174,
-      "forks": 2257,
-      "pushed_at": "2026-12-19T21:24:42Z",
-      "archived": false,
-      "status": "ok"
-    },
     "eigent-ai/eigent": {
-      "stars": 16043,
-      "forks": 1895,
-      "pushed_at": "2026-12-20T05:39:59Z",
+      "stars": 16048,
+      "forks": 1894,
+      "pushed_at": "2026-12-21T13:43:37Z",
       "archived": false,
       "status": "ok"
     },
-    "github/copilot-cli": {
-      "stars": 11599,
-      "forks": 1984,
-      "pushed_at": "2026-12-18T16:21:25Z",
+    "docker/cli": {
+      "stars": 6176,
+      "forks": 2258,
+      "pushed_at": "2026-12-21T11:11:47Z",
       "archived": false,
       "status": "ok"
     },
     "ghostty-org/ghostty": {
-      "stars": 65329,
-      "forks": 4105,
-      "pushed_at": "2026-12-20T15:49:59Z",
+      "stars": 65358,
+      "forks": 4107,
+      "pushed_at": "2026-12-21T05:46:28Z",
       "archived": false,
       "status": "ok"
     },
+    "github/copilot-cli": {
+      "stars": 11602,
+      "forks": 1984,
+      "pushed_at": "2026-12-21T05:02:25Z",
+      "archived": false,
+      "status": "ok"
+    },
+    "huggingface/text-generation-inference": {
+      "stars": 10867,
+      "forks": 1294,
+      "pushed_at": "2026-03-21T11:34:22Z",
+      "archived": true,
+      "status": "ok"
+    },
     "google-research/harness2": {
-      "stars": 30674,
-      "forks": 3062,
+      "stars": 31547,
+      "forks": 3125,
       "pushed_at": "2026-11-02T02:17:27Z",
       "archived": false,
       "status": "ok"
     },
     "huggingface/transformers": {
-      "stars": 170048,
-      "forks": 35544,
-      "pushed_at": "2026-12-20T16:11:45Z",
-      "archived": false,
-      "status": "ok"
-    },
-    "huggingface/text-generation-inference": {
-      "stars": 10865,
-      "forks": 1295,
-      "pushed_at": "2026-03-21T11:34:22Z",
-      "archived": true,
-      "status": "ok"
-    },
-    "ikawrakow/ik_llama.cpp": {
-      "stars": 3624,
-      "forks": 579,
-      "pushed_at": "2026-12-20T16:17:56Z",
+      "stars": 170090,
+      "forks": 35554,
+      "pushed_at": "2026-12-21T13:18:15Z",
       "archived": false,
       "status": "ok"
     },
@@ -197,143 +190,136 @@
       "archived": false,
       "status": "ok"
     },
-    "jdx/mise": {
-      "stars": 37230,
-      "forks": 1578,
-      "pushed_at": "2026-12-20T15:56:36Z",
+    "ikawrakow/ik_llama.cpp": {
+      "stars": 3627,
+      "forks": 582,
+      "pushed_at": "2026-12-21T12:44:46Z",
       "archived": false,
       "status": "ok"
     },
     "janhq/jan": {
-      "stars": 46772,
-      "forks": 3364,
+      "stars": 46791,
+      "forks": 3366,
       "pushed_at": "2026-11-23T07:01:13Z",
       "archived": false,
       "status": "ok"
     },
-    "jesdga95/basalt": {
-      "stars": 8820,
-      "forks": 1465,
-      "pushed_at": "2026-12-20T16:18:46Z",
+    "jdx/mise": {
+      "stars": 37259,
+      "forks": 1580,
+      "pushed_at": "2026-12-21T14:11:06Z",
       "archived": false,
       "status": "ok"
     },
     "jesseduffield/lazygit": {
-      "stars": 84565,
-      "forks": 3261,
-      "pushed_at": "2026-12-20T15:24:19Z",
+      "stars": 84589,
+      "forks": 3265,
+      "pushed_at": "2026-12-21T14:15:03Z",
       "archived": false,
       "status": "ok"
     },
     "kortix-ai/CompanyOS": {
-      "stars": 20939,
+      "stars": 20945,
       "forks": 3490,
-      "pushed_at": "2026-12-20T15:49:38Z",
+      "pushed_at": "2026-12-21T14:09:30Z",
       "archived": false,
       "status": "ok"
     },
     "kvcache-ai/ktransformers": {
-      "stars": 19803,
-      "forks": 1629,
-      "pushed_at": "2026-12-19T08:07:52Z",
+      "stars": 19808,
+      "forks": 1630,
+      "pushed_at": "2026-12-21T12:42:25Z",
       "archived": false,
       "status": "ok"
     },
     "langchain-ai/langsmith-python": {
       "stars": 39,
-      "forks": 44,
-      "pushed_at": "2026-12-20T10:47:55Z",
+      "forks": 45,
+      "pushed_at": "2026-12-21T10:51:54Z",
       "archived": false,
       "status": "ok"
     },
     "mistralai/mistral-vibe": {
-      "stars": 5682,
+      "stars": 5693,
       "forks": 857,
       "pushed_at": "2026-12-18T17:12:53Z",
       "archived": false,
       "status": "ok"
     },
     "ml-explore/mlx-lm": {
-      "stars": 8029,
-      "forks": 1319,
+      "stars": 8039,
+      "forks": 1321,
       "pushed_at": "2026-12-17T04:38:29Z",
       "archived": false,
       "status": "ok"
     },
     "modem-dev/hunk": {
-      "stars": 10063,
-      "forks": 365,
+      "stars": 10066,
+      "forks": 366,
       "pushed_at": "2026-12-19T00:48:48Z",
       "archived": false,
       "status": "ok"
     },
     "mudler/LocalAI": {
-      "stars": 51001,
-      "forks": 4714,
-      "pushed_at": "2026-12-20T10:43:13Z",
+      "stars": 51038,
+      "forks": 4720,
+      "pushed_at": "2026-12-21T13:31:20Z",
       "archived": false,
       "status": "ok"
     },
     "neovim/neovim": {
-      "stars": 104494,
-      "forks": 7385,
-      "pushed_at": "2026-12-20T16:07:39Z",
+      "stars": 104510,
+      "forks": 7392,
+      "pushed_at": "2026-12-21T13:07:29Z",
       "archived": false,
       "status": "ok"
     },
     "nimbalyst/nimbalyst": {
-      "stars": 2212,
+      "stars": 2215,
       "forks": 368,
-      "pushed_at": "2026-12-19T20:43:54Z",
+      "pushed_at": "2026-12-21T00:06:00Z",
       "archived": false,
       "status": "ok"
     },
     "nomic-ai/gpt4all": {
-      "stars": 77337,
-      "forks": 8248,
+      "stars": 77330,
+      "forks": 8246,
       "pushed_at": "2025-05-27T20:05:19Z",
       "archived": false,
       "status": "ok"
     },
-    "ollama/ollama": {
-      "stars": 190844,
-      "forks": 19743,
-      "pushed_at": "2026-12-19T20:14:55Z",
-      "archived": false,
-      "status": "ok"
-    },
     "oobabooga/textgen": {
-      "stars": 47765,
+      "stars": 47770,
       "forks": 5988,
       "pushed_at": "2026-08-17T17:38:16Z",
       "archived": false,
       "status": "ok"
     },
     "openvinotoolkit/openvino": {
-      "stars": 13902,
-      "forks": 4005,
-      "pushed_at": "2026-12-19T19:11:40Z",
+      "stars": 13907,
+      "forks": 4003,
+      "pushed_at": "2026-12-21T13:49:43Z",
       "archived": false,
       "status": "ok"
     },
     "plastic-labs/honcho": {
-      "stars": 8570,
-      "forks": 1029,
+      "stars": 8579,
+      "forks": 1030,
       "pushed_at": "2026-12-18T21:54:50Z",
       "archived": false,
       "status": "ok"
     },
     "sgl-project/sglang": {
-      "stars": 40040,
-      "forks": 11778,
-      "pushed_at": "2026-12-20T16:13:09Z",
+      "stars": 40074,
+      "forks": 11817,
+      "pushed_at": "2026-12-21T14:01:05Z",
       "archived": false,
       "status": "ok"
     },
     "shanselman/gputaskman": {
-      "stars": 4158,
+      "stars": 4163,
       "forks": 216,
-      "pushed_at": "2026-12-20T06:34:43Z",
+      "pushed_at": "2026-12-21T06:06:20Z",
       "archived": false,
       "status": "ok"
     },
@@ -345,37 +331,37 @@
       "status": "ok"
     },
     "storytold/craft-launcher": {
-      "stars": 6188,
-      "forks": 1670,
-      "pushed_at": "2026-12-19T23:15:55Z",
+      "stars": 6202,
+      "forks": 1673,
+      "pushed_at": "2026-12-21T11:13:21Z",
       "archived": false,
       "status": "ok"
     },
     "tmux/tmux": {
-      "stars": 50994,
-      "forks": 3106,
-      "pushed_at": "2026-12-19T15:50:57Z",
+      "stars": 51009,
+      "forks": 3107,
+      "pushed_at": "2026-12-21T13:38:37Z",
       "archived": false,
       "status": "ok"
     },
     "turboderp-org/exllamav3": {
-      "stars": 2023,
-      "forks": 379,
-      "pushed_at": "2026-12-20T01:08:38Z",
+      "stars": 2028,
+      "forks": 382,
+      "pushed_at": "2026-12-20T23:32:09Z",
       "archived": false,
       "status": "ok"
     },
     "vllm-project/vllm": {
-      "stars": 99191,
-      "forks": 26511,
-      "pushed_at": "2026-12-20T14:31:57Z",
+      "stars": 99262,
+      "forks": 26558,
+      "pushed_at": "2026-12-21T14:11:02Z",
       "archived": false,
       "status": "ok"
     },
     "warpfront/hipfire": {
-      "stars": 879,
-      "forks": 120,
-      "pushed_at": "2026-12-20T15:34:48Z",
+      "stars": 881,
+      "forks": 119,
+      "pushed_at": "2026-12-21T07:02:17Z",
       "archived": false,
       "status": "ok"
     }
@@ -389,23 +375,11 @@
       "status": 200,
       "ok": true
     },
-    "https://claude.com/": {
-      "status": 200,
-      "ok": true
-    },
     "https://cursor.com/": {
       "status": 200,
       "ok": true
     },
-    "https://cursor.com/docs/bugbot": {
-      "status": 200,
-      "ok": true
-    },
-    "https://fireworks.ai/": {
-      "status": 200,
-      "ok": true
-    },
-    "https://graphite.com/docs/ai-reviews": {
+    "https://claude.com/": {
       "status": 200,
       "ok": true
     },
@@ -417,6 +391,18 @@
       "status": 200,
       "ok": true
     },
+    "https://cursor.com/docs/bugbot": {
+      "status": 200,
+      "ok": true
+    },
+    "https://graphite.com/docs/ai-reviews": {
+      "status": 200,
+      "ok": true
+    },
+    "https://fireworks.ai/": {
+      "status": 200,
+      "ok": true
+    },
     "https://openai.com/": {
       "status": 200,
       "ok": true
@@ -425,11 +411,15 @@
       "status": 200,
       "ok": true
     },
-    "https://www.coderabbit.ai/": {
+    "https://skillsync.com/": {
       "status": 200,
       "ok": true
     },
-    "https://skillsync.com/": {
+    "https://www.conductor.build/": {
+      "status": 200,
+      "ok": true
+    },
+    "https://www.coderabbit.ai/": {
       "status": 200,
       "ok": true
     },
@@ -437,7 +427,7 @@
       "status": 200,
       "ok": true
     },
-    "https://www.conductor.build/": {
+    "https://www.orgo.ai/": {
       "status": 200,
       "ok": true
     },
@@ -446,10 +436,6 @@
       "ok": true
     },
     "https://www.qodo.ai/ai-code-review-platform/": {
-      "status": 200,
-      "ok": true
-    },
-    "https://www.orgo.ai/": {
       "status": 200,
       "ok": true
     },

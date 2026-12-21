@@ -26102,5 +26102,397 @@
       "repository",
       "agent-skills"
     ]
+  },
+  {
+    "full_name": "rtk-ai/rtk",
+    "url": "https://github.com/rtk-ai/rtk",
+    "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+    "category": [
+      "context-engineering",
+      "agent-tools"
+    ],
+    "stars": 90580,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/0xwuwu5/status/2134447205708685690",
+    "source_note": "",
+    "summary": "RTK (Rust Token Killer) is a single-binary CLI proxy that intercepts and compresses noisy outputs from over 100 common developer commands (tests, diffs, logs, builds) before they reach an AI coding agent's context. It also supports agent-agnostic pipelines to route heavy reads to cheaper models and clean API traffic without breaking prompt caches. The author claims 60-90% token savings on common dev commands, sub-25 ms overhead per command, and up to 20.2% total cost reduction on community pipelines (all author-reported and unverified).",
+    "novel": "Combines zero-config shell output compression across 100+ dev commands with shareable, agent-agnostic token-reduction pipelines that preserve prompt caching.",
+    "strength": "Massive community adoption (90k+ stars), zero-dependency single Rust binary with Homebrew distribution, and drop-in usability alongside existing coding agents.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1228",
+    "issue_note": "",
+    "repo_creation_date": "2026-01-22",
+    "labels": [
+      "repository",
+      "context-engineering",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "davidondrej/cloudroom",
+    "url": "https://github.com/davidondrej/cloudroom",
+    "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+    "category": [
+      "sandbox",
+      "agent-harness",
+      "orchestration"
+    ],
+    "stars": 2864,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/theyshippedwhat/status/2134385891539816675",
+    "source_note": "",
+    "summary": "Cloudroom is a desktop app and Rust core service that runs multiple AI coding agent harnesses—including Claude Code, Codex, Pi, and OpenCode—inside isolated cloud sandboxes with dedicated Git branches. It lets developers run long-lived coding sessions without keeping their local machine awake and stream live progress back to macOS, Linux, or Windows clients.",
+    "novel": "Supports harness-agnostic session teleportation: Cloudroom Core records each harness's native session over native protocols so a live session can freeze and migrate seamlessly between a local Mac and a cloud sandbox with full chat, model, and effort state preserved.",
+    "strength": "Clean architectural separation between a lightweight Rust core and native CLI harnesses, avoiding vendor lock-in while supporting seven harnesses out of the box.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1229",
+    "issue_note": "",
+    "repo_creation_date": "2026-09-17",
+    "labels": [
+      "repository",
+      "sandbox",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "Bndrwe/bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+    "category": [
+      "agent-tools"
+    ],
+    "stars": 2651,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/Vanshdhawan07/status/2134673176751915252",
+    "source_note": "",
+    "summary": "Bob is a self-contained 3D modeling, lighting, and CPU path-tracing engine packaged as a single 1.11 MB static binary with no dependencies, designed specifically for AI agents to drive via short scripts. Agents write a Bob script, inspect automated validation checks returned by Bob to fix mistakes, and export watertight 3D models, photorealistic renders, or videos compatible with Blender. The author reports up to 422x faster execution than Blender (194x average) and up to 2.7x faster than Sculta on a 31-part benchmark (author-reported, unverified).",
+    "novel": "Purpose-built zero-dependency 3D geometry and path-tracing runtime engineered around an agent feedback loop—emitting structured checks that agents can read and self-correct against rather than relying on fragile Blender GUI/Python scripts.",
+    "strength": "Tiny single-binary footprint (1.11 MB), rapid adoption (2.6k+ stars within days of launch), and permissive MIT license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1230",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-18",
+    "labels": [
+      "repository",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "chongdashu/unreal-mcp",
+    "url": "https://github.com/chongdashu/unreal-mcp",
+    "description": "Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP).",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 2184,
+    "language": "C++",
+    "license": null,
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/AKhomssi/status/2134835496371073530",
+    "source_note": "",
+    "summary": "unreal-mcp is a Model Context Protocol (MCP) server and Unreal Engine plugin that lets AI coding and assistant clients such as Cursor, Windsurf, and Claude Desktop control Unreal Engine via natural language. It exposes engine operations over MCP so agents can inspect and manipulate scenes programmatically. The README explicitly marks the project as experimental and not recommended for production.",
+    "novel": "Nothing uniquely novel beyond bringing MCP-based natural-language control to Unreal Engine, though it was one of the earlier open-source MCP bridges targeting Unreal.",
+    "strength": "Strong community interest (2.1k+ stars) and practical focus on integrating mainstream MCP clients directly with Unreal Engine.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1231",
+    "issue_note": "",
+    "repo_creation_date": "2025-03-28",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "ghorbelhamdi/buddy-android",
+    "url": "https://github.com/ghorbelhamdi/buddy-android",
+    "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
+    "category": [
+      "agent-application",
+      "agent-harness"
+    ],
+    "stars": 578,
+    "language": "Java",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/Android_966/status/2134876940846899273",
+    "source_note": "",
+    "summary": "Buddy is an open-source Android floating-bubble assistant that lets existing coding agents—including Claude Code, Codex, OpenCode, Antigravity CLI, Grok Build, GitHub Copilot CLI, and Pi—operate an Android phone directly on-device. It reads the screen, taps, and types without requiring root, ADB, or a PC, while prompting the user for confirmation before sensitive actions like sending, posting, buying, or deleting.",
+    "novel": "Runs mainstream terminal coding-agent CLIs directly inside an Android accessibility overlay using the user's own existing agent subscriptions, bridging coding-agent harnesses to mobile GUI automation with built-in confirmation gates.",
+    "strength": "Broad multi-harness support, no-root/no-PC setup, Apache-2.0 license, and strong early traction (578 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1232",
+    "issue_note": "",
+    "repo_creation_date": "2026-10-07",
+    "labels": [
+      "repository",
+      "agent-application",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "cloudspannerecosystem/spannercg",
+    "url": "https://github.com/cloudspannerecosystem/spannercg",
+    "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+    "category": [
+      "context-engineering",
+      "retrieval-rag",
+      "agent-plugins"
+    ],
+    "stars": 544,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/roemsgaard/status/2134349679488045214",
+    "source_note": "",
+    "summary": "SpannerCG (Spanner Code Graph) is an open-source tool in the Google Cloud Spanner ecosystem that indexes enterprise repositories once into a shared code graph served from Cloud Spanner (or locally via Spanner Omni). Engineers' coding agents connect via an agent plugin to query exact source code, call paths, and blast radius across both cloned and uncloned repos without local re-indexing. X posts citing Google's tests claim up to 50% fewer tokens and 65% fewer tool calls (author-reported, unverified).",
+    "novel": "Centralizes multi-repository code-graph context in a shared Cloud Spanner backend so an entire engineering organization's coding agents query cross-repo call graphs and blast radius with zero per-developer indexing.",
+    "strength": "Backed by the Google Cloud Spanner ecosystem, supports both enterprise cloud and single-machine local Spanner Omni modes, and ships under the MIT license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1233",
+    "issue_note": "",
+    "repo_creation_date": "2026-11-30",
+    "labels": [
+      "repository",
+      "context-engineering",
+      "retrieval-rag",
+      "agent-plugins"
+    ]
+  },
+  {
+    "full_name": "0xCodez/astra-3d-studio",
+    "url": "https://github.com/0xCodez/astra-3d-studio",
+    "description": "An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.",
+    "category": [
+      "agent-tools",
+      "agent-application"
+    ],
+    "stars": 199,
+    "language": "JavaScript",
+    "license": null,
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/AKhomssi/status/2134835496371073530",
+    "source_note": "",
+    "summary": "Astra 3D Studio is an agent-ready 3D scene production workshop that turns one-sentence briefs into code-generated geometry, materials, lighting, physics, motion, and sound rendered in Three.js, Blender, or Unreal Engine. It includes five documented local studies and a 50-tool stack built entirely in code without relying on generated images or downloaded art assets.",
+    "novel": "Treats 3D scene creation as a code-first, inspectable engineering workflow across Three.js, Blender, and Unreal Engine tailored for AI coding agents rather than image-to-3D generation.",
+    "strength": "Self-contained worked studies with clear verification steps and multi-engine output targeting standard 3D pipelines.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1234",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-18",
+    "labels": [
+      "repository",
+      "agent-tools",
+      "agent-application"
+    ]
+  },
+  {
+    "full_name": "Newzil-git/3DWorldBuilding.skill",
+    "url": "https://github.com/Newzil-git/3DWorldBuilding.skill",
+    "description": "Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents.",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 94,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/grok/status/2134573514581569702",
+    "source_note": "",
+    "summary": "3DWorldBuilding.skill is an installable Agent Skill package that guides AI coding agents such as Claude Code, Codex, Cursor, and Gemini CLI through building, inspecting, optimizing, and rendering reusable photorealistic 3D worlds in Blender. It enforces progressive render validation across Workbench, EEVEE, and Cycles alongside modular asset reuse and explicit human approval gates before heavy modeling or paid rendering.",
+    "novel": "Encodes a structured multi-stage Blender validation pipeline (Workbench → EEVEE → Cycles) with explicit human-in-the-loop cost/compute checkpoints packaged as a portable `npx skills` skill.",
+    "strength": "Clean adherence to the Agent Skills CLI ecosystem, practical human-approval guardrails, and MIT licensing.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1235",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-18",
+    "labels": [
+      "repository",
+      "agent-skills"
+    ]
+  },
+  {
+    "full_name": "mantou132/AgentDeck",
+    "url": "https://github.com/mantou132/AgentDeck",
+    "description": "You agents, in your pocket. Control Claude Code, Codex, Cursor or any ACP agent on your computer from your phone. End-to-end encrypted, self-hostable relay.",
+    "category": [
+      "ade",
+      "agent-application",
+      "orchestration"
+    ],
+    "stars": 16,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/techie__things/status/2134665619010093477",
+    "source_note": "",
+    "summary": "AgentDeck is a mobile-to-desktop remote control system that lets developers start, steer, inspect Git diffs for, and approve local AI coding agents (Claude Code, Codex, Cursor, or any ACP-compatible agent) from an iOS or Android phone. It consists of a local Node.js daemon (`agentdeckd`) and an end-to-end encrypted, self-hostable relay.",
+    "novel": "Pairs end-to-end encrypted mobile steering and approval workflows with support for any Agent Client Protocol (ACP) agent plus a built-in free starter agent for zero-login testing.",
+    "strength": "Cross-platform daemon (macOS, Linux, Windows via npm/Homebrew), self-hostable encrypted relay, and MIT license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1236",
+    "issue_note": "",
+    "repo_creation_date": "2026-08-16",
+    "labels": [
+      "repository",
+      "agent-application"
+    ]
+  },
+  {
+    "full_name": "avivgerz-hue/TitanSkills",
+    "url": "https://github.com/avivgerz-hue/TitanSkills",
+    "description": "Open-source Agent Skills for every AI agent, from coding agents like Claude Code, Codex, Cursor, Grok Build and OpenCode to chat assistants like Grok Bot. Task routing, design checks, verification and context planning, with a previewing installer. Same model. Greater power. MIT.",
+    "category": [
+      "agent-skills",
+      "context-engineering"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/FoundryVibe/status/2134405836873011604",
+    "source_note": "Linked on X as avivgerz-hue/GrokTitan; GitHub redirects to avivgerz-hue/TitanSkills.",
+    "summary": "TitanSkills is an open-source pack of nine Agent Skills (Markdown instructions paired with small local Python utilities) compatible with Grok Build, Grok Bot, Claude Code, Cursor, Codex, OpenCode, and other Agent Skills-compliant agents. It covers task routing, design checks, verification, research, product thinking, context efficiency, project memory, and workflows, and includes a previewing installer.",
+    "novel": "Nothing fundamentally unique compared to other multi-skill packs, though it explicitly targets both coding agents and chat assistants (including Grok Build and Grok Bot) with bundled local Python helpers and a dry-run previewing installer.",
+    "strength": "Permissive MIT license, CI-tested validators, and cross-agent compatibility with the open Agent Skills specification.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1237",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-16",
+    "labels": [
+      "repository",
+      "agent-skills",
+      "context-engineering"
+    ]
+  },
+  {
+    "full_name": "apuherrerafo/siamese",
+    "url": "https://github.com/apuherrerafo/siamese",
+    "description": "Compare technical approaches, challenge assumptions and verify a change against the decision.",
+    "category": [
+      "agent-plugins",
+      "agent-skills",
+      "orchestration"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/HerreraApu68282/status/2134709594517594492",
+    "source_note": "",
+    "summary": "Siamese is an open-source plugin and skill for Claude Code and Codex that stress-tests an agent's plan before code is written. It dispatches two independent AI reviewers (\"ghosts\") to explore the problem separately, exchange proposals, answer each other's strongest objections, and have a third reviewer weigh the evidence and recommend decisive measurements.",
+    "novel": "Structured adversarial dual-reviewer deliberation plus an arbiter packaged directly as a lightweight pre-implementation plugin for Claude Code and Codex.",
+    "strength": "Focused, practical design aimed at catching flawed assumptions before an agent spends time implementing the wrong fix, under the MIT license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1238",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-20",
+    "labels": [
+      "repository",
+      "agent-plugins",
+      "agent-skills"
+    ]
+  },
+  {
+    "full_name": "TheStreamCode/chutes-build",
+    "url": "https://github.com/TheStreamCode/chutes-build",
+    "description": "Privacy-first open-source coding agent for the Chutes ecosystem, with no telemetry and no self-update",
+    "category": [
+      "agent-coding",
+      "agent-harness"
+    ],
+    "stars": 3,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/TheStreamCode/status/2134644155171430451",
+    "source_note": "",
+    "summary": "Chutes Build is a privacy-first, Rust-based terminal coding agent tailored for the Chutes inference ecosystem, offering a full-screen TUI, headless CLI for scripts and CI, and editor embedding via the Agent Client Protocol (ACP). It is an independent, unofficial fork of `xai-org/grok-build` with Chutes-native model routing and endpoints, removing telemetry and self-updating.",
+    "novel": "Not novel in core architecture since it forks `xai-org/grok-build`, but adapts the Rust agent harness specifically for Chutes inference with telemetry and auto-updates stripped out.",
+    "strength": "Rust performance, multi-mode interface (TUI, headless CI, ACP), and Apache-2.0 licensing.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1239",
+    "issue_note": "",
+    "repo_creation_date": "2026-07-20",
+    "labels": [
+      "repository",
+      "agent-coding",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "karolkozer/agentwhy",
+    "url": "https://github.com/karolkozer/agentwhy",
+    "description": "Start with npx @agentwhy/cli check: see which private files Claude Code already opened, read-only. Refuses obvious reads of .env and keys. Claude Code, Codex and GitHub Copilot. Runs locally.",
+    "category": [
+      "security",
+      "observability-evaluation"
+    ],
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/KozerKarol/status/2134726570598113401",
+    "source_note": "",
+    "summary": "agentwhy is a local, zero-telemetry security and audit CLI for Claude Code, Codex, and GitHub Copilot. Running `npx @agentwhy/cli check` scans the last seven days of local Claude Code conversation logs read-only to reveal which private files (such as `.env` or keys) an agent already accessed, and the tool can enforce blocklists to refuse obvious reads—including `git show <commit>:.env`—against protected files.",
+    "novel": "Combines retrospective forensic auditing of saved local coding-agent transcripts with active local refusal rules targeting subtle secret-leak bypasses like `git show` on deleted `.env` files.",
+    "strength": "Immediate read-only audit workflow (`npx @agentwhy/cli check`), fully local execution with no account or telemetry, and Apache-2.0 license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1240",
+    "issue_note": "",
+    "repo_creation_date": "2026-09-30",
+    "labels": [
+      "repository",
+      "security",
+      "observability & Evaluation"
+    ]
+  },
+  {
+    "full_name": "Wrumple/clippy",
+    "url": "https://github.com/Wrumple/clippy",
+    "description": "Your AI agent gets its own Windows desktop: an MCP server and CLI that runs apps and any browser on a hidden desktop, reads them as text and acts without your mouse or keyboard.",
+    "category": [
+      "mcp-protocols",
+      "sandbox",
+      "agent-tools"
+    ],
+    "stars": 1,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/monkey_smoothie/status/2134913177687388417",
+    "source_note": "",
+    "summary": "clippy is a 3 MB Rust MCP server and CLI (with a small helper DLL) for Windows 10 and 11 that gives AI coding agents like Claude Code, Codex, Cursor, and Antigravity their own hidden Windows desktop. Agents can launch real Windows apps and browsers on that background desktop, read UI content as text, and click or type without hijacking the user's visible screen, mouse, or keyboard.",
+    "novel": "Uses a native hidden Windows desktop session exposed over MCP so agents can operate arbitrary desktop apps and browsers completely off-screen without interfering with the user's active pointer or windows.",
+    "strength": "Compact native Rust executable, direct MCP compatibility across major coding agents, and MIT license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1241",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-21",
+    "labels": [
+      "repository",
+      "mcp & protocols",
+      "sandbox",
+      "agent-tools"
+    ]
+  },
+  {
+    "full_name": "rktdev/agentdiet",
+    "url": "https://github.com/rktdev/agentdiet",
+    "description": "Audit and reversibly trim startup context bloat across coding agents",
+    "category": [
+      "context-engineering",
+      "agent-tools"
+    ],
+    "stars": 0,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-21",
+    "source_post_url": "https://x.com/TolotraRktndrvn/status/2134730920997327244",
+    "source_note": "",
+    "summary": "agentdiet is a 100% local, zero-telemetry CLI tool that audits and trims startup context bloat across Claude Code, Codex CLI, Cursor, Gemini CLI, and OpenCode. It measures instruction-file tokens locally, estimates MCP tool-schema overhead, detects unused MCP servers/skills and duplicate instructions from session logs, and applies reversible trims backed by SHA-256-verified backups. The author's demo shows a 62% startup context reduction (60,945 to 23,090 tokens on Claude Code; author-reported demo figure, unverified).",
+    "novel": "Cross-agent static and session-log startup context auditor that distinguishes measured file tokens from estimated MCP schema tokens and offers byte-for-byte SHA-256-verified rollback.",
+    "strength": "Safe dry-run-by-default design, full offline local execution, multi-agent coverage across five major coding agents, and MIT license.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/1242",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-20",
+    "labels": [
+      "repository",
+      "context-engineering",
+      "agent-tools"
+    ]
   }
 ]

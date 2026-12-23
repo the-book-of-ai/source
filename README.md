@@ -40,8 +40,9 @@
 
 ## :construction: *This book is currently under heavy construction.* :construction:
 
-Still a pupa. One day, it will go through metamorphosis and become something spectacular!
-The framework is there, but the content is still being written. The book is a work in progress, and many chapters are still in the early stages of development. Some chapters are just outlines, while others are rough drafts or under review. The goal is to provide a comprehensive resource for understanding and navigating the rapidly evolving landscape of AI and agentic engineering.
+> [!CAUTION]
+> Still a pupa. One day, it will go through metamorphosis and become something spectacular!
+> The framework is there, but the content is still being written. The book is a work in progress, and many chapters are still in the early stages of development. Some chapters are just outlines, while others are rough drafts or under review. The goal is to provide a comprehensive resource for understanding and navigating the rapidly evolving landscape of AI and agentic engineering.
 
 ### :fountain_pen: _Laying the foundation._ :fountain_pen:
 
@@ -51,7 +52,8 @@ The framework is there, but the content is still being written. The book is a wo
 
 #### Notes
 
-*Currently PDF & EPUB are disabled as render output to keep updates fast.*
+> [!WARNING]
+> *Currently PDF & EPUB are disabled as render output to keep updates fast.*
 
 ---
 
@@ -59,30 +61,28 @@ The framework is there, but the content is still being written. The book is a wo
 
 ### Current Focus
 
-- [ ] Glossary with Grokipedia.
-- Still working on the structure of the book. It feels close to having a solid foundation.
-  - use of includes
-  - use of callouts
-  - use of mermaid diagrams
-- [X] Working on agent workflow for YouTube transcripts that will also feed the search function in [Youtube Feed Dashboard](https://the-book-of-ai.github.io/youtube-feed-dashboard-ai/).
+> [!NOTE]
+> Taking a step back and thinking about the bigger picture for the book.
+
+- [ ] Cleaning up GitHub repo's index for agentic ai.
 
 ### Status chart
 
-| Chapters                          | Title                    | Status   | State           |
-|-----------------------------------|--------------------------|----------|-----------------|
-| Index                             | Main page                | revising | :red_circle:    |
-| Chapter 1                         | Introduction             | notes    | :red_circle:    |
-| Chapter 2                         | Models                   | draft    | :red_circle:    |
-| Chapter 3                         | Running local models     | draft    | :red_circle:    |
-| Chapter 4                         | Agents and Harnesses     | draft    | :red_circle:    |
-| Chapter 5                         | Building a working stack | notes    | :red_circle:    |
-| Chapter 7                         | Resources                | review   | :red_circle:    |
-| Appendix-Glossary                 | Glossary                 | revising | :yellow_circle: |
-| Appendix-AI-Tools                 | AI-Tools                 | draft    | :yellow_circle: |
-| Appendix-Prompt Engineering Notes | Prompt Engineering Notes | final    | :red_circle:    |
-| Appendix-Digest Catalog           | Digest Catalog           | draft    | :red_circle:    |
-| Appendix-Bibliography             | Bibliography             | draft    | :yellow_circle: |
-| Appendix-ai-sources-directory     | AI Sources Directory     | draft    | :green_circle:  |
+| Chapters                          | Title                    | Status   | State          |
+|-----------------------------------|--------------------------|----------|----------------|
+| Index                             | Main page                | revising | :red_circle:   |
+| Chapter 1                         | Introduction             | notes    | :red_circle:   |
+| Chapter 2                         | Models                   | draft    | :red_circle:   |
+| Chapter 3                         | Running local models     | draft    | :red_circle:   |
+| Chapter 4                         | Agents and Harnesses     | draft    | :red_circle:   |
+| Chapter 5                         | Building a working stack | notes    | :red_circle:   |
+| Chapter 7                         | Resources                | review   | :red_circle:   |
+| Appendix-Glossary                 | Glossary                 | revising | :red_circle:   |
+| Appendix-AI-Tools                 | AI-Tools                 | draft    | :red_circle:   |
+| Appendix-Prompt Engineering Notes | Prompt Engineering Notes | final    | :red_circle:   |
+| Appendix-Digest Catalog           | Digest Catalog           | draft    | :red_circle:   |
+| Appendix-Bibliography             | Bibliography             | draft    | :red_circle:   |
+| Appendix-ai-sources-directory     | AI Sources Directory     | draft    | :green_circle: |
 
 #### Status key
 

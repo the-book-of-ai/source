@@ -1,6 +1,6 @@
 # Top 10 GitHub Repositories by Stars {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 5681f30eef4d5d43ada42675d3d409ad5b233b70614be3af2d405f088d5de6b3 -->
+<!-- GitHub repository index SHA-256: d0dc3e40efe28d97d4fb752cabacaf6812898aa5f1befde0e971abffdbeedd00 -->
 
 This ranking uses star counts from the weekly [GitHub metadata](../sources/github/agentic-repos-github.json) refresh, last checked on 2026-12-20. Repositories added to the [agentic repositories index](../sources/github/agentic-repos-index.json) since then use the count recorded when they were added. Repositories GitHub can no longer find are left out.
 

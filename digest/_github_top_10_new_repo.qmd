@@ -1,11 +1,107 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: 5681f30eef4d5d43ada42675d3d409ad5b233b70614be3af2d405f088d5de6b3 -->
+<!-- GitHub repository index SHA-256: d0dc3e40efe28d97d4fb752cabacaf6812898aa5f1befde0e971abffdbeedd00 -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date; they come from the weekly [GitHub metadata](../sources/github/agentic-repos-github.json) refresh, last checked on 2026-12-20, or from when the repository was added if it was added since.
 
 ::: {.callout-note collapse="true"}
-## 1. [Candaroglu-Ahmet-Yavuz/Savant-Harness](https://github.com/Candaroglu-Ahmet-Yavuz/Savant-Harness)
+## 1. [Wrumple/clippy](https://github.com/Wrumple/clippy)
+
+**Description:** Your AI agent gets its own Windows desktop: an MCP server and CLI that runs apps and any browser on a hidden desktop, reads them as text and acts without your mouse or keyboard.
+
+- **Stars:** 1
+- **Language:** Rust
+- **License:** MIT
+- **Repository created:** 2026-12-21
+- **Date found:** 2026-12-21
+- **Source post:** https://x.com/monkey_smoothie/status/2134913177687388417
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1241
+- **Issue note:** 
+- **Labels:** repository, mcp & protocols, sandbox, agent-tools
+- **category:** mcp-protocols, sandbox, agent-tools
+
+**Summary:** clippy is a 3 MB Rust MCP server and CLI (with a small helper DLL) for Windows 10 and 11 that gives AI coding agents like Claude Code, Codex, Cursor, and Antigravity their own hidden Windows desktop. Agents can launch real Windows apps and browsers on that background desktop, read UI content as text, and click or type without hijacking the user's visible screen, mouse, or keyboard.
+
+**Novel:** Uses a native hidden Windows desktop session exposed over MCP so agents can operate arbitrary desktop apps and browsers completely off-screen without interfering with the user's active pointer or windows.
+
+**Strength:** Compact native Rust executable, direct MCP compatibility across major coding agents, and MIT license.
+:::
+
+::: {.callout-note collapse="true"}
+## 2. [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb)
+
+**Description:** ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.
+
+- **Stars:** 101
+- **Language:** Rust
+- **License:** Apache-2.0
+- **Repository created:** 2026-12-20
+- **Date found:** 2026-12-22
+- **Source post:** https://x.com/JarvissRadar/status/2135367494374240424
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1260
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-tools, mcp-protocols
+
+**Summary:** box-adb is a Rust rewrite of Android's ADB with warm sessions, structured UI trees and 30 MCP tools so agents can drive Android devices. The authors claim up to 823x speedups in a best case they themselves call unfair (unverified).
+
+**Novel:** Re-implements ADB itself for agent use with persistent sessions and structured UI dumps instead of wrapping the stock adb binary.
+
+**Strength:** Performance focus, cross-platform builds and a sizable test suite.
+:::
+
+::: {.callout-note collapse="true"}
+## 3. [apuherrerafo/siamese](https://github.com/apuherrerafo/siamese)
+
+**Description:** Compare technical approaches, challenge assumptions and verify a change against the decision.
+
+- **Stars:** 4
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-20
+- **Date found:** 2026-12-21
+- **Source post:** https://x.com/HerreraApu68282/status/2134709594517594492
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1238
+- **Issue note:** 
+- **Labels:** repository, agent-plugins, agent-skills
+- **category:** agent-plugins, agent-skills, orchestration
+
+**Summary:** Siamese is an open-source plugin and skill for Claude Code and Codex that stress-tests an agent's plan before code is written. It dispatches two independent AI reviewers ("ghosts") to explore the problem separately, exchange proposals, answer each other's strongest objections, and have a third reviewer weigh the evidence and recommend decisive measurements.
+
+**Novel:** Structured adversarial dual-reviewer deliberation plus an arbiter packaged directly as a lightweight pre-implementation plugin for Claude Code and Codex.
+
+**Strength:** Focused, practical design aimed at catching flawed assumptions before an agent spends time implementing the wrong fix, under the MIT license.
+:::
+
+::: {.callout-note collapse="true"}
+## 4. [rktdev/agentdiet](https://github.com/rktdev/agentdiet)
+
+**Description:** Audit and reversibly trim startup context bloat across coding agents
+
+- **Stars:** 0
+- **Language:** TypeScript
+- **License:** MIT
+- **Repository created:** 2026-12-20
+- **Date found:** 2026-12-21
+- **Source post:** https://x.com/TolotraRktndrvn/status/2134730920997327244
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1242
+- **Issue note:** 
+- **Labels:** repository, context-engineering, agent-tools
+- **category:** context-engineering, agent-tools
+
+**Summary:** agentdiet is a 100% local, zero-telemetry CLI tool that audits and trims startup context bloat across Claude Code, Codex CLI, Cursor, Gemini CLI, and OpenCode. It measures instruction-file tokens locally, estimates MCP tool-schema overhead, detects unused MCP servers/skills and duplicate instructions from session logs, and applies reversible trims backed by SHA-256-verified backups. The author's demo shows a 62% startup context reduction (60,945 to 23,090 tokens on Claude Code; author-reported demo figure, unverified).
+
+**Novel:** Cross-agent static and session-log startup context auditor that distinguishes measured file tokens from estimated MCP schema tokens and offers byte-for-byte SHA-256-verified rollback.
+
+**Strength:** Safe dry-run-by-default design, full offline local execution, multi-agent coverage across five major coding agents, and MIT license.
+:::
+
+::: {.callout-note collapse="true"}
+## 5. [Candaroglu-Ahmet-Yavuz/Savant-Harness](https://github.com/Candaroglu-Ahmet-Yavuz/Savant-Harness)
 
 **Description:** Long-context desktop and CLI workspace for orchestrating profiles on SubQ Savant 1.4.
 
@@ -32,7 +128,79 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 2. [anthropics/rattle](https://github.com/anthropics/rattle)
+## 6. [Bndrwe/bob](https://github.com/Bndrwe/bob)
+
+**Description:** 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.
+
+- **Stars:** 2,651
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-18
+- **Date found:** 2026-12-21
+- **Source post:** https://x.com/Vanshdhawan07/status/2134673176751915252
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1230
+- **Issue note:** 
+- **Labels:** repository, agent-tools
+- **category:** agent-tools
+
+**Summary:** Bob is a self-contained 3D modeling, lighting, and CPU path-tracing engine packaged as a single 1.11 MB static binary with no dependencies, designed specifically for AI agents to drive via short scripts. Agents write a Bob script, inspect automated validation checks returned by Bob to fix mistakes, and export watertight 3D models, photorealistic renders, or videos compatible with Blender. The author reports up to 422x faster execution than Blender (194x average) and up to 2.7x faster than Sculta on a 31-part benchmark (author-reported, unverified).
+
+**Novel:** Purpose-built zero-dependency 3D geometry and path-tracing runtime engineered around an agent feedback loop—emitting structured checks that agents can read and self-correct against rather than relying on fragile Blender GUI/Python scripts.
+
+**Strength:** Tiny single-binary footprint (1.11 MB), rapid adoption (2.6k+ stars within days of launch), and permissive MIT license.
+:::
+
+::: {.callout-note collapse="true"}
+## 7. [0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio)
+
+**Description:** An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.
+
+- **Stars:** 199
+- **Language:** JavaScript
+- **License:** Not provided
+- **Repository created:** 2026-12-18
+- **Date found:** 2026-12-21
+- **Source post:** https://x.com/AKhomssi/status/2134835496371073530
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1234
+- **Issue note:** 
+- **Labels:** repository, agent-tools, agent-application
+- **category:** agent-tools, agent-application
+
+**Summary:** Astra 3D Studio is an agent-ready 3D scene production workshop that turns one-sentence briefs into code-generated geometry, materials, lighting, physics, motion, and sound rendered in Three.js, Blender, or Unreal Engine. It includes five documented local studies and a 50-tool stack built entirely in code without relying on generated images or downloaded art assets.
+
+**Novel:** Treats 3D scene creation as a code-first, inspectable engineering workflow across Three.js, Blender, and Unreal Engine tailored for AI coding agents rather than image-to-3D generation.
+
+**Strength:** Self-contained worked studies with clear verification steps and multi-engine output targeting standard 3D pipelines.
+:::
+
+::: {.callout-note collapse="true"}
+## 8. [Newzil-git/3DWorldBuilding.skill](https://github.com/Newzil-git/3DWorldBuilding.skill)
+
+**Description:** Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents.
+
+- **Stars:** 94
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-18
+- **Date found:** 2026-12-21
+- **Source post:** https://x.com/grok/status/2134573514581569702
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1235
+- **Issue note:** 
+- **Labels:** repository, agent-skills
+- **category:** agent-skills
+
+**Summary:** 3DWorldBuilding.skill is an installable Agent Skill package that guides AI coding agents such as Claude Code, Codex, Cursor, and Gemini CLI through building, inspecting, optimizing, and rendering reusable photorealistic 3D worlds in Blender. It enforces progressive render validation across Workbench, EEVEE, and Cycles alongside modular asset reuse and explicit human approval gates before heavy modeling or paid rendering.
+
+**Novel:** Encodes a structured multi-stage Blender validation pipeline (Workbench → EEVEE → Cycles) with explicit human-in-the-loop cost/compute checkpoints packaged as a portable `npx skills` skill.
+
+**Strength:** Clean adherence to the Agent Skills CLI ecosystem, practical human-approval guardrails, and MIT licensing.
+:::
+
+::: {.callout-note collapse="true"}
+## 9. [anthropics/rattle](https://github.com/anthropics/rattle)
 
 **Description:** Not provided
 
@@ -59,223 +227,25 @@ These repositories are ranked by creation date in the [agentic repositories inde
 :::
 
 ::: {.callout-note collapse="true"}
-## 3. [openspans/openspans](https://github.com/openspans/openspans)
+## 10. [web-casa/divemakeup](https://github.com/web-casa/divemakeup)
 
-**Description:** Open-source router for AI agent traces. Send OpenTelemetry spans once; OpenSpans delivers each to Langfuse, Braintrust, Datadog, LangSmith and 36 more, redacted, sampled and reshaped per destination
+**Description:** Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
 
-- **Stars:** 7
-- **Language:** Rust
+- **Stars:** 1,134
+- **Language:** Go
 - **License:** Apache-2.0
 - **Repository created:** 2026-12-17
-- **Date found:** 2026-12-18
-- **Source post:** https://x.com/l361oy/status/2133886915376001290
+- **Date found:** 2026-12-20
+- **Source post:** https://x.com/jacuzzi___/status/2134608280332709911
 - **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1148
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1211
 - **Issue note:** 
-- **Labels:** repository, observability & Evaluation, security
-- **Forks:** 0
-- **Last push:** 2026-12-19
-- **Topics:** agent-observability, ai-agents, arize-phoenix, braintrust, langfuse, langsmith, llm-observability, llmops, opentelemetry, otlp, pii-redaction
-- **Homepage:** https://openspans.com
-- **category:** observability-evaluation, security
-
-**Summary:** OpenSpans is an open-source Rust router for AI agent OpenTelemetry traces that lets teams emit traces once and route them selectively to multiple destinations (such as full archives to S3 and sampled sessions to Braintrust or Langfuse). It supports PII redaction—hashing emails and API keys or stripping prompts—before traces leave your infrastructure.
-
-**Novel:** Acting as a privacy-preserving OpenTelemetry trace router built specifically for AI agent telemetry with per-destination sampling and pre-vendor PII/prompt redaction.
-
-**Strength:** Apache-2.0 license, fast native Rust implementation, vendor-neutral OTel foundation, and strong data-ownership controls.
-:::
-
-::: {.callout-note collapse="true"}
-## 4. [hoeeem/become-agent-engineer-in-30-days](https://github.com/hoeeem/become-agent-engineer-in-30-days)
-
-**Description:** Not provided
-
-- **Stars:** 4
-- **Language:** Python
-- **License:** Not provided
-- **Repository created:** 2026-12-17
-- **Date found:** 2026-12-19
-- **Source post:** https://x.com/hooeem/status/2133715753257799922
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1179
-- **Issue note:** 
-- **Labels:** repository, learning-resource, agent-evaluation
-- **Forks:** 3
-- **Last push:** 2026-12-17
-- **category:** learning-resource, agent-evaluation
-
-**Summary:** A self-contained 30-day hands-on curriculum repository that guides learners through building three working Python AI agents, each equipped with deterministic code guardrails ('hard locks') and a pass/fail evaluation suite. The repository bundles the syllabus, synthetic datasets, diagnostics, grading rubric, and one-command eval runner.
-
-**Novel:** Turns the repository itself into a self-grading course where every agent lesson pairs code-enforced safety locks with runnable pass/fail eval suites on synthetic data.
-
-**Strength:** Practical, eval-first pedagogical design with zero external dataset dependencies and GitHub Actions verification.
-:::
-
-::: {.callout-note collapse="true"}
-## 5. [OpenArchiveProtocol/spec](https://github.com/OpenArchiveProtocol/spec)
-
-**Description:** Open Archive Protocol working drafts, distribution profiles, JSON schemas and conformance vectors.
-
-- **Stars:** 1
-- **Language:** Python
-- **License:** CC0-1.0 OR LicenseRef-OWFa-1.0
-- **Repository created:** 2026-12-17
-- **Date found:** 2026-12-19
-- **Source post:** Not provided
-- **Source note:** 
-- **Issue:** Not provided
-- **Issue note:** 
-- **Labels:** repository
-- **Stars when found:** 0
-- **Forks:** 0
-- **Last push:** 2026-12-18
-- **Topics:** bittorrent, content-addressing, digital-preservation, nostr, open-archive-protocol, protocol, specification
-- **category:** mcp-protocols, model
-
-**Summary:** Open Archive Protocol (OAP) is a domain-neutral specification for decentralized publication, discovery and preservation of archived content. Its core defines signed JSON/CBOR records with deterministic content IDs, canonical serialization (RFC 8785 JCS, RFC 8949 deterministic CBOR), hybrid post-quantum signatures, lifecycle events and portable checkpoints — with no assumption about what the content is. Digital libraries (oap.library) and AI models (oap.ai-models: weights, quantizations, LoRA adapters, datasets, provenance) are peer domain profiles, and discovery transport (Nostr kinds 3420/33420, HTTP NDJSON delta-sync), byte distribution (canonical hybrid v1+v2 BitTorrent packing, IPFS CARv1, HTTPS mirrors, Blossom) and durable anchoring (Bitcoin OP_RETURN with a UTXO baton) are strictly orthogonal and independently replaceable. The repo holds the v0.5 frozen baseline plus v0.6-draft.4 working drafts, JSON schemas, positive and negative conformance vectors, and offline verifiers in both Python and Node.js. Its stated goal is cold recovery: reconstruct a catalog from a Bitcoin anchor plus surviving mirrors after the original website, database and Nostr relays are gone.
-
-**Novel:** Unlike single-transport publishing schemes, OAP separates content domain, discovery, distribution and anchoring into independently versioned profiles under three guardrails (extend never redefine, explicit profile declaration, graceful ignore), so a university library can deploy it with plain HTTP and no P2P or blockchain while an AI model index adds Nostr, BitTorrent and Bitcoin anchoring over the same signed records. The mechanical cold-recovery rules and the three-tier versioning model (wire record vs profile interface vs implementation, so transport upgrades never force re-signing) are unusually explicit for a preservation protocol. Relevant context: it is the specification layer beneath the NostrFace/OpenFace model-distribution ecosystem already in this index.
-
-**Strength:** Detailed, implementation-oriented drafts with conformance vectors and dual-language offline verifiers, a clear threat model, and honest pre-1.0 gates: it explicitly requires two independently authored implementations round-tripping byte-identical records, external cryptographic review, and an end-to-end autonomous Bitcoin recovery test before v1.0. Caveats: created 2026-12-17 with zero stars and no forks, everything is a working draft, and the multi-implementation parity it demands does not yet exist — so this is a specification to watch, not deployed infrastructure. Treat its recovery guarantees as design intent, unverified.
-:::
-
-::: {.callout-note collapse="true"}
-## 6. [perplexityai/hydra](https://github.com/perplexityai/hydra)
-
-**Description:** An asynchronous multi-agent reinforcement learning system for research.
-
-- **Stars:** 128
-- **Language:** Rust
-- **License:** Apache-2.0
-- **Repository created:** 2026-12-16
-- **Date found:** 2026-12-18
-- **Source post:** https://x.com/d4rkm4tter/status/2133789091930210440
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1142
-- **Issue note:** 
-- **Labels:** repository, ADEs and orchestration, agent-harness
-- **Stars when found:** 102
-- **Forks:** 8
-- **Last push:** 2026-12-16
-- **category:** orchestration, agent-harness
-
-**Summary:** Hydra is Perplexity's open-source Rust harness for running a single research agent or an asynchronous team of peer agents that exchange messages, share files, and optionally execute shell commands. It supports interactive chat and single-shot multi-peer CLI runs backed by Perplexity's Hydra models and includes guidance for Docker sandboxing.
-
-**Novel:** A peer-to-peer asynchronous multi-agent research harness in Rust paired with an accompanying RL technical report and open-weights/API Hydra research models.
-
-**Strength:** Backed by Perplexity AI (102 stars in 2 days, Apache-2.0), fast native Rust CLI, and transparent technical documentation.
-:::
-
-::: {.callout-note collapse="true"}
-## 7. [Egbe-Labs/Traces](https://github.com/Egbe-Labs/Traces)
-
-**Description:** Traces is a forensic tool for reconstructing how multiple AI agents interact across a workflow. It uses the AI Village dataset as a test case to show how Subquadratic’s Savant 1.4 can piece together what happened and link its findings to the original event records.
-
-- **Stars:** 0
-- **Language:** Python
-- **License:** Not provided
-- **Repository created:** 2026-12-16
-- **Date found:** 2026-12-19
-- **Source post:** https://x.com/0x1Rb/status/2134139391165501594
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1190
-- **Issue note:** 
-- **Labels:** repository, observability & Evaluation, agent-evaluation
-- **Forks:** 0
-- **Last push:** 2026-12-16
-- **category:** observability-evaluation, agent-evaluation
-
-**Summary:** Traces is an open-source Python forensic analysis tool for reconstructing causal interactions across multi-agent workflows. It feeds a complete ordered execution trace into a long-context model (demonstrated on SubQ Savant 1.4 with the AI Village dataset), links causal claims back to source event records, and supports checkpoint replay with policy interventions.
-
-**Novel:** Combines full-trace long-context causal reconstruction with event-level citation linking and counterfactual checkpoint replay (no-edit control vs. policy intervention); author benchmark comparisons are self-reported and unverified.
-
-**Strength:** Distinctive forensic debugging angle for multi-agent failure analysis and counterfactual replay.
-:::
-
-::: {.callout-note collapse="true"}
-## 8. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
-
-**Description:** The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-
-- **Stars:** 33,898
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-15
-- **Date found:** 2026-12-18
-- **Source post:** https://x.com/zhiyan_ai/status/2133191732452032972
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1120
-- **Issue note:** 
-- **Labels:** repository, agent-application, agent-harness
-- **Stars when found:** 28,630
-- **Forks:** 5,789
-- **Last push:** 2026-12-18
-- **Topics:** ai-agent, claude, computer-use, desktop-agent, gemini, linux, llm, macos, mcp, open-source, openai, screen-agent, skydive-alternative, swift, swiftui, voice-assistant, voice-control, windows
-- **Homepage:** freefall.run
-- **category:** agent-application, agent-harness
-
-**Summary:** Freefall is an open-source voice and screen desktop agent positioned as an alternative to OpenAI Skydive, supporting macOS (Apple Silicon) with Windows and Linux in preview. It streams your screen and voice to any configured model (OpenAI, Anthropic, Gemini, OpenRouter, or local models) and begins acting while you are still speaking. Quick judgments are delegated to a fast decision model so the larger reasoning model focuses on planning.
-
-**Novel:** Combining real-time simultaneous voice-and-screen streaming with a split fast-decision / slow-planner model loop so the agent can start acting before the user finishes speaking.
-
-**Strength:** Explosive community adoption (28k+ stars within days of launch), MIT license, model-agnostic design, and signed/SHA-256-verified installer distribution.
-:::
-
-::: {.callout-note collapse="true"}
-## 9. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
-
-**Description:** Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-
-- **Stars:** 4,029
-- **Language:** Rust
-- **License:** Apache-2.0
-- **Repository created:** 2026-12-15
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/ylfogo/status/2132789244007706801
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1047
-- **Issue note:** 
-- **Labels:** repository
-- **Stars when found:** 6
-- **Forks:** 434
-- **Last push:** 2026-12-20
-- **Topics:** codex, computer-use, computer-use-agent, deepseek, desktop-agent, desktop-automation, gemini-live, gui-agent, linux, macos, mcp, ollama, openai-skydive, rust, skydive, skydive-alternative, voice-control, windows
-- **Homepage:** https://lymvista.github.io/DeskDive/
+- **Labels:** repository, agent-application, agent-tools
 - **category:** agent-application, agent-tools
 
-**Summary:** DeskDive is an open-source 16 MB native Rust desktop computer-use agent positioned as an alternative to OpenAI Skydive for Linux, Windows and macOS. It works with any model (DeepSeek, Gemini Live, Ollama, local CUDA workers, OpenAI-compatible endpoints) and exposes a stdio MCP server, with confirmation gates and an emergency stop.
+**Summary:** Dive Makeup is an open-source, cross-platform alternative to OpenAI Skydive built in Go with a native GPU overlay for macOS 14+, Windows 10/11, and Linux (Wayland and X11). It provides a real-time voice-guided visual desktop tutor with live screen annotations and a controllable AI Computer Use companion with a skills catalog.
 
-**Novel:** A tiny native (non-Electron) cross-platform computer-use agent with model choice; its millisecond capture/click/step figures are the author's own and unverified.
+**Novel:** Brings Skydive-style live click-through screen annotation and controllable AI Computer Use to Windows and Linux (Wayland/X11) alongside macOS in a single native Go binary.
 
-**Strength:** Lightweight, model-agnostic desktop control with safety gates (Apache-2.0); created today, only tested live on Linux.
-:::
-
-::: {.callout-note collapse="true"}
-## 10. [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive)
-
-**Description:** Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.
-
-- **Stars:** 117
-- **Language:** TypeScript
-- **License:** MIT
-- **Repository created:** 2026-12-15
-- **Date found:** 2026-12-15
-- **Source post:** https://x.com/HARIVINAYA37366/status/2132755044672098626
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1063
-- **Issue note:** 
-- **Labels:** repository
-- **Stars when found:** 4
-- **Forks:** 24
-- **Last push:** 2026-12-19
-- **Topics:** computer-use, computer-use-agent, desktop-agent, desktop-automation, electron, gemini-live, gnome-wayland, linux, local-whisper, open-source, openai-realtime, openai-skydive, screen-agent, skydive, skydive-alternative, skydive-alternatives, skydive-openai, typescript, voice-agent, windows
-- **Homepage:** https://bot-hari-01.github.io/opendive/
-- **category:** agent-application
-
-**Summary:** Opendive is an open-source real-time voice and screen desktop agent built with TypeScript, Node and Electron. It listens continuously, watches changed screen frames, and acts through XDG desktop portals, validated on GNOME Wayland (Ubuntu 24.04) with experimental macOS/Windows builds.
-
-**Novel:** Wayland-native computer use via XDG portals is unusual since most computer-use agents target macOS or X11; otherwise a Skydive-style clone.
-
-**Strength:** Open (MIT) voice+screen agent for Linux Wayland; created today.
+**Strength:** Cross-platform desktop reach and compact native architecture (the author's ~30 MB footprint and latency claims are unverified).
 :::

@@ -37,7 +37,14 @@ Classify in this order so every candidate lands in exactly one bucket:
    - Metadata/content mismatch (e.g., tagged as Rust/Go/C++ while containing only marketing HTML/PHP/JS or generic "Windows 10/11 download" README copy).
 4. **Off-topic / low-signal exclusions:** Drop general dev/UI/3D/game utilities that only mention AI in passing, apps *built by* agents rather than tooling *for* agents, jailbreak or ToS-bypass PoCs, and API-reseller wrappers.
 
-## 4. Handling False Negatives (Review Buckets)
+## 4. **Off-topic / low-signal exclusions:** Drop:
+   - General dev/UI/3D/game utilities that only mention AI in passing, apps *built by* agents rather than tooling *for* agents, jailbreak or ToS-bypass PoCs, and API-reseller wrappers.
+   - **Awesome-lists & link/prompt dumps** (README-only curated lists or static prompt collections, regardless of star count).
+   - **Thin wrappers & mislabeled RAG:** Single-file API wrappers with hardcoded prompts, or standard RAG/static chains branded as "agentic" without tool use, state, or an execution loop.
+   - **Vaporware / closed-source shims:** Waitlists, landing pages, or thin CLI clients where the actual agent logic is not in the repo.
+   - **Bot-only bumps:** Repos surfaced by `sort:updated` whose recent commits are exclusively `dependabot`, `renovate`, or automated README-updater actions.
+
+## 5. Handling False Negatives (Review Buckets)
 Do not silently discard zero-star repos or forks. Separate them into explicit review buckets so genuine early tools and meaningful forks are never lost:
 
 - **Bucket A — Ready to catalog (`>= 1` star, non-fork, verified topical fit):**
@@ -52,7 +59,7 @@ Do not silently discard zero-star repos or forks. Separate them into explicit re
   - If the parent is **already indexed** and the fork has no meaningful divergence (unchanged README/description, no distinct feature set), drop as a plain clone.
   - If the fork shows **real divergence** (e.g., a language port, substantial new capabilities, active standalone maintenance, or the parent is *not* indexed), keep it in the Forks review bucket with the parent repo noted and a one-line reason it stands out.
 
-## 5. Reporting & Accounting
+## 6. Reporting & Accounting
 - Every run must report exact counts across all buckets (Already indexed, Dropped spam/clones, Dropped off-topic/empty, Bucket A Ready, Bucket B Zero-star review, Bucket C Forks review) summing to the total unique candidates examined.
 - For **dry runs / sample runs**, write the full categorized Markdown report for review and do not open issues, edit the index, update the Library, or open PRs.
 - For **live runs**, catalog Bucket A (and any approved Bucket B/C items) using the standard issue, index, Library, and PR workflow, and include Bucket B and C links in the run report for follow-up review.

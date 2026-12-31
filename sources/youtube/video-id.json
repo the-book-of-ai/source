@@ -23791,5 +23791,12 @@
   "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4",
   "transcript": "sources/youtube/videos/transcripts/transcript_v5Uqw_HnVL4.md",
   "summary": "sources/youtube/videos/v5Uqw_HnVL4.md"
+},
+{
+  "video_id": "-2K4OPYI3Ho",
+  "title": "\"The GitHub Era Is Over\" — Andreas Kling on Building a Browser With Rust, AI & $500K a Year",
+  "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+  "transcript": "sources/youtube/videos/transcripts/transcript_-2K4OPYI3Ho.md",
+  "summary": "sources/youtube/videos/-2K4OPYI3Ho.md"
 }
 ]

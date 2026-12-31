@@ -1,251 +1,245 @@
 # 10 Newest GitHub Repositories {.unnumbered}
 
-<!-- GitHub repository index SHA-256: d0dc3e40efe28d97d4fb752cabacaf6812898aa5f1befde0e971abffdbeedd00 -->
+<!-- GitHub repository index SHA-256: 0a495fb7bea1807837d1ffed7bc5e0f1fb1f0ef8d6dd9c13f359e3dc4f03f00b -->
 
 These repositories are ranked by creation date in the [agentic repositories index](../sources/github/agentic-repos-index.json), newest first. Star counts break ties on the same date; they come from the weekly [GitHub metadata](../sources/github/agentic-repos-github.json) refresh, last checked on 2026-12-20, or from when the repository was added if it was added since.
 
 ::: {.callout-note collapse="true"}
-## 1. [Wrumple/clippy](https://github.com/Wrumple/clippy)
+## 1. [bojieli/context-shield](https://github.com/bojieli/context-shield)
 
-**Description:** Your AI agent gets its own Windows desktop: an MCP server and CLI that runs apps and any browser on a hidden desktop, reads them as text and acts without your mouse or keyboard.
+**Description:** Screen tool output and subagent replies in Codex CLI and Claude Code with TypeSafe Jev.
 
-- **Stars:** 1
-- **Language:** Rust
+- **Stars:** 22
+- **Language:** Go
 - **License:** MIT
-- **Repository created:** 2026-12-21
-- **Date found:** 2026-12-21
-- **Source post:** https://x.com/monkey_smoothie/status/2134913177687388417
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/zhngly165618/status/2137168411155120471
 - **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1241
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1994
 - **Issue note:** 
-- **Labels:** repository, mcp & protocols, sandbox, agent-tools
-- **category:** mcp-protocols, sandbox, agent-tools
+- **Labels:** repository, security
+- **category:** security, context-engineering
 
-**Summary:** clippy is a 3 MB Rust MCP server and CLI (with a small helper DLL) for Windows 10 and 11 that gives AI coding agents like Claude Code, Codex, Cursor, and Antigravity their own hidden Windows desktop. Agents can launch real Windows apps and browsers on that background desktop, read UI content as text, and click or type without hijacking the user's visible screen, mouse, or keyboard.
+**Summary:** Context Shield is an MIT-licensed Go tool that screens tool outputs and subagent replies in Codex CLI and Claude Code so benign fixtures or sensitive snippets don't accidentally trip model-provider safety filters and halt unattended overnight runs.
 
-**Novel:** Uses a native hidden Windows desktop session exposed over MCP so agents can operate arbitrary desktop apps and browsers completely off-screen without interfering with the user's active pointer or windows.
+**Novel:** Directly tackles false-positive provider-safeguard interruptions during long unattended coding-agent runs by screening subagent and tool outputs in Go.
 
-**Strength:** Compact native Rust executable, direct MCP compatibility across major coding agents, and MIT license.
+**Strength:** Fast native Go binary solving a real overnight-autonomy failure mode.
 :::
 
 ::: {.callout-note collapse="true"}
-## 2. [bizbox-asia/box-adb](https://github.com/bizbox-asia/box-adb)
+## 2. [asilachev/rex-wip](https://github.com/asilachev/rex-wip)
 
-**Description:** ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.
+**Description:** One dashboard for all the coding agents you run in Rex: what each is doing, and which ones are waiting for you
 
-- **Stars:** 101
-- **Language:** Rust
-- **License:** Apache-2.0
-- **Repository created:** 2026-12-20
-- **Date found:** 2026-12-22
-- **Source post:** https://x.com/JarvissRadar/status/2135367494374240424
+- **Stars:** 10
+- **Language:** Lua
+- **License:** MIT
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/asilachev/status/2137127546655228256
 - **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1260
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1885
+- **Issue note:** 
+- **Labels:** repository
+- **category:** ade, orchestration
+
+**Summary:** rex-wip is a native Lua block for the Rex terminal that displays a unified dashboard of all running coding agents, showing what each agent is doing, which ones are blocked waiting for user input, and allowing direct replies from the dashboard.
+
+**Novel:** Runs natively inside the Rex terminal as a lightweight Lua block rather than a separate Electron or web app.
+
+**Strength:** Zero-overhead terminal-native supervision for parallel coding-agent sessions.
+:::
+
+::: {.callout-note collapse="true"}
+## 3. [wuliwasa/Zhenxu](https://github.com/wuliwasa/Zhenxu)
+
+**Description:** 帧序 · Windows 本地多轨视频剪辑器，支持本机 AI、MCP Agent 直剪、选区重剪与过程回放。
+
+- **Stars:** 2
+- **Language:** TypeScript
+- **License:** GPL-3.0
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/Jessesmjra/status/2137179010618519660
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1942
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-application, mcp-protocols
+
+**Summary:** Zhenxu (帧序) is a GPL-3.0 local multi-track video editor for Windows with built-in AI assistance and an MCP interface so external coding/AI agents can select clips, edit timelines frame-by-frame, subtitle, mix audio, re-edit short segments, and export.
+
+**Novel:** Exposes a full local multi-track video timeline directly to external MCP agents for surgical segment re-editing and process playback.
+
+**Strength:** Bridges deterministic frame-accurate timeline editing with MCP agent automation locally on Windows.
+:::
+
+::: {.callout-note collapse="true"}
+## 4. [Suraj-H/handan](https://github.com/Suraj-H/handan)
+
+**Description:** Agent skills for better decisions
+
+- **Stars:** 1
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/Suraj_RH/status/2137151950936506809
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1972
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-skills, context-engineering
+
+**Summary:** handan (判断) is an MIT-licensed collection of structured decision-making Agent Skills (such as Bayesian updating and analytical frameworks) compatible with Claude Code, Codex, Gemini CLI, and Cursor to help agents reason more systematically before answering.
+
+**Novel:** Applies formal decision-theory and Bayesian reasoning frameworks as reusable `SKILL.md` modules.
+
+**Strength:** Portable, lightweight decision-hygiene skills across major CLI coding agents.
+:::
+
+::: {.callout-note collapse="true"}
+## 5. [Jo1192/spritemate](https://github.com/Jo1192/spritemate)
+
+**Description:** SpriteMate — a personal agent that lives on a Fly.io Sprite (Hack-mas 2026)
+
+- **Stars:** 0
+- **Language:** Python
+- **License:** MIT
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/dogevoyager/status/2137113057998643466
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1900
+- **Issue note:** 
+- **Labels:** repository
+- **category:** agent-application, sandbox
+
+**Summary:** SpriteMate is a Python personal AI agent designed to run inside a Fly.io Sprite sandbox, accessing GitHub through the GitHub Sprites connector so OAuth tokens remain off the agent's VM.
+
+**Novel:** Demonstrates a clean credential-isolated personal agent architecture on Fly.io Sprites where OAuth secrets never enter the sandbox.
+
+**Strength:** Minimal MIT-licensed reference for sandboxed personal agents with out-of-band credential brokering.
+:::
+
+::: {.callout-note collapse="true"}
+## 6. [Yaron9/gdr-cli](https://github.com/Yaron9/gdr-cli)
+
+**Description:** Async Gemini Deep Research automation for Chrome with a CLI, MCP tools, resumable jobs and Markdown exports.
+
+- **Stars:** 0
+- **Language:** Python
+- **License:** Not provided
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/Yaqi_777777/status/2137182772326539396
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1921
 - **Issue note:** 
 - **Labels:** repository
 - **category:** agent-tools, mcp-protocols
 
-**Summary:** box-adb is a Rust rewrite of Android's ADB with warm sessions, structured UI trees and 30 MCP tools so agents can drive Android devices. The authors claim up to 823x speedups in a best case they themselves call unfair (unverified).
+**Summary:** gdr-cli is an asynchronous Python Chrome automation CLI and MCP server that launches Gemini web Deep Research jobs from Codex, Claude Code, or Antigravity, tracks resumable background tasks, confirms research plans, and writes Markdown reports with citations back to the caller.
 
-**Novel:** Re-implements ADB itself for agent use with persistent sessions and structured UI dumps instead of wrapping the stock adb binary.
+**Novel:** Wraps Gemini's web-only Deep Research workflow into resumable background jobs controllable via CLI and MCP tools.
 
-**Strength:** Performance focus, cross-platform builds and a sizable test suite.
+**Strength:** Resumable job state persistence even after closing the terminal.
 :::
 
 ::: {.callout-note collapse="true"}
-## 3. [apuherrerafo/siamese](https://github.com/apuherrerafo/siamese)
+## 7. [alexandrmotologa/mcpgraph](https://github.com/alexandrmotologa/mcpgraph)
 
-**Description:** Compare technical approaches, challenge assumptions and verify a change against the decision.
-
-- **Stars:** 4
-- **Language:** Python
-- **License:** MIT
-- **Repository created:** 2026-12-20
-- **Date found:** 2026-12-21
-- **Source post:** https://x.com/HerreraApu68282/status/2134709594517594492
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1238
-- **Issue note:** 
-- **Labels:** repository, agent-plugins, agent-skills
-- **category:** agent-plugins, agent-skills, orchestration
-
-**Summary:** Siamese is an open-source plugin and skill for Claude Code and Codex that stress-tests an agent's plan before code is written. It dispatches two independent AI reviewers ("ghosts") to explore the problem separately, exchange proposals, answer each other's strongest objections, and have a third reviewer weigh the evidence and recommend decisive measurements.
-
-**Novel:** Structured adversarial dual-reviewer deliberation plus an arbiter packaged directly as a lightweight pre-implementation plugin for Claude Code and Codex.
-
-**Strength:** Focused, practical design aimed at catching flawed assumptions before an agent spends time implementing the wrong fix, under the MIT license.
-:::
-
-::: {.callout-note collapse="true"}
-## 4. [rktdev/agentdiet](https://github.com/rktdev/agentdiet)
-
-**Description:** Audit and reversibly trim startup context bloat across coding agents
+**Description:** Visual multi-MCP LangGraph orchestrator and security firewall with SHA-256 schema pinning, rug-pull detection, tool poisoning scanner, read/write boundaries, and HITL elicitation gates.
 
 - **Stars:** 0
-- **Language:** TypeScript
-- **License:** MIT
-- **Repository created:** 2026-12-20
-- **Date found:** 2026-12-21
-- **Source post:** https://x.com/TolotraRktndrvn/status/2134730920997327244
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1242
-- **Issue note:** 
-- **Labels:** repository, context-engineering, agent-tools
-- **category:** context-engineering, agent-tools
-
-**Summary:** agentdiet is a 100% local, zero-telemetry CLI tool that audits and trims startup context bloat across Claude Code, Codex CLI, Cursor, Gemini CLI, and OpenCode. It measures instruction-file tokens locally, estimates MCP tool-schema overhead, detects unused MCP servers/skills and duplicate instructions from session logs, and applies reversible trims backed by SHA-256-verified backups. The author's demo shows a 62% startup context reduction (60,945 to 23,090 tokens on Claude Code; author-reported demo figure, unverified).
-
-**Novel:** Cross-agent static and session-log startup context auditor that distinguishes measured file tokens from estimated MCP schema tokens and offers byte-for-byte SHA-256-verified rollback.
-
-**Strength:** Safe dry-run-by-default design, full offline local execution, multi-agent coverage across five major coding agents, and MIT license.
-:::
-
-::: {.callout-note collapse="true"}
-## 5. [Candaroglu-Ahmet-Yavuz/Savant-Harness](https://github.com/Candaroglu-Ahmet-Yavuz/Savant-Harness)
-
-**Description:** Long-context desktop and CLI workspace for orchestrating profiles on SubQ Savant 1.4.
-
-- **Stars:** 0
-- **Language:** Rust
-- **License:** Not provided
-- **Repository created:** 2026-12-19
-- **Date found:** 2026-12-19
-- **Source post:** https://x.com/CAY31415926/status/2134172295954632821
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1189
-- **Issue note:** 
-- **Labels:** repository, agent-harness
-- **Forks:** 0
-- **Last push:** 2026-12-20
-- **Topics:** agent-orchestration, ai-agents, cli, desktop-app, llm, long-context, rust, savant-harness, subq, svelte, tauri, terminal-ui
-- **category:** agent-harness, orchestration
-
-**Summary:** Savant-Harness is an open-source Rust desktop and CLI agent harness for orchestrating specialist profiles over long-context engines (currently targeting SubQ Savant 1.4 via an OpenAI-compatible API). The harness owns context management, profile routing, handoffs, and token/cost accounting across both GUI and terminal surfaces.
-
-**Novel:** Separates a Rust-native dual desktop/CLI orchestration harness from a swappable long-context reasoning engine, with built-in specialist profile handoffs.
-
-**Strength:** Clean separation of harness vs. engine responsibilities and thorough documentation.
-:::
-
-::: {.callout-note collapse="true"}
-## 6. [Bndrwe/bob](https://github.com/Bndrwe/bob)
-
-**Description:** 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.
-
-- **Stars:** 2,651
 - **Language:** Python
 - **License:** MIT
-- **Repository created:** 2026-12-18
-- **Date found:** 2026-12-21
-- **Source post:** https://x.com/Vanshdhawan07/status/2134673176751915252
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/mtlglabs/status/2137194076445536757
 - **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1230
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1944
 - **Issue note:** 
-- **Labels:** repository, agent-tools
-- **category:** agent-tools
+- **Labels:** repository, security
+- **category:** orchestration, security, mcp-protocols
 
-**Summary:** Bob is a self-contained 3D modeling, lighting, and CPU path-tracing engine packaged as a single 1.11 MB static binary with no dependencies, designed specifically for AI agents to drive via short scripts. Agents write a Bob script, inspect automated validation checks returned by Bob to fix mistakes, and export watertight 3D models, photorealistic renders, or videos compatible with Blender. The author reports up to 422x faster execution than Blender (194x average) and up to 2.7x faster than Sculta on a 31-part benchmark (author-reported, unverified).
+**Summary:** mcpgraph is an MIT-licensed visual multi-MCP orchestrator and runtime security firewall built with LangGraph, Python 3.12, FastAPI, PostgreSQL, and Next.js. It orchestrates isolated MCP JSON-RPC 2.0 servers with SHA-256 schema pinning and runtime policy enforcement.
 
-**Novel:** Purpose-built zero-dependency 3D geometry and path-tracing runtime engineered around an agent feedback loop—emitting structured checks that agents can read and self-correct against rather than relying on fragile Blender GUI/Python scripts.
+**Novel:** Combines a visual LangGraph multi-MCP orchestrator with SHA-256 tool-schema pinning as a defense against MCP rug-pull and tool-poisoning attacks.
 
-**Strength:** Tiny single-binary footprint (1.11 MB), rapid adoption (2.6k+ stars within days of launch), and permissive MIT license.
+**Strength:** End-to-end full-stack reference combining multi-MCP orchestration and runtime firewalling.
 :::
 
 ::: {.callout-note collapse="true"}
-## 7. [0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio)
+## 8. [kobima6813/emet-browser](https://github.com/kobima6813/emet-browser)
 
-**Description:** An agent-ready 3D workshop: brief a scene, study light and physics, render in Three.js, Blender or Unreal Engine.
+**Description:** A local, honest browser for AI agents that verifies whether each action really happened
 
-- **Stars:** 199
+- **Stars:** 0
 - **Language:** JavaScript
-- **License:** Not provided
-- **Repository created:** 2026-12-18
-- **Date found:** 2026-12-21
-- **Source post:** https://x.com/AKhomssi/status/2134835496371073530
-- **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1234
-- **Issue note:** 
-- **Labels:** repository, agent-tools, agent-application
-- **category:** agent-tools, agent-application
-
-**Summary:** Astra 3D Studio is an agent-ready 3D scene production workshop that turns one-sentence briefs into code-generated geometry, materials, lighting, physics, motion, and sound rendered in Three.js, Blender, or Unreal Engine. It includes five documented local studies and a 50-tool stack built entirely in code without relying on generated images or downloaded art assets.
-
-**Novel:** Treats 3D scene creation as a code-first, inspectable engineering workflow across Three.js, Blender, and Unreal Engine tailored for AI coding agents rather than image-to-3D generation.
-
-**Strength:** Self-contained worked studies with clear verification steps and multi-engine output targeting standard 3D pipelines.
-:::
-
-::: {.callout-note collapse="true"}
-## 8. [Newzil-git/3DWorldBuilding.skill](https://github.com/Newzil-git/3DWorldBuilding.skill)
-
-**Description:** Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents.
-
-- **Stars:** 94
-- **Language:** Python
 - **License:** MIT
-- **Repository created:** 2026-12-18
-- **Date found:** 2026-12-21
-- **Source post:** https://x.com/grok/status/2134573514581569702
+- **Repository created:** 2026-12-27
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/yackov_m/status/2137196635742503276
 - **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1235
-- **Issue note:** 
-- **Labels:** repository, agent-skills
-- **category:** agent-skills
-
-**Summary:** 3DWorldBuilding.skill is an installable Agent Skill package that guides AI coding agents such as Claude Code, Codex, Cursor, and Gemini CLI through building, inspecting, optimizing, and rendering reusable photorealistic 3D worlds in Blender. It enforces progressive render validation across Workbench, EEVEE, and Cycles alongside modular asset reuse and explicit human approval gates before heavy modeling or paid rendering.
-
-**Novel:** Encodes a structured multi-stage Blender validation pipeline (Workbench → EEVEE → Cycles) with explicit human-in-the-loop cost/compute checkpoints packaged as a portable `npx skills` skill.
-
-**Strength:** Clean adherence to the Agent Skills CLI ecosystem, practical human-approval guardrails, and MIT licensing.
-:::
-
-::: {.callout-note collapse="true"}
-## 9. [anthropics/rattle](https://github.com/anthropics/rattle)
-
-**Description:** Not provided
-
-- **Stars:** 21,156
-- **Language:** Rust
-- **License:** Apache-2.0
-- **Repository created:** 2026-12-17
-- **Date found:** 2026-12-18
-- **Source post:** Not provided
-- **Source note:** submitted by David
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1149
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1912
 - **Issue note:** 
 - **Labels:** repository
-- **Stars when found:** 10,415
-- **Forks:** 1,490
-- **Last push:** 2026-12-17
-- **category:** agent-skills
+- **category:** agent-tools, agent-evaluation
 
-**Summary:** Rattle is Anthropic's research preview of a Rust-like, dependently typed systems language for end-to-end formal verification: functions carry `requires`/`ensures` contracts written in AnTT, its own cubical-type-theory proof assistant, and the proofs are carried through formally specified MIR and verified backends down to the bytes of an x86-64 Linux executable. The repo also contains AnTT (with a translated Mathlib of over 230,000 theorems), a formal x86/Linux processor model in Lean and AnTT, and two Agent Skills (`skills/rattle` and `skills/antt`) plus an AGENTS.md so AI coding models can write and prove Rattle and AnTT code. Anthropic frames it as infrastructure for when LLMs write most code, with smarter models expected to mechanize more of the proofs; it is marked "not maintained and not accepting contributions" and not security audited. Its performance claims (10x faster debug builds than Rust, sub-100 ms incremental builds, a verified zlib about 1.5x faster than libdeflate) are Anthropic's own and unverified.
+**Summary:** emet-browser is a local JavaScript browser wrapper for AI agents that explicitly verifies whether each browser action (such as form submissions or order placements) actually succeeded at the network/server level instead of trusting silent UI states.
 
-**Novel:** Pairs a Rust-like systems language with dependent-type contracts and verified compilation all the way to executable bytes on a formal x86/Linux model, and ships Agent Skills that teach coding agents to write the specs, contracts and proofs, explicitly targeting AI-written software. Formal verification is not new (CompCert, Lean, RustBelt and others are acknowledged), and the agent angle is limited to the two bundled skills rather than an agent system of its own.
+**Novel:** Focuses specifically on action-truth verification—catching silent server rejections that cause standard web agents to falsely report success.
 
-**Strength:** Backed by Anthropic, Apache-2.0 licensed, and already widely noticed (about 10.4k stars within a day of creation on Dec 17, 2026), with substantial artifacts: a self-hosted verified O3 backend, verified demos (compiler, zlib, ray tracer), an AnTT Mathlib port, and a processor model that boots Linux. Caveats: research preview that is explicitly unmaintained, has known soundness holes, trusts the unverified frontend and AnTT bootstrap, and only targets x86-64 Linux; the performance claims are self-reported and unverified.
+**Strength:** Tackles a real, under-addressed failure mode in autonomous web agents under an MIT license.
 :::
 
 ::: {.callout-note collapse="true"}
-## 10. [web-casa/divemakeup](https://github.com/web-casa/divemakeup)
+## 9. [paipiange2/ai-minigame-publisher](https://github.com/paipiange2/ai-minigame-publisher)
 
-**Description:** Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
+**Description:** One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)
 
-- **Stars:** 1,134
-- **Language:** Go
-- **License:** Apache-2.0
-- **Repository created:** 2026-12-17
-- **Date found:** 2026-12-20
-- **Source post:** https://x.com/jacuzzi___/status/2134608280332709911
+- **Stars:** 85
+- **Language:** JavaScript
+- **License:** MIT
+- **Repository created:** 2026-12-26
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/Howardwaynebb/status/2137152434556547318
 - **Source note:** 
-- **Issue:** https://github.com/the-book-of-ai/source/issues/1211
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1964
 - **Issue note:** 
-- **Labels:** repository, agent-application, agent-tools
-- **category:** agent-application, agent-tools
+- **Labels:** repository
+- **category:** agent-skills, agent-tools
 
-**Summary:** Dive Makeup is an open-source, cross-platform alternative to OpenAI Skydive built in Go with a native GPU overlay for macOS 14+, Windows 10/11, and Linux (Wayland and X11). It provides a real-time voice-guided visual desktop tutor with live screen annotations and a controllable AI Computer Use companion with a skills catalog.
+**Summary:** ai-minigame-publisher is an MIT-licensed JavaScript Agent Skill for Claude Code, Codex, Cursor, and Antigravity that detects mini-game projects, installs missing official CLIs, builds compliant packages, and publishes to 13 domestic and international platforms (plus generates a local launchpad UI for web-only platforms).
 
-**Novel:** Brings Skydive-style live click-through screen annotation and controllable AI Computer Use to Windows and Linux (Wayland/X11) alongside macOS in a single native Go binary.
+**Novel:** Automates end-to-end multi-platform mini-game packaging and publishing across 13 distinct store CLIs and web portals from a single agent skill.
 
-**Strength:** Cross-platform desktop reach and compact native architecture (the author's ~30 MB footprint and latency claims are unverified).
+**Strength:** Practical, high-leverage deployment automation for AI-built mini-games.
+:::
+
+::: {.callout-note collapse="true"}
+## 10. [donsinhat/meeting-room](https://github.com/donsinhat/meeting-room)
+
+**Description:** One meeting with Claude, Codex and Gemini in it. Ask once, get an answer from each, let them discuss and vote. Windows app, Arabic and English.
+
+- **Stars:** 7
+- **Language:** JavaScript
+- **License:** MIT
+- **Repository created:** 2026-12-26
+- **Date found:** 2026-12-27
+- **Source post:** https://x.com/VibeDevHQ/status/2137171642832810082
+- **Source note:** 
+- **Issue:** https://github.com/the-book-of-ai/source/issues/1886
+- **Issue note:** 
+- **Labels:** repository
+- **category:** orchestration, ade
+
+**Summary:** Meeting Room is an MIT-licensed Windows desktop app that launches official CLI coding agents (Claude, Codex, and Gemini) in a shared room where one prompt goes to all three, and agents can read each other's answers, discuss, and vote.
+
+**Novel:** Turns official CLI coding agents into a structured multi-model deliberation and voting panel inside a single desktop UI.
+
+**Strength:** Uses existing official CLI subscriptions rather than requiring separate API keys.
 :::

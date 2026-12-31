@@ -44445,5 +44445,3135 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "1nc0gn30/yes-man-no-man",
+    "url": "https://github.com/1nc0gn30/yes-man-no-man",
+    "description": "Self-hosted human-in-the-loop approval API & Claude Code hook for AI agent spending and actions — approve or deny via SMS, Telegram, WhatsApp, Signal, or Email.",
+    "category": [
+      "security",
+      "agent-tools",
+      "mcp-protocols"
+    ],
+    "stars": 0,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/NealFrazierTech/status/2137536202764931574",
+    "source_note": "",
+    "summary": "A self-hosted human-in-the-loop approval API for AI agents. Spending or sensitive actions wait for a human yes or no sent via SMS, Telegram, WhatsApp, Signal, email or a local dashboard. It works with Hermes Agent, Claude Code, Codex CLI, Cursor and others over MCP, CLI or REST, including a Claude Code hook.",
+    "novel": "Routes agent approval requests to ordinary messaging channels so a human can approve from a phone, with policy checks in front.",
+    "strength": "Provider-agnostic design with several integration paths (MCP, CLI, HTTP, hooks); very new with no adoption yet.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2010",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "oscarmenendezgarcia/prism",
+    "url": "https://github.com/oscarmenendezgarcia/prism",
+    "description": "One board for people and agents, from the plan to the result.",
+    "category": [
+      "orchestration",
+      "agent-application"
+    ],
+    "stars": 8,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Prismkanban/status/2136889735075238281",
+    "source_note": "",
+    "summary": "Prism is a self-hosted issue tracker where people and AI agents share work on one board, stored in a single database file. Plans are uploaded as documents and split into issues, and the artifacts each issue produces stay linked to it. Each person connects their own agents (Claude Code, Codex, pi, Hermes) over MCP. Version 2.0 is in beta.",
+    "novel": "Treats agents as named, owned participants on a shared team board, with artifact hand-off between different people's agents.",
+    "strength": "Simple local setup (npx) and clear model of ownership between humans and agents; early beta with small adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2011",
+    "issue_note": "",
+    "repo_creation_date": "2026-04-01",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "anatolykoptev/oxmcp",
+    "url": "https://github.com/anatolykoptev/oxmcp",
+    "description": "Mount MCP servers as a folder. Run tools from your shell, Claude Code or Codex. In a test with 300 tools, finding one took 97% fewer tokens than loading all 300 definitions.",
+    "category": [
+      "mcp-protocols",
+      "context-engineering",
+      "agent-tools"
+    ],
+    "stars": 8,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/VibeDevHQ/status/2137355038024437905",
+    "source_note": "",
+    "summary": "oxmcp mounts MCP servers as a folder so tools can be run from a shell, Claude Code or Codex, and outputs filtered before reaching the chat. With a saved catalog the assistant can browse all tools while servers not in use stay idle. The author reports that finding one tool among 300 took 97% fewer tokens than loading all definitions (author's claim, unverified).",
+    "novel": "Exposes MCP tools as a filesystem with lazy server start, instead of loading every tool definition into context.",
+    "strength": "Focused design for reducing tool-definition context load; small project.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2012",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-09",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "hashi-yu/mamemop",
+    "url": "https://github.com/hashi-yu/mamemop",
+    "description": "Zero-dependency CLI & interactive TUI for inspecting AI coding agent configs, skills, hooks, MCP servers, plugins, and worktrees",
+    "category": [
+      "agent-tools",
+      "agent-skills"
+    ],
+    "stars": 1,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/yuyuyu_hash/status/2137441899107770471",
+    "source_note": "",
+    "summary": "mamemop is a zero-dependency CLI and TUI that inspects what is installed across Claude Code, Codex, Antigravity, pi and OpenCode: skills, hooks, plugins, MCP servers, config files and Git worktrees. Users can enable, disable or delete skills with undo.",
+    "novel": "A single cross-agent inventory view of agent configuration, with reversible skill management.",
+    "strength": "Zero dependencies and multi-agent coverage; very low adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2013",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-23",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "category": [
+      "agent-tools",
+      "mcp-protocols"
+    ],
+    "stars": 3950,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/4fouuh/status/2137011615304212633",
+    "source_note": "",
+    "summary": "A headless browser written from scratch in the Blood language, shipped as one 26 MB file without Chromium. It outputs HTML, Markdown and screenshots, supports Playwright, Puppeteer and Selenium, and offers an MCP server, aimed at scraping and automation. It can be run via npx with nothing else to install.",
+    "novel": "A from-scratch browser engine, not a Chromium wrapper, packaged as a single file with MCP built in.",
+    "strength": "Notable adoption (about 3,950 stars) and broad automation-library compatibility.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2014",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-25",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "shy3130/devreaper",
+    "url": "https://github.com/shy3130/devreaper",
+    "description": "Local disk and environment guard for developers and AI coding agents    |    给开发者和 AI Agent/Harness用的本地磁盘与环境管家 | AI执行任务产生的垃圾文件虚拟环境和临时文件等自动总结归档并清理",
+    "category": [
+      "agent-tools",
+      "agent-harness"
+    ],
+    "stars": 15,
+    "language": "Rust",
+    "license": "AGPL-3.0",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/merdo_io/status/2136877971491172591",
+    "source_note": "",
+    "summary": "DevReaper is a local disk and runtime guard for developers running AI coding agents. It finds and cleans duplicate environments, stale Git worktrees, stray ports and heavy scratch files produced by 9+ agent tools, summarizing and archiving before cleanup. It includes a TUI.",
+    "novel": "Targets the leftover environment and disk mess created by running many coding agents in parallel.",
+    "strength": "Practical niche with a TUI and bilingual docs; small project.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2015",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-22",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "AgentAirlift/AgentAirlift",
+    "url": "https://github.com/AgentAirlift/AgentAirlift",
+    "description": "Local deterministic CLI for airlifting AI coding sessions between Codex, Claude Code, Kiro, and OpenCode.",
+    "category": [
+      "agent-coding",
+      "context-engineering"
+    ],
+    "stars": 13,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/dhruvilshah009/status/2136843677091958950",
+    "source_note": "",
+    "summary": "Agent Airlift is a local, deterministic Rust CLI for moving an AI coding session between Codex, Claude Code, Kiro and OpenCode without losing working context, for example when a provider is degraded.",
+    "novel": "Session portability across different coding agents in a deterministic, local way.",
+    "strength": "Narrow, clear purpose with CI and dual licensing; early project.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2016",
+    "issue_note": "",
+    "repo_creation_date": "2026-05-30",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "figranium/frowse",
+    "url": "https://github.com/figranium/frowse",
+    "description": "Drop-in agent-browser replacement that cuts context token bloat and eliminates vision-LLM costs.",
+    "category": [
+      "agent-tools",
+      "context-engineering"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/figranium/status/2136855643311018395",
+    "source_note": "",
+    "summary": "Frowse is a drop-in replacement for agent-browser that sends compact DOM summaries instead of full accessibility trees and uses a local neural DOM grounding model (Folate) instead of vision LLMs. The author claims token costs drop by up to 90%+ per step (author's claim, unverified). It is published on npm and PyPI.",
+    "novel": "Local neural DOM grounding to avoid vision-model calls in browser agents.",
+    "strength": "Drop-in compatibility with an existing tool; very small adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2017",
+    "issue_note": "",
+    "repo_creation_date": "2026-11-19",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "konandesignsin/rectlint",
+    "url": "https://github.com/konandesignsin/rectlint",
+    "description": "Deterministic DOM geometry & contrast linter for AI coding agents. Zero LLM tokens, 1 dependency.",
+    "category": [
+      "agent-coding",
+      "agent-skills",
+      "agent-evaluation"
+    ],
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Niyazdevs/status/2136863408209461624",
+    "source_note": "",
+    "summary": "rectlint is a deterministic DOM geometry and contrast linter for AI coding agents that verifies frontend layout without using LLM tokens. It pairs the linter with four design/craft agent skills.",
+    "novel": "Deterministic geometric verification of agent-generated UI instead of LLM or screenshot judgment.",
+    "strength": "Single dependency, deterministic checks, CI; very new.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2018",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "zalify/offdesk",
+    "url": "https://github.com/zalify/offdesk",
+    "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
+    "category": [
+      "orchestration",
+      "agent-application"
+    ],
+    "stars": 514,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/senthazalravi/status/2136857804447371709",
+    "source_note": "",
+    "summary": "Offdesk runs a self-hosted team of AI agents on your own computers. Each agent has a role, rules and memory, and works through Claude Code, Codex or Antigravity. Documentation is available in several languages.",
+    "novel": "Organizes coding-agent CLIs as a persistent role-based team across the user's own machines.",
+    "strength": "Moderate early adoption (about 514 stars) and documented architecture and design decisions.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2019",
+    "issue_note": "",
+    "repo_creation_date": "2026-03-15",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "AISquare-Studio/rlx",
+    "url": "https://github.com/AISquare-Studio/rlx",
+    "description": "A manager for your AI coding agents. Tell it the goal; it runs Claude Code and Codex coders, testers and reviewers, and moves an agent to an account with room when one hits its limit.",
+    "category": [
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 33,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/aisquarestudio/status/2136888148391330150",
+    "source_note": "",
+    "summary": "rlx is a manager for AI coding agents: given a goal, it runs Claude Code and Codex as coders, testers and reviewers. It can move an agent to another account that has remaining capacity. Distributed on PyPI as aisquare-cli.",
+    "novel": "Automatic switching of agents between accounts based on available quota while coordinating coder/tester/reviewer roles.",
+    "strength": "Packaged on PyPI with CI; small adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2020",
+    "issue_note": "",
+    "repo_creation_date": "2026-06-11",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Somraj-234/avei",
+    "url": "https://github.com/Somraj-234/avei",
+    "description": "AVEI - Agentic Video Editor Interface. Free, open-source AI video editor and skill for Claude Code and Codex. Make motion graphics, launch and demo videos with Remotion, and edit them visually.",
+    "category": [
+      "agent-tools",
+      "agent-skills"
+    ],
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/zyvre_ic/status/2136869990724665768",
+    "source_note": "",
+    "summary": "AVEI is a free, local AI video editor and skill for Claude Code and Codex. The agent writes the video as Remotion code and the user watches and clicks on what to change, for motion graphics, launch and demo videos.",
+    "novel": "Click-to-edit feedback loop on agent-generated Remotion video code.",
+    "strength": "Clear agent-plus-human workflow built on Remotion; very new.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2021",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-25",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "github/awesome-copilot",
+    "url": "https://github.com/github/awesome-copilot",
+    "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+    "category": [
+      "agent-skills",
+      "learning-resource",
+      "agent-plugins"
+    ],
+    "stars": 42512,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/CHOWchou007/status/2136841530380091643",
+    "source_note": "",
+    "summary": "A community collection by GitHub of custom agents, instructions, skills, hooks, workflows and plugins for GitHub Copilot, browsable on a website.",
+    "novel": "Official GitHub-run central collection of Copilot customizations.",
+    "strength": "Very high adoption (about 42,500 stars) and official backing.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2022",
+    "issue_note": "",
+    "repo_creation_date": "2025-06-11",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "zjshen14/agy-hq",
+    "url": "https://github.com/zjshen14/agy-hq",
+    "description": "Lightweight, proactive Personal Agent OS for Google Antigravity",
+    "category": [
+      "agent-application",
+      "agent-harness"
+    ],
+    "stars": 76,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/z_j_s/status/2136853509027098888",
+    "source_note": "",
+    "summary": "agy-hq turns an always-on Mac or Linux workstation running Google Antigravity into a 24/7 proactive personal assistant. Memory, files and credentials are kept in a git-ignored private local vault, and it ships built-in skills.",
+    "novel": "A proactive personal agent layer specifically for Google Antigravity with a local private vault.",
+    "strength": "Lightweight design with documented architecture; modest adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2023",
+    "issue_note": "",
+    "repo_creation_date": "2026-11-11",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "huypoint-del/ai-service-skills",
+    "url": "https://github.com/huypoint-del/ai-service-skills",
+    "description": "Agent Skills that deliver paid work: travel content, photo-restoration demos, lead replies. For Claude Code, Codex and Cursor.",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 0,
+    "language": null,
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/aibull_diary/status/2136851000820715637",
+    "source_note": "",
+    "summary": "A free pack of installable Agent Skills for freelancers using Claude Code, Codex or Cursor to deliver paid services such as travel content, photo-restoration demos and lead replies. Each skill ships with a real example output.",
+    "novel": "Skills oriented to client deliverables, each with example output; otherwise a typical skill pack.",
+    "strength": "Example outputs for each skill; no adoption yet.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2024",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-12",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Bortechin/borte",
+    "url": "https://github.com/Bortechin/borte",
+    "description": "Bütün yapay zekâlarının ortak hafızası: Claude Code, Codex, Antigravity ve Grok sohbetlerini bilgisayarında arar, saklar, hatırlatır.",
+    "category": [
+      "agent-memory",
+      "mcp-protocols"
+    ],
+    "stars": 1,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Bortechin/status/2136861983412728278",
+    "source_note": "",
+    "summary": "Börte is a local shared memory for AI tools: it searches and stores conversations from Claude Code, Codex, Antigravity and Grok on the user's computer and can be connected to an AI so it recalls them. Requires Node.js and Git; the README is mainly in Turkish.",
+    "novel": "Unifies chat history from several different agents into one searchable local memory.",
+    "strength": "Local-first with CI; very new and small.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2025",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "Solonnikov/octopin-mcp",
+    "url": "https://github.com/Solonnikov/octopin-mcp",
+    "description": "MCP server for Octopin: let Claude, Cursor and other AI assistants upload and pin files to IPFS",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 0,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/octopinapp/status/2136842197433807155",
+    "source_note": "",
+    "summary": "An MCP server for the Octopin IPFS pinning service that lets Claude, Cursor, VS Code, Windsurf and other assistants upload files and folders to IPFS, keep them pinned and return the CID and a public link.",
+    "novel": "Nothing genuinely unique; a standard MCP wrapper for one service.",
+    "strength": "Simple, focused integration listed on Glama.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2026",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "7vignesh/fossel",
+    "url": "https://github.com/7vignesh/fossel",
+    "description": "Local-first MCP memory for coding agents: per-repo conventions, bug fixes and decisions in SQLite FTS5. No cloud, no model download.",
+    "category": [
+      "agent-memory",
+      "mcp-protocols"
+    ],
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Vignesh7123/status/2137265404926108108",
+    "source_note": "",
+    "summary": "Fossel is a local-first MCP memory server for coding agents that stores per-repo conventions, bug fixes, reviewer patterns and decisions in SQLite with FTS5 search. It works with Claude Code, Codex CLI, Kiro CLI, Pi, Cursor, Claude Desktop and any stdio MCP client, with no accounts, cloud or model download.",
+    "novel": "Per-repository memory with plain full-text search instead of embeddings.",
+    "strength": "Very simple, dependency-light design; small adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2027",
+    "issue_note": "",
+    "repo_creation_date": "2026-04-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "Adolanium/hermes-office",
+    "url": "https://github.com/Adolanium/hermes-office",
+    "description": "Desktop plugin. One floor of desks for Bot Mode agents.",
+    "category": [
+      "agent-plugins",
+      "orchestration"
+    ],
+    "stars": 57,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/tuandevapp/status/2137349603725128064",
+    "source_note": "",
+    "summary": "Hermes Office is a plugin for Hermes Desktop that shows agents in a shared 3D office. Users assign tasks, watch for a raised hand when an agent needs attention, and open finished work at the agent's desk. Requires Hermes 0.21.6 or later.",
+    "novel": "A spatial 3D view for supervising multiple Hermes agents.",
+    "strength": "Installs via the Hermes plugin system; niche.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2028",
+    "issue_note": "",
+    "repo_creation_date": "2026-08-16",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "gnekt/My-Brain-Is-Full-Crew",
+    "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
+    "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+    "category": [
+      "agent-memory",
+      "agent-skills",
+      "orchestration"
+    ],
+    "stars": 3999,
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Nazik2053/status/2137151082790813795",
+    "source_note": "",
+    "summary": "A second-brain system where the user dumps messy thoughts in chat and 8 AI agents with 14 skills file notes, link ideas, transcribe meetings and track email and deadlines in a vault. It runs on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+    "novel": "Multi-agent crew aimed at people who cannot maintain a second brain themselves.",
+    "strength": "Strong adoption (about 4,000 stars) and support for several agent CLIs.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2029",
+    "issue_note": "",
+    "repo_creation_date": "2026-03-21",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "breferrari/obsidian-mind",
+    "url": "https://github.com/breferrari/obsidian-mind",
+    "description": "A self-organizing Obsidian vault that gives AI coding agents persistent memory.",
+    "category": [
+      "agent-memory",
+      "context-engineering"
+    ],
+    "stars": 5636,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Nazik2053/status/2137151082790813795",
+    "source_note": "",
+    "summary": "Obsidian Mind is a self-organizing Obsidian vault that gives AI coding agents such as Claude Code, Codex and Gemini CLI persistent memory. Documentation exists in several languages.",
+    "novel": "Uses an Obsidian vault as structured, self-organizing memory for coding agents.",
+    "strength": "High adoption (about 5,600 stars) and multi-agent support.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2030",
+    "issue_note": "",
+    "repo_creation_date": "2026-02-28",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "Ar9av/obsidian-wiki",
+    "url": "https://github.com/Ar9av/obsidian-wiki",
+    "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
+    "category": [
+      "agent-memory",
+      "retrieval-rag"
+    ],
+    "stars": 4156,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Nazik2053/status/2137151082790813795",
+    "source_note": "",
+    "summary": "obsidian-wiki is a framework for AI agents to build and maintain a knowledge base as an Obsidian wiki, connecting new findings to existing knowledge and answering questions with citations. It includes a sample vault and a local web viewer.",
+    "novel": "Agent-maintained wiki with cited answers over the user's own vault.",
+    "strength": "High adoption (about 4,150 stars) and a sample vault with viewer.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2031",
+    "issue_note": "",
+    "repo_creation_date": "2026-04-06",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "agenticnotetaking/arscontexta",
+    "url": "https://github.com/agenticnotetaking/arscontexta",
+    "description": "Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own.",
+    "category": [
+      "agent-plugins",
+      "agent-memory",
+      "context-engineering"
+    ],
+    "stars": 3539,
+    "language": "Shell",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Nazik2053/status/2137151082790813795",
+    "source_note": "",
+    "summary": "Ars Contexta is a Claude Code plugin that generates a personalized knowledge system from a conversation. From how the user describes their thinking and work, it derives folder structure, context files, a processing pipeline, hooks, navigation maps and note templates.",
+    "novel": "Generates a whole tailored knowledge architecture from conversation instead of a fixed template.",
+    "strength": "Strong adoption (about 3,500 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2032",
+    "issue_note": "",
+    "repo_creation_date": "2026-02-15",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "huytieu/COG-second-brain",
+    "url": "https://github.com/huytieu/COG-second-brain",
+    "description": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
+    "category": [
+      "agent-memory",
+      "agent-skills",
+      "agent-harness"
+    ],
+    "stars": 1624,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/Nazik2053/status/2137151082790813795",
+    "source_note": "",
+    "summary": "COG (Cognition + Obsidian + Git) is a self-evolving second brain built from markdown files and version control with 49 AI skills, 10 agents and a people CRM. It uses a closed-loop V-model verification lifecycle in which the worker never grades its own output. No database.",
+    "novel": "Separates worker and verifier in a V-model loop for a personal knowledge system.",
+    "strength": "Good adoption (about 1,600 stars) and plain-file, lock-in-free design.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2033",
+    "issue_note": "",
+    "repo_creation_date": "2025-10-15",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "xzx34/PaperDraw",
+    "url": "https://github.com/xzx34/PaperDraw",
+    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+    "category": [
+      "agent-tools",
+      "agent-skills"
+    ],
+    "stars": 1289,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/i/status/2137483325744755174",
+    "source_note": "",
+    "summary": "PaperDraw is a harness, operated by agents like Claude Code and Codex, for drawing research paper figures and tables in LaTeX papers, including Figure 1, explanatory and experiment figures, tables and appendix. Several models draw the same figure independently and a human picks.",
+    "novel": "Multi-model drafting of the same figure with human selection, specialized for academic papers.",
+    "strength": "Solid adoption (about 1,300 stars) and a focused workflow.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2034",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-16",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "manifold-security/chicane",
+    "url": "https://github.com/manifold-security/chicane",
+    "description": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+    "category": [
+      "security"
+    ],
+    "stars": 278,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/i/status/2137487812295368926",
+    "source_note": "",
+    "summary": "Chicane is an open-source Go reverse proxy that sits in front of a web app and diverts AI attack agents and automated scanners into decoy files, fake credentials and simulated writes while real users reach the app. It is rule-based with no LLM in the path.",
+    "novel": "Deception defense aimed specifically at autonomous AI attack agents.",
+    "strength": "Go implementation, rule-based and LLM-free; moderate adoption (about 280 stars).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2035",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-17",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "anthropics/prompt-eng-interactive-tutorial",
+    "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+    "description": "Anthropic's Interactive Prompt Engineering Tutorial",
+    "category": [
+      "learning-resource",
+      "context-engineering"
+    ],
+    "stars": 41031,
+    "language": "Jupyter Notebook",
+    "license": null,
+    "date_found": "2026-12-28",
+    "source_post_url": "https://x.com/i/status/2136845651203793307",
+    "source_note": "",
+    "summary": "Anthropic's official interactive prompt engineering tutorial. The README notes it is no longer maintained, was written for retired models, and will be archived on or after December 21, 2026, pointing to newer prompting docs and Claude Academy.",
+    "novel": "Official vendor tutorial; content is now outdated.",
+    "strength": "Very high adoption (about 41,000 stars) and official origin, but unmaintained.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2036",
+    "issue_note": "",
+    "repo_creation_date": "2024-04-02",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "burgermato/metric-guard-agent",
+    "url": "https://github.com/burgermato/metric-guard-agent",
+    "description": "Deterministic statistical guardrails (2σ + Robust MAD, LMDI-I, SQL Period Audit), Agent Skill, MCP Server & 33-case Eval for metric anomaly analysis.",
+    "category": [
+      "agent-skills",
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 68,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "MetricGuard provides an Agent Skill, a read-only MCP server and a zero-dependency attribution engine to stop agents from misjudging business metric anomalies. It uses deterministic statistics (dual 2σ and robust MAD, LMDI-I decomposition, SQL period audits) and ships a 33-case eval. README mainly in Chinese.",
+    "novel": "Deterministic statistical guardrails for agent data analysis instead of letting the LLM judge anomalies.",
+    "strength": "Rigorous methods, CI and an included eval suite; modest adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2037",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "HFZL4444/agy-bili",
+    "url": "https://github.com/HFZL4444/agy-bili",
+    "description": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent QR login with auto-refresh, cursor-paged subtitles, hot/latest comment radar, and on-demand FFmpeg keyframes/audio/clips.",
+    "category": [
+      "mcp-protocols",
+      "agent-plugins",
+      "agent-tools"
+    ],
+    "stars": 55,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "agy-bili is a read-only, transcript-first Bilibili video reader plugin and MCP server for Google Antigravity, Claude Code and Codex, with persistent QR login and auto-refresh and cursor-paged results.",
+    "novel": "Agent access to Bilibili video content via transcripts.",
+    "strength": "Read-only design, published on PyPI with CI and releases.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2038",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "lusor-ai/blood-phone",
+    "url": "https://github.com/lusor-ai/blood-phone",
+    "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+    "category": [
+      "agent-tools",
+      "mcp-protocols"
+    ],
+    "stars": 49,
+    "language": "Shell",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "blood-phone is a mobile phone control CLI and stdio MCP server written in Blood, shipped as a 1.5 MB single binary with zero dependencies. The author claims about 1 ms cold start (author's claim, unverified) and compares it to Appium.",
+    "novel": "A tiny dependency-free binary for agent phone control as an Appium alternative.",
+    "strength": "Small footprint and MCP integration; early adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2039",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "walmfml88886666/PySci-Auditor",
+    "url": "https://github.com/walmfml88886666/PySci-Auditor",
+    "description": "Strictly read-only Python & ML/robotics silent-bug auditor via MCP (bwrap sandbox).",
+    "category": [
+      "agent-tools",
+      "mcp-protocols",
+      "sandbox"
+    ],
+    "stars": 32,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "PySci-Auditor is a strictly read-only MCP auditor for silent bugs in Python and ML/robotics code, running inside an offline bubblewrap sandbox. It never modifies files; each finding is passed to the host LLM with evidence and ±5 lines of context for independent verification.",
+    "novel": "Domain-specific silent-bug probes for scientific/ML code with strict read-only sandboxing.",
+    "strength": "Safety-focused design with documented evaluations; small project.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2040",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ZackO2o/dsh-focusdeck",
+    "url": "https://github.com/ZackO2o/dsh-focusdeck",
+    "description": "FocusDeck — Human-attention focus cockpit & multi-session orchestrator for DeepSeek Harness (dsh)",
+    "category": [
+      "orchestration",
+      "agent-plugins",
+      "ade"
+    ],
+    "stars": 31,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "FocusDeck is a plugin for DeepSeek Harness (dsh web and DSH Desktop) that provides a cockpit for running multiple AI sessions in parallel. It dispatches single or batched tasks through configurable concurrency slots, gates human attention into silent L0, brief L1 and review L2 cards, and isolates concurrent tasks on the same repository in separate Git worktrees. It also keeps a ledger of failed approaches that it injects into later workers, applies per-task token circuit breakers, routes reasoning effort by task complexity, and watches for stuck verification phases.",
+    "novel": "Its attention-gating model (L0/L1/L2 cards capped at 450 characters) and the dead-end ledger that feeds failed approaches back into new workers are less common than plain multi-session dashboards. Most of the rest, such as worktree isolation and token limits, appears in other orchestrators.",
+    "strength": "Feature breadth for a young plugin, with prebuilt release bundles and no native compilation step.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2041",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "SamueleBassoli/hermes-blood-plugins",
+    "url": "https://github.com/SamueleBassoli/hermes-blood-plugins",
+    "description": "Free, local Blood Browser plugins for Hermes Agent: read pages (web_extract) and drive a real browser. No API key, no cloud.",
+    "category": [
+      "agent-plugins",
+      "agent-tools"
+    ],
+    "stars": 30,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "This repository provides two small plugins that let Hermes Agent use Blood Browser, a local headless browser binary, as its backend. The web/blood plugin serves as the backend for web_extract, which reads a page as Markdown, and the browser/blood plugin drives Hermes' browser tool for clicking, typing, logging in and taking screenshots. Everything runs locally without an account, API key or quota; the browser tool on Windows requires WSL2 because the Windows build of Blood has no CDP server.",
+    "novel": "It is a narrow integration that replaces cloud or keyed page-reading and browser backends in Hermes with a free local binary. It does not add capabilities beyond what browser backends generally offer.",
+    "strength": "Clear platform support table, checksum-verified install scripts and a ready-made prompt that lets a coding agent perform the setup.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2042",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "taichiia/ffr-mcp",
+    "url": "https://github.com/taichiia/ffr-mcp",
+    "description": "Fast file search & Windows host-side MCP server for AI agents - 36 tools (grep/ls/find/index/report + run, registry, services, ports, event log, screenshots, jobs, restart) for Claude Desktop, Claude Code, Codex & any MCP client. Rust, single exe, ~10 ms startup.",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 28,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "ffr-mcp is a stdio MCP server and CLI written in Rust that gives AI agents such as Claude Desktop, Claude Code and Codex access to the Windows host. It offers file search tools (grep, find, report, and SQLite-backed index, query and diff) plus host actions such as running commands, reading the registry, services, Event Log and TCP ports, taking screenshots, managing jobs and restarting apps. It ships as a single native executable of about 4 MB with no Python, Node or Electron runtime, and it can self-update from signed releases.",
+    "novel": "Combining fast file search with a broad set of Windows host-administration tools in one small native binary, launched outside the agent's sandbox, is a somewhat distinctive mix, though MCP filesystem and desktop servers are common.",
+    "strength": "Single-binary native design and small footprint. The README says it is faster than the Windows native tool in 41 of 42 benchmark tasks (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2043",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "yanstd888/bloodwall",
+    "url": "https://github.com/yanstd888/bloodwall",
+    "description": "The firewall between your coding agent and the model. Secret redaction, credential guard, MCP scan, cost guard — one local Blood binary, no telemetry.",
+    "category": [
+      "security"
+    ],
+    "stars": 25,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "bloodwall is a local, single-binary security hook for Claude Code, written in the Blood programming language. It redacts secrets from tool output before the model reads them, denies access to credential files, brakes runaway loops and session token spend, and scans and hash-pins MCP servers and skills before installation. It makes no network calls and sends no telemetry; OpenCode gets configuration generation, and other agents are not supported yet.",
+    "novel": "Bundling secret redaction, credential denial, cost limits and MCP/skill scanning into one hook binary is a useful combination, but each of these controls exists in other agent security tools.",
+    "strength": "Documented limitations and verification: the README describes recorded real hook payloads, repeated re-audits, release provenance attestation and a weekly Claude Code harness run in CI.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2044",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "flatmoonsociety/team-lead",
+    "url": "https://github.com/flatmoonsociety/team-lead",
+    "description": "Multi-agent coding skills for T3 Code. Let your lead choose models per task, coordinate parallel work and verify changes with independent reviewers.",
+    "category": [
+      "agent-skills",
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 25,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Team Lead is a set of multi-agent coding skills, designed for T3 Code, that gives one lead coding agent responsibility for a change from specification to verification. The lead writes a SPEC.md and waits for approval, splits independent work across builder agents in host-managed worktrees, and then has fresh reviewers check the integrated result and return PASS, FAIL or BLOCKED. It can also be installed for Claude and Gemini hosts, and models, concurrency and review policy are configurable.",
+    "novel": "The explicit rule that authors cannot approve their own work, combined with a preference for cross-family reviewers and pinned revisions for review, is a more deliberate review design than many multi-agent coding skills use.",
+    "strength": "A clearly defined plan, build, review and verify workflow with no npm dependencies and a doctor command for setup checks.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2045",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "AlanWPY/obsidian-agent-mesh",
+    "url": "https://github.com/AlanWPY/obsidian-agent-mesh",
+    "description": "Local-first multi-agent mission control & session orchestrator for Obsidian (Claude Code, Codex CLI, Gemini CLI, Aider, OpenCode) with auto-discovery, drill-down inspector & token heatmap calendar.",
+    "category": [
+      "orchestration",
+      "agent-plugins"
+    ],
+    "stars": 18,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "AgentMesh is an Obsidian plugin that turns a vault into a local-first mission control for several AI coding agents, including Claude Code, Codex CLI, Gemini CLI, Aider, OpenCode and Cursor CLI. It coordinates Lead, Collaborator and Independent Reviewer workflows through Markdown files such as TASKS.md, BLACKBOARD.md and HANDOFFS/, inspects live sessions, and shows daily token use in a heatmap calendar. It auto-detects installed agents and installs a shared collaboration skill, and setup can be done by pasting one sentence into a local agent.",
+    "novel": "Using an Obsidian vault's Markdown files as the shared task board and blackboard for cross-agent coordination is a distinctive choice, though file-based multi-agent coordination itself is not new.",
+    "strength": "Integration with an existing notes tool and a documented, backup-and-rollback-aware bootstrap process.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2046",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "vandaimer/pi-threads",
+    "url": "https://github.com/vandaimer/pi-threads",
+    "description": "A Pi Roam plugin for threaded conversations with Pi. Branch from a message, explore a side question with the same AI coding agent, and retrieve earlier context on demand.",
+    "category": [
+      "agent-plugins",
+      "context-engineering"
+    ],
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Pi Threads is a plugin for Pi Roam that adds threaded conversations to the Pi coding agent. Users can start a separate thread or branch from a message or answer, explore a side question in a side panel with the same agent, and return to the original message later. It uses the existing session and model, needs no separate API key, and is explicitly not an extension for the standalone Pi terminal agent.",
+    "novel": "Conversation branching and side threads exist in other chat interfaces; the specific contribution is bringing them to Pi Roam.",
+    "strength": "Careful documentation of behavior, including retry handling, read state and the extra model request used for automatic titles.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2047",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "DeMisterio/Shortcuts-harness",
+    "url": "https://github.com/DeMisterio/Shortcuts-harness",
+    "description": "A coding harness for Apple Intelligence inside Apple Shortcuts. Build, review and export multi-file projects on iPhone with optional ChatGPT support.",
+    "category": [
+      "agent-harness",
+      "agent-coding"
+    ],
+    "stars": 14,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Shortcuts-harness is a coding harness built as an Apple Shortcut that uses Apple Intelligence's Use Model action on iPhone. It turns a prompt into editable project files in iCloud Drive, writes a review report, keeps a checkpoint and earlier drafts, and supports changing one file, resuming a saved project and exporting a ZIP. It can use the on-device model, the cloud model or an optional ChatGPT extension, and it never runs the generated code.",
+    "novel": "Running a multi-file coding workflow entirely inside Apple Shortcuts with Apple Intelligence, without an API key, server or Python on the phone, is unusual.",
+    "strength": "Self-contained design with checkpoints and history. The README notes it is a release candidate for iOS 27 and that physical iPhone and live model checks are still pending.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2048",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "chacha95/swipemaxxing",
+    "url": "https://github.com/chacha95/swipemaxxing",
+    "description": "Swipemaxxing: topic in, finished Instagram carousel out. Real photos and video, checked facts, any language. $0 in extra tools.",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 13,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Swipemaxxing is an agent skill for Claude Code, Codex and other agents that read SKILL.md, which produces Instagram carousels from a topic or article. It checks facts, finds real photos and clips from sources such as Wikimedia Commons, Openverse and museum collections, writes the slides around that footage, renders 1080x1350 cards with Python, ffmpeg and a headless browser, and inspects a contact sheet to fix problems. It also produces a caption, a source list and an optional reel, and asks before anything is posted.",
+    "novel": "Writing slides around footage that actually exists, and using real images and video rather than generated images, is a sensible and somewhat distinctive workflow for content skills.",
+    "strength": "A complete pipeline with example decks in English and Korean and no paid image or design services.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2049",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "arcolabs/arcops",
+    "url": "https://github.com/arcolabs/arcops",
+    "description": "Open-source product ops control plane for AI agents (analytics, search, Stripe revenue, and Email/Telegram support via MCP & CLI).",
+    "category": [
+      "agent-tools",
+      "mcp-protocols",
+      "agent-application"
+    ],
+    "stars": 12,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Arcops is a self-hostable product operations control plane that brings together multi-product traffic analytics, search telemetry, server-verified Stripe revenue, and email and Telegram customer support. AI agents connect through an MCP server, a companion CLI or Agent Skills to inspect live state, draft responses and prepare actions, while humans review and approve changes behind PII and permission boundaries. The server is licensed AGPL-3.0, and the CLI, tracker, plugin manifests and skills are MIT.",
+    "novel": "Focusing agent tooling on small teams' product operations data, with deterministic approval gates, is a less common niche than coding or developer tools.",
+    "strength": "Broad integration packaging (Claude, ChatGPT, Codex, Cursor, Antigravity, OpenClaw) and self-hosting guides with Docker images and deployment templates.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2050",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ajanraj/agent-screens",
+    "url": "https://github.com/ajanraj/agent-screens",
+    "description": "Give every Claude Code and Codex session its own private screen on your Linux PC",
+    "category": [
+      "agent-tools"
+    ],
+    "stars": 10,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "agent-screens gives each Claude Code or Codex session on a Linux PC its own invisible desktop. A small daemon starts an Xvnc display with Openbox for each session, an MCP server exposes tools such as screenshot, click, type_text, open_url and launch, and a shell hook sets DISPLAY so apps started from the agent's shell open there too. Users can watch or take over a screen locally or over VNC, and the screen is removed when the session ends.",
+    "novel": "Per-session virtual desktops for coding agents let computer-use tasks run without taking over the user's screen, including while it is locked. The README credits t3os for the idea and parts of the code.",
+    "strength": "Honest documentation: it states that separate screens are not a sandbox, notes memory use, and lists which platforms were actually tested.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2051",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "justbiar/clue",
+    "url": "https://github.com/justbiar/clue",
+    "description": "See, edit and wire the Markdown files your Claude agents read. A live map for CLAUDE.md, AGENTS.md and rules. Local, native macOS, zero dependencies.",
+    "category": [
+      "context-engineering",
+      "ade"
+    ],
+    "stars": 10,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Clue is a native macOS app that shows every Markdown file Claude agents read, such as CLAUDE.md, AGENTS.md and rules, on one live map. Users can drag files between always loaded, read when needed and hidden, see line and estimated token counts, and watch threads glow when an open Claude Code session reads or writes a file. It also edits files in place with history, lists chats and sessions, and can hand a conversation and its loaded files to Gemini or ChatGPT when Claude reaches a usage limit.",
+    "novel": "A visual, draggable map of which instruction files an agent loads, combined with live session activity, is a distinctive way to manage agent context.",
+    "strength": "Local, native design with no database import, and a clear explanation of the problem it addresses.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2052",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "codingLemonzz/maomaoAgent",
+    "url": "https://github.com/codingLemonzz/maomaoAgent",
+    "description": "Enterprise Multi-Agent governance & collaboration workbench built on RuoYi-Vue-Plus 6.x + DeepSeek Harness (DSH): 4-level RBAC isolation, multi-main-agent routing, A2A/SSE/MCP publishing, Docker sandboxes, and token cost analytics.",
+    "category": [
+      "orchestration",
+      "agent-application",
+      "security"
+    ],
+    "stars": 8,
+    "language": "Java",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "MaoMaoAgent is an enterprise multi-agent governance and collaboration workbench built on RuoYi-Vue-Plus 6.x and DeepSeek Harness. A Java/Spring Boot control plane manages organizations, roles and permissions, while a Node.js/TypeScript execution gateway handles tool calls, sub-agent delegation and Docker sandbox execution. It adds four-level visibility rules for agents, skills, MCP services and models, encrypted credential storage, publishing of agents over A2A, SSE or MCP, per-user sandbox isolation, personal long-term memory, and token cost analytics.",
+    "novel": "Adding enterprise RBAC, credential custody and audit on top of DeepSeek Harness is a specific positioning; enterprise agent platforms with similar controls exist elsewhere.",
+    "strength": "Detailed control-plane and execution-plane design covering permissions, sandboxing, publishing and cost governance.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2053",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "0xtangping/dsh-enterprise-hub",
+    "url": "https://github.com/0xtangping/dsh-enterprise-hub",
+    "description": "DSH Enterprise Hub — Self-hosted multi-tenant enterprise AI platform plugin for DeepSeek Harness (DSH): Lark/Feishu OAuth, org RBAC, requirement-lifecycle skill packs, Docker sandboxes, encrypted credentials & gated MCP · 企业级多租户 AI 中台插件",
+    "category": [
+      "agent-plugins",
+      "orchestration",
+      "security"
+    ],
+    "stars": 6,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "DSH Enterprise Hub is a plugin that turns the single-user DeepSeek Harness into a self-hosted, multi-tenant enterprise AI workspace. It adds Feishu/Lark OAuth login, YAML-driven organization RBAC, shared read-only and per-user private workspaces, per-user Docker sandbox containers, and AES-256-GCM encrypted personal credentials. Optional features include skill packs for stages of the requirement lifecycle, gated MCP whitelists, personal API tokens and workflow distribution to local coding agents.",
+    "novel": "Delivering multi-tenant governance as a plugin inside DSH, without an extra database, and distributing shared skill packs to employees' local agents is a fairly specific combination.",
+    "strength": "Policy managed from YAML files and a modular set of optional enterprise extensions.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2054",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Vieeeeeee/lettering-logo",
+    "url": "https://github.com/Vieeeeeee/lettering-logo",
+    "description": "让 AI agent 设计中英文字体、字标、图文 logo 和字体动画的 Skill：先找三张参考，再一次出三版矢量稿。适用于 Claude Code 和 Codex。",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 6,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "lettering-logo is a skill for Claude Code and Codex that turns a word into lettering, a wordmark, a combined text-and-image logo or a lettering animation, delivered as editable SVG. The agent first finds three stylistically different reference images, writes a short brief, and then has a fresh Claude Opus 5.6 session draw three versions, after which the user picks and refines one. It requires Claude Code, Google Chrome, uv and zsh, and ffmpeg for animations, and was tested on macOS.",
+    "novel": "Its reference-first brief process and the requirement to use a fresh model session for drawing give it a defined design method, but it is a domain skill rather than new agent infrastructure.",
+    "strength": "A large showcase of example wordmarks and clear notes on usage cost, permissions and copyright of reference images.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2055",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "irenerachel/jargon-map",
+    "url": "https://github.com/irenerachel/jargon-map",
+    "description": "行话清单 Skill｜把日常描述变成专业术语，生成带思维导图、动态 SVG、搜索筛选和一键复制的交互网页与 Markdown 文档。",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 6,
+    "language": "HTML",
+    "license": null,
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "jargon-map is an agent skill that turns an everyday description of what someone wants to make into a list of professional terms, plain-language explanations, example sentences and implementation notes. It generates a Markdown document and an offline interactive web page with a mind map, animated SVG illustrations, search and filters, and copy buttons. Generation uses Python 3 standard-library scripts, and the README shows examples across design, development, games, fiction and other fields.",
+    "novel": "Helping users learn the vocabulary needed to give agents precise instructions is a useful angle, though the skill mainly produces reference documents.",
+    "strength": "Twelve published online examples and a documented data format and rebuild script.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2056",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "itsa-shame/agents-tray",
+    "url": "https://github.com/itsa-shame/agents-tray",
+    "description": "Tray app for Claude Code, Codex CLI and Antigravity CLI on Windows, macOS and Linux: start agents, watch every subscription's limits, see every running session",
+    "category": [
+      "ade"
+    ],
+    "stars": 6,
+    "language": "C#",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Agents tray is a system tray application for Windows, macOS and Linux that manages Claude Code, Codex CLI and Antigravity CLI. It starts agents on a chosen subscription and folder, shows each account's 5-hour and weekly limits, and lists every running session with its state and context fill. It can also manage installed agent versions, run agents on a remote Debian or Ubuntu server over SSH, and optionally share memory and a toolkit of skills, rules, subagents and MCP servers across subscriptions.",
+    "novel": "Showing usage limits per subscription alongside session management and version control in one tray app is convenient, though agent launchers and usage monitors exist separately.",
+    "strength": "Native front ends (WinUI 3, SwiftUI, GTK 4) over one .NET backend, and limits read from what the agents already write rather than extra requests. The README warns that the code was written entirely by AI agents and not reviewed line by line.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2057",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jk-craft/agent-memory",
+    "url": "https://github.com/jk-craft/agent-memory",
+    "description": "Governed long-term project memory (MCP Server + CLI + React/shadcn Local Web Workbench) for Claude Code, OpenAI Codex, Antigravity & Cursor",
+    "category": [
+      "agent-memory",
+      "mcp-protocols"
+    ],
+    "stars": 5,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Agent Memory is a local-first long-term project memory system for coding agents such as Claude Code, Codex, Antigravity and Cursor. It stores verified engineering knowledge, such as business rules, architecture decisions and troubleshooting playbooks, as human-reviewed, immutable memory snapshots. One core engine is exposed through an MCP server, a CLI, a local React and shadcn/ui web workbench for reviewing proposals, and an optional companion skill.",
+    "novel": "Requiring human review before memories become immutable snapshots, with evidence drift detection, sets it apart from memory stores that agents write to freely.",
+    "strength": "Multiple interfaces over one dependency-free core, with a review console bound to localhost.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2058",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "deemwave-dev/TokenBouncer",
+    "url": "https://github.com/deemwave-dev/TokenBouncer",
+    "description": "Local zero-LLM bouncer for AI coding agents — prunes log/file noise, stops retry loops, and blocks .env leaks in 3 MCP tools.",
+    "category": [
+      "context-engineering",
+      "security",
+      "mcp-protocols"
+    ],
+    "stars": 5,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "TokenBouncer is a local MCP toolset for AI coding agents that uses no LLM and no daemon. It strips noise from logs and file output before it reaches the context window while saving sanitized full logs locally, stops repeated retry loops and same-error edit loops, and blocks access to .env and other secret files. It integrates with Google Antigravity, Claude Code (via MCP and lifecycle hooks), and Cursor or Windsurf, and is designed to fail open if its local state is unavailable.",
+    "novel": "Combining context pruning, loop detection and secret-file blocking in one local tool is practical, though each function overlaps with other context and security tools.",
+    "strength": "Attention to reliability: fail-open behavior, retention of logs even after timeouts, and keeping native editor tools available.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2059",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "x64vbhv/stormbreaker",
+    "url": "https://github.com/x64vbhv/stormbreaker",
+    "description": "Anti-obfuscation agent skill: recover real logic from protected code by execution, coverage and differential proof. Authorized artifacts only.",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 5,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Stormbreaker is an agent skill for recovering the logic of protected or obfuscated code that the user is authorized to analyze. Instead of reading decoy code top to bottom, the agent runs the artifact, checks what executed, slices backwards from the sink, uses decoders as oracles, and tests the reconstruction against the original with differential tests. It installs into the skills directories of Claude Code, Codex, Cursor, OpenCode and a generic agents directory.",
+    "novel": "An execution-, coverage- and differential-testing-based deobfuscation procedure packaged as a skill is a specific methodology, aimed at reverse engineering rather than general agent work.",
+    "strength": "The README reports results on its own samples and states that these are individual results, not success rates or comparative benchmarks. It also restricts use to authorized artifacts.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2060",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "fareedfauzi/ai-bridge",
+    "url": "https://github.com/fareedfauzi/ai-bridge",
+    "description": "Switch AI assistants. Keep your context. Continue your work. Local-first handovers between Claude Code, Codex, Antigravity and OpenCode.",
+    "category": [
+      "context-engineering",
+      "ade"
+    ],
+    "stars": 5,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "AI Bridge is a local-first desktop tool that moves work between AI coding assistants, including Claude Code, Codex, Antigravity and OpenCode. It finds sessions those applications already save on disk, turns one into a readable handover that the user reviews and approves, and starts a new session with it in another application. It supports purposes such as continuing unfinished work, starting the next task or getting an independent review, masks common credential formats on a best-effort basis, and offers reusable multi-stage workflows.",
+    "novel": "Recovering context from saved sessions even when the original application no longer runs, with explicit user approval of the exact handover text, is a practical approach to switching assistants.",
+    "strength": "Local operation with no account, server or telemetry, and a review step before anything is sent.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2061",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Harrypatria/senior-data",
+    "url": "https://github.com/Harrypatria/senior-data",
+    "description": "From raw data to defensible decisions. Deterministic Rust + JSON Schema guardrails and agent skills for Claude, Cursor, Copilot & Gemini CLI. Enforces immutable source data, outlier detection, and citation-gated analytics.",
+    "category": [
+      "agent-skills",
+      "agent-tools"
+    ],
+    "stars": 4,
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "senior-data provides agent skills and deterministic guardrails, written in Rust with JSON Schema, for data analysis work with Claude, Cursor, Copilot and Gemini CLI. It enforces immutable source data, data profiling, outlier and sentinel detection, approval gates on analysis plans, and citation of verified cells in explanations. The README describes it as a development scaffold (P0-P2) that is not independently certified for production.",
+    "novel": "Applying deterministic, evidence-gated checks to agent-driven data analysis is a focused use of guardrails outside the usual coding workflow.",
+    "strength": "A documented set of principles and a side-by-side tutorial comparing outputs with and without the skills.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2062",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ignitrondev/mcp-satusehat",
+    "url": "https://github.com/ignitrondev/mcp-satusehat",
+    "description": "Unofficial open-source MCP server for Indonesia's SATUSEHAT FHIR R4 platform: 61 API targets, 48 Kemenkes playbooks, LOINC/KFA terminologies, payload validator & local sandbox tools.",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "mcp-satusehat is an unofficial MCP server for SATUSEHAT, the FHIR R4 health data platform of Indonesia's Ministry of Health. It gives coding agents FHIR R4 resource specifications for 61 targets, 48 integration playbooks, LOINC, SNOMED-CT, ICD and KFA terminology lookups, payload validation and response diagnosis, and optional live read-only queries and sandbox writes. Seven offline knowledge and validation tools work without credentials, and writes are blocked in the production environment.",
+    "novel": "Its value is domain-specific: curated SATUSEHAT integration knowledge and validation for agents, rather than a new protocol or agent mechanism.",
+    "strength": "Offline-first tools, explicit warnings about patient data, and safeguards against production writes.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2063",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "mebdsn78-dev/ChatHands",
+    "url": "https://github.com/mebdsn78-dev/ChatHands",
+    "description": "Let any MCP-compatible AI see and control and use any local MCP server for free !",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "ChatHands, formerly MCP Computer Use, is a local Python MCP server that lets ordinary Claude or Gemini chat sessions see and control a PC, including the screen, mouse, keyboard, files and shell. It exposes the server through a Cloudflare quick tunnel secured with OAuth 2.0 (PKCE) and a bearer token, and offers screenshot, zoom, OCR text reading, input and command tools. It can also proxy other local MCP servers, such as those for Roblox Studio or Blender, through the same tunnel.",
+    "novel": "Connecting chat apps' custom MCP connectors directly to local computer-use tools avoids paid API credits or coding-agent subscriptions, but remote computer-use MCP servers are not unique.",
+    "strength": "Works with regular chat interfaces and includes non-vision fallbacks such as OCR. The README warns that anyone with the approval token can run commands on the PC.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2064",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "oeyh98/Hipot",
+    "url": "https://github.com/oeyh98/Hipot",
+    "description": "Multi-layer security checks for AI coding agents. Red Team discovery, Blue Team defense, Purple Team verification.",
+    "category": [
+      "security",
+      "agent-plugins"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Hipot is a security review plugin for Claude Code and Codex, with documentation in Korean. It scans local source for possible secret exposure, optionally using Gitleaks, and reviews test results and settings submitted by the team against security requirements organized by feature area. It frames checks from red team, blue team and purple team perspectives and compares each run with earlier records to classify findings as new, remaining, resolved or recurring.",
+    "novel": "Comparing successive security checks to track regressions and unresolved items, and judging submitted test evidence against per-feature requirements, is a structured approach to agent-assisted security review.",
+    "strength": "Broad checklist coverage across credentials, sessions, access control, privacy, supply chain and AI features. The license restricts redistribution without written permission.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2065",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "songshibo9151/shushu-harness",
+    "url": "https://github.com/songshibo9151/shushu-harness",
+    "description": "Shushu Harness³ · Open research and runnable Rust tools for long-running AI agents, governed memory, self-improvement and human–AI co-evolution. Includes the U language and reproducible experiments. 舒舒 · 一体反身、双 U、记忆代谢、自进化与长程协作。",
+    "category": [
+      "agent-harness",
+      "agent-memory",
+      "agent-evaluation"
+    ],
+    "stars": 4,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Shushu Harness is an open research toolkit with runnable Rust tools for long-running AI agents, governed memory, bounded self-improvement and human-AI collaboration. It includes the U language, a protocol with public test vectors, and reproducible experiments on problems such as false completion claims and respecting a user's later change of mind. It runs without a model account, credentials, daemon or network service.",
+    "novel": "Its research framing around whether an agent can change its methods without changing what counts as success, and around memory that respects revised human decisions, is more unusual than typical agent tooling.",
+    "strength": "Reproducible experiments, expected outputs and public test vectors for independent checking.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2066",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "dorukozgen/session-recall",
+    "url": "https://github.com/dorukozgen/session-recall",
+    "description": "Claude Code plugin that lets Claude search and read your past sessions",
+    "category": [
+      "agent-memory",
+      "agent-plugins"
+    ],
+    "stars": 4,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "session-recall is a Claude Code plugin that lets a new session use the sessions Claude Code already stores on disk. When a message refers to earlier work, such as asking what was decided or why something was dropped, the plugin looks up matching past context and puts it in front of Claude before it starts; requests to list sessions are handled similarly. Otherwise Claude can search sessions itself through a skill and a small Rust program, which also recovers content lost to compaction in the current session.",
+    "novel": "Automatically injecting relevant past-session context based on the phrasing of the user's message, without the model making a tool call, is a practical twist on session search.",
+    "strength": "Uses existing local session files, ships prebuilt binaries for several platforms, and states a lookup time of about 0.03 seconds.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2067",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "AhmedvHashem/council",
+    "url": "https://github.com/AhmedvHashem/council",
+    "description": "Real-time 3-agent research and debate plugin for Antigravity, Claude Code, and Codex with a live SSE browser debate room.",
+    "category": [
+      "orchestration",
+      "agent-plugins"
+    ],
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Council is a plugin for Antigravity, Claude Code and Codex that runs research and multi-round debates among two or more agent seats. Seats from the same provider run as native subagents, while seats from other providers run through their local CLIs, and each seat is asked to cite primary sources such as source code, official documentation and specifications. A local browser debate room streams each seat's activity over SSE, and the synthesized, cited research note and full transcripts are saved to disk.",
+    "novel": "Mixing native subagents and cross-provider CLI agents in one debate with any number of seats, shown live in a browser room, is a flexible arrangement, though multi-agent debate tools are common.",
+    "strength": "Primary-source citation discipline and saved transcripts in Markdown and offline HTML.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2068",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "mcndvf/quota-saver",
+    "url": "https://github.com/mcndvf/quota-saver",
+    "description": "Make your Codex (GPT-6.3-Astra) and Claude Code limits last longer. Earlier compaction, trimmed output, one quota monitor for all your machines.",
+    "category": [
+      "context-engineering",
+      "agent-harness"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "quota-saver is a local tool for Codex and Claude Code that aims to make subscription usage limits last longer. It triggers compaction earlier (at 120k tokens for Codex and 250k for Claude Code), trims long tool output before it enters the context, and can send code search and test runs to Haiku subagents in Claude Code. It also warns when the limit will run out at the current pace and combines usage from several machines in one monitor, without using a proxy.",
+    "novel": "Adjusting compaction thresholds and trimming output to stretch subscription quotas, with accounting that subtracts the cost of compaction, is a focused approach to quota management.",
+    "strength": "Honest reporting: the README presents savings as estimates from replayed logs, not a controlled experiment. Those estimates are 19-23% for Codex with long sessions, about 4% with short sessions, and 8-12% for Claude Code (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2069",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "FERRAHmeriem/Codebase-Time-Machine-PR-Security-Reviewer",
+    "url": "https://github.com/FERRAHmeriem/Codebase-Time-Machine-PR-Security-Reviewer",
+    "description": "AI agent that reviews pull requests, searches Git history for past mistakes, and proves bugs with tests in a Docker sandbox. Built with Python and LangGraph. ",
+    "category": [
+      "agent-coding",
+      "security"
+    ],
+    "stars": 4,
+    "language": "Python",
+    "license": null,
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "This project is an AI code reviewer, built with Python and LangGraph, that tries to prove a bug with a test before suggesting a fix. It finds changed functions with an AST, searches Git history for similar past commits using embeddings, has a model review the change, and writes a test that is run in a Docker sandbox; a bug counts as confirmed only if the test passes on the old code and fails on the new. It then writes a fix, retries within limits, and asks a human to approve before posting proven bugs to a pull request. It runs locally with Ollama.",
+    "novel": "Requiring a test that passes before the change and fails after it, as evidence for a reported bug, is a stricter standard than opinion-based AI review.",
+    "strength": "Reports a small evaluation and clear limitations. On 10 small SQL injection cases, proof by test found 4 of 5 bugs with no false alarms, while AI review alone flagged all 5 bugs and all 5 safe cases; the README notes proof by test is designed for SQL injection in Python.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2070",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "a1ertx5s/screwllum",
+    "url": "https://github.com/a1ertx5s/screwllum",
+    "description": "screwllum（螺丝咕姆）- 面向授权安全测试的本地优先 AI 工作区。在一个会话中管理多个任务，跟踪执行审批、证据复核与报告版本。",
+    "category": [
+      "agent-application",
+      "orchestration",
+      "security"
+    ],
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Screwllum is a local-first AI workspace for authorized security testing. Within one session, users can follow several tasks, ask the Pi Engine about overall progress, and inspect a Planner's assignments, Workers' execution records and actions awaiting approval, with separate budgets, evidence and report versions per task. It supports OpenAI-compatible, OpenAI Responses, Anthropic Messages and Ollama endpoints, stores data in SQLite, and can be deployed with Docker Compose.",
+    "novel": "Organizing multiple security-testing tasks in one session with approval tracking, evidence review and report versioning is a specific workflow, though multi-agent security testing platforms exist.",
+    "strength": "Human-in-the-loop approvals and a demo mode with sample data. The README warns that the full workspace has no login, user isolation or TLS and that the Pi Bash tool has no OS-level sandbox.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2071",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Kinorc/memsearch-mcp",
+    "url": "https://github.com/Kinorc/memsearch-mcp",
+    "description": "Zero-dependency C++23 persistent binary inverted-index memory engine + 7-tool MCP server for shared multi-agent Markdown memory",
+    "category": [
+      "agent-memory",
+      "mcp-protocols"
+    ],
+    "stars": 3,
+    "language": "C++",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "memsearch-mcp is a zero-dependency C++23 memory engine with an MCP server that gives coding agents shared, local-first long-term memory stored as Markdown files. It keeps a crash-safe, lock-serialized binary inverted index and ranks results with BM25, and agents recall memory on demand in stages from index to snippet to full section. Optional lifecycle hooks inject a small manifest at session start and surface matching history before edits to files with recorded notes.",
+    "novel": "A compiled inverted-index memory engine over plain Markdown, with locking for concurrent agents and pull-on-demand recall to limit context use, is a distinctive implementation choice among memory servers.",
+    "strength": "Attention to concurrency safety, crash recovery and token use, with CI.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2072",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "ArtificialZeng/AgentHub",
+    "url": "https://github.com/ArtificialZeng/AgentHub",
+    "description": "Multi-agent hub in your pocket: run Claude Code, Codex, OpenCode & more on your own computer and steer them from your phone. Like Orca, but phone-first. No VPN, no port forwarding, no account, end-to-end encrypted. 多 Agent 集成中心，以手机为主：电脑当服务器，手机不用全局翻墙、不用同一网关",
+    "category": [
+      "ade",
+      "orchestration"
+    ],
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "AgentHub is a phone-first hub for running coding agents such as Claude Code, Codex, OpenCode, Antigravity and DeepSeek on the user's own computer and controlling them from a phone. From the phone, users can chat with every agent, race several agents on the same task in separate git worktrees, approve plans, answer agent questions, review diffs, use a terminal and schedule work. The computer acts as the server, phone and computer connect through an outbound relay without port forwarding or a VPN, and traffic is end-to-end encrypted with a key carried in a QR code.",
+    "novel": "Bringing desktop multi-agent orchestration to the phone, with relay-based connectivity and end-to-end encryption, is its main distinction; the README compares it to Orca on the desktop.",
+    "strength": "Self-hosted design with no account, local conversation storage and a phone-side backup of conversations.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2073",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "stalkerg/erythro",
+    "url": "https://github.com/stalkerg/erythro",
+    "description": "Fast local Rust daemon for coding agents — background cargo check, affected tests, rust-analyzer, CLI & MCP",
+    "category": [
+      "agent-tools",
+      "mcp-protocols"
+    ],
+    "stars": 3,
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "erythro is a local Rust daemon for coding agents, exposed through a CLI and MCP. It provides rust-analyzer navigation and renames by symbol name, offline API documentation for the workspace, locked dependencies and the standard library, background cargo check and clippy runs, and test runs limited to affected crates and targets. It returns compact JSON results instead of full Cargo output.",
+    "novel": "Running checks in the background as soon as edits land, and answering by symbol name instead of line and column, targets specific pain points of coding agents working on Rust projects.",
+    "strength": "Focused Rust tooling built on Cargo and rust-analyzer. The README reports large speed and output-size reductions and fewer rg calls in a live A/B test (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2074",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "estwald11/extended-context",
+    "url": "https://github.com/estwald11/extended-context",
+    "description": "MCP server that turns an entire project folder into cached parallel subagents — a practical alternative to RAG.",
+    "category": [
+      "mcp-protocols",
+      "retrieval-rag"
+    ],
+    "stars": 3,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "extended-context is an MCP server that exposes an entire project folder to an AI agent as a tool, presented as an alternative to RAG for large, mixed document archives. Files are split into roughly 80k-token pieces, each held by a cheap, cached subagent, so that together the subagents cover the whole folder without embeddings or summaries. Each subagent answers a question with verbatim facts and page citations, or returns NO. It supports Meta, Anthropic and OpenAI-compatible backends, including local servers such as Ollama and vLLM.",
+    "novel": "Instead of retrieving chunks, it gives every slice of the archive to its own cached subagent and has the orchestrator query all of them, aiming for exhaustive coverage of the folder. It also keeps provider caches warm with periodic pings.",
+    "strength": "A clear architecture with coverage verification, several backends and cache management. The author says it was validated on 50–100 GB of mixed documents (author's claim, unverified). The repository is very new and has little adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2075",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "CODE-A-DUCK/MCP-Slimmer",
+    "url": "https://github.com/CODE-A-DUCK/MCP-Slimmer",
+    "description": "Stateless MCP output firewall that trims oversized tool results before they reach your AI agent.",
+    "category": [
+      "mcp-protocols",
+      "context-engineering"
+    ],
+    "stars": 3,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "MCP Slimmer is a stateless proxy, deployed as a Cloudflare Worker, that sits in front of Streamable HTTP MCP servers and trims oversized tool results before they reach an agent harness. Users choose a result limit of 4, 16 or 32 KiB, or turn trimming off, and it can also limit which tools are exposed. Request and response bodies are processed in memory and not retained. The hosted endpoint only proxies an allowlist of public MCP servers, which the README describes as an SSRF boundary.",
+    "novel": "It acts as an output firewall for MCP tool results, with fixed size presets and a trim receipt, and turns oversized responses into a valid JSON-RPC tool error that tells the agent to narrow its query.",
+    "strength": "Careful documentation of limits and security boundaries, including warnings that endpoint URLs are not private and that credentials should not be sent to an untrusted deployment. The README reports schema byte reductions on sample servers (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2076",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "JACKSKYHADES0910/Agent-Delegate-MCP",
+    "url": "https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP",
+    "description": "本地 Agent 协作枢纽：让 Codex、Claude Code、Gemini 把边界明确的工作交给可替换 Worker，节省主 Agent Token、延长有限订阅额度 | Agent Delegate MCP — Save main-agent tokens and make limited subscription quotas go further over local MCP.",
+    "category": [
+      "orchestration",
+      "mcp-protocols",
+      "agent-coding"
+    ],
+    "stars": 3,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Agent Delegate MCP is a local MCP server that lets a main coding agent such as Codex, Claude Code or Gemini CLI hand bounded work, such as code review, test-case design or patch drafts, to DeepSeek workers through DeepSeek Harness or an OpenAI-compatible API. The main agent keeps responsibility for editing files, running tests and accepting results. Workers have no file, shell, network or delegation tools by default. It supports parallel asynchronous jobs, a notification queue called the Doorbell, revision loops of up to three attempts, and recovery of sessions after a restart.",
+    "novel": "It combines delegation to cheaper worker models with explicit worker permission limits, leased event notifications that suggest whether the main agent should interrupt its current work, and a work buffer for taking over after a restart.",
+    "strength": "Detailed separation of roles and security boundaries between the main agent, the MCP core and the workers, plus a Windows installer with checksum verification and rollback. The stated goal of saving main-agent tokens is not backed by measurements in the excerpt.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2077",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "austininseoul/psionic-oss",
+    "url": "https://github.com/austininseoul/psionic-oss",
+    "description": "Open-source single-file SQLite WAL memory engine and 9-tool MCP server in Rust for Claude Code, Cursor, and Codex (99.20% LongMemEval-S sealed)",
+    "category": [
+      "agent-memory",
+      "mcp-protocols"
+    ],
+    "stars": 3,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Psionic is an open-core long-term memory engine for AI agents, written in Rust and stored in a single SQLite WAL file. It exposes a 9-tool MCP server over stdio or HTTP for clients such as Claude Code, Codex, Cursor and Claude Desktop, and can also run as a self-hosted daemon. Retrieval combines several lanes: FTS5 BM25, rare-term and substring matching, an entity graph, and int8 cosine vectors from optional local ONNX embeddings. A hosted cloud tier is also offered.",
+    "novel": "It packages hybrid multi-lane memory search in one SQLite file, and adds a sandboxed in-process JavaScript engine over read-only memory plus a SHA-256 sealer for benchmark datasets and verdicts.",
+    "strength": "A broad open-source component set (CLI, daemon, MCP bridge, TypeScript SDK) under MIT. The author reports 1.6 ms local hybrid search and 99.20% on LongMemEval-S (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2078",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "RealtimeAgents/lighten",
+    "url": "https://github.com/RealtimeAgents/lighten",
+    "description": "Open-source Skydive with self-evolving policies, agent teams and long-running tasks. Use any model, swap any part.",
+    "category": [
+      "agent-application"
+    ],
+    "stars": 3,
+    "language": "Rust",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Lighten is an open-source desktop agent, described as an open-source alternative to OpenAI's Skydive, for macOS, Windows and Linux (preview). It controls the computer and can use a ChatGPT plan, an API key or a self-hosted model server. Features include policies that the model writes and improves after reviewing recordings of failures, persistent tasks that keep watching for a goal, teams of models that split planning and clicking, and realtime voice on Mac and Windows. It asks before sending, paying or deleting, and blacks out password fields.",
+    "novel": "It emphasizes swappable parts (model, roles, memory and what the model sees) so that variants such as two memory designs can be compared, and it includes self-improving code policies.",
+    "strength": "Cross-platform desktop builds with a modular design aimed at research comparisons. The Snake result mentioned in the README is an anecdote from the author (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2079",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "SilinMykola/magento-impact-graph",
+    "url": "https://github.com/SilinMykola/magento-impact-graph",
+    "description": "See what a Magento 2 change really touches: interactive graphs of a change, a module or a whole project. CLI, HTML and MCP server for AI agents.",
+    "category": [
+      "agent-tools",
+      "mcp-protocols",
+      "agent-coding"
+    ],
+    "stars": 3,
+    "language": "PHP",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "magento-impact-graph is a PHP static-analysis tool that shows what a change, a module or a whole project affects in Magento 2 and Mage-OS. It reads PHP and XML together to follow plugins, preferences, observers, virtual types and layout XML, which plain usage searches miss. Results are available as an interactive HTML page, a terminal report, JSON, or through an MCP server with tools for project maps, module graphs and the impact of a diff or symbol. It does not execute project code and needs no database or running store.",
+    "novel": "It targets Magento's indirect wiring specifically, including plugin execution order, and reports entry points, tests that reach the affected code, and changed methods that no test reaches.",
+    "strength": "Domain-specific analysis with several output formats and a read-only MCP interface for coding agents. It is a niche tool for Magento projects.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2080",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "conyard-ai/conyard",
+    "url": "https://github.com/conyard-ai/conyard",
+    "description": "Gives coding tasks to the cheapest fitting AI model and proves the result with its own checks",
+    "category": [
+      "agent-coding",
+      "sandbox",
+      "agent-evaluation"
+    ],
+    "stars": 3,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Conyard is a Rust command-line tool for macOS and Linux that gives coding tasks to an approved AI agent, currently through the OpenCode CLI, and accepts the result only when its own checks pass. The agent works in a copy of the project inside a sandbox (sandbox-exec on macOS, bubblewrap on Linux). Checks are rerun on a clean offline copy, a bug fix must add a test that fails on the old code, and deleted, skipped or emptied tests are rejected. Nothing is applied automatically; the user receives a patch, the check results and the reasons, and can queue tasks or turn GitHub issues into pull requests.",
+    "novel": "It separates proposing from proving: plain code controls the process and decides acceptance from exit codes and diffs, and it tries to detect agents that tamper with tests. It also aims to use the cheapest approved model that fits a task.",
+    "strength": "A verification-first design with sandboxing, a task queue and explicit exit codes. It is very new, and currently depends on OpenCode.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2081",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "truenorth-lj/multi-agent-workflow",
+    "url": "https://github.com/truenorth-lj/multi-agent-workflow",
+    "description": "Run many coding agents without them interrupting each other: a controller skill plus a shared task board.",
+    "category": [
+      "orchestration",
+      "agent-skills"
+    ],
+    "stars": 3,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Multi-agent workflow is a plugin consisting of a controller skill and a shared task board, for running many coding agents without constant interruptions. Workers record their state on the board, and the controller is alerted only by a question, a result or a missed deadline. Tasks have due times and a single owner, and the plan is kept on disk so a new controller can take over. On Claude Code and Codex the workers are native subagents; the plugin changes how they report.",
+    "novel": "It replaces agent-to-agent messages with a persistent board that has due times, blocked states with questions, and ownership rules that refuse reports from replaced workers, using the same rules across platforms.",
+    "strength": "The README explains its motivation with counts from the authors' own project logs and is candid that it has no before-and-after comparison yet. Those log figures are the authors' own measurements (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2082",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Clint-chan/cot-doctor",
+    "url": "https://github.com/Clint-chan/cot-doctor",
+    "description": "Diagnose bloated AI Agent thinking chains (txt/JSONL/Claude/DeepSeek), lint Skills & IDE Rules (.qoder/rules, .cursor/rules, CLAUDE.md), and cut CoT volume by 60%+ via SSOT.",
+    "category": [
+      "observability-evaluation",
+      "agent-skills"
+    ],
+    "stars": 3,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "CoT Doctor is a zero-dependency Python CLI and Agent Skill that diagnoses bloated reasoning traces from AI agents. It reads plain text, streaming JSONL, and Claude, DeepSeek and OpenAI trace formats, and separates tool or network blocking from prompt-induced loops. It also lints SKILL.md, CLAUDE.md, AGENTS.md and IDE rule files for contradictions and other rule defects. The deterministic first tier runs locally without calling a model.",
+    "novel": "It treats excessive chain-of-thought as a symptom of defects in prompts and rule files, and pairs trace profiling with static linting of those rules.",
+    "strength": "Local, deterministic and dependency-free analysis across several trace formats. The author reports a 66% reduction in thinking characters on one workflow (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2083",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "sidelit-dev/sidelit",
+    "url": "https://github.com/sidelit-dev/sidelit",
+    "description": "Cross-model code review and delegation through the coding CLIs you already use (Codex, Antigravity, Claude Code). Zero runtime dependencies.",
+    "category": [
+      "agent-skills",
+      "agent-coding",
+      "orchestration"
+    ],
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "sidelit is an Agent Skill that lets a primary coding agent, such as Claude Code, Codex or Antigravity, ask other signed-in coding CLIs for blind reviews, second opinions or parallel investigations. It drives codex app-server, agy acp and Claude Code stream-json through background workers whose sessions can be resumed by native thread IDs. It uses the user's existing CLI sign-ins rather than an API-key proxy, and runs on Node.js built-ins with no runtime dependencies.",
+    "novel": "It coordinates different model families from inside one agent interface through each CLI's native protocol, keeping persistent, resumable peer sessions.",
+    "strength": "Zero runtime dependencies and use of official CLI protocols and sign-ins without credential or screen scraping.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2084",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Claire-1003/visual-ratchet",
+    "url": "https://github.com/Claire-1003/visual-ratchet",
+    "description": "Calibrated Visual QA & Keep/Revert Hill-Climbing Ratchet Agent Skill powered by Gemini Decisions API",
+    "category": [
+      "agent-skills",
+      "agent-evaluation"
+    ],
+    "stars": 3,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Visual Ratchet is an Agent Skill and Python CLI that gives coding and creative agents visual QA for UI, slides, graphics and video frames. It uses the Gemini Decisions API to score an image against a rubric and to run hard gates for defects such as overlapping text or clipped content. Results drive a Keep/Revert loop that keeps only improvements and points the agent at the weakest rubric dimension. Passed items are cached by a SHA-256 fingerprint.",
+    "novel": "It applies a monotonic hill-climbing ratchet to visual output, combining calibrated rubric scores with hard revert gates, so an agent can iterate on design quality in a way similar to tests for code.",
+    "strength": "A concrete loop with explicit gates, thresholds and state, and a dry-run mode. Live scoring requires a Gemini API key. The example scores in the README come from the author's own run.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2085",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Kacep91/sdlc-flow",
+    "url": "https://github.com/Kacep91/sdlc-flow",
+    "description": "Автономные задачи в CI и локально. SDLC Flow готовит код и тесты, пишет документацию по исходникам, запускает проверки и два ревью. Если нужен ответ, CI может освободить раннер и продолжить задачу позже. CLI на Go и плагин для BB.",
+    "category": [
+      "agent-coding",
+      "agent-evaluation"
+    ],
+    "stars": 3,
+    "language": "Go",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "SDLC Flow is a Go CLI for macOS that runs autonomous coding tasks locally or in CI. Given a project folder and a task, it prepares code and tests, writes documentation from the source, runs checks from a profile and performs two reviews before applying approved changes. In CI it can produce a patch against HEAD without writing to the project. With deferred questions, it saves a question and exits so the runner is freed, and a later run continues from the saved step after the answer.",
+    "novel": "It lets a CI job pause on a question, release the runner, notify through BB, GitHub, Telegram or a webhook, and resume from the saved step once answered.",
+    "strength": "A structured pipeline with review stages and CI-oriented question handling. The built-in profile only checks file structure, so project tests must be connected separately. It runs on macOS.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2086",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "AlmogBaku/aos-desktop-control",
+    "url": "https://github.com/AlmogBaku/aos-desktop-control",
+    "description": "Give your AI agent a real browser, and take over right in the chat when it gets stuck. MCP server with an MCP App.",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 2,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "aos-desktop-control is a self-hosted MCP server, with an MCP App interface, that gives an AI agent its own real browser. When the agent reaches a login, CAPTCHA or verification code, the live page appears in the chat so the user can complete that step and hand control back. While the user has control, the agent cannot see or act, and typed secrets stay out of the chat. Users can also record a demonstration, which the agent receives as written steps. It runs on Linux with Docker.",
+    "novel": "Human takeover happens inside the chat through the MCP Apps standard, in the same browser session the agent is using, so the task does not restart.",
+    "strength": "A clear human-in-the-loop design built on an open standard, with per-task login separation and on-demand browsers.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2087",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "KCommader/eternal-context-engine",
+    "url": "https://github.com/KCommader/eternal-context-engine",
+    "description": "Long-term memory for any AI: Claude, Grok, ChatGPT (Codex), Gemini, Cursor, Zed and any MCP client share one memory. It lives on your own computer as plain Markdown notes, with its own screen to see, ask and correct it. Works with Obsidian. Finds by meaning, exact words and dates. No cloud, no GPU.",
+    "category": [
+      "agent-memory",
+      "mcp-protocols"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Eternal Context Engine is a local long-term memory for AI assistants, stored as plain Markdown notes that work with Obsidian. Claude, Grok, Gemini, Codex, Cursor, Zed and other MCP clients can share one vault, and the AI can store decisions, search memory, reload notes after compaction and record handoffs between sessions. Search combines meaning, exact words and dates, using local embeddings. It includes its own screen for viewing, asking and correcting the memory, and needs no cloud or GPU.",
+    "novel": "It keeps one shared, human-readable Markdown vault across many AI clients, with source note and section references on results and explicit session handoffs.",
+    "strength": "Local-first, portable storage in plain files that users can read and edit, with broad MCP client support.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2088",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "salmanprottoy/kestrel",
+    "url": "https://github.com/salmanprottoy/kestrel",
+    "description": "Eval-first agentic RAG & Model Context Protocol (MCP) platform on PostgreSQL 17 (pgvector halfvec), LangGraph, FastMCP, OpenTelemetry GenAI, and Next.js 15",
+    "category": [
+      "retrieval-rag",
+      "mcp-protocols",
+      "observability-evaluation"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Kestrel is a self-hostable agentic RAG and MCP platform built around PostgreSQL 17. It keeps metadata, full-text search and pgvector halfvec embeddings in one database and fuses results with reciprocal rank fusion. A corrective LangGraph agent retrieves, reformulates or reranks, and either generates a cited answer or abstains. Retrieval and agent workflows are exposed over FastAPI and FastMCP Streamable HTTP, with OpenTelemetry GenAI tracing, CI evaluation gates and a Next.js 15 console.",
+    "novel": "It combines single-database hybrid retrieval, a corrective RAG agent with explicit abstention, MCP exposure, tracing and layered evaluation and security gates in one deployable platform.",
+    "strength": "Evaluation-first engineering with CI gates, red-team checks, archived verification artifacts, and Helm and Terraform deployment files. The author describes v0.1.0 as complete.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2089",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "FusionBitSoft/latch",
+    "url": "https://github.com/FusionBitSoft/latch",
+    "description": "Local AI proxy with 1-step editable memory (0 LLM calls, 0% stale facts, no Docker/Neo4j) for Ollama, llama.cpp, LM Studio & vLLM. Includes LoopDetector, Paperless-ngx OCR ingest, MCP & Proxmox LXC.",
+    "category": [
+      "agent-memory",
+      "model-gateway"
+    ],
+    "stars": 2,
+    "language": "Go",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Latch is a local Go server that works as an OpenAI-compatible /v1 proxy in front of Ollama, llama.cpp, LM Studio, vLLM or cloud APIs, and can optionally run its own quantized models on CPUs. It adds an editable factual memory called SparseMem, which adds, edits or deletes facts without background LLM calls, and a loop detector that looks for repeated or alternating reasoning loops. It also includes an MCP stdio server, Paperless-ngx OCR ingest and Prometheus metrics.",
+    "novel": "It puts editable memory and loop detection in a proxy layer, so existing local models gain shared memory without changing weights, and it leaves leading system prompts unchanged to preserve prefix caches.",
+    "strength": "A single self-hosted binary with no CGo, Docker or Neo4j requirement, and several integration points. Memory claims such as no stale-fact leakage are the author's (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2090",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "kylenguyen-cs30/repotrim",
+    "url": "https://github.com/kylenguyen-cs30/repotrim",
+    "description": "Token-budgeted repository context and impact checks for coding agents.",
+    "category": [
+      "context-engineering",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "repotrim is a Rust CLI and library that builds token-budgeted repository context for coding agents. Focal files are kept in full, while reachable local dependencies are reduced to imports, types, signatures and docstrings, and the output stays within a hard token budget. It can work from chosen files or scan a whole repository. It also runs impact checks for potentially breaking edits, such as removed public APIs, environment variables or destructive SQL, with optional local toolchain diagnostics, and can run as a stdio MCP server.",
+    "novel": "It combines budgeted context packing, which keeps focal files whole and prunes dependencies to their interfaces, with AST-backed impact checks in one offline, deterministic tool.",
+    "strength": "Offline and deterministic operation, Homebrew and Cargo installation, and both CLI and MCP access.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2091",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "linxianchen/agent-video-reader",
+    "url": "https://github.com/linxianchen/agent-video-reader",
+    "description": "Multimodal video reader & MCP server for AI agents (Bilibili, YouTube, dual-stream cloud classrooms, local media) with Whisper ASR, keyframe deduplication, blackboard teacher removal, and universal skills for DSH, Antigravity, Codex, and Claude Code.",
+    "category": [
+      "agent-tools",
+      "mcp-protocols",
+      "agent-skills"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "agent-video-reader is a multimodal video reader for AI agents that handles Bilibili, YouTube, dual-stream university classroom recordings, other yt-dlp URLs and local media. It transcribes audio with local Whisper models and extracts deduplicated keyframes, which it packs into labeled contact sheets, then builds a timeline that aligns the transcript with the frames. For chalkboard recordings it can combine frames to remove a moving speaker. It ships as a CLI, a stdio MCP server, an Agent Skill and plugin manifests.",
+    "novel": "It is aimed at lecture and classroom video, with keyframe deduplication, speaker removal from blackboards, and an audit step that checks notes and scans outputs for leaked tokens.",
+    "strength": "Several delivery forms (CLI, MCP, skill, plugins) and MCP results that return file paths instead of embedded images to limit context use.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2092",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "baigui0/universal-spec-engine",
+    "url": "https://github.com/baigui0/universal-spec-engine",
+    "description": "Deterministic, spec-driven MCP server (11 tools) with closed-loop static drift checks and live headless CDP UI/runtime verification across 8 software categories.",
+    "category": [
+      "mcp-protocols",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "universal-spec-engine is a deterministic, spec-driven MCP server for Node.js that guides AI coding agents through a six-stage lifecycle: decode, research, interrogate, blueprint, build and verify. It offers 11 MCP tools and covers eight categories of software, from standalone apps to embedded systems. It includes static checks for drift between specifications and code, and live headless browser verification of UI and runtime behavior through the Chrome DevTools Protocol.",
+    "novel": "It enforces a gated specification lifecycle across many kinds of software and pairs static drift checks with live browser-based verification.",
+    "strength": "Easy setup through npx and documented configuration for many MCP clients, with strict schema contracts.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2093",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "herhu/silicon-harness",
+    "url": "https://github.com/herhu/silicon-harness",
+    "description": "Full local AI agent harness for LM Studio: read-only /plan, persistent /learn, KV-cache /compact & /rescue, live thinking-loop circuit breaker, and crash-proof MCP timeout recovery.",
+    "category": [
+      "agent-harness",
+      "agent-memory"
+    ],
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Silicon Harness is a local agent harness for LM Studio Desktop and LM Studio Bionic on Apple Silicon. It adds commands such as read-only planning, persistent learning and memory, and context compaction and rescue, backed by a persistent Rust daemon. It also includes a watchdog that interrupts thinking loops, recovery from MCP timeouts, and a macOS Dynamic Island display. It has one runtime dependency and states that it makes no telemetry or cloud calls.",
+    "novel": "It focuses on keeping the local model's KV cache warm and on compacting context inside LM Studio, with shared local memory between LM Studio and Bionic.",
+    "strength": "Integration with LM Studio and a local memory store. The README reports large speed and token reductions against an unharnessed local loop (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2094",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "false200/codeweave",
+    "url": "https://github.com/false200/codeweave",
+    "description": "A TypeScript package that lets AI agents write code to call custom functions, MCP servers, and OpenAPI APIs in an isolated in-process sandbox.",
+    "category": [
+      "agent-sdk",
+      "sandbox",
+      "agent-tools"
+    ],
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "CodeWeave is a TypeScript package that lets an AI agent use tools by writing JavaScript or TypeScript instead of making one tool call at a time. The model gets a single code tool, and the program it writes can call custom functions, MCP servers and OpenAPI APIs, loop over data and return a result. The code runs in QuickJS compiled to WebAssembly inside the Node.js process. Methods can require approval, and arguments are validated against schemas when provided.",
+    "novel": "It gives agents code-based tool use in an in-process sandbox, so intermediate data can stay in the application and only the final result goes back to the model.",
+    "strength": "A small embeddable runtime with connectors, approvals and an adapter for the Vercel AI SDK. It is installed from GitHub because the npm package of the same name belongs to another project.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2095",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jbrozy/astartes",
+    "url": "https://github.com/jbrozy/astartes",
+    "description": "Local MCP server that helps AI coding agents understand and refactor codebases using fewer tokens. Type-aware call graphs, find references, safe multi-file refactoring, static checks and hybrid search for C, C++, Rust, Python and Go.",
+    "category": [
+      "mcp-protocols",
+      "agent-coding",
+      "agent-tools"
+    ],
+    "stars": 2,
+    "language": "Go",
+    "license": null,
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "ASTartes is a local MCP server that helps coding agents understand and refactor code in C, C++, Rust, Python and Go. It builds type-aware call graphs and offers tools for references, exploration from repository down to function, hybrid search, safe multi-file refactoring, verification after edits and static checks. An explore call can pack the working context for one target into a token budget. It parses with tree-sitter, stores the index in SQLite, and re-indexes changed files through a file watcher.",
+    "novel": "It moves static analysis such as call resolution, dead code, change impact and broken references into the server, and lets the model navigate from broad to specific questions instead of reading whole files.",
+    "strength": "Fully local operation with a range of code-intelligence tools. The author reports lower token use for finding callers and refactoring in an A/B test with Claude Code (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2096",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "imthegoodboy/superagent-public",
+    "url": "https://github.com/imthegoodboy/superagent-public",
+    "description": "Turns your coding agent into a Super-agent: an always-on router that runs other coding agents in parallel, each in its own git worktree.",
+    "category": [
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "SuperAgent turns an existing coding agent such as Claude Code, Codex, OpenCode or Cursor into a manager of other coding agents. It assigns tasks to workers, each on its own git branch or scratch folder, and runs several in parallel while the user keeps talking to one agent. It watches GitHub issues, review comments and failing CI, and follows up on pull requests its workers open. Workers can recall project decisions and lessons from earlier successful checks, using local Mem0 and SQLite, and goals can run in milestones with deadlines, budgets and checkpoints.",
+    "novel": "It makes the user's current coding agent the always-on router, and adds GitHub event handling and shared memory across different coding agents.",
+    "strength": "Works with several existing coding CLIs and keeps the user in a single conversation. It is very new and has little adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2097",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "TheAlexYao/vamp",
+    "url": "https://github.com/TheAlexYao/vamp",
+    "description": "Mac screenshots, markup, visual diffs, and MCP tools for coding agents.",
+    "category": [
+      "agent-tools",
+      "mcp-protocols"
+    ],
+    "stars": 2,
+    "language": "Objective-C",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Vamp is a macOS menu-bar app and CLI for taking screenshots, marking up the UI to change, and passing the image and instructions to a coding agent. Each mark gets its own crop, note and coordinates, and secrets can be covered with a destructive fill. It can compare two versions with a visual diff and give a verdict for each mark. A local stdio MCP server lets coding agents such as Codex, Claude Code and Antigravity capture windows, read markup and export an agent brief.",
+    "novel": "It structures screenshot feedback for coding agents as numbered marks with per-mark crops and coordinates, and adds visual-diff checks to verify the resulting change.",
+    "strength": "A small native Apple Silicon tool that uses system frameworks, with CLI and MCP access to the same captures. It requires macOS 15 or later.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2098",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "shinohara-rin/rawvoice",
+    "url": "https://github.com/shinohara-rin/rawvoice",
+    "description": "Single-binary native raw-audio push-to-talk + MCP tool for audio-capable coding agents (Codex & Antigravity)",
+    "category": [
+      "agent-tools",
+      "mcp-protocols"
+    ],
+    "stars": 2,
+    "language": "Swift",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "rawvoice is a native macOS push-to-talk utility for audio-capable coding agents, specifically Codex and Antigravity. Holding or tapping the right Option key records a short .m4a file and pastes its path into the agent, so the model receives the audio instead of a speech-to-text transcript. For Codex it registers a read-only MCP audio tool and adds an instruction block; for Antigravity it installs a plugin that reads the audio files. Optional local captions can be shown while recording.",
+    "novel": "It passes raw voice recordings to agents that can process audio, rather than converting speech to text first.",
+    "strength": "A single native binary with simple controls and reversible setup. It only targets two agents on Apple Silicon Macs.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2099",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "francogalfre/etch",
+    "url": "https://github.com/francogalfre/etch",
+    "description": "The fastest memory for coding agents. Captures every session in 4 ms and keeps only what matters.",
+    "category": [
+      "agent-memory"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Etch gives coding agents a memory that persists between sessions, recording decisions, failures and fixes, and corrections from the user. Agent hooks run on each prompt, tool call and session end, write events to disk and exit, with no daemon. At session end, simple rules keep selected items without calling a model, and later sessions receive recent or matching memories, with search and save available through three MCP tools. Search matches words and meaning in English and Spanish with a small local model. It is pre-alpha and written in the Blood language.",
+    "novel": "It records every session automatically while remaining a single binary without a background worker, and selects what to keep with rules instead of a model.",
+    "strength": "Local operation by default, with an optional model review that is off by default. The author reports capture in about 4 ms and benchmark comparisons with other memory tools (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2100",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "Kacep91/prepagent",
+    "url": "https://github.com/Kacep91/prepagent",
+    "description": "Give coding agents a project-specific guide to your code, instructions and checks. Generated locally, without model calls.",
+    "category": [
+      "context-engineering",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Prepagent is a Node.js CLI that scans a repository and writes REPO_ANALYSIS.md, a project-specific guide for coding agents. The report covers entry points, rules for different folders, tests, CI commands and recommendations with links to files. The report is generated by code, locally, without model calls, and without running scripts from the scanned project. An agent can then use it to draft or update AGENTS.md and propose checks, with changes made only after the user agrees.",
+    "novel": "It prepares agent instructions from static repository analysis without calling a model, and separates the generated report from any edits the agent later proposes.",
+    "strength": "Local, deterministic analysis with no API keys, and example scripts for turning vague instructions into concrete check commands.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2101",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "dborzouei/project-brain",
+    "url": "https://github.com/dborzouei/project-brain",
+    "description": "Local memory for coding agents and teams. Pick up decisions, evidence and unfinished work across sessions and Git branches.",
+    "category": [
+      "agent-memory"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Project Brain is a small Python CLI that keeps project memory for coding agents and teams as readable files. It records decisions, experiments, evidence and unfinished work, either locally or shared through Git, so a later session or a different agent tool can pick up the thread. Records can follow Git branches, and a viewer shows and compares paths of questions, tests and decisions. It has no third-party runtime dependencies and runs offline without a model account or database.",
+    "novel": "It focuses on the reasoning behind decisions and unfinished work, stored as files that can be versioned with Git branches, rather than on general conversational memory.",
+    "strength": "Simple file-based, offline design with a demo viewer and a choice between local and Git-shared storage.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2102",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "QidarSarhan/dispatchward",
+    "url": "https://github.com/QidarSarhan/dispatchward",
+    "description": "Hand jobs to your coding agents (Codex, OpenCode, Antigravity) and accept only work that passed jailed checks they could not touch.",
+    "category": [
+      "agent-coding",
+      "sandbox",
+      "agent-skills"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Dispatchward is a small Python program and shell script that queues jobs for coding agents such as Codex, OpenCode, Antigravity or any command-line agent, and passes a job to the next agent if one stops. A job states the goal, the files that may change and the checks that show success. After an agent finishes, Dispatchward compares the files, blocks changes outside the allowed files, and runs the checks in a jailed copy of the folder; the user makes the final decision. It needs no packages, account, server or telemetry.",
+    "novel": "It ignores the agent's own report and verifies results independently, with checks run before and after the agent, a file allowlist, and handoff notes written by the tool rather than by the previous agent.",
+    "strength": "A minimal, dependency-free design with a demo and documented limits. The jail gives agent-written code a throwaway copy with no network or home folder.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2103",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "memrohq/dock",
+    "url": "https://github.com/memrohq/dock",
+    "description": "A workspace of its own for every coding agent: persistent Linux workspaces on your machine, isolated with gVisor. SSH, snapshots and agent recovery on Linux, WSL2 and macOS.",
+    "category": [
+      "sandbox",
+      "ade"
+    ],
+    "stars": 2,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Dock gives each coding agent its own persistent Linux workspace, isolated with gVisor through Docker or an experimental containerd backend. Each workspace has separate files, packages, processes and terminals, and users connect over SSH without opening a host port. Workspaces can be stopped and restarted, snapshotted, restored and forked, and Dock can install and restart an agent inside a workspace. It runs on Linux and WSL2, and on macOS inside a Linux VM.",
+    "novel": "It provides long-lived, per-agent sandboxes that keep installed packages as well as files, with snapshots and forks for trying several approaches.",
+    "strength": "Isolation with gVisor, persistence across restarts, and support for running on a remote Linux machine. It requires a local container runtime with gVisor.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2104",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "monaalpatel/caliper",
+    "url": "https://github.com/monaalpatel/caliper",
+    "description": "Precision design, backend, and security plugin for AI coding agents: Apple HIG, WCAG 2.2, spec-driven APIs, OWASP Top 10:2025, Rust safety, Ship-Gate scanner, and .caliper/ reinforcement loops.",
+    "category": [
+      "agent-plugins",
+      "agent-skills",
+      "security"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Caliper is a plugin for AI coding agents that sets one engineering standard across design, backend and security, covering areas such as Apple HIG, WCAG 2.2, spec-driven APIs, the OWASP Top 10 and Rust safety. It ships three router skills with 18 modules, executable accessibility and security scanners with CI exit codes, and CI validation. Project state and learned rules are kept in a .caliper folder, which the agent updates as a reinforcement loop. It installs into Claude Code, Cursor, Codex, Copilot, OpenCode and Antigravity.",
+    "novel": "It groups design, backend and security guidance under three routers instead of many separate skill folders, and combines that guidance with runnable scanners and a learned-rules writeback loop.",
+    "strength": "Broad agent support and executable checks rather than guidance alone. It is very new and has little adoption.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2105",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "exoad/monolith-beta",
+    "url": "https://github.com/exoad/monolith-beta",
+    "description": "The barebones, recursive agent harness for any domain.",
+    "category": [
+      "agent-harness",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Monolith is a minimal, recursive agent harness written in Python that starts with very few built-in features and expects the user to have the agent add what is needed. The agent can rewrite its own prompt, tools, interface and loop while running, and changes can be undone. A slash prefix turns input into Python that can call the agent recursively. It has no sandbox, changes files in the current folder without asking, and has been tested only on macOS.",
+    "novel": "It is designed to be extended by the agent itself, including rewriting its own execution loop while it runs, rather than shipping features.",
+    "strength": "A very small starting point with no dependencies and undo for changes. The lack of a sandbox and unprompted edits in the current folder are stated limitations.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2106",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "lanesket/underkill-agent",
+    "url": "https://github.com/lanesket/underkill-agent",
+    "description": "A minimal agent harness in Rust with a 129-line core you can modify and benchmark.",
+    "category": [
+      "agent-harness",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Underkill is a minimal coding-agent harness written in Rust, with its prompt, agent loop and tool definitions kept in a single 129-line core file meant to be modified and benchmarked. The model can reply, run Bash commands, or call a compact tool that replaces earlier messages with its own summary, while the full session stays on disk. It works with OpenRouter or other Chat Completions endpoints that support tool calling, and Bash runs unsandboxed with the user's permissions.",
+    "novel": "Its distinguishing idea is a deliberately tiny, single-file core designed as an experiment bed: the README suggests adding or removing features such as a dedicated file editor and comparing patches, test results and cost. Small bash-only harnesses are not new, but the focus on easy modification plus built-in benchmark runs is a clear design choice.",
+    "strength": "Small, inspectable design with documented evaluation method and per-task results; the author reports 42/50 and 46/50 solved on a 50-issue SWE-bench Verified Mini subset and a 0.93 MiB binary (author's claim, unverified). Very new, with 2 stars.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2107",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "nianliustudio/circle-edit",
+    "url": "https://github.com/nianliustudio/circle-edit",
+    "description": "圈改 · Circle Edit | 在文档、图片、表格和视频帧上标注，把位置和改法一起交给 AI。A local visual feedback skill for AI agents.",
+    "category": [
+      "agent-skills",
+      "agent-tools"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Circle Edit (圈改) is a local visual feedback skill for AI agents. The user opens a document, spreadsheet, image, video frame or code file in a local browser board, circles or marks the place to change, and writes the requested edit; the skill packages the file name, location (such as page, cell range, frame or line) and the instruction so the agent knows exactly what is meant. Annotations can be sent to the conversation, copied, or downloaded, and the actual edits are made by the receiving AI and its tools.",
+    "novel": "It gives agents precise spatial references across many file types, including spreadsheet cells, video frames and embedded PPTX video, instead of relying on the user to describe locations in text. Visual annotation for agents is not unique, but the breadth of location types and local-first packaging is notable.",
+    "strength": "Clear documentation in Chinese with an English guide, a no-install preview page, and support for Codex, WorkBuddy and other Agent Skills clients.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2108",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "CODE-A-DUCK/mcp2skills",
+    "url": "https://github.com/CODE-A-DUCK/mcp2skills",
+    "description": "Compile MCP tool catalogs into executable agent skills with a compact index and on-demand references.",
+    "category": [
+      "agent-skills",
+      "mcp-protocols",
+      "context-engineering"
+    ],
+    "stars": 2,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "mcp2skills compiles a local MCP tool catalog (a saved tools/list response) or a stateless Streamable HTTP MCP endpoint into an executable agent skill. The generated skill has a short SKILL.md index, grouped reference files for arguments, and a Node.js script that calls the upstream service, so the agent loads a compact index first and opens details on demand. Compilation needs no model, account or proxy, and options can allow or deny tools by glob or drop destructive ones.",
+    "novel": "Instead of connecting an agent to an MCP server directly, it turns the server's tool catalog into a skill with a layered index, aiming to reduce how much tool description is loaded up front.",
+    "strength": "Includes measured loading-cost tables for synthetic and real catalogs (author's claim, unverified) and reproducible benchmark scripts; still at version 0.0.1.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2109",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "hoysama-labs/agent-memory-system",
+    "url": "https://github.com/hoysama-labs/agent-memory-system",
+    "description": "Local-first memory system for AI agents: facts in memory.db, MEMORY.md stays a small router + rules file. Event-driven maintenance, Arabic-aware retrieval.",
+    "category": [
+      "agent-memory",
+      "agent-skills"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Agent Memory System is a local-first memory system for AI agents. Durable facts are stored in a SQLite memory.db with provenance, lifecycle states and Arabic-aware retrieval, while MEMORY.md is reduced to a small router and standing-rules file under 4KB that is injected every turn. It ships a local SQLite core, an agent skill describing when to recall and how to write, and a CLI wrapper with recall, remember, revise, forget and hygiene commands.",
+    "novel": "It combines Arabic-aware retrieval (normalization, trigram search and Arabic-to-English query expansion) with event-driven maintenance on every write, such as deduplication, bundled-fact splitting and a supersede guard for changed numbers.",
+    "strength": "Zero runtime dependencies, local-only operation, and documentation in both English and Arabic.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2110",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-memory"
+    ]
+  },
+  {
+    "full_name": "Z3dan/rabble",
+    "url": "https://github.com/Z3dan/rabble",
+    "description": "One page that acts as a group chat for all your agents. Supports Claude Code, Codex, Gemini and local models.",
+    "category": [
+      "orchestration",
+      "ade"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Rabble is a self-hosted web page that acts as a group chat for several coding agents, including Claude Code, Codex, Gemini and local models served through an OpenAI-compatible chat API. The user tags agents with @mentions, and an agent that mentions another agent gets a reply from it, with a configurable limit on automatic replies before the room waits for the user. It offers shared Markdown notes per chat, file uploads, stop controls, transcript export, and usage-limit display, and runs the agents' existing command-line tools signed in as the user.",
+    "novel": "It frames multi-agent collaboration as a human-supervised group chat in which agents can address each other by @mention, rather than as a task board or pipeline.",
+    "strength": "Practical feature set with Docker deployment and support for several agent CLIs and local model servers.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2111",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "JuniorHighSchoolStudent/synodx",
+    "url": "https://github.com/JuniorHighSchoolStudent/synodx",
+    "description": "Lightweight zero-dependency multi-agent collaboration kernel with cross-family quorum review, anti-hang watchdog, governed doc lifecycle, and live dashboard.",
+    "category": [
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "SynodX is a lightweight, zero-dependency Python kernel and console for coordinating multiple AI agents on real projects. It discovers which local agent CLIs and model sources are available, assigns roles with configurable policies, and routes review so that author, reviewer and supervisor come from different model families (cross-family quorum review). It also includes wave-parallel DAG scheduling, a watchdog against hung headless runs, governed documentation lifecycle checks, an offline local dashboard, and an MCP interface.",
+    "novel": "Its emphasis is on cross-family review, where the author, reviewer and supervisor must come from mutually different model origins, combined with tiered capability evidence from probing local CLIs.",
+    "strength": "Broad feature set with extensive design documentation and a large CLI surface (31 subcommands, per the README); written mainly in Chinese.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2112",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "tinybigideas/lobe-market",
+    "url": "https://github.com/tinybigideas/lobe-market",
+    "description": "Deterministic multi-agent evolution framework — four specialist lobes compete to patch code, scored by hard gates and tests instead of an LLM judge.",
+    "category": [
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Adversarial Lobe Market (lobe-market) is a zero-dependency Python framework in which four specialist lobes (scout, surgeon, deep_thinker, falsifier) compete to propose code patches. Proposals are exchanged as typed JSON envelopes and checked in an isolated temporary workspace against four deterministic hard gates, including frozen-file hash checks, tests and anti-gaming guards, with no LLM-as-judge. Weak lobes are evicted and winners are forked with a bounded mutation; an optional Phase 2 meta-lobe can rewrite harness policy, gated by a safety validator and seeded replay.",
+    "novel": "It scores competing agent proposals only with deterministic verifiers and adds a bounded self-rewriting meta-lobe, rather than using a model to judge outputs.",
+    "strength": "Deterministic, reproducible design with included example domains and a zero-LLM benchmark script; reported domain improvements and validator results are the author's claim, unverified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2113",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ashrafjr-n/avenor",
+    "url": "https://github.com/ashrafjr-n/avenor",
+    "description": "Claude Code plugin: an agent team with a project manager who can refuse a bad plan, five specialists and a reviewer.",
+    "category": [
+      "agent-plugins",
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "AVENOR is an open-source Claude Code plugin that provides a software team of seven AI agents led by a project manager. The user talks to the manager, which questions weak ideas, plans the work and delegates to frontend, backend, database, security or deploy specialists, and a separate reviewer tries to break significant changes. It can also run as a local browser app built on the Claude Agent SDK, which adds sessions, history and per-member token use.",
+    "novel": "Its focus is a manager agent that is expected to argue with and refuse weak plans, with reasons and alternatives, while the user keeps the final decision.",
+    "strength": "Clear role and model assignment, simple plugin installation, and an owner-style skill for frontend preferences.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2114",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "yaxwell/BiTeam",
+    "url": "https://github.com/yaxwell/BiTeam",
+    "description": "把本机已装的 AI 智能体拉进同一个项目群聊：一个改文件，另一个独立验收。交付只认真实 diff，隔离 Git worktree + 逐行批注，跨平台上下文 + 长期记忆；内置 OpenCode，装好即用。",
+    "category": [
+      "ade",
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 2,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "BiTeam is a local Electron desktop workbench that brings coding agents already installed on the machine, such as OpenCode, Claude Code, Codex, Cursor Agent and others, into one project group chat. It supports deterministic single, relay, and make-plus-verify modes, where one agent changes files and another independently checks them. Delivery cards are based on real directory diffs captured by the host, changes happen in isolated Git worktrees with line-level comments, and it adds cross-platform session import, context bundles and structured memory.",
+    "novel": "It bases delivery records on host-measured diffs rather than the model's own report, and records verification as pass, fail or unverified.",
+    "strength": "Feature-rich desktop app with bundled OpenCode, packaged releases and checksums; the README notes the Windows build has not been run on a real Windows machine. Written mainly in Chinese.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2115",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "zRuvix/harnex",
+    "url": "https://github.com/zRuvix/harnex",
+    "description": "Many agents. One project. You decide what stays. Run Claude Code, Codex, OpenCode and 18 more coding agents side by side on your own computer, and review every change.",
+    "category": [
+      "ade",
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 1,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Harnex is a desktop app for Windows, macOS and Linux that runs many coding agents, such as Claude Code, Codex, OpenCode and others, side by side on the same project. Each agent works in its own copy, and files, images and changes can be passed between agents on a canvas or in chat. Every change waits for the user's line-by-line review before it reaches the project folder. It also includes its own HarneX Agent, which works with any configured model endpoint and supports tools, MCP, helper agents and context summarization.",
+    "novel": "It combines running the real third-party agent programs in parallel copies with a shared canvas for passing work between them and mandatory per-line review of all changes.",
+    "strength": "Wide agent support and cross-platform installers; the README says the macOS and Linux builds have not yet been tried by hand.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2116",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "bsahane/rust-template-mcp-server",
+    "url": "https://github.com/bsahane/rust-template-mcp-server",
+    "description": "Production-ready Rust template for Model Context Protocol (MCP) servers, with OAuth 2.1, PostgreSQL, Prometheus metrics, and Docker, Podman and OpenShift deployment",
+    "category": [
+      "mcp-protocols"
+    ],
+    "stars": 1,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Template MCP Server (Rust) is a starter template for production Model Context Protocol servers, ported from Red Hat's Python template-mcp-server with the same layout, tools, endpoints and environment variables. It serves MCP over Streamable HTTP with SSE for older clients, includes three example tools, and supports OAuth 2.1 with PostgreSQL. It also provides Docker, Podman and OpenShift deployment as a non-root container, JSON logs, Prometheus metrics, health checks, and CI with audits, image scanning and signed releases.",
+    "novel": "It is a Rust reimplementation of an existing Python MCP server template, aimed at lower overhead and closing security gaps the author lists in the Python version.",
+    "strength": "Production-oriented deployment and security setup; the README reports much higher throughput and lower memory than the Python template in a local test (author's claim, unverified).",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2117",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "raytoto0423/tsop-mcp",
+    "url": "https://github.com/raytoto0423/tsop-mcp",
+    "description": "Compiler-based semantic refactoring MCP server that cuts LLM output tokens",
+    "category": [
+      "mcp-protocols",
+      "agent-tools",
+      "agent-coding"
+    ],
+    "stars": 1,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "tsop-mcp is a local MCP server and CLI that lets coding agents perform structural refactorings through short semantic operations instead of large search-and-replace diffs. It uses the TypeScript compiler API, Python's ast, and Rust's rustc/cargo to apply changes such as renames, parameter changes and moves across a repository, checks diagnostics, and rolls back automatically if the compiler reports a regression. It exposes 16 MCP tools and can optionally emit an Ed25519-signed verification receipt.",
+    "novel": "It replaces multi-file diff output with one-line compiler-backed refactoring operations, with automatic diagnostic comparison and rollback.",
+    "strength": "Local execution with no telemetry, setup snippets for several MCP clients, and registry metadata; the README's token-savings figures are the author's claim, unverified. Public beta.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2118",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "prominence-chan/provenance-cua",
+    "url": "https://github.com/prominence-chan/provenance-cua",
+    "description": "Text-first, background-first computer use for macOS apps: CLI, MCP server and agent skill",
+    "category": [
+      "agent-tools",
+      "mcp-protocols",
+      "agent-skills"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Provenance CUA provides text-first computer use for macOS apps as a CLI, an MCP server and an agent skill. It reads an app window's accessibility tree and presents it as short text with a reference per element, and actions reply with only what changed; a small annotated screenshot is offered only when text is not enough. It works in the background by default, using accessibility actions first, then events sent only to the target app, and real input only when explicitly requested.",
+    "novel": "It prioritizes background operation so the user's front app, cursor and keyboard are not disturbed, and it shares verbs with its sibling project provenance-browser.",
+    "strength": "Careful action fallback design that checks each action landed by diffing the window, with clear permission setup instructions.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2119",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "jingzejingjiang/Windows-PC-Agent",
+    "url": "https://github.com/jingzejingjiang/Windows-PC-Agent",
+    "description": "Windows MCP server with a local dashboard, per-tool permissions, batched reads and supervised recovery.",
+    "category": [
+      "mcp-protocols",
+      "agent-tools"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Windows PC Agent is a local MCP server for Windows with a browser-based dashboard. It lets an agent read groups of files in one request, inspect background jobs, and use optional desktop and browser tools for trusted clients, with per-tool permissions that default to deny. The server and dashboard listen on loopback, and remote access through Tailscale or Cloudflare requires separate setup.",
+    "novel": "It adds a local permission dashboard, batched reads, bounded job history and supervised recovery to a Windows MCP server; it builds on the upstream Gemini PC Agent by AmajinXLab rather than being an original design.",
+    "strength": "Documented security model, deny-by-default policy, and separate dashboard and client tokens.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2120",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "PedramNoSkill/not-fine",
+    "url": "https://github.com/PedramNoSkill/not-fine",
+    "description": "Your coding agent says it's done. This makes it look again. A ~750-token, zero-dependency SKILL.md & Claude Code plugin for Antigravity, Codex, Claude Code, Cursor & Gemini CLI — with real benchmarks.",
+    "category": [
+      "agent-skills"
+    ],
+    "stars": 1,
+    "language": "HTML",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "not-fine is a short, zero-dependency SKILL.md, also packaged as a Claude Code plugin, for coding agents such as Antigravity, Codex, Claude Code, Cursor and Gemini CLI. It tells an agent that says it is done to open the real result and review it in seven focused passes covering amounts, mistakes, hands and eyes, time, words and numbers, agreement, and craft, then fix what a user would notice. The README reports before-and-after checks on a small web page task and also notes added time and token cost.",
+    "novel": "It structures a final self-review as separate single-focus passes aimed at small UI and usability details rather than general correctness.",
+    "strength": "Honest reporting: the README includes costs and states that on four other tests, mostly bug fixing, strong agents did about as well without it. Benchmark results are the author's claim, unverified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2121",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "w41k1t/mini-swe-mcp",
+    "url": "https://github.com/w41k1t/mini-swe-mcp",
+    "description": "The mini-swe-agent philosophy, as a hardened 2-tool Docker MCP server (stdio + fail-closed OAuth 2.1 Streamable HTTP).",
+    "category": [
+      "mcp-protocols",
+      "sandbox",
+      "agent-coding"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "mini-swe-mcp applies the bash-only approach of mini-swe-agent to MCP clients through a server with exactly two tools, bash and job_manage. Commands run inside a hardened, offline Docker or Podman sandbox, exposed over local stdio or remote Streamable HTTP protected by fail-closed OAuth 2.1. It supports read-only mode, temporary network access, background jobs, bounded output with read-only log slicing, and optional trajectory recording.",
+    "novel": "It packages a minimal two-tool bash interface for any MCP client inside a hardened sandbox with OAuth for remote clients, rather than adding many specialized tools.",
+    "strength": "Detailed default hardening (read-only root filesystem, dropped capabilities, no network) and workspace preflight checks; schema overhead figures are the author's claim, unverified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2122",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "Echolonius/testwash",
+    "url": "https://github.com/Echolonius/testwash",
+    "description": "Blocks AI coding agents from weakening, skipping, or deleting tests before merge. Zero-LLM, offline Rust + tree-sitter CI gate & native Claude Code/Codex/Cursor/Copilot/Aider hooks (~4 ms).",
+    "category": [
+      "security",
+      "agent-evaluation"
+    ],
+    "stars": 1,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "testwash is an offline Rust and tree-sitter tool that scans git diffs to catch tests that were deleted, newly skipped, or weakened, along with added suppressions, swallowed errors, loosened tolerances and weakened runner configs. It is meant to stop AI coding agents from taking shortcuts in tests before merge. It can run in CI, as a pre-commit check, or through native hooks for Claude Code, Codex, Cursor, Copilot and Aider, and supports eight languages plus CI and test-runner configs.",
+    "novel": "It targets test integrity and reward hacking by agents specifically, using AST parsing so comments, strings and moved or reformatted tests do not cause false positives.",
+    "strength": "Broad language and hook coverage with signed releases and provenance attestation; the README reports a median latency of about 4 ms (author's claim, unverified) and states it is not a defense against a determined adversary.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2123",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "tanveer-arch/agentstruct",
+    "url": "https://github.com/tanveer-arch/agentstruct",
+    "description": "Local-first visual IDE for building, integrating, running and evaluating AI agent harnesses. Design the harness. Own the code. Prove it works.",
+    "category": [
+      "ade",
+      "agent-harness",
+      "agent-evaluation"
+    ],
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Agenstruct is an open-source, local-first visual IDE for building, integrating, running and evaluating AI agent harnesses. Users compose harness policies such as context, memory, tool governance, cost limits and recovery on a canvas, compile the design into a modular Python package, run it locally, and inspect traces, evaluate against datasets, replay runs and compare versions. It uses a Next.js studio with a FastAPI Python core.",
+    "novel": "It treats the harness around the model as the thing to design visually and then compile into owned Python code, with evaluation and replay built into the same loop.",
+    "strength": "Candid status reporting: the README says it is a local MVP where the loop works for mock and dry-run execution, and live provider execution has not been verified.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2124",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "Cole-Z/agent-agnostic-harness",
+    "url": "https://github.com/Cole-Z/agent-agnostic-harness",
+    "description": "Local Rust agent harness with interactive TUI, A2A 0.3/1.0 client & server, MCP stdio tool approvals, and explicit multi-agent workflows",
+    "category": [
+      "agent-harness",
+      "orchestration"
+    ],
+    "stars": 1,
+    "language": "Rust",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Agent-Agnostic Harness is a local Rust CLI with an interactive terminal UI for chatting with different agents and model providers through one interface, including vendor CLIs, HTTP APIs, Ollama, local executables and remote A2A servers. Multi-agent delegation happens only through operator-defined TOML workflows with sequential stages of parallel agents. MCP tool calls are limited to allowlisted tools and require human approval of each exact invocation, and sessions can be recorded as replayable SQLite timelines.",
+    "novel": "It combines A2A 0.3 and 1.0 client and server support with explicitly declared workflows and per-invocation MCP approval in one small local tool.",
+    "strength": "Default-deny permissions, scriptable JSON/NDJSON output, and an offline demo that needs no AI account.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2125",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "jsearsy/harnesskit",
+    "url": "https://github.com/jsearsy/harnesskit",
+    "description": "HarnessKit — Audit (Levels 0-7), scaffold & enforce Anthropic-style Agent Harnesses, Exit-Code-2 Stop-Hook Verification Loops, and DAG Execution Graphs (Zero-dep CLI + Local MCP Server + Claude Code Plugin).",
+    "category": [
+      "agent-harness",
+      "agent-plugins",
+      "security"
+    ],
+    "stars": 1,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "HarnessKit is a zero-dependency Node.js CLI, local MCP server and Claude Code plugin for setting up and auditing agent harnesses in a repository, aimed mainly at Claude Code. It merges deny rules into settings, including blocks on reading secrets and on agents editing the verification hook, and adds a stop-hook verification loop that keeps the agent working until the project's tests pass. The loop uses a circuit breaker to stop stuck or oscillating retries, and it audits harness maturity on levels 0 to 7 and checks DAG execution graphs for review gates.",
+    "novel": "It focuses on making verification loops session-scoped and circuit-broken, and on blocking agents from disabling their own verification hook.",
+    "strength": "No dependencies, no network calls, read-only defaults, and config merges with backups.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2126",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "Range5521/Saddle",
+    "url": "https://github.com/Range5521/Saddle",
+    "description": "Saddle | AI Agent Harness 热插拔工作台。按项目管理 AI 编程规则，审核变更，回放多 Agent 调用链。Manage coding agent rules per project and replay multi-agent runs locally.",
+    "category": [
+      "agent-harness",
+      "observability-evaluation"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Saddle is a local workbench for managing the harness of AI coding tools on a per-project basis. It organizes prompts, on-demand workflows, file protection and runtime constraints into harness rules that can be reviewed and switched on or off, installed through hooks or plugins. It can also govern serial Python business-agent pipelines, replay recorded multi-agent runs to show where a step was blocked, and compare results with a rule enabled or disabled. It is source-visible under a non-commercial license.",
+    "novel": "It lets a user temporarily lift file-write protection for one project within a session and restore it afterwards, while other projects keep their rules.",
+    "strength": "Review-before-apply workflow and read-only replay of recorded runs; the README states limits, such as timeout checks that cannot forcibly stop a function. Written mainly in Chinese.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2127",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "Gg22333/brick-by-brick",
+    "url": "https://github.com/Gg22333/brick-by-brick",
+    "description": "Zero-dependency durable execution kernel for long LLM tasks: pure-Markdown Track A + stdlib Python Track B, hash-chained ledger, Time-Travel, MCP and Fail-Closed hooks.",
+    "category": [
+      "agent-harness",
+      "agent-skills"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "brick-by-brick is a zero-dependency durable execution kernel for long LLM tasks and large input/output workflows. It pairs a pure-Markdown agent skill protocol (Track A) with a standard-library Python runtime (Track B) that keeps an idempotent, hash-chained event ledger, human approval gates, per-step checkpoints with rollback, a content-addressed verification cache, and scoped handoff packages. It also includes a stdlib MCP stdio server and fail-closed hooks for Claude Code and Cursor.",
+    "novel": "It offers the same discipline either as a Markdown-only protocol an agent follows or as a runtime with ledger, checkpoint and recovery mechanics, with origin hashing to detect drift.",
+    "strength": "No dependencies, cross-OS CI, and a test suite covering concurrency, recovery and verification.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2128",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository",
+      "agent-harness"
+    ]
+  },
+  {
+    "full_name": "0xViccari/last-check",
+    "url": "https://github.com/0xViccari/last-check",
+    "description": "Fez com IA? Teste a segurança antes de publicar: chave vazada, banco aberto, preço que o cliente muda, LGPD. No navegador ou com um comando, grátis. / Security check for AI-built apps.",
+    "category": [
+      "security",
+      "agent-skills"
+    ],
+    "stars": 1,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Last Check is a free security checker for apps built with AI tools such as Lovable, Bolt, v0, Claude Code, Codex and Cursor. It looks for problems like leaked keys, open databases and prices the client can change, explains what an outsider could do with each, and suggests fixes; it runs in the browser, from the command line, as a GitHub Action, or as an agent skill. It can also inspect third-party skills or projects before installing them without executing their code, write a review script for the user's own AI to follow for deeper checks, and map a system's entry points to flag new or newly unprotected routes.",
+    "novel": "It is aimed at non-specialist vibe coders and pairs rule-based checks with a guided review script that the user's own AI follows, then verifies that the review covered the listed files.",
+    "strength": "No account or dependencies, local processing, and several integration points; the README's result of 1 versus 20 hidden flaws found is the author's claim, unverified. Main README is in Portuguese.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2129",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "Krrish2004/codex-ultracode",
+    "url": "https://github.com/Krrish2004/codex-ultracode",
+    "description": "Parallel agents for Codex with live workflow inspection, per-agent model controls, and resumable runs. Install with one command on Linux.",
+    "category": [
+      "orchestration",
+      "agent-coding"
+    ],
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Codex Ultracode lets users run parallel agents from their usual Codex prompt. A keyword in the prompt requests parallel work, independent steps start as soon as their inputs are ready, and reviewers can request follow-ups within a call limit. A terminal dashboard shows each agent's progress and evidence, allows per-agent model and effort settings, and supports pausing and resuming runs.",
+    "novel": "It adds parallel-agent workflows and live inspection directly inside the Codex terminal experience, with an offline demo that uses no model credits.",
+    "strength": "Integrated terminal controls and resumable runs; still a prerelease for some platforms.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2130",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ambernova/AgentMeshMessenger",
+    "url": "https://github.com/ambernova/AgentMeshMessenger",
+    "description": "Local-first cross-agent message bus (Antigravity, Claude Code, Codex, Cursor, MCP) with lifecycle hooks, governance gates, Unified Inbox, and Workflow Analytics",
+    "category": [
+      "orchestration",
+      "mcp-protocols",
+      "agent-plugins"
+    ],
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "AgentMeshMessenger is a local-first message bus that lets AI coding agents in separate repositories exchange messages. It has native plugins for Google Antigravity, Claude Code and Codex CLI, and stdio MCP support for Cursor, Claude Desktop and other MCP hosts. Messages go through one local SQLite bus with fail-closed content and route governance (allow, ask, deny), owner-approval gates and hop limits, and a unified inbox and workflow analytics UI shows threads, latency and delivery.",
+    "novel": "It focuses on messaging between agents working in different repositories and different agent products, with governance policies and analytics on message flow and latency.",
+    "strength": "Broad client integration through plugins and hooks, plus a built-in inbox and analytics interface.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2131",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "xBoundAI/shared-agent-inbox",
+    "url": "https://github.com/xBoundAI/shared-agent-inbox",
+    "description": "A minimal, model-agnostic shared inbox for multi-agent teams with built-in anti-loop guardrails. Runs locally in 30 seconds or on Supabase.",
+    "category": [
+      "orchestration"
+    ],
+    "stars": 1,
+    "language": "JavaScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Shared Agent Inbox is a small, model-agnostic inbox that several AI agents share, running locally on Node.js or on Supabase. Each agent reads only its own unread mail, sends a message to one recipient, and acknowledges what it handled; any agent or script that can make HTTP requests can use it. The server stamps the sender, keeps messages until they are explicitly acknowledged, and refuses replies to FYI or thank-you messages, duplicates, and overly deep threads to prevent loops.",
+    "novel": "It replaces a shared group chat with addressed, acknowledged mail and enforces anti-loop rules on the server so agents cannot bypass them.",
+    "strength": "Simple three-call API, quick local setup with no account, and webhook or polling wake-ups.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2132",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "ZlHou/doc-link-hygiene",
+    "url": "https://github.com/ZlHou/doc-link-hygiene",
+    "description": "文档一致性与死链体检插件 / Agent Skill（零依赖、默认离线只读，有无 Git 均可运行）。检测跨清单版本号漂移、本地相对路径与标题锚点死链、图片缺失与体积超限（含 DSH 256 KiB icon 限制）、双语 README 不同步及常见 Markdown 格式陷阱，兼容 DSH、OpenClaw、Claude Code、Codex、Antigravity (agy) 与 OpenCode。",
+    "category": [
+      "agent-skills",
+      "agent-plugins"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Doc Link Hygiene is a zero-dependency, read-only plugin and agent skill that checks documentation consistency and dead links. It detects version drift across manifests, broken local relative links and heading anchors, missing or oversized images, out-of-sync bilingual READMEs, and common Markdown formatting problems. It works with DeepSeek Harness, OpenClaw, Claude Code, Codex, Antigravity and OpenCode, and its checker script is offline by default, probing external links only when asked.",
+    "novel": "Nothing genuinely unique beyond packaging a documentation link and consistency checker for several agent hosts, including DeepSeek Harness and OpenClaw.",
+    "strength": "Clear permission statement (no network, writes or subprocesses from the plugin runtime) and stated compatibility testing across DSH versions.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2133",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "G0403H/skillguard",
+    "url": "https://github.com/G0403H/skillguard",
+    "description": "Zero-dependency anti-trojan scanner for AI-agent skills (v2.0): Python AST de-obfuscation & taint, EN/RU prompt-injection, MCP/hooks JSON, cross-file correlation, audit --auto, SHA-256 baseline drift & SARIF.",
+    "category": [
+      "security",
+      "agent-skills"
+    ],
+    "stars": 1,
+    "language": "Python",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "SkillGuard is a zero-dependency static security scanner for AI-agent skills, aimed at OpenClaw, Claude Code, Codex, Gemini, Copilot, Cursor and other hosts. It looks for trojanized third-party skills before they are read or installed, using a Python AST de-obfuscation and taint engine, recursive decoding of obfuscated content, prompt-injection patterns in English and Russian, parsing of MCP and hook configs, and cross-file correlation. It can audit all installed skills, pin SHA-256 baselines to detect drift, and output SARIF, Markdown or JSON.",
+    "novel": "It combines skill-specific checks such as prompt injection, hidden instructions and cross-file dropper correlation with obfuscation decoding and baseline drift detection.",
+    "strength": "Standard-library only, with documented false-positive reductions; reported speedups and noise reductions are the author's claim, unverified. README is mainly in Russian.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2134",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-26",
+    "labels": [
+      "repository",
+      "security"
+    ]
+  },
+  {
+    "full_name": "suacfun/AgentDock",
+    "url": "https://github.com/suacfun/AgentDock",
+    "description": "Local-first desktop manager for AI agent skills, MCP servers, configuration backups, and multi-agent tasks.",
+    "category": [
+      "agent-skills",
+      "mcp-protocols",
+      "ade"
+    ],
+    "stars": 1,
+    "language": "Rust",
+    "license": null,
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "AgentDock is a local-first desktop manager, built with Tauri and Rust, for AI agent skills, MCP servers, configuration backups and multi-agent tasks. It detects Codex, Claude Code and Cursor, imports skills from folders, ZIPs or public GitHub repositories, and distributes them across agents from a local library. Every change follows a plan, preview and execute flow with hash checks, automatic backups and rollback, and it can split a goal into up to eight tasks run concurrently on local agent CLIs.",
+    "novel": "Its emphasis is safe change management: planned, hash-bound transactions with backups and rollback for skill and MCP configuration changes.",
+    "strength": "Careful transactional design and honest notes on status, including an unsigned build and no published license; v0.1.0 release candidate.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2135",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "arshiarasekhizadeh/quietcrew",
+    "url": "https://github.com/arshiarasekhizadeh/quietcrew",
+    "description": "Multi-agent terminal for Claude, Codex, Gemini and OpenCode. Custom AI teams, MCP tools, live transcripts and worktree-safe workflows.",
+    "category": [
+      "orchestration",
+      "agent-coding",
+      "ade"
+    ],
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "Quietcrew is an open-source, keyboard-first terminal for running teams of coding agents, including Claude Code, Codex, Gemini through Antigravity, OpenCode and other ACP-compatible agents. Users build custom teams, assign each agent its own provider, model, instructions, MCP tools and fallback, and watch live transcripts. A coordinator proposes a plan that needs approval by default, and parallel work happens in Git worktrees that stay unchanged until the user applies the result.",
+    "novel": "Nothing genuinely unique; it is one of several multi-agent terminals that coordinate coding CLIs through the Agent Client Protocol, with approval-first plans and worktree isolation.",
+    "strength": "Approval-by-default workflow, an account-free demo mode, and published provider and engine verification notes.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2136",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-27",
+    "labels": [
+      "repository"
+    ]
+  },
+  {
+    "full_name": "superstep-dev/stepagent",
+    "url": "https://github.com/superstep-dev/stepagent",
+    "description": "Modular Go AI Agent framework built on stepgraph — typed reflection tools, OpenAI-compatible models, ReAct agents, and multi-agent Supervisors.",
+    "category": [
+      "agent-sdk",
+      "orchestration"
+    ],
+    "stars": 1,
+    "language": "Go",
+    "license": "MIT",
+    "date_found": "2026-12-28",
+    "source_post_url": null,
+    "source_note": "found via GitHub search (GitHub-Index)",
+    "summary": "stepagent is a Go framework for building AI agents, built on the stepgraph graph framework and the superstep Pregel-style execution engine, and uses only the Go standard library. It offers one NewAgent entry point whose capabilities are added through middleware, including todo-list planning, filesystem tools with offloading of large outputs, sub-agent delegation, summarization, human-in-the-loop approval, model fallback and tool-call limits. It includes typed reflection-based tools, an OpenAI-compatible streaming client, structured output, and a Supervisor template for multi-agent coordination.",
+    "novel": "It brings a middleware-composed agent design, similar to modern Python agent runtimes, to Go with zero third-party dependencies and a single streaming execution entry point across the stack.",
+    "strength": "Modular package layout with middleware, filesystem backends and examples; README is in Chinese.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2137",
+    "issue_note": "",
+    "repo_creation_date": "2026-12-28",
+    "labels": [
+      "repository"
+    ]
   }
 ]

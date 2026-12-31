@@ -10,6 +10,7 @@ abstract: "One video per line: publication date, title linked to https://www.you
 
 (Sorted by Publication Date ↓)
 
+- 2026-12-22 [What Is Harness Engineering?](https://www.youtube.com/watch?v=v5Uqw_HnVL4) — ByteByteGo — `v5Uqw_HnVL4`
 - 2026-12-15 ["The GitHub Era Is Over" — Andreas Kling on Building a Browser With Rust, AI & $500K a Year](https://www.youtube.com/watch?v=-2K4OPYI3Ho) — JetBrains — `-2K4OPYI3Ho`
 - 2026-12-01 [Someone Just Unlocked NVIDIA’s GPUs on Linux](https://www.youtube.com/watch?v=8ughEQWZmUc) — SavvyNik — `8ughEQWZmUc`
 - 2026-11-02 [NVIDIA Just Built an Ollama Killer](https://www.youtube.com/watch?v=QrQruGQscrA) — Bruno Vega — `QrQruGQscrA`

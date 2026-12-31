@@ -1,0 +1,39 @@
+---
+video_id: "bs1qPy_CWkM"
+title: "Prompt to Production: The Future of AI Code Workflows"
+channel: "IBM Technology"
+channel_id: "UCKWaEZ-_VweaEx1j62do_vQ"
+published: 2026-09-28
+url: "https://www.youtube.com/watch?v=bs1qPy_CWkM"
+duration: "PT7M15S"
+language: "en"
+caption_source: manual-subtitles
+method: yt-dlp
+---
+[00:00] Today, moving from prompt to production seems so simple with AI. I just tell it my project idea, and agented coding IDEs can get right to work, building every part of the workflow from that first line of code all the way to actually deploying it. Let's explore what it actually takes and why writing code is increasingly becoming the easiest part of that journey from idea to outcome. The same way you don't start pouring concrete before designing a building, Complex engineering work starts with a detailed plan.
+
+[00:33] Effective AI workflows must understand intent, assess impact, and reason about which steps are needed to complete the work successfully. As a consequence, the quality of the solution is often determined long before that first line of code is even written. Let's say I have a website, and I prompt my AI coding assistant to help customers find information faster. In my code, an AI agent could do any of the following.
+
+[01:08] It could build a search bar, author an FAQ section, display personalized recommendations, or even create an AI chat bot. AI coding tools are incredibly capable and could implement any of these with high speed and quality. But you, the prompter, need to set the stage of what is important for success and why.
+
+[01:37] Maybe we don't have the customer data to be able to personalize or the budget to enable an AI assistant or licensing for a particular tech stack. Planning is now more important than ever. As AI helps execute your vision to deliver the best outcomes. In fact, much of modern software development is less about writing code. And more about navigating dependencies, workflows, architecture decisions, and trade-offs across these increasingly complex systems.
+
+[02:11] As AI makes implementation cheaper, choosing the right approach becomes even more important. Once we've designed the right solution, it's time to have the AI execute, and that's where things get interesting. When you think of a code change, it's easy to see it as going from prompt to code. You or an AI write the code, commit it, and are done.
+
+[02:41] But implementing changes is actually a much larger workflow where the code change is often just a small part of it. You may need to update code, tests, configs, infrastructure, documentation, monitoring, pipelines, dependencies, security, compliance, the list goes on. And a lot of times these updates need to be coordinated across a variety of.
+
+[03:06] Different repositories, services, or delivery pipelines. An agented coding system isn't valuable due to its ability to write a simple function. It's valuable because of its ability to tie together execution, validation, dependencies, and testing all into one workflow that it coordinates across all of these domains for you. And being agents, these aren't just one-shot actions.
+
+[03:34] Coding assistance built. Run tests, find any failures, fix those failures, run security scans, validate dependencies, and continually evaluate and rebuild. Agented code systems create this self-correcting workflow where execution and validation happen together, driving toward efficient outcomes. For a while now, the main challenge hasn't been just generating code, but rather coordinating all of the changes around it.
+
+[04:03] But after the agent is successful, there's still one lingering question. How do we know it worked? For years, software development was limited by execution. Writing code, migrating systems, and testing all took time. But AI changes that. Today, an agent can update hundreds of files, touch multiple repos, modify tests, pipelines, and configs in a matter of minutes. That's output.
+
+[04:33] The challenge is, AI can scale execution dramatically faster than humans can scale verification. If an agent updates five files, that's no sweat. I can review that myself. If it updates 500 files across multiple repos, tests, and deployment pipelines, I can't realistically review every change. As execution takes less time, the bottleneck becomes our confidence that the solution's outcomes are successful.
+
+[05:01] As developers, we need concrete answers to these simple questions. What changed? Why did it change? What could break? How does this impact downstream systems? And did we actually achieve the objective? I don't care if AI changed 1000 lines of code, I care that the right 1000 lines changed and that they moved us closer to the outcome we needed.
+
+[05:31] When used right, AI doesn't just have to produce code. It should generate evidence. Evidence through testing, validation, impact analysis, and explanations. And that in turn produces developer confidence in the outcomes. Trust isn't generated by seeing more output or someone simply telling you the answer.
+
+[06:01] Trust comes from knowing the solution works, understanding its impact and risks, and having confidence the objective was achieved. Great AI workflows accelerate not just execution, but confidence at scale. AI coding tools have come a long way in just a few years, initially focused on just ability to generate working code. We can now use agentic code systems within entire software development workflows, streamlining the hardest part, coordination.
+
+[06:31] As AI is making this execution cheaper, it is shifting the prioritized skills of modern developers. From planning to architecture to governance, engineering judgment and thinking have become even more valuable. We are now far past prompt code. The future is prompt to production. The strongest AI workflows will connect planning, execution, validation, and verification into a continuous path from idea to outcome.

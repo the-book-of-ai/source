@@ -3,6 +3,9 @@
 Useful supporting tools improve understanding, model selection, and day-to-day
 workflows.
 
+### GPU Price Tracker
+
+[United Compute GPU Price Tracker](https://unitedcompute.ai/gpu-price-tracker)
 
 ### Miscellaneous Tools
 

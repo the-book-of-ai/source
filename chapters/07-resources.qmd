@@ -23,13 +23,13 @@ prioritise independent writers, technical depth, open-model communities, and low
 - [Import AI](https://importai.substack.com/) (Jack Clark)
 - [Interconnects](https://www.interconnects.ai/) (Nathan Lambert)
 - [Latent Space](https://www.latent.space/)
+- [Prompt20](https://prompt20.com/)
 - [SemiAnalysis](https://www.semianalysis.com/)
 - [ShinChven's Blog](https://atlassc.net/)
 - [Simon Willison’s Weblog](https://simonwillison.net/)
 - [The Batch](https://www.deeplearning.ai/the-batch/) (Andrew Ng)
 - [The Gradient](https://thegradient.pub/)
 - [Turning Post](https://www.turingpost.com/)
-
 
 {{< include _07.1-youtube-xml-feeds.qmd >}}
 
@@ -40,6 +40,8 @@ prioritise independent writers, technical depth, open-model communities, and low
 
 - 2026-12-01 [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)
 - 2026-10-21 [Grading the Graders: Gaming Benchmarks and Making Your Own](https://interestingengineering.substack.com/p/grading-the-graders-gaming-benchmarks)
+- 2026-09-26 [How to Choose an LLM for Your App](https://blog.prompt20.com/posts/how-to-choose-an-llm-for-your-app/)
+- 2026-09-20 [A Complete Guide to LLM Routing and Model Cascades](https://blog.prompt20.com/posts/llm-routing-and-model-cascades-complete-guide/)
 - 2026-09-11 [Lies, Damned Lies, and Benchmarks](https://www.completeskeptic.com/p/lies-damned-lies-and-benchmarks)
 - 2026-09-09 [(KV) Cache Rules Everything Around Me](https://www.completeskeptic.com/p/kv-cache-rules-everything-around)
 - 2026-08-27 [Pivot to AI: Your AGENTS.md file doesn’t actually do anything](https://pivot-to-ai.com/2026/08/27/your-agents-md-file-doesnt-actually-do-anything/)

@@ -6,9 +6,14 @@
 
 
 ## Agent Harness Diagram
+
+![Harness](/assets/images/ByteByteCode-Harness.jpg)
+
+![Agentic Engineering](/assets/images/ByteByteCode-What-is-Harness-Engineering.jpg)
+
+{{< video https://youtu.be/v5Uqw_HnVL4?si=EechkJ23gwLqmfN4 title="What Is Harness Engineering?" >}}
+
 ![Agent Harness Diagram](/assets/images/agent-harness-diagram.png "Agent Harness Diagram")
-
-
 
 ### More precise breakdown
 

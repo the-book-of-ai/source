@@ -1,3 +1,127 @@
+claim_id: ch02-terminal-bench-41
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - terminalbench41
+  - benchlm2026terminalbench
+  - nlsmdn2026codingbenchmarks
+statement: >
+  Terminal-Bench 4.1, released November 9, 2026, keeps 66 tasks, regrades 4.0
+  trials with hardened verifiers, ranks model-plus-harness pairs, and reports
+  cost and token columns. Copilot Fusion led at 71.2 percent in December 2026.
+support: strong
+sources:
+  - bibliography_key: terminalbench41
+    url: https://www.tbench.ai/news/terminal-bench-4-1
+    quote: >
+      We re-graded TB 4.0 with these fixes, and all scores remain within previously reported 95% CIs.
+  - bibliography_key: benchlm2026terminalbench
+    url: https://benchlm.ai/benchmarks/terminal-bench
+    quote: >
+      Current release Terminal-Bench 4.1 · Released Nov 9, 2026 · 66 tasks
+verified: false
+
+claim_id: ch02-swebench-retired
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - openai2026swebenchverified
+  - openai2026codingevals
+  - nlsmdn2026codingbenchmarks
+statement: >
+  OpenAI stopped reporting SWE-bench Verified on February 23, 2026, citing
+  flawed tests and contamination. In July 2026 it estimated that about 30
+  percent of SWE-bench Pro v1 tasks were broken and retracted its
+  recommendation. Scale's repaired Pro V2 public split is saturated, with a
+  top score of 99.4 percent, so the private split is the meaningful signal.
+support: strong
+sources:
+  - bibliography_key: openai2026swebenchverified
+    url: https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/
+    quote: >
+      This is why we have stopped reporting SWE-bench Verified scores
+  - bibliography_key: openai2026codingevals
+    url: https://openai.com/index/separating-signal-from-noise-coding-evaluations/
+    quote: >
+      we estimate that ~30% of SWE-bench Pro tasks are broken
+verified: false
+
+claim_id: ch02-swe-rebench-dec2026
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - swerebench
+  - nlsmdn2026codingbenchmarks
+statement: >
+  On the December 15, 2026 SWE-rebench batch, Gemini 4 Neon resolved 82.7
+  percent at $3.93 per problem and GPT-6.3 Astra resolved 79.3 percent at
+  $1.87 per problem. Nebius described that batch as the final leaderboard update.
+support: strong
+sources:
+  - bibliography_key: swerebench
+    url: https://swe-rebench.com/
+    quote: >
+      Gemini 4 Neon leads with 82.7% resolved and 87.0% Pass@3.
+verified: false
+
+claim_id: ch02-frontiercode-20
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - frontiercode20
+  - frontiercodeaa20
+statement: >
+  FrontierCode 2.0 is Cognition's 132-task private suite in real open-source
+  repositories, graded on whether a maintainer would merge the change.
+  Artificial Analysis runs the same tasks as FrontierCode-AA 2.0.
+support: strong
+sources:
+  - bibliography_key: frontiercode20
+    url: https://cognition.com/frontiercode
+    quote: >
+      FrontierCode 2.0, the new 132-task suite.
+  - bibliography_key: frontiercodeaa20
+    url: https://artificialanalysis.ai/evaluations/frontiercode-2-0
+    quote: >
+      a private agentic coding benchmark of 132 tasks in real open-source repositories, graded on whether a maintainer would merge the agent's change.
+verified: false
+
+claim_id: ch02-aa-index-v511
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - artificialanalysisindex
+  - felloai2026benchmarks
+  - vantage2026modelrace
+statement: >
+  Artificial Analysis Intelligence Index v5.1.1 combines nine evaluations:
+  AA-Briefcase, AutomationBench-AA, GDP.pdf, FrontierCode-AA 2.0,
+  Terminal-Bench 4.1, AA-Omniscience, HLE-Diamond, FrontierPhysics, and
+  Terminal-Bench-Science. Claude Opus 5.6 led at about 65 as of December 24, 2026.
+support: strong
+sources:
+  - bibliography_key: artificialanalysisindex
+    url: https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index
+    quote: >
+      Claude Opus 5.6 (Max, Default Fallback) scores the highest on Artificial Analysis Intelligence Index with a score of 65
+verified: false
+
+claim_id: ch02-gpqa-arc-saturation
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - justaparrot2026saturation
+  - arcprizeleaderboard
+statement: >
+  GPQA Diamond top scores reached about 97 percent. ARC Prize lists ARC-AGI-2
+  at 95.8 percent for GPT-6.2 Astra and ARC-AGI-3 Standard at 86.6 percent
+  for Claude Opus 5.6 on December 21, 2026.
+support: strong
+sources:
+  - bibliography_key: justaparrot2026saturation
+    url: https://www.justaparrot.com/e/benchmark-saturation/
+    quote: >
+      GPT-6.2 Astra, GPQA Diamond: 97%, 17 Nov 2026
+  - bibliography_key: arcprizeleaderboard
+    url: https://arcprize.org/leaderboard
+    quote: >
+      1st place on ARC-AGI-3 Standard. 86.6%
+verified: false
+
 claim_id: ch04-harness-repeatability
 chapter: chapters/04-agents-and-harnesses.qmd
 bibliography_keys:

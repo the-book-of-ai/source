@@ -23292,8 +23292,8 @@
   "video_id": "LElQ0yhTGL8",
   "title": "The game theory of AI alignment",
   "url": "https://www.youtube.com/watch?v=LElQ0yhTGL8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_LElQ0yhTGL8.md",
+  "summary": "sources/youtube/videos/LElQ0yhTGL8.md"
 },
 {
   "video_id": "3Ax6zFsf5VQ",
@@ -23306,22 +23306,22 @@
   "video_id": "yTXHZxXXjPI",
   "title": "It’s von Neumann’s fault | GPU · TPU · LPU",
   "url": "https://www.youtube.com/watch?v=yTXHZxXXjPI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_yTXHZxXXjPI.md",
+  "summary": "sources/youtube/videos/yTXHZxXXjPI.md"
 },
 {
   "video_id": "ug9el1OGGEw",
   "title": "This question inspired LoRA fine-tuning",
   "url": "https://www.youtube.com/watch?v=ug9el1OGGEw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ug9el1OGGEw.md",
+  "summary": "sources/youtube/videos/ug9el1OGGEw.md"
 },
 {
   "video_id": "jh9LF6Lc3Vs",
   "title": "70 years of rebranding intelligence",
   "url": "https://www.youtube.com/watch?v=jh9LF6Lc3Vs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jh9LF6Lc3Vs.md",
+  "summary": "sources/youtube/videos/jh9LF6Lc3Vs.md"
 },
 {
   "video_id": "-WmLZcgiyyU",
@@ -23334,8 +23334,8 @@
   "video_id": "B48IB_ndEoc",
   "title": "AI voices sound entirely human. What's next? | Inworld TTS-2",
   "url": "https://www.youtube.com/watch?v=B48IB_ndEoc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_B48IB_ndEoc.md",
+  "summary": "sources/youtube/videos/B48IB_ndEoc.md"
 },
 {
   "video_id": "mRN_7XLHDkY",
@@ -23348,15 +23348,15 @@
   "video_id": "rci4wP93I14",
   "title": "Why can't ChatGPT Voice set a timer? | Voice AI expert explains",
   "url": "https://www.youtube.com/watch?v=rci4wP93I14",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_rci4wP93I14.md",
+  "summary": "sources/youtube/videos/rci4wP93I14.md"
 },
 {
   "video_id": "kOD9rMhn4f4",
   "title": "How far are we from \"Her\"?",
   "url": "https://www.youtube.com/watch?v=kOD9rMhn4f4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_kOD9rMhn4f4.md",
+  "summary": "sources/youtube/videos/kOD9rMhn4f4.md"
 },
 {
   "video_id": "Spm9VH4HVbc",
@@ -23369,22 +23369,22 @@
   "video_id": "hyhANozV9Nw",
   "title": "Realtime voice models | Voxtral | ASR & TTS",
   "url": "https://www.youtube.com/watch?v=hyhANozV9Nw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_hyhANozV9Nw.md",
+  "summary": "sources/youtube/videos/hyhANozV9Nw.md"
 },
 {
   "video_id": "hzpAKA67dX0",
   "title": "\"An endless demand for compute\" | Jonathan Ross, founder of Groq",
   "url": "https://www.youtube.com/watch?v=hzpAKA67dX0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_hzpAKA67dX0.md",
+  "summary": "sources/youtube/videos/hzpAKA67dX0.md"
 },
 {
   "video_id": "MqjvfJTCuqw",
   "title": "But what exactly are world models?",
   "url": "https://www.youtube.com/watch?v=MqjvfJTCuqw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_MqjvfJTCuqw.md",
+  "summary": "sources/youtube/videos/MqjvfJTCuqw.md"
 },
 {
   "video_id": "az27Vbi8SCg",
@@ -23397,8 +23397,8 @@
   "video_id": "3mFNpeJQjmw",
   "title": "The physics behind Flow Matching models",
   "url": "https://www.youtube.com/watch?v=3mFNpeJQjmw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_3mFNpeJQjmw.md",
+  "summary": "sources/youtube/videos/3mFNpeJQjmw.md"
 },
 {
   "video_id": "1AHgGRbu6hI",
@@ -23418,29 +23418,29 @@
   "video_id": "-VGeHZqOk_s",
   "title": "Why are diffusion LLMs so fast?",
   "url": "https://www.youtube.com/watch?v=-VGeHZqOk_s",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-VGeHZqOk_s.md",
+  "summary": "sources/youtube/videos/-VGeHZqOk_s.md"
 },
 {
   "video_id": "jNPmSjrxGtY",
   "title": "Diffusion Transformers (ViT, DiT, MMDiT)",
   "url": "https://www.youtube.com/watch?v=jNPmSjrxGtY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jNPmSjrxGtY.md",
+  "summary": "sources/youtube/videos/jNPmSjrxGtY.md"
 },
 {
   "video_id": "KnCRTP11p5U",
   "title": "Why are Transformers replacing CNNs?",
   "url": "https://www.youtube.com/watch?v=KnCRTP11p5U",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_KnCRTP11p5U.md",
+  "summary": "sources/youtube/videos/KnCRTP11p5U.md"
 },
 {
   "video_id": "l9JktgnaII0",
   "title": "I asked them to show me their RAG pipeline...",
   "url": "https://www.youtube.com/watch?v=l9JktgnaII0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_l9JktgnaII0.md",
+  "summary": "sources/youtube/videos/l9JktgnaII0.md"
 },
 {
   "video_id": "ijKgIHYh-KA",
@@ -23453,113 +23453,113 @@
   "video_id": "SFi9KsnidNc",
   "title": "Transformers & Diffusion LLMs: What's the connection?",
   "url": "https://www.youtube.com/watch?v=SFi9KsnidNc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_SFi9KsnidNc.md",
+  "summary": "sources/youtube/videos/SFi9KsnidNc.md"
 },
 {
   "video_id": "bmr718eZYGU",
   "title": "Text diffusion: A new paradigm for LLMs",
   "url": "https://www.youtube.com/watch?v=bmr718eZYGU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_bmr718eZYGU.md",
+  "summary": "sources/youtube/videos/bmr718eZYGU.md"
 },
 {
   "video_id": "cQ8J0gvWbn8",
   "title": "Hierarchical Reasoning Model: Substance or Hype?",
   "url": "https://www.youtube.com/watch?v=cQ8J0gvWbn8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_cQ8J0gvWbn8.md",
+  "summary": "sources/youtube/videos/cQ8J0gvWbn8.md"
 },
 {
   "video_id": "R0uMcXsfo2o",
   "title": "The physics behind diffusion models",
   "url": "https://www.youtube.com/watch?v=R0uMcXsfo2o",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_R0uMcXsfo2o.md",
+  "summary": "sources/youtube/videos/R0uMcXsfo2o.md"
 },
 {
   "video_id": "vW30o4U9BFE",
   "title": "Reverse-engineering GGUF | Post-Training Quantization",
   "url": "https://www.youtube.com/watch?v=vW30o4U9BFE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_vW30o4U9BFE.md",
+  "summary": "sources/youtube/videos/vW30o4U9BFE.md"
 },
 {
   "video_id": "-cRedoYETzQ",
   "title": "Training models with only 4 bits | Fully-Quantized Training",
   "url": "https://www.youtube.com/watch?v=-cRedoYETzQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-cRedoYETzQ.md",
+  "summary": "sources/youtube/videos/-cRedoYETzQ.md"
 },
 {
   "video_id": "WBm0nyDkVYM",
   "title": "The myth of 1-bit LLMs | Quantization-Aware Training",
   "url": "https://www.youtube.com/watch?v=WBm0nyDkVYM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_WBm0nyDkVYM.md",
+  "summary": "sources/youtube/videos/WBm0nyDkVYM.md"
 },
 {
   "video_id": "qoQJq5UwV1c",
   "title": "How LLMs survive in low precision | Quantization Fundamentals",
   "url": "https://www.youtube.com/watch?v=qoQJq5UwV1c",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_qoQJq5UwV1c.md",
+  "summary": "sources/youtube/videos/qoQJq5UwV1c.md"
 },
 {
   "video_id": "jrJKRYAdh7I",
   "title": "Knowledge Distillation: How LLMs train each other",
   "url": "https://www.youtube.com/watch?v=jrJKRYAdh7I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jrJKRYAdh7I.md",
+  "summary": "sources/youtube/videos/jrJKRYAdh7I.md"
 },
 {
   "video_id": "7yR5ScbK1qk",
   "title": "Mixture of Experts: How LLMs get bigger without getting slower",
   "url": "https://www.youtube.com/watch?v=7yR5ScbK1qk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7yR5ScbK1qk.md",
+  "summary": "sources/youtube/videos/7yR5ScbK1qk.md"
 },
 {
   "video_id": "xT4jxQUl0X8",
   "title": "DeepSeek's GRPO (Group Relative Policy Optimization) | Reinforcement Learning for LLMs",
   "url": "https://www.youtube.com/watch?v=xT4jxQUl0X8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_xT4jxQUl0X8.md",
+  "summary": "sources/youtube/videos/xT4jxQUl0X8.md"
 },
 {
   "video_id": "8jtAzxUwDj0",
   "title": "Proximal Policy Optimization (PPO) for LLMs Explained Intuitively",
   "url": "https://www.youtube.com/watch?v=8jtAzxUwDj0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_8jtAzxUwDj0.md",
+  "summary": "sources/youtube/videos/8jtAzxUwDj0.md"
 },
 {
   "video_id": "P26xOoUuef4",
   "title": "Tülu 3 from AI2: Full open-source fine-tuning recipe for LLMs",
   "url": "https://www.youtube.com/watch?v=P26xOoUuef4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_P26xOoUuef4.md",
+  "summary": "sources/youtube/videos/P26xOoUuef4.md"
 },
 {
   "video_id": "iCwvGys_iM4",
   "title": "8 Timeless tips for training LLMs | Become a better ML engineer",
   "url": "https://www.youtube.com/watch?v=iCwvGys_iM4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_iCwvGys_iM4.md",
+  "summary": "sources/youtube/videos/iCwvGys_iM4.md"
 },
 {
   "video_id": "A0o3UIyeIso",
   "title": "How does DeepSeek actually work? | Full technical review",
   "url": "https://www.youtube.com/watch?v=A0o3UIyeIso",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_A0o3UIyeIso.md",
+  "summary": "sources/youtube/videos/A0o3UIyeIso.md"
 },
 {
   "video_id": "I_2DsaJ4Ung",
   "title": "Discover How LLMs Work by Dissecting Llama",
   "url": "https://www.youtube.com/watch?v=I_2DsaJ4Ung",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_I_2DsaJ4Ung.md",
+  "summary": "sources/youtube/videos/I_2DsaJ4Ung.md"
 },
 {
   "video_id": "jClTSf6DHZU",

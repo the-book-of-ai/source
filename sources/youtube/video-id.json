@@ -178,8 +178,8 @@
   "video_id": "7xTGNNLPyMI",
   "title": "Deep Dive into LLMs like ChatGPT",
   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7xTGNNLPyMI.md",
+  "summary": "sources/youtube/videos/7xTGNNLPyMI.md"
 },
 {
   "video_id": "_1f-o0nqpEI",
@@ -1197,361 +1197,389 @@
   "summary": null
 },
 {
+  "video_id": "8MdOF02DH8w",
+  "title": "I Turned Agent Zero Into a Music Producer",
+  "url": "https://www.youtube.com/watch?v=8MdOF02DH8w",
+  "transcript": "sources/youtube/videos/transcripts/transcript_8MdOF02DH8w.md",
+  "summary": "sources/youtube/videos/8MdOF02DH8w.md"
+},
+{
+  "video_id": "xG8Y5wtiut4",
+  "title": "This can't be running on a phone...",
+  "url": "https://www.youtube.com/watch?v=xG8Y5wtiut4",
+  "transcript": "sources/youtube/videos/transcripts/transcript_xG8Y5wtiut4.md",
+  "summary": "sources/youtube/videos/xG8Y5wtiut4.md"
+},
+{
+  "video_id": "ekjWZNXcfCk",
+  "title": "Don't use Pi, save 40% tokens with A0 Lite.",
+  "url": "https://www.youtube.com/watch?v=ekjWZNXcfCk",
+  "transcript": "sources/youtube/videos/transcripts/transcript_ekjWZNXcfCk.md",
+  "summary": "sources/youtube/videos/ekjWZNXcfCk.md"
+},
+{
+  "video_id": "6myESl3F-54",
+  "title": "Teaching Agent Zero Roller Coaster Tycoon 2",
+  "url": "https://www.youtube.com/watch?v=6myESl3F-54",
+  "transcript": "sources/youtube/videos/transcripts/transcript_6myESl3F-54.md",
+  "summary": "sources/youtube/videos/6myESl3F-54.md"
+},
+{
   "video_id": "u-kn-BEvU5U",
   "title": "Give Agent Zero a New Memory with DB Hub",
   "url": "https://www.youtube.com/watch?v=u-kn-BEvU5U",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_u-kn-BEvU5U.md",
+  "summary": "sources/youtube/videos/u-kn-BEvU5U.md"
 },
 {
   "video_id": "BwijQwOVe2E",
   "title": "Buttons, Charts & Dashboards—Inside Agent Zero’s Open UI",
   "url": "https://www.youtube.com/watch?v=BwijQwOVe2E",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_BwijQwOVe2E.md",
+  "summary": "sources/youtube/videos/BwijQwOVe2E.md"
 },
 {
   "video_id": "RdexB39ISjg",
   "title": "Tuxee - the most convenient Linux for servers and agents.",
   "url": "https://www.youtube.com/watch?v=RdexB39ISjg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_RdexB39ISjg.md",
+  "summary": "sources/youtube/videos/RdexB39ISjg.md"
 },
 {
   "video_id": "MZgAj3OZVPo",
   "title": "Agent Zero using Jev to control JFK air traffic over radio",
   "url": "https://www.youtube.com/watch?v=MZgAj3OZVPo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_MZgAj3OZVPo.md",
+  "summary": "sources/youtube/videos/MZgAj3OZVPo.md"
 },
 {
   "video_id": "-dq5PkLdAZ0",
   "title": "Spynel - manage ALL of your AI work with one chat.",
   "url": "https://www.youtube.com/watch?v=-dq5PkLdAZ0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-dq5PkLdAZ0.md",
+  "summary": "sources/youtube/videos/-dq5PkLdAZ0.md"
 },
 {
   "video_id": "QpgQnShtBcI",
   "title": "No one has claimed this bounty yet",
   "url": "https://www.youtube.com/watch?v=QpgQnShtBcI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_QpgQnShtBcI.md",
+  "summary": "sources/youtube/videos/QpgQnShtBcI.md"
 },
 {
   "video_id": "NVkRkioBXQc",
   "title": "One markdown file just fixed AI coding forever.",
   "url": "https://www.youtube.com/watch?v=NVkRkioBXQc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_NVkRkioBXQc.md",
+  "summary": "sources/youtube/videos/NVkRkioBXQc.md"
 },
 {
   "video_id": "CNRHxEZ8yqs",
   "title": "You've never seen AI Agent like THIS",
   "url": "https://www.youtube.com/watch?v=CNRHxEZ8yqs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_CNRHxEZ8yqs.md",
+  "summary": "sources/youtube/videos/CNRHxEZ8yqs.md"
 },
 {
   "video_id": "a6ScblkHEx4",
   "title": "Agent Zero Now Works Where YOU Work: CLI Connector",
   "url": "https://www.youtube.com/watch?v=a6ScblkHEx4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_a6ScblkHEx4.md",
+  "summary": "sources/youtube/videos/a6ScblkHEx4.md"
 },
 {
   "video_id": "t9gb9KcSzQ8",
   "title": "Gmail, Whatsapp and Telegram on Agent Zero",
   "url": "https://www.youtube.com/watch?v=t9gb9KcSzQ8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_t9gb9KcSzQ8.md",
+  "summary": "sources/youtube/videos/t9gb9KcSzQ8.md"
 },
 {
   "video_id": "wv8smHIuiyg",
   "title": "The Biggest Agent Zero Update Ever (and the new paradigm)",
   "url": "https://www.youtube.com/watch?v=wv8smHIuiyg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_wv8smHIuiyg.md",
+  "summary": "sources/youtube/videos/wv8smHIuiyg.md"
 },
 {
   "video_id": "k78HX_RA9Q0",
   "title": "We Made Installing Agent Zero Even Easier",
   "url": "https://www.youtube.com/watch?v=k78HX_RA9Q0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_k78HX_RA9Q0.md",
+  "summary": "sources/youtube/videos/k78HX_RA9Q0.md"
 },
 {
   "video_id": "INswon-oa3A",
   "title": "Chat with Agent Zero on Telegram, here's how",
   "url": "https://www.youtube.com/watch?v=INswon-oa3A",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_INswon-oa3A.md",
+  "summary": "sources/youtube/videos/INswon-oa3A.md"
 },
 {
   "video_id": "sLjkORuZFAY",
   "title": "Create agents with a single prompt: How sub-agents work in AgentZero",
   "url": "https://www.youtube.com/watch?v=sLjkORuZFAY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_sLjkORuZFAY.md",
+  "summary": "sources/youtube/videos/sLjkORuZFAY.md"
 },
 {
   "video_id": "MisM3AWe7iU",
   "title": "Stop Writing Prompts. Start Using Skills.",
   "url": "https://www.youtube.com/watch?v=MisM3AWe7iU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_MisM3AWe7iU.md",
+  "summary": "sources/youtube/videos/MisM3AWe7iU.md"
 },
 {
   "video_id": "NV7s78yn6DY",
   "title": "Claude Skills, Git Projects and brand new UI in Agent Zero!",
   "url": "https://www.youtube.com/watch?v=NV7s78yn6DY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_NV7s78yn6DY.md",
+  "summary": "sources/youtube/videos/NV7s78yn6DY.md"
 },
 {
   "video_id": "83h-yGUQIL4",
   "title": "Access your Private AI Agent from Anywhere, here's how",
   "url": "https://www.youtube.com/watch?v=83h-yGUQIL4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_83h-yGUQIL4.md",
+  "summary": "sources/youtube/videos/83h-yGUQIL4.md"
 },
 {
   "video_id": "3aQ5VK0DcwI",
   "title": "Agent Zero 🤖 Settings Deep Dive #1 - Agent Settings",
   "url": "https://www.youtube.com/watch?v=3aQ5VK0DcwI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_3aQ5VK0DcwI.md",
+  "summary": "sources/youtube/videos/3aQ5VK0DcwI.md"
 },
 {
   "video_id": "ZvJ78aGLcSI",
   "title": "Private Local AI with Ollama or LM Studio + Agent Zero",
   "url": "https://www.youtube.com/watch?v=ZvJ78aGLcSI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ZvJ78aGLcSI.md",
+  "summary": "sources/youtube/videos/ZvJ78aGLcSI.md"
 },
 {
   "video_id": "e2To5nC-Qrk",
   "title": "How to get FREE INFERENCE using the Agent Zero Token",
   "url": "https://www.youtube.com/watch?v=e2To5nC-Qrk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_e2To5nC-Qrk.md",
+  "summary": "sources/youtube/videos/e2To5nC-Qrk.md"
 },
 {
   "video_id": "MdzLhWWoxEs",
   "title": "Agent Zero 🤖 Showcase [redacted]",
   "url": "https://www.youtube.com/watch?v=MdzLhWWoxEs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_MdzLhWWoxEs.md",
+  "summary": "sources/youtube/videos/MdzLhWWoxEs.md"
 },
 {
   "video_id": "JcFwTwfUyCM",
   "title": "Don’t trust LLM benchmarks - Testing OpenAI GPT 5.2 in 🤖 Agent Zero",
   "url": "https://www.youtube.com/watch?v=JcFwTwfUyCM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_JcFwTwfUyCM.md",
+  "summary": "sources/youtube/videos/JcFwTwfUyCM.md"
 },
 {
   "video_id": "RrTDp_v9V1c",
   "title": "Agent Zero 🤖 Projects: Better than Claude and ChatGPT?",
   "url": "https://www.youtube.com/watch?v=RrTDp_v9V1c",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_RrTDp_v9V1c.md",
+  "summary": "sources/youtube/videos/RrTDp_v9V1c.md"
 },
 {
   "video_id": "tjyRLhewlI8",
   "title": "AI Browser Agents Are Easy to Hack 🤖 Agent Zero Community Call",
   "url": "https://www.youtube.com/watch?v=tjyRLhewlI8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_tjyRLhewlI8.md",
+  "summary": "sources/youtube/videos/tjyRLhewlI8.md"
 },
 {
   "video_id": "Z3RabTl0VaA",
   "title": "Truly Private and Uncensored AI Assistant - Agent Zero + Venice AI",
   "url": "https://www.youtube.com/watch?v=Z3RabTl0VaA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Z3RabTl0VaA.md",
+  "summary": "sources/youtube/videos/Z3RabTl0VaA.md"
 },
 {
   "video_id": "sizjAq2-d9s",
   "title": "Agent Zero: Superior AI memory & knowledge management that beats ChatGPT",
   "url": "https://www.youtube.com/watch?v=sizjAq2-d9s",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_sizjAq2-d9s.md",
+  "summary": "sources/youtube/videos/sizjAq2-d9s.md"
 },
 {
   "video_id": "VqxUdt7pjd8",
   "title": "Secrets Management That Protects Your Credentials - Agent Zero 🤖 v0.9.5",
   "url": "https://www.youtube.com/watch?v=VqxUdt7pjd8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_VqxUdt7pjd8.md",
+  "summary": "sources/youtube/videos/VqxUdt7pjd8.md"
 },
 {
   "video_id": "vUX_0iZfK9Y",
   "title": "Browser Use + Agent Zero 🤖 Community Call",
   "url": "https://www.youtube.com/watch?v=vUX_0iZfK9Y",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_vUX_0iZfK9Y.md",
+  "summary": "sources/youtube/videos/vUX_0iZfK9Y.md"
 },
 {
   "video_id": "C2BAdDOduIc",
   "title": "Agent Zero 🤖 v0.9.4 - connectivity & UI",
   "url": "https://www.youtube.com/watch?v=C2BAdDOduIc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_C2BAdDOduIc.md",
+  "summary": "sources/youtube/videos/C2BAdDOduIc.md"
 },
 {
   "video_id": "-LfejFWL34k",
   "title": "Agent Zero 🤖 v0.9.3",
   "url": "https://www.youtube.com/watch?v=-LfejFWL34k",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-LfejFWL34k.md",
+  "summary": "sources/youtube/videos/-LfejFWL34k.md"
 },
 {
   "video_id": "KE39P4qBjDk",
   "title": "Developer's guide to 🤖 Agent Zero",
   "url": "https://www.youtube.com/watch?v=KE39P4qBjDk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_KE39P4qBjDk.md",
+  "summary": "sources/youtube/videos/KE39P4qBjDk.md"
 },
 {
   "video_id": "w5v5Kjx51hs",
   "title": "Agent Zero 🤖 Easy Installation (updated)",
   "url": "https://www.youtube.com/watch?v=w5v5Kjx51hs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_w5v5Kjx51hs.md",
+  "summary": "sources/youtube/videos/w5v5Kjx51hs.md"
 },
 {
   "video_id": "sPot_CAX62I",
   "title": "Agent Zero 🤖 v0.9.2 - Kokoro!",
   "url": "https://www.youtube.com/watch?v=sPot_CAX62I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_sPot_CAX62I.md",
+  "summary": "sources/youtube/videos/sPot_CAX62I.md"
 },
 {
   "video_id": "ng70RNt0kzM",
   "title": "Agent Zero 🤖 Announcements",
   "url": "https://www.youtube.com/watch?v=ng70RNt0kzM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ng70RNt0kzM.md",
+  "summary": "sources/youtube/videos/ng70RNt0kzM.md"
 },
 {
   "video_id": "agsPe9yV3fM",
   "title": "Agent Zero 🤖 Local with Ollama",
   "url": "https://www.youtube.com/watch?v=agsPe9yV3fM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_agsPe9yV3fM.md",
+  "summary": "sources/youtube/videos/agsPe9yV3fM.md"
 },
 {
   "video_id": "crwr0M4Spcg",
   "title": "Agent Zero 🤖 v0.9.1 - UI + LiteLLM",
   "url": "https://www.youtube.com/watch?v=crwr0M4Spcg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_crwr0M4Spcg.md",
+  "summary": "sources/youtube/videos/crwr0M4Spcg.md"
 },
 {
   "video_id": "rMIe-TC6H-k",
   "title": "Agent Zero 🤖 Starting 0.9 Series",
   "url": "https://www.youtube.com/watch?v=rMIe-TC6H-k",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_rMIe-TC6H-k.md",
+  "summary": "sources/youtube/videos/rMIe-TC6H-k.md"
 },
 {
   "video_id": "OQJkfofYbus",
   "title": "Agent Zero 🤖 Live Formatting & Document RAG",
   "url": "https://www.youtube.com/watch?v=OQJkfofYbus",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_OQJkfofYbus.md",
+  "summary": "sources/youtube/videos/OQJkfofYbus.md"
 },
 {
   "video_id": "l0qpK3Wt65A",
   "title": "Agent Zero 🤖 Merge & Update",
   "url": "https://www.youtube.com/watch?v=l0qpK3Wt65A",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_l0qpK3Wt65A.md",
+  "summary": "sources/youtube/videos/l0qpK3Wt65A.md"
 },
 {
   "video_id": "pM5f4Vz3_IQ",
   "title": "Agent Zero 🤖 MCP!",
   "url": "https://www.youtube.com/watch?v=pM5f4Vz3_IQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_pM5f4Vz3_IQ.md",
+  "summary": "sources/youtube/videos/pM5f4Vz3_IQ.md"
 },
 {
   "video_id": "L3eyi6Cqixc",
   "title": "Agent Zero 🤖 Community Platform",
   "url": "https://www.youtube.com/watch?v=L3eyi6Cqixc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_L3eyi6Cqixc.md",
+  "summary": "sources/youtube/videos/L3eyi6Cqixc.md"
 },
 {
   "video_id": "3Qaw3bVpE-E",
   "title": "Agent Zero 🤖 Hacking edition + updates",
   "url": "https://www.youtube.com/watch?v=3Qaw3bVpE-E",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_3Qaw3bVpE-E.md",
+  "summary": "sources/youtube/videos/3Qaw3bVpE-E.md"
 },
 {
   "video_id": "QBh_h_D_E24",
   "title": "Agent Zero 🤖 On Your Phone! 📱",
   "url": "https://www.youtube.com/watch?v=QBh_h_D_E24",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_QBh_h_D_E24.md",
+  "summary": "sources/youtube/videos/QBh_h_D_E24.md"
 },
 {
   "video_id": "AGNpQ3_GxFQ",
   "title": "Agent Zero v0.8.3.1 🤖 Auto Embedding",
   "url": "https://www.youtube.com/watch?v=AGNpQ3_GxFQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_AGNpQ3_GxFQ.md",
+  "summary": "sources/youtube/videos/AGNpQ3_GxFQ.md"
 },
 {
   "video_id": "bPIZo0poalY",
   "title": "Agent Zero v0.8.3 🤖 The Scheduler!",
   "url": "https://www.youtube.com/watch?v=bPIZo0poalY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_bPIZo0poalY.md",
+  "summary": "sources/youtube/videos/bPIZo0poalY.md"
 },
 {
   "video_id": "xMUNynQ9x6Y",
   "title": "Agent Zero 🤖 Update 0.8.2",
   "url": "https://www.youtube.com/watch?v=xMUNynQ9x6Y",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_xMUNynQ9x6Y.md",
+  "summary": "sources/youtube/videos/xMUNynQ9x6Y.md"
 },
 {
   "video_id": "P2S_TH10hvE",
   "title": "Agent Zero 🤖 Vision & Multitasking",
   "url": "https://www.youtube.com/watch?v=P2S_TH10hvE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_P2S_TH10hvE.md",
+  "summary": "sources/youtube/videos/P2S_TH10hvE.md"
 },
 {
   "video_id": "8KfpBZcEhck",
   "title": "Agent Zero 🤖 Hacking Edition",
   "url": "https://www.youtube.com/watch?v=8KfpBZcEhck",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_8KfpBZcEhck.md",
+  "summary": "sources/youtube/videos/8KfpBZcEhck.md"
 },
 {
   "video_id": "CZ19Hgp6kKQ",
   "title": "Agent Zero 🤖 Recovering Lost Crypto",
   "url": "https://www.youtube.com/watch?v=CZ19Hgp6kKQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_CZ19Hgp6kKQ.md",
+  "summary": "sources/youtube/videos/CZ19Hgp6kKQ.md"
 },
 {
   "video_id": "Bm-mZYeAnkY",
   "title": "Agent Zero 🤖 Deepseek R1 🌐",
   "url": "https://www.youtube.com/watch?v=Bm-mZYeAnkY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Bm-mZYeAnkY.md",
+  "summary": "sources/youtube/videos/Bm-mZYeAnkY.md"
 },
 {
   "video_id": "quv145buW74",
   "title": "Agent Zero 🤖 Can now use BROWSER 🌐",
   "url": "https://www.youtube.com/watch?v=quv145buW74",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_quv145buW74.md",
+  "summary": "sources/youtube/videos/quv145buW74.md"
 },
 {
   "video_id": "E1PBJYw17rM",
@@ -1564,50 +1592,50 @@
   "video_id": "9A1VPV587hg",
   "title": "🤖 AI Context window explained with Agent Zero 🤖",
   "url": "https://www.youtube.com/watch?v=9A1VPV587hg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_9A1VPV587hg.md",
+  "summary": "sources/youtube/videos/9A1VPV587hg.md"
 },
 {
   "video_id": "wli2xdPIMdU",
   "title": "Agent Zero 🤖 v0.8 - SearXNG Search Engine",
   "url": "https://www.youtube.com/watch?v=wli2xdPIMdU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_wli2xdPIMdU.md",
+  "summary": "sources/youtube/videos/wli2xdPIMdU.md"
 },
 {
   "video_id": "awnUU1gyh1s",
   "title": "Agent Zero 🤖 v0.8 - Voice mode",
   "url": "https://www.youtube.com/watch?v=awnUU1gyh1s",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_awnUU1gyh1s.md",
+  "summary": "sources/youtube/videos/awnUU1gyh1s.md"
 },
 {
   "video_id": "cHDCCSr1YRI",
   "title": "Agent Zero 🤖 v0.8 Public Test",
   "url": "https://www.youtube.com/watch?v=cHDCCSr1YRI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_cHDCCSr1YRI.md",
+  "summary": "sources/youtube/videos/cHDCCSr1YRI.md"
 },
 {
   "video_id": "ODaa_fvyGD4",
   "title": "Agent Zero 🤖 AI Podcast 🎙️ Spot on!",
   "url": "https://www.youtube.com/watch?v=ODaa_fvyGD4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ODaa_fvyGD4.md",
+  "summary": "sources/youtube/videos/ODaa_fvyGD4.md"
 },
 {
   "video_id": "U_Gl0NPalKA",
   "title": "Agent Zero 🤖 v0.7 - Memory, UI, Reflection, Instruments",
   "url": "https://www.youtube.com/watch?v=U_Gl0NPalKA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_U_Gl0NPalKA.md",
+  "summary": "sources/youtube/videos/U_Gl0NPalKA.md"
 },
 {
   "video_id": "7Voh-jWR1qw",
   "title": "Agent Zero 🤖 2nd update - UI, knowledge, subfolders",
   "url": "https://www.youtube.com/watch?v=7Voh-jWR1qw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7Voh-jWR1qw.md",
+  "summary": "sources/youtube/videos/7Voh-jWR1qw.md"
 },
 {
   "video_id": "dWCVcWnfuRY",
@@ -1620,15 +1648,15 @@
   "video_id": "h3zRP1dLG7M",
   "title": "Agent Zero 🤖 1st update",
   "url": "https://www.youtube.com/watch?v=h3zRP1dLG7M",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_h3zRP1dLG7M.md",
+  "summary": "sources/youtube/videos/h3zRP1dLG7M.md"
 },
 {
   "video_id": "C9n8zFpaV3I",
   "title": "Agent Zero 🤖 first demonstration",
   "url": "https://www.youtube.com/watch?v=C9n8zFpaV3I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_C9n8zFpaV3I.md",
+  "summary": "sources/youtube/videos/C9n8zFpaV3I.md"
 },
 {
   "video_id": "gEiM4HBtPAU",
@@ -14878,71 +14906,71 @@
   "video_id": "EWvNQjAaOHw",
   "title": "How I use LLMs",
   "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_EWvNQjAaOHw.md",
+  "summary": "sources/youtube/videos/EWvNQjAaOHw.md"
 },
 {
   "video_id": "l8pRSuU81PU",
   "title": "Let's reproduce GPT-2 (124M)",
   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_l8pRSuU81PU.md",
+  "summary": "sources/youtube/videos/l8pRSuU81PU.md"
 },
 {
   "video_id": "zduSFxRajkE",
   "title": "Let's build the GPT Tokenizer",
   "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zduSFxRajkE.md",
+  "summary": "sources/youtube/videos/zduSFxRajkE.md"
 },
 {
   "video_id": "zjkBMFhNj_g",
   "title": "[1hr Talk] Intro to Large Language Models",
   "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zjkBMFhNj_g.md",
+  "summary": "sources/youtube/videos/zjkBMFhNj_g.md"
 },
 {
   "video_id": "kCc8FmEb1nY",
   "title": "Let's build GPT: from scratch, in code, spelled out.",
   "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_kCc8FmEb1nY.md",
+  "summary": "sources/youtube/videos/kCc8FmEb1nY.md"
 },
 {
   "video_id": "t3YJ5hKiMQ0",
   "title": "Building makemore Part 5: Building a WaveNet",
   "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_t3YJ5hKiMQ0.md",
+  "summary": "sources/youtube/videos/t3YJ5hKiMQ0.md"
 },
 {
   "video_id": "q8SA3rM6ckI",
   "title": "Building makemore Part 4: Becoming a Backprop Ninja",
   "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_q8SA3rM6ckI.md",
+  "summary": "sources/youtube/videos/q8SA3rM6ckI.md"
 },
 {
   "video_id": "P6sfmUTpUmc",
   "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
   "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_P6sfmUTpUmc.md",
+  "summary": "sources/youtube/videos/P6sfmUTpUmc.md"
 },
 {
   "video_id": "TCH_1BHY58I",
   "title": "Building makemore Part 2: MLP",
   "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_TCH_1BHY58I.md",
+  "summary": "sources/youtube/videos/TCH_1BHY58I.md"
 },
 {
   "video_id": "PaCmpygFfXo",
   "title": "The spelled-out intro to language modeling: building makemore",
   "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_PaCmpygFfXo.md",
+  "summary": "sources/youtube/videos/PaCmpygFfXo.md"
 },
 {
   "video_id": "kVpDARqZdrQ",
@@ -14969,8 +14997,8 @@
   "video_id": "VMj-3S1tku0",
   "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
   "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_VMj-3S1tku0.md",
+  "summary": "sources/youtube/videos/VMj-3S1tku0.md"
 },
 {
   "video_id": "vEnetcj_728",
@@ -23481,8 +23509,8 @@
   "video_id": "LElQ0yhTGL8",
   "title": "The game theory of AI alignment",
   "url": "https://www.youtube.com/watch?v=LElQ0yhTGL8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_LElQ0yhTGL8.md",
+  "summary": "sources/youtube/videos/LElQ0yhTGL8.md"
 },
 {
   "video_id": "3Ax6zFsf5VQ",
@@ -23495,22 +23523,22 @@
   "video_id": "yTXHZxXXjPI",
   "title": "It’s von Neumann’s fault | GPU · TPU · LPU",
   "url": "https://www.youtube.com/watch?v=yTXHZxXXjPI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_yTXHZxXXjPI.md",
+  "summary": "sources/youtube/videos/yTXHZxXXjPI.md"
 },
 {
   "video_id": "ug9el1OGGEw",
   "title": "This question inspired LoRA fine-tuning",
   "url": "https://www.youtube.com/watch?v=ug9el1OGGEw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ug9el1OGGEw.md",
+  "summary": "sources/youtube/videos/ug9el1OGGEw.md"
 },
 {
   "video_id": "jh9LF6Lc3Vs",
   "title": "70 years of rebranding intelligence",
   "url": "https://www.youtube.com/watch?v=jh9LF6Lc3Vs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jh9LF6Lc3Vs.md",
+  "summary": "sources/youtube/videos/jh9LF6Lc3Vs.md"
 },
 {
   "video_id": "-WmLZcgiyyU",
@@ -23523,8 +23551,8 @@
   "video_id": "B48IB_ndEoc",
   "title": "AI voices sound entirely human. What's next? | Inworld TTS-2",
   "url": "https://www.youtube.com/watch?v=B48IB_ndEoc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_B48IB_ndEoc.md",
+  "summary": "sources/youtube/videos/B48IB_ndEoc.md"
 },
 {
   "video_id": "mRN_7XLHDkY",
@@ -23537,15 +23565,15 @@
   "video_id": "rci4wP93I14",
   "title": "Why can't ChatGPT Voice set a timer? | Voice AI expert explains",
   "url": "https://www.youtube.com/watch?v=rci4wP93I14",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_rci4wP93I14.md",
+  "summary": "sources/youtube/videos/rci4wP93I14.md"
 },
 {
   "video_id": "kOD9rMhn4f4",
   "title": "How far are we from \"Her\"?",
   "url": "https://www.youtube.com/watch?v=kOD9rMhn4f4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_kOD9rMhn4f4.md",
+  "summary": "sources/youtube/videos/kOD9rMhn4f4.md"
 },
 {
   "video_id": "Spm9VH4HVbc",
@@ -23558,22 +23586,22 @@
   "video_id": "hyhANozV9Nw",
   "title": "Realtime voice models | Voxtral | ASR & TTS",
   "url": "https://www.youtube.com/watch?v=hyhANozV9Nw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_hyhANozV9Nw.md",
+  "summary": "sources/youtube/videos/hyhANozV9Nw.md"
 },
 {
   "video_id": "hzpAKA67dX0",
   "title": "\"An endless demand for compute\" | Jonathan Ross, founder of Groq",
   "url": "https://www.youtube.com/watch?v=hzpAKA67dX0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_hzpAKA67dX0.md",
+  "summary": "sources/youtube/videos/hzpAKA67dX0.md"
 },
 {
   "video_id": "MqjvfJTCuqw",
   "title": "But what exactly are world models?",
   "url": "https://www.youtube.com/watch?v=MqjvfJTCuqw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_MqjvfJTCuqw.md",
+  "summary": "sources/youtube/videos/MqjvfJTCuqw.md"
 },
 {
   "video_id": "az27Vbi8SCg",
@@ -23586,8 +23614,8 @@
   "video_id": "3mFNpeJQjmw",
   "title": "The physics behind Flow Matching models",
   "url": "https://www.youtube.com/watch?v=3mFNpeJQjmw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_3mFNpeJQjmw.md",
+  "summary": "sources/youtube/videos/3mFNpeJQjmw.md"
 },
 {
   "video_id": "1AHgGRbu6hI",
@@ -23607,29 +23635,29 @@
   "video_id": "-VGeHZqOk_s",
   "title": "Why are diffusion LLMs so fast?",
   "url": "https://www.youtube.com/watch?v=-VGeHZqOk_s",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-VGeHZqOk_s.md",
+  "summary": "sources/youtube/videos/-VGeHZqOk_s.md"
 },
 {
   "video_id": "jNPmSjrxGtY",
   "title": "Diffusion Transformers (ViT, DiT, MMDiT)",
   "url": "https://www.youtube.com/watch?v=jNPmSjrxGtY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jNPmSjrxGtY.md",
+  "summary": "sources/youtube/videos/jNPmSjrxGtY.md"
 },
 {
   "video_id": "KnCRTP11p5U",
   "title": "Why are Transformers replacing CNNs?",
   "url": "https://www.youtube.com/watch?v=KnCRTP11p5U",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_KnCRTP11p5U.md",
+  "summary": "sources/youtube/videos/KnCRTP11p5U.md"
 },
 {
   "video_id": "l9JktgnaII0",
   "title": "I asked them to show me their RAG pipeline...",
   "url": "https://www.youtube.com/watch?v=l9JktgnaII0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_l9JktgnaII0.md",
+  "summary": "sources/youtube/videos/l9JktgnaII0.md"
 },
 {
   "video_id": "ijKgIHYh-KA",
@@ -23642,113 +23670,113 @@
   "video_id": "SFi9KsnidNc",
   "title": "Transformers & Diffusion LLMs: What's the connection?",
   "url": "https://www.youtube.com/watch?v=SFi9KsnidNc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_SFi9KsnidNc.md",
+  "summary": "sources/youtube/videos/SFi9KsnidNc.md"
 },
 {
   "video_id": "bmr718eZYGU",
   "title": "Text diffusion: A new paradigm for LLMs",
   "url": "https://www.youtube.com/watch?v=bmr718eZYGU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_bmr718eZYGU.md",
+  "summary": "sources/youtube/videos/bmr718eZYGU.md"
 },
 {
   "video_id": "cQ8J0gvWbn8",
   "title": "Hierarchical Reasoning Model: Substance or Hype?",
   "url": "https://www.youtube.com/watch?v=cQ8J0gvWbn8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_cQ8J0gvWbn8.md",
+  "summary": "sources/youtube/videos/cQ8J0gvWbn8.md"
 },
 {
   "video_id": "R0uMcXsfo2o",
   "title": "The physics behind diffusion models",
   "url": "https://www.youtube.com/watch?v=R0uMcXsfo2o",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_R0uMcXsfo2o.md",
+  "summary": "sources/youtube/videos/R0uMcXsfo2o.md"
 },
 {
   "video_id": "vW30o4U9BFE",
   "title": "Reverse-engineering GGUF | Post-Training Quantization",
   "url": "https://www.youtube.com/watch?v=vW30o4U9BFE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_vW30o4U9BFE.md",
+  "summary": "sources/youtube/videos/vW30o4U9BFE.md"
 },
 {
   "video_id": "-cRedoYETzQ",
   "title": "Training models with only 4 bits | Fully-Quantized Training",
   "url": "https://www.youtube.com/watch?v=-cRedoYETzQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-cRedoYETzQ.md",
+  "summary": "sources/youtube/videos/-cRedoYETzQ.md"
 },
 {
   "video_id": "WBm0nyDkVYM",
   "title": "The myth of 1-bit LLMs | Quantization-Aware Training",
   "url": "https://www.youtube.com/watch?v=WBm0nyDkVYM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_WBm0nyDkVYM.md",
+  "summary": "sources/youtube/videos/WBm0nyDkVYM.md"
 },
 {
   "video_id": "qoQJq5UwV1c",
   "title": "How LLMs survive in low precision | Quantization Fundamentals",
   "url": "https://www.youtube.com/watch?v=qoQJq5UwV1c",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_qoQJq5UwV1c.md",
+  "summary": "sources/youtube/videos/qoQJq5UwV1c.md"
 },
 {
   "video_id": "jrJKRYAdh7I",
   "title": "Knowledge Distillation: How LLMs train each other",
   "url": "https://www.youtube.com/watch?v=jrJKRYAdh7I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jrJKRYAdh7I.md",
+  "summary": "sources/youtube/videos/jrJKRYAdh7I.md"
 },
 {
   "video_id": "7yR5ScbK1qk",
   "title": "Mixture of Experts: How LLMs get bigger without getting slower",
   "url": "https://www.youtube.com/watch?v=7yR5ScbK1qk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7yR5ScbK1qk.md",
+  "summary": "sources/youtube/videos/7yR5ScbK1qk.md"
 },
 {
   "video_id": "xT4jxQUl0X8",
   "title": "DeepSeek's GRPO (Group Relative Policy Optimization) | Reinforcement Learning for LLMs",
   "url": "https://www.youtube.com/watch?v=xT4jxQUl0X8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_xT4jxQUl0X8.md",
+  "summary": "sources/youtube/videos/xT4jxQUl0X8.md"
 },
 {
   "video_id": "8jtAzxUwDj0",
   "title": "Proximal Policy Optimization (PPO) for LLMs Explained Intuitively",
   "url": "https://www.youtube.com/watch?v=8jtAzxUwDj0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_8jtAzxUwDj0.md",
+  "summary": "sources/youtube/videos/8jtAzxUwDj0.md"
 },
 {
   "video_id": "P26xOoUuef4",
   "title": "Tülu 3 from AI2: Full open-source fine-tuning recipe for LLMs",
   "url": "https://www.youtube.com/watch?v=P26xOoUuef4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_P26xOoUuef4.md",
+  "summary": "sources/youtube/videos/P26xOoUuef4.md"
 },
 {
   "video_id": "iCwvGys_iM4",
   "title": "8 Timeless tips for training LLMs | Become a better ML engineer",
   "url": "https://www.youtube.com/watch?v=iCwvGys_iM4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_iCwvGys_iM4.md",
+  "summary": "sources/youtube/videos/iCwvGys_iM4.md"
 },
 {
   "video_id": "A0o3UIyeIso",
   "title": "How does DeepSeek actually work? | Full technical review",
   "url": "https://www.youtube.com/watch?v=A0o3UIyeIso",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_A0o3UIyeIso.md",
+  "summary": "sources/youtube/videos/A0o3UIyeIso.md"
 },
 {
   "video_id": "I_2DsaJ4Ung",
   "title": "Discover How LLMs Work by Dissecting Llama",
   "url": "https://www.youtube.com/watch?v=I_2DsaJ4Ung",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_I_2DsaJ4Ung.md",
+  "summary": "sources/youtube/videos/I_2DsaJ4Ung.md"
 },
 {
   "video_id": "jClTSf6DHZU",
@@ -23973,5 +24001,97 @@
   "url": "https://www.youtube.com/watch?v=q8Hdh2QSkiU",
   "transcript": "sources/youtube/videos/transcripts/transcript_q8Hdh2QSkiU.md",
   "summary": "sources/youtube/videos/q8Hdh2QSkiU.md"
+},
+{
+  "video_id": "v5Uqw_HnVL4",
+  "title": "What Is Harness Engineering?",
+  "url": "https://www.youtube.com/watch?v=v5Uqw_HnVL4",
+  "transcript": "sources/youtube/videos/transcripts/transcript_v5Uqw_HnVL4.md",
+  "summary": "sources/youtube/videos/v5Uqw_HnVL4.md"
+},
+{
+  "video_id": "-2K4OPYI3Ho",
+  "title": "\"The GitHub Era Is Over\" — Andreas Kling on Building a Browser With Rust, AI & $500K a Year",
+  "url": "https://www.youtube.com/watch?v=-2K4OPYI3Ho",
+  "transcript": "sources/youtube/videos/transcripts/transcript_-2K4OPYI3Ho.md",
+  "summary": "sources/youtube/videos/-2K4OPYI3Ho.md"
+}
+,
+{
+  "video_id": "a6OdEQMb69Q",
+  "title": "Anthropic Hacks 16 Million Claude Users…",
+  "url": "https://www.youtube.com/watch?v=a6OdEQMb69Q",
+  "transcript": "sources/youtube/videos/transcripts/transcript_a6OdEQMb69Q.md",
+  "summary": "sources/youtube/videos/a6OdEQMb69Q.md"
+},
+{
+  "video_id": "-yhOY0S1ufo",
+  "title": "I Ran Full Qwen 4 35B on My 8GB Laptop",
+  "url": "https://www.youtube.com/watch?v=-yhOY0S1ufo",
+  "transcript": "sources/youtube/videos/transcripts/transcript_-yhOY0S1ufo.md",
+  "summary": "sources/youtube/videos/-yhOY0S1ufo.md"
+},
+{
+  "video_id": "1SV4AYubI6A",
+  "title": "Anthropic Just Revealed Model 8….",
+  "url": "https://www.youtube.com/watch?v=1SV4AYubI6A",
+  "transcript": "sources/youtube/videos/transcripts/transcript_1SV4AYubI6A.md",
+  "summary": "sources/youtube/videos/1SV4AYubI6A.md"
+},
+{
+  "video_id": "nEkQ_v6_K88",
+  "title": "MemKernel | Is This The End of Vector Databases?",
+  "url": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
+  "transcript": "sources/youtube/videos/transcripts/transcript_nEkQ_v6_K88.md",
+  "summary": "sources/youtube/videos/nEkQ_v6_K88.md"
+},
+{
+  "video_id": "pOXjgLcSyN4",
+  "title": "I Tested Dory 2.0: The End of 35B Models? (LOOPED)",
+  "url": "https://www.youtube.com/watch?v=pOXjgLcSyN4",
+  "transcript": "sources/youtube/videos/transcripts/transcript_pOXjgLcSyN4.md",
+  "summary": "sources/youtube/videos/pOXjgLcSyN4.md"
+},
+{
+  "video_id": "M5pn7z-vQNw",
+  "title": "This Free Tool Can Make Your Local AI Inference 83x Faster (NeuralSplice)",
+  "url": "https://www.youtube.com/watch?v=M5pn7z-vQNw",
+  "transcript": "sources/youtube/videos/transcripts/transcript_M5pn7z-vQNw.md",
+  "summary": "sources/youtube/videos/M5pn7z-vQNw.md"
+},
+{
+  "video_id": "DgNnWKhlo6s",
+  "title": "Is Qwen4 35B Still The Best Local AI?",
+  "url": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+  "transcript": "sources/youtube/videos/transcripts/transcript_DgNnWKhlo6s.md",
+  "summary": "sources/youtube/videos/DgNnWKhlo6s.md"
+},
+{
+  "video_id": "bXDvDhMlWl4",
+  "title": "Anthropic Caught Red-Handed Nerfing Claude",
+  "url": "https://www.youtube.com/watch?v=bXDvDhMlWl4",
+  "transcript": "sources/youtube/videos/transcripts/transcript_bXDvDhMlWl4.md",
+  "summary": "sources/youtube/videos/bXDvDhMlWl4.md"
+},
+{
+  "video_id": "Xmwzp6xVEcI",
+  "title": "Someone Built Evil Version of Claude Code for Hacking",
+  "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
+  "transcript": "sources/youtube/videos/transcripts/transcript_Xmwzp6xVEcI.md",
+  "summary": "sources/youtube/videos/Xmwzp6xVEcI.md"
+},
+{
+  "video_id": "KIadIqLawJs",
+  "title": "I Tested 5 Coding Harnesses for Qwen 4 35B So You Don't Have To",
+  "url": "https://www.youtube.com/watch?v=KIadIqLawJs",
+  "transcript": "sources/youtube/videos/transcripts/transcript_KIadIqLawJs.md",
+  "summary": "sources/youtube/videos/KIadIqLawJs.md"
+},
+{
+  "video_id": "Q7gbuoaPWWM",
+  "title": "ChatGPT Ada Made Everyone Shocked but...",
+  "url": "https://www.youtube.com/watch?v=Q7gbuoaPWWM",
+  "transcript": "sources/youtube/videos/transcripts/transcript_Q7gbuoaPWWM.md",
+  "summary": "sources/youtube/videos/Q7gbuoaPWWM.md"
 }
 ]

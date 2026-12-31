@@ -178,8 +178,8 @@
   "video_id": "7xTGNNLPyMI",
   "title": "Deep Dive into LLMs like ChatGPT",
   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7xTGNNLPyMI.md",
+  "summary": "sources/youtube/videos/7xTGNNLPyMI.md"
 },
 {
   "video_id": "_1f-o0nqpEI",
@@ -14878,71 +14878,71 @@
   "video_id": "EWvNQjAaOHw",
   "title": "How I use LLMs",
   "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_EWvNQjAaOHw.md",
+  "summary": "sources/youtube/videos/EWvNQjAaOHw.md"
 },
 {
   "video_id": "l8pRSuU81PU",
   "title": "Let's reproduce GPT-2 (124M)",
   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_l8pRSuU81PU.md",
+  "summary": "sources/youtube/videos/l8pRSuU81PU.md"
 },
 {
   "video_id": "zduSFxRajkE",
   "title": "Let's build the GPT Tokenizer",
   "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zduSFxRajkE.md",
+  "summary": "sources/youtube/videos/zduSFxRajkE.md"
 },
 {
   "video_id": "zjkBMFhNj_g",
   "title": "[1hr Talk] Intro to Large Language Models",
   "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zjkBMFhNj_g.md",
+  "summary": "sources/youtube/videos/zjkBMFhNj_g.md"
 },
 {
   "video_id": "kCc8FmEb1nY",
   "title": "Let's build GPT: from scratch, in code, spelled out.",
   "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_kCc8FmEb1nY.md",
+  "summary": "sources/youtube/videos/kCc8FmEb1nY.md"
 },
 {
   "video_id": "t3YJ5hKiMQ0",
   "title": "Building makemore Part 5: Building a WaveNet",
   "url": "https://www.youtube.com/watch?v=t3YJ5hKiMQ0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_t3YJ5hKiMQ0.md",
+  "summary": "sources/youtube/videos/t3YJ5hKiMQ0.md"
 },
 {
   "video_id": "q8SA3rM6ckI",
   "title": "Building makemore Part 4: Becoming a Backprop Ninja",
   "url": "https://www.youtube.com/watch?v=q8SA3rM6ckI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_q8SA3rM6ckI.md",
+  "summary": "sources/youtube/videos/q8SA3rM6ckI.md"
 },
 {
   "video_id": "P6sfmUTpUmc",
   "title": "Building makemore Part 3: Activations & Gradients, BatchNorm",
   "url": "https://www.youtube.com/watch?v=P6sfmUTpUmc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_P6sfmUTpUmc.md",
+  "summary": "sources/youtube/videos/P6sfmUTpUmc.md"
 },
 {
   "video_id": "TCH_1BHY58I",
   "title": "Building makemore Part 2: MLP",
   "url": "https://www.youtube.com/watch?v=TCH_1BHY58I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_TCH_1BHY58I.md",
+  "summary": "sources/youtube/videos/TCH_1BHY58I.md"
 },
 {
   "video_id": "PaCmpygFfXo",
   "title": "The spelled-out intro to language modeling: building makemore",
   "url": "https://www.youtube.com/watch?v=PaCmpygFfXo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_PaCmpygFfXo.md",
+  "summary": "sources/youtube/videos/PaCmpygFfXo.md"
 },
 {
   "video_id": "kVpDARqZdrQ",
@@ -14969,8 +14969,8 @@
   "video_id": "VMj-3S1tku0",
   "title": "The spelled-out intro to neural networks and backpropagation: building micrograd",
   "url": "https://www.youtube.com/watch?v=VMj-3S1tku0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_VMj-3S1tku0.md",
+  "summary": "sources/youtube/videos/VMj-3S1tku0.md"
 },
 {
   "video_id": "vEnetcj_728",

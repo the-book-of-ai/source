@@ -31,7 +31,7 @@
   "video_id": "Y6npte_lEKU",
   "title": "Anthropic goes public, ChatGPT gets a wallet & AI designs new drugs",
   "url": "https://www.youtube.com/watch?v=Y6npte_lEKU",
-  "transcript": null,
+  "transcript": "sources/youtube/videos/transcripts/transcript_Y6npte_lEKU.md",
   "summary": "sources/youtube/videos/Y6npte_lEKU.md"
 },
 {
@@ -45,8 +45,8 @@
   "video_id": "rXFV1ivDe6c",
   "title": "Are Vector Databases Still Needed? RAG, AI Agents & Search",
   "url": "https://www.youtube.com/watch?v=rXFV1ivDe6c",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_rXFV1ivDe6c.md",
+  "summary": "sources/youtube/videos/rXFV1ivDe6c.md"
 },
 {
   "video_id": "hwRu-ehkzCw",
@@ -80,8 +80,8 @@
   "video_id": "mmns33BsBcY",
   "title": "What Is Quantization? How AI Models Get Smaller & Faster",
   "url": "https://www.youtube.com/watch?v=mmns33BsBcY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_mmns33BsBcY.md",
+  "summary": "sources/youtube/videos/mmns33BsBcY.md"
 },
 {
   "video_id": "TpYBwkhy9JY",
@@ -94,8 +94,8 @@
   "video_id": "SIZsFGvtClM",
   "title": "Agentic Engineering: 5 Terms Every AI Developer Should Know",
   "url": "https://www.youtube.com/watch?v=SIZsFGvtClM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_SIZsFGvtClM.md",
+  "summary": "sources/youtube/videos/SIZsFGvtClM.md"
 },
 {
   "video_id": "Dddv7P_k60o",
@@ -15344,977 +15344,1166 @@
   "summary": null
 },
 {
+  "video_id": "Ui3NfHhkhZI",
+  "title": "Skills vs. Subagents: How AI Coding Agents Divide Work",
+  "url": "https://www.youtube.com/watch?v=Ui3NfHhkhZI",
+  "transcript": "sources/youtube/videos/transcripts/transcript_Ui3NfHhkhZI.md",
+  "summary": "sources/youtube/videos/Ui3NfHhkhZI.md"
+},
+{
+  "video_id": "4PhI4smC4pw",
+  "title": "Can AI fix the security problems it creates? IBM's Jeff Crume checks his crystal ball",
+  "url": "https://www.youtube.com/watch?v=4PhI4smC4pw",
+  "transcript": "sources/youtube/videos/transcripts/transcript_4PhI4smC4pw.md",
+  "summary": "sources/youtube/videos/4PhI4smC4pw.md"
+},
+{
+  "video_id": "Z3rvGt5TVTM",
+  "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+  "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",
+  "transcript": "sources/youtube/videos/transcripts/transcript_Z3rvGt5TVTM.md",
+  "summary": "sources/youtube/videos/Z3rvGt5TVTM.md"
+},
+{
+  "video_id": "Yw-A3DE1V0w",
+  "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?",
+  "url": "https://www.youtube.com/watch?v=Yw-A3DE1V0w",
+  "transcript": "sources/youtube/videos/transcripts/transcript_Yw-A3DE1V0w.md",
+  "summary": "sources/youtube/videos/Yw-A3DE1V0w.md"
+},
+{
+  "video_id": "AM5A4yig7UY",
+  "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
+  "url": "https://www.youtube.com/watch?v=AM5A4yig7UY",
+  "transcript": "sources/youtube/videos/transcripts/transcript_AM5A4yig7UY.md",
+  "summary": "sources/youtube/videos/AM5A4yig7UY.md"
+},
+{
+  "video_id": "HZSI0NxhhFY",
+  "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027",
+  "url": "https://www.youtube.com/watch?v=HZSI0NxhhFY",
+  "transcript": "sources/youtube/videos/transcripts/transcript_HZSI0NxhhFY.md",
+  "summary": "sources/youtube/videos/HZSI0NxhhFY.md"
+},
+{
+  "video_id": "TDVSP1ragTA",
+  "title": "What Drives AI Costs? From Model Size to AI Agents",
+  "url": "https://www.youtube.com/watch?v=TDVSP1ragTA",
+  "transcript": "sources/youtube/videos/transcripts/transcript_TDVSP1ragTA.md",
+  "summary": "sources/youtube/videos/TDVSP1ragTA.md"
+},
+{
+  "video_id": "uvnB5U1Iego",
+  "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+  "url": "https://www.youtube.com/watch?v=uvnB5U1Iego",
+  "transcript": "sources/youtube/videos/transcripts/transcript_uvnB5U1Iego.md",
+  "summary": "sources/youtube/videos/uvnB5U1Iego.md"
+},
+{
+  "video_id": "yvkDQRxMd84",
+  "title": "OpenAI's Skydive can run your Mac. Should you let it?",
+  "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+  "transcript": "sources/youtube/videos/transcripts/transcript_yvkDQRxMd84.md",
+  "summary": "sources/youtube/videos/yvkDQRxMd84.md"
+},
+{
+  "video_id": "czFRwQSDkgw",
+  "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+  "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
+  "transcript": "sources/youtube/videos/transcripts/transcript_czFRwQSDkgw.md",
+  "summary": "sources/youtube/videos/czFRwQSDkgw.md"
+},
+{
+  "video_id": "WL6ADemWSUM",
+  "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+  "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
+  "transcript": "sources/youtube/videos/transcripts/transcript_WL6ADemWSUM.md",
+  "summary": "sources/youtube/videos/WL6ADemWSUM.md"
+},
+{
+  "video_id": "K-ZKr2Icgfg",
+  "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
+  "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
+  "transcript": "sources/youtube/videos/transcripts/transcript_K-ZKr2Icgfg.md",
+  "summary": "sources/youtube/videos/K-ZKr2Icgfg.md"
+},
+{
+  "video_id": "-Mip_TAht3M",
+  "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+  "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
+  "transcript": "sources/youtube/videos/transcripts/transcript_-Mip_TAht3M.md",
+  "summary": "sources/youtube/videos/-Mip_TAht3M.md"
+},
+{
+  "video_id": "8CGOcXDFyls",
+  "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+  "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+  "transcript": "sources/youtube/videos/transcripts/transcript_8CGOcXDFyls.md",
+  "summary": "sources/youtube/videos/8CGOcXDFyls.md"
+},
+{
+  "video_id": "_Vqvqbg3s9o",
+  "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
+  "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
+  "transcript": "sources/youtube/videos/transcripts/transcript__Vqvqbg3s9o.md",
+  "summary": "sources/youtube/videos/_Vqvqbg3s9o.md"
+},
+{
+  "video_id": "FjtrS3hzXh0",
+  "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+  "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
+  "transcript": "sources/youtube/videos/transcripts/transcript_FjtrS3hzXh0.md",
+  "summary": "sources/youtube/videos/FjtrS3hzXh0.md"
+},
+{
+  "video_id": "_S9hfFa-REU",
+  "title": "Quantum deadlines move up, and AI targets government agencies",
+  "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+  "transcript": "sources/youtube/videos/transcripts/transcript__S9hfFa-REU.md",
+  "summary": "sources/youtube/videos/_S9hfFa-REU.md"
+},
+{
+  "video_id": "jWO6xPTQ2ac",
+  "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+  "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
+  "transcript": "sources/youtube/videos/transcripts/transcript_jWO6xPTQ2ac.md",
+  "summary": "sources/youtube/videos/jWO6xPTQ2ac.md"
+},
+{
+  "video_id": "ueLPr_YjAnY",
+  "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+  "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+  "transcript": "sources/youtube/videos/transcripts/transcript_ueLPr_YjAnY.md",
+  "summary": "sources/youtube/videos/ueLPr_YjAnY.md"
+},
+{
+  "video_id": "TmtNq5pELvk",
+  "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+  "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+  "transcript": "sources/youtube/videos/transcripts/transcript_TmtNq5pELvk.md",
+  "summary": "sources/youtube/videos/TmtNq5pELvk.md"
+},
+{
+  "video_id": "nPVx2GXAG4Y",
+  "title": "The year AI broke math: 2026 in review",
+  "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+  "transcript": "sources/youtube/videos/transcripts/transcript_nPVx2GXAG4Y.md",
+  "summary": "sources/youtube/videos/nPVx2GXAG4Y.md"
+},
+{
+  "video_id": "q90cWKfItQU",
+  "title": "7 AI Skills You Actually Need",
+  "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+  "transcript": "sources/youtube/videos/transcripts/transcript_q90cWKfItQU.md",
+  "summary": "sources/youtube/videos/q90cWKfItQU.md"
+},
+{
+  "video_id": "RftbME3RVM4",
+  "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+  "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
+  "transcript": "sources/youtube/videos/transcripts/transcript_RftbME3RVM4.md",
+  "summary": "sources/youtube/videos/RftbME3RVM4.md"
+},
+{
+  "video_id": "j04HOCQgRrA",
+  "title": "Can You Prove What Data Your AI Is Using?",
+  "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+  "transcript": "sources/youtube/videos/transcripts/transcript_j04HOCQgRrA.md",
+  "summary": "sources/youtube/videos/j04HOCQgRrA.md"
+},
+{
+  "video_id": "A4mVHSblhXM",
+  "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+  "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+  "transcript": "sources/youtube/videos/transcripts/transcript_A4mVHSblhXM.md",
+  "summary": "sources/youtube/videos/A4mVHSblhXM.md"
+},
+{
+  "video_id": "iR4Cy-RURbo",
+  "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+  "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+  "transcript": "sources/youtube/videos/transcripts/transcript_iR4Cy-RURbo.md",
+  "summary": "sources/youtube/videos/iR4Cy-RURbo.md"
+},
+{
+  "video_id": "8zo0sFIhTPI",
+  "title": "Is AI too pessimistic? Plus, Jensen Huang returns to NVIDIA",
+  "url": "https://www.youtube.com/watch?v=8zo0sFIhTPI",
+  "transcript": "sources/youtube/videos/transcripts/transcript_8zo0sFIhTPI.md",
+  "summary": "sources/youtube/videos/8zo0sFIhTPI.md"
+},
+{
   "video_id": "_iTbNy5aOR0",
   "title": "AI Agent Architecture: Where Does Your Agent Actually Run?",
   "url": "https://www.youtube.com/watch?v=_iTbNy5aOR0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript__iTbNy5aOR0.md",
+  "summary": "sources/youtube/videos/_iTbNy5aOR0.md"
 },
 {
   "video_id": "51rbs_HA3m4",
   "title": "OpenAI's $1.2M bug hunt, Grok Bot after dark & Optimizely malware",
   "url": "https://www.youtube.com/watch?v=51rbs_HA3m4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_51rbs_HA3m4.md",
+  "summary": "sources/youtube/videos/51rbs_HA3m4.md"
 },
 {
   "video_id": "OX9-zSfT4xI",
   "title": "What Is Sovereign AI? Data, Models & AI Agents Explained",
   "url": "https://www.youtube.com/watch?v=OX9-zSfT4xI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_OX9-zSfT4xI.md",
+  "summary": "sources/youtube/videos/OX9-zSfT4xI.md"
 },
 {
   "video_id": "h4tHDFCPmQE",
   "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
   "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_h4tHDFCPmQE.md",
+  "summary": "sources/youtube/videos/h4tHDFCPmQE.md"
 },
 {
   "video_id": "IYVqarjWO2g",
   "title": "AI Accelerators vs. CPUs: Why They Think Differently",
   "url": "https://www.youtube.com/watch?v=IYVqarjWO2g",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_IYVqarjWO2g.md",
+  "summary": "sources/youtube/videos/IYVqarjWO2g.md"
 },
 {
   "video_id": "4LINhsEZEDI",
   "title": "4 Types of AI Agent Loops: From Human-Led to Autonomous",
   "url": "https://www.youtube.com/watch?v=4LINhsEZEDI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_4LINhsEZEDI.md",
+  "summary": "sources/youtube/videos/4LINhsEZEDI.md"
 },
 {
   "video_id": "Bn8DhYpy-qI",
   "title": "Grok Build leaks apps and Outlook goes dark worldwide",
   "url": "https://www.youtube.com/watch?v=Bn8DhYpy-qI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Bn8DhYpy-qI.md",
+  "summary": "sources/youtube/videos/Bn8DhYpy-qI.md"
 },
 {
   "video_id": "0MvcuIrects",
   "title": "Is AI Really Superintelligence? ANI, AGI & ASI Explained",
   "url": "https://www.youtube.com/watch?v=0MvcuIrects",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_0MvcuIrects.md",
+  "summary": "sources/youtube/videos/0MvcuIrects.md"
 },
 {
   "video_id": "iv32wI3MBpw",
   "title": "Software Supply Chain Security: What AI Coding Changes",
   "url": "https://www.youtube.com/watch?v=iv32wI3MBpw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_iv32wI3MBpw.md",
+  "summary": "sources/youtube/videos/iv32wI3MBpw.md"
 },
 {
   "video_id": "K6ffYKrlPdU",
   "title": "AI Model Debugging: Find the First Divergence Across AI Accelerators",
   "url": "https://www.youtube.com/watch?v=K6ffYKrlPdU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_K6ffYKrlPdU.md",
+  "summary": "sources/youtube/videos/K6ffYKrlPdU.md"
 },
 {
   "video_id": "Az2aRR51fDU",
   "title": "Jensen Huang exits NVIDIA & does Claude Fable 5.2 count as AGI?",
   "url": "https://www.youtube.com/watch?v=Az2aRR51fDU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Az2aRR51fDU.md",
+  "summary": "sources/youtube/videos/Az2aRR51fDU.md"
 },
 {
   "video_id": "hvnPWgfmvyI",
   "title": "Why AI Agents Need RAG + Observability",
   "url": "https://www.youtube.com/watch?v=hvnPWgfmvyI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_hvnPWgfmvyI.md",
+  "summary": "sources/youtube/videos/hvnPWgfmvyI.md"
 },
 {
   "video_id": "NuL5VFS8Prs",
   "title": "The $6B Binance heist, Meta’s AI bug tests and looming quantum deadlines",
   "url": "https://www.youtube.com/watch?v=NuL5VFS8Prs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_NuL5VFS8Prs.md",
+  "summary": "sources/youtube/videos/NuL5VFS8Prs.md"
 },
 {
   "video_id": "4uvq8Cz3A7Y",
   "title": "What Is Model Distillation? How Smaller AI Models Learn",
   "url": "https://www.youtube.com/watch?v=4uvq8Cz3A7Y",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_4uvq8Cz3A7Y.md",
+  "summary": "sources/youtube/videos/4uvq8Cz3A7Y.md"
 },
 {
   "video_id": "GpZ5T51jE4U",
   "title": "Spec-Driven Development vs. Waterfall: What's Different for AI Coding?",
   "url": "https://www.youtube.com/watch?v=GpZ5T51jE4U",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_GpZ5T51jE4U.md",
+  "summary": "sources/youtube/videos/GpZ5T51jE4U.md"
 },
 {
   "video_id": "H_GJapsoLyU",
   "title": "Why AI Models Run Faster on Some Chips: The KV Cache Effect",
   "url": "https://www.youtube.com/watch?v=H_GJapsoLyU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_H_GJapsoLyU.md",
+  "summary": "sources/youtube/videos/H_GJapsoLyU.md"
 },
 {
   "video_id": "x_5JijpzprU",
   "title": "AI fixes AI in MIT study, Mistral's open model & Google Genie 4",
   "url": "https://www.youtube.com/watch?v=x_5JijpzprU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_x_5JijpzprU.md",
+  "summary": "sources/youtube/videos/x_5JijpzprU.md"
 },
 {
   "video_id": "jnP9AgtX0qo",
   "title": "Can Your AI Use Sensitive Data Safely? 5 Capabilities You Need",
   "url": "https://www.youtube.com/watch?v=jnP9AgtX0qo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jnP9AgtX0qo.md",
+  "summary": "sources/youtube/videos/jnP9AgtX0qo.md"
 },
 {
   "video_id": "EkdIZXDnRK8",
   "title": "Context-Aware Coding: Give AI Agents the Right Context",
   "url": "https://www.youtube.com/watch?v=EkdIZXDnRK8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_EkdIZXDnRK8.md",
+  "summary": "sources/youtube/videos/EkdIZXDnRK8.md"
 },
 {
   "video_id": "QUZ4KEDxhCM",
   "title": "What Is torch.compile? Dynamo, PyTorch & Faster AI Models Explained",
   "url": "https://www.youtube.com/watch?v=QUZ4KEDxhCM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_QUZ4KEDxhCM.md",
+  "summary": "sources/youtube/videos/QUZ4KEDxhCM.md"
 },
 {
   "video_id": "K8NgeOuZmWU",
   "title": "AI exposes a major web security flaw, plus a new kind of voice model",
   "url": "https://www.youtube.com/watch?v=K8NgeOuZmWU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_K8NgeOuZmWU.md",
+  "summary": "sources/youtube/videos/K8NgeOuZmWU.md"
 },
 {
   "video_id": "VoSQZBguB1A",
   "title": "The PHP bug threatening the web. Plus, who's auditing AI?",
   "url": "https://www.youtube.com/watch?v=VoSQZBguB1A",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_VoSQZBguB1A.md",
+  "summary": "sources/youtube/videos/VoSQZBguB1A.md"
 },
 {
   "video_id": "5WlmyncEcNM",
   "title": "Open Source Security in the Age of AI",
   "url": "https://www.youtube.com/watch?v=5WlmyncEcNM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_5WlmyncEcNM.md",
+  "summary": "sources/youtube/videos/5WlmyncEcNM.md"
 },
 {
   "video_id": "UgEA5ictENM",
   "title": "The One-Line Slowdown: Why AI Models Get Slower",
   "url": "https://www.youtube.com/watch?v=UgEA5ictENM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_UgEA5ictENM.md",
+  "summary": "sources/youtube/videos/UgEA5ictENM.md"
 },
 {
   "video_id": "WLhh5FeLpy0",
   "title": "Self-replicating AI, your doctor’s chatbot & agents at dinner",
   "url": "https://www.youtube.com/watch?v=WLhh5FeLpy0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_WLhh5FeLpy0.md",
+  "summary": "sources/youtube/videos/WLhh5FeLpy0.md"
 },
 {
   "video_id": "615-yWyS1n0",
   "title": "What Is LLM Inference? How AI Models Generate Responses",
   "url": "https://www.youtube.com/watch?v=615-yWyS1n0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_615-yWyS1n0.md",
+  "summary": "sources/youtube/videos/615-yWyS1n0.md"
 },
 {
   "video_id": "qV36V-WOsDo",
   "title": "The patching gap: Hacked fridges, AI ransomware and Mythos finds",
   "url": "https://www.youtube.com/watch?v=qV36V-WOsDo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_qV36V-WOsDo.md",
+  "summary": "sources/youtube/videos/qV36V-WOsDo.md"
 },
 {
   "video_id": "_yO_Q7qo0HQ",
   "title": "The Problem with Jev: Can You Trust AI Decisions?",
   "url": "https://www.youtube.com/watch?v=_yO_Q7qo0HQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript__yO_Q7qo0HQ.md",
+  "summary": "sources/youtube/videos/_yO_Q7qo0HQ.md"
 },
 {
   "video_id": "DQBqh6gcx7U",
   "title": "What Is Loop Engineering? Building Better AI Agents",
   "url": "https://www.youtube.com/watch?v=DQBqh6gcx7U",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_DQBqh6gcx7U.md",
+  "summary": "sources/youtube/videos/DQBqh6gcx7U.md"
 },
 {
   "video_id": "4b6KpFN7Rio",
   "title": "The AI Memory Wall: Why LLMs & AI Accelerators Hit a Bottleneck",
   "url": "https://www.youtube.com/watch?v=4b6KpFN7Rio",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_4b6KpFN7Rio.md",
+  "summary": "sources/youtube/videos/4b6KpFN7Rio.md"
 },
 {
   "video_id": "0FBdWvkgNQE",
   "title": "Decision models take off & Anthropic bans cruelty to Claude",
   "url": "https://www.youtube.com/watch?v=0FBdWvkgNQE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_0FBdWvkgNQE.md",
+  "summary": "sources/youtube/videos/0FBdWvkgNQE.md"
 },
 {
   "video_id": "BwXremQ-i6I",
   "title": "Context Engineering for AI Agents: 4 Failure Modes to Avoid",
   "url": "https://www.youtube.com/watch?v=BwXremQ-i6I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_BwXremQ-i6I.md",
+  "summary": "sources/youtube/videos/BwXremQ-i6I.md"
 },
 {
   "video_id": "W6F4QZlknkc",
   "title": "AI slop stalls bug bounties, malware hides in IoT and agents hit Wikipedia",
   "url": "https://www.youtube.com/watch?v=W6F4QZlknkc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_W6F4QZlknkc.md",
+  "summary": "sources/youtube/videos/W6F4QZlknkc.md"
 },
 {
   "video_id": "wSuWuPUTC10",
   "title": "Every Generation Thinks This Time Is Different: The AI Job Myth",
   "url": "https://www.youtube.com/watch?v=wSuWuPUTC10",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_wSuWuPUTC10.md",
+  "summary": "sources/youtube/videos/wSuWuPUTC10.md"
 },
 {
   "video_id": "hTAWHgQI4xg",
   "title": "5 Concepts to Know for Coding with AI Agents",
   "url": "https://www.youtube.com/watch?v=hTAWHgQI4xg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_hTAWHgQI4xg.md",
+  "summary": "sources/youtube/videos/hTAWHgQI4xg.md"
 },
 {
   "video_id": "zRMAvMSSSII",
   "title": "Human in the Loop Is Not a Governance Strategy for Agentic AI",
   "url": "https://www.youtube.com/watch?v=zRMAvMSSSII",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zRMAvMSSSII.md",
+  "summary": "sources/youtube/videos/zRMAvMSSSII.md"
 },
 {
   "video_id": "IO6Bhs2iNfk",
   "title": "OpenAI's always-on agents, 700+ math manuscripts & HackerRank's AI interviewer",
   "url": "https://www.youtube.com/watch?v=IO6Bhs2iNfk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_IO6Bhs2iNfk.md",
+  "summary": "sources/youtube/videos/IO6Bhs2iNfk.md"
 },
 {
   "video_id": "wZFseoVpSTM",
   "title": "Hiding in plain sight: Fake GPTs, SMTP malware and NetScaler zero-days",
   "url": "https://www.youtube.com/watch?v=wZFseoVpSTM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_wZFseoVpSTM.md",
+  "summary": "sources/youtube/videos/wZFseoVpSTM.md"
 },
 {
   "video_id": "qZBibWYcKH4",
   "title": "How AI Models Scale Beyond a Single GPU Across LLM Workloads",
   "url": "https://www.youtube.com/watch?v=qZBibWYcKH4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_qZBibWYcKH4.md",
+  "summary": "sources/youtube/videos/qZBibWYcKH4.md"
 },
 {
   "video_id": "83HMZrhL_Uw",
   "title": "AI & Music: How AI Is Changing Music Creation & Creativity",
   "url": "https://www.youtube.com/watch?v=83HMZrhL_Uw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_83HMZrhL_Uw.md",
+  "summary": "sources/youtube/videos/83HMZrhL_Uw.md"
 },
 {
   "video_id": "oBdLhD5nPYw",
   "title": "OpenAI cancels Astra release, Sonnet 5.5 & what Meta Muse means for work",
   "url": "https://www.youtube.com/watch?v=oBdLhD5nPYw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_oBdLhD5nPYw.md",
+  "summary": "sources/youtube/videos/oBdLhD5nPYw.md"
 },
 {
   "video_id": "YGgNBcIgI4s",
   "title": "What Is Jev? The AI Model That Doesn't Generate Text",
   "url": "https://www.youtube.com/watch?v=YGgNBcIgI4s",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_YGgNBcIgI4s.md",
+  "summary": "sources/youtube/videos/YGgNBcIgI4s.md"
 },
 {
   "video_id": "dHn0qzSDMO0",
   "title": "Can you trust your chatbot? Inside three AI-powered cyberattacks",
   "url": "https://www.youtube.com/watch?v=dHn0qzSDMO0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_dHn0qzSDMO0.md",
+  "summary": "sources/youtube/videos/dHn0qzSDMO0.md"
 },
 {
   "video_id": "bs1qPy_CWkM",
   "title": "Prompt to Production: The Future of AI Code Workflows",
   "url": "https://www.youtube.com/watch?v=bs1qPy_CWkM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_bs1qPy_CWkM.md",
+  "summary": "sources/youtube/videos/bs1qPy_CWkM.md"
 },
 {
   "video_id": "kyJ1vd7yEPc",
   "title": "AI Is Exposing Your Data: An AI Security Problem You Can't See",
   "url": "https://www.youtube.com/watch?v=kyJ1vd7yEPc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_kyJ1vd7yEPc.md",
+  "summary": "sources/youtube/videos/kyJ1vd7yEPc.md"
 },
 {
   "video_id": "O4n1jtWzt30",
   "title": "New frontier AI models, TypeSafe’s Jev AI, & NASA’s IBM collab",
   "url": "https://www.youtube.com/watch?v=O4n1jtWzt30",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_O4n1jtWzt30.md",
+  "summary": "sources/youtube/videos/O4n1jtWzt30.md"
 },
 {
   "video_id": "F3hlZSZc6UI",
   "title": "How AI Agents, LLMs & APIs Use Real-Time Data at the US Open",
   "url": "https://www.youtube.com/watch?v=F3hlZSZc6UI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_F3hlZSZc6UI.md",
+  "summary": "sources/youtube/videos/F3hlZSZc6UI.md"
 },
 {
   "video_id": "GvPJY72WhoY",
   "title": "Are AI labs ignoring cybersecurity experts?",
   "url": "https://www.youtube.com/watch?v=GvPJY72WhoY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_GvPJY72WhoY.md",
+  "summary": "sources/youtube/videos/GvPJY72WhoY.md"
 },
 {
   "video_id": "XzL_vtYAO-4",
   "title": "AI Agents Aren't the Revolution. They're the Catalyst!",
   "url": "https://www.youtube.com/watch?v=XzL_vtYAO-4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_XzL_vtYAO-4.md",
+  "summary": "sources/youtube/videos/XzL_vtYAO-4.md"
 },
 {
   "video_id": "FheRqx7DjbU",
   "title": "Goodbye Tokenmaxxing: From AI Usage to Agentic AI Outcomes",
   "url": "https://www.youtube.com/watch?v=FheRqx7DjbU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_FheRqx7DjbU.md",
+  "summary": "sources/youtube/videos/FheRqx7DjbU.md"
 },
 {
   "video_id": "jRMbbRdju7Q",
   "title": "When Should AI Systems Use Super Agents?",
   "url": "https://www.youtube.com/watch?v=jRMbbRdju7Q",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jRMbbRdju7Q.md",
+  "summary": "sources/youtube/videos/jRMbbRdju7Q.md"
 },
 {
   "video_id": "DtKEgRuq_00",
   "title": "Pacing the AI frontier, IBM Granite 4.2 & Meta’s Muse assistant",
   "url": "https://www.youtube.com/watch?v=DtKEgRuq_00",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_DtKEgRuq_00.md",
+  "summary": "sources/youtube/videos/DtKEgRuq_00.md"
 },
 {
   "video_id": "iZX6d0OdZys",
   "title": "What Is MLflow? Tracing AI Agents & LLM Workflows",
   "url": "https://www.youtube.com/watch?v=iZX6d0OdZys",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_iZX6d0OdZys.md",
+  "summary": "sources/youtube/videos/iZX6d0OdZys.md"
 },
 {
   "video_id": "CKC47S92wA4",
   "title": "What Is Legacy Code? How AI Is Modernizing Legacy Systems",
   "url": "https://www.youtube.com/watch?v=CKC47S92wA4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_CKC47S92wA4.md",
+  "summary": "sources/youtube/videos/CKC47S92wA4.md"
 },
 {
   "video_id": "X0UI0O8YzJM",
   "title": "How Developers Secure AI-Generated Code: 5 Security Best Practices",
   "url": "https://www.youtube.com/watch?v=X0UI0O8YzJM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_X0UI0O8YzJM.md",
+  "summary": "sources/youtube/videos/X0UI0O8YzJM.md"
 },
 {
   "video_id": "XN3xNJvWXsc",
   "title": "Essential Skills for Becoming an AI Engineer: RAG, AI Agents, & More",
   "url": "https://www.youtube.com/watch?v=XN3xNJvWXsc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_XN3xNJvWXsc.md",
+  "summary": "sources/youtube/videos/XN3xNJvWXsc.md"
 },
 {
   "video_id": "XPReiOKCzFI",
   "title": "OpenAI talks GPT-6 Astra and Millenium Prize, researchers create WeWorm exploit & IBM’s US Open app",
   "url": "https://www.youtube.com/watch?v=XPReiOKCzFI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_XPReiOKCzFI.md",
+  "summary": "sources/youtube/videos/XPReiOKCzFI.md"
 },
 {
   "video_id": "zqowMgMgSjA",
   "title": "How GPUs Accelerate Data & Analytics with AI",
   "url": "https://www.youtube.com/watch?v=zqowMgMgSjA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zqowMgMgSjA.md",
+  "summary": "sources/youtube/videos/zqowMgMgSjA.md"
 },
 {
   "video_id": "6AuYLbHqirk",
   "title": "Why won’t AI agents just follow the rules?",
   "url": "https://www.youtube.com/watch?v=6AuYLbHqirk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_6AuYLbHqirk.md",
+  "summary": "sources/youtube/videos/6AuYLbHqirk.md"
 },
 {
   "video_id": "GRYZR2R20FI",
   "title": "Code Quality in the Age of AI: Why Great Code Isn't Enough",
   "url": "https://www.youtube.com/watch?v=GRYZR2R20FI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_GRYZR2R20FI.md",
+  "summary": "sources/youtube/videos/GRYZR2R20FI.md"
 },
 {
   "video_id": "mUw27wG7uFA",
   "title": "AI Simplified: 6 Concepts You Need to Know About Modern AI",
   "url": "https://www.youtube.com/watch?v=mUw27wG7uFA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_mUw27wG7uFA.md",
+  "summary": "sources/youtube/videos/mUw27wG7uFA.md"
 },
 {
   "video_id": "W3iQbl5R_Jk",
   "title": "Anthropic reveals hardware specs and Claude updates, OpenAI talks security, and Runway's new model",
   "url": "https://www.youtube.com/watch?v=W3iQbl5R_Jk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_W3iQbl5R_Jk.md",
+  "summary": "sources/youtube/videos/W3iQbl5R_Jk.md"
 },
 {
   "video_id": "X4FVEEegCbk",
   "title": "Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know",
   "url": "https://www.youtube.com/watch?v=X4FVEEegCbk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_X4FVEEegCbk.md",
+  "summary": "sources/youtube/videos/X4FVEEegCbk.md"
 },
 {
   "video_id": "-0p68wKEitE",
   "title": "Why OpenAI is calling for a ‘cyber defense surge.’ Plus: Find Evil! winners and TeamPCP losers",
   "url": "https://www.youtube.com/watch?v=-0p68wKEitE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-0p68wKEitE.md",
+  "summary": "sources/youtube/videos/-0p68wKEitE.md"
 },
 {
   "video_id": "Gj13NR35WU4",
   "title": "What Is Digital Sovereignty? AI, Data & Control Explained",
   "url": "https://www.youtube.com/watch?v=Gj13NR35WU4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Gj13NR35WU4.md",
+  "summary": "sources/youtube/videos/Gj13NR35WU4.md"
 },
 {
   "video_id": "c57vAe-mMLo",
   "title": "How AI Is Changing Code Reviews & Software Development",
   "url": "https://www.youtube.com/watch?v=c57vAe-mMLo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_c57vAe-mMLo.md",
+  "summary": "sources/youtube/videos/c57vAe-mMLo.md"
 },
 {
   "video_id": "IRtSdLX_Obw",
   "title": "Why Does AI Need Access to the Web?",
   "url": "https://www.youtube.com/watch?v=IRtSdLX_Obw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_IRtSdLX_Obw.md",
+  "summary": "sources/youtube/videos/IRtSdLX_Obw.md"
 },
 {
   "video_id": "nVImVgKpoOY",
   "title": "LLM & AI Agent Benchmarks vs Reality: Why AI Applications Break",
   "url": "https://www.youtube.com/watch?v=nVImVgKpoOY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_nVImVgKpoOY.md",
+  "summary": "sources/youtube/videos/nVImVgKpoOY.md"
 },
 {
   "video_id": "nWgvobB4hcw",
   "title": "Who’s afraid of an open-weight model? GLM, context bombing and post-Black Hat attacks",
   "url": "https://www.youtube.com/watch?v=nWgvobB4hcw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_nWgvobB4hcw.md",
+  "summary": "sources/youtube/videos/nWgvobB4hcw.md"
 },
 {
   "video_id": "ZELPNFXJ4_o",
   "title": "AI Model vs Agentic Harness: What Actually Drives AI",
   "url": "https://www.youtube.com/watch?v=ZELPNFXJ4_o",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ZELPNFXJ4_o.md",
+  "summary": "sources/youtube/videos/ZELPNFXJ4_o.md"
 },
 {
   "video_id": "zAe-sau06io",
   "title": "How AI Coding Agents Understand Your Codebase & Developer Tools",
   "url": "https://www.youtube.com/watch?v=zAe-sau06io",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_zAe-sau06io.md",
+  "summary": "sources/youtube/videos/zAe-sau06io.md"
 },
 {
   "video_id": "eFf2OvkZxEM",
   "title": "What Is a Digital Librarian AI Agent? Connecting SQL & Vector Database",
   "url": "https://www.youtube.com/watch?v=eFf2OvkZxEM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_eFf2OvkZxEM.md",
+  "summary": "sources/youtube/videos/eFf2OvkZxEM.md"
 },
 {
   "video_id": "8LNH7TxvD14",
   "title": "Stripe buys OpenRouter, Ramp’s AI Index & IBM’s OpenAI deal",
   "url": "https://www.youtube.com/watch?v=8LNH7TxvD14",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_8LNH7TxvD14.md",
+  "summary": "sources/youtube/videos/8LNH7TxvD14.md"
 },
 {
   "video_id": "i1ZmNUbRGD4",
   "title": "AI Agents vs Business Rules: Which Should Make Decisions?",
   "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_i1ZmNUbRGD4.md",
+  "summary": "sources/youtube/videos/i1ZmNUbRGD4.md"
 },
 {
   "video_id": "3zhveTN1VzE",
   "title": "What should security leaders do with AI? They don’t know.",
   "url": "https://www.youtube.com/watch?v=3zhveTN1VzE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_3zhveTN1VzE.md",
+  "summary": "sources/youtube/videos/3zhveTN1VzE.md"
 },
 {
   "video_id": "OvjccOrr-iw",
   "title": "What Is the AI Security Trilemma? Smart, Fast, or Secure AI?",
   "url": "https://www.youtube.com/watch?v=OvjccOrr-iw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_OvjccOrr-iw.md",
+  "summary": "sources/youtube/videos/OvjccOrr-iw.md"
 },
 {
   "video_id": "J0zbWsutyA8",
   "title": "What Is RAD? Why It Matters in the Age of AI Coding",
   "url": "https://www.youtube.com/watch?v=J0zbWsutyA8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_J0zbWsutyA8.md",
+  "summary": "sources/youtube/videos/J0zbWsutyA8.md"
 },
 {
   "video_id": "BHGTA6ZEls4",
   "title": "5 Ways to Connect AI Agents to Tools: From APIs to MCP",
   "url": "https://www.youtube.com/watch?v=BHGTA6ZEls4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_BHGTA6ZEls4.md",
+  "summary": "sources/youtube/videos/BHGTA6ZEls4.md"
 },
 {
   "video_id": "FVXDXi4es8E",
   "title": "IBM’s cloud collab, Meta’s Muse Glimmer & OpenAI’s upcoming Astra model",
   "url": "https://www.youtube.com/watch?v=FVXDXi4es8E",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_FVXDXi4es8E.md",
+  "summary": "sources/youtube/videos/FVXDXi4es8E.md"
 },
 {
   "video_id": "jAkB_qeATag",
   "title": "AI & Data Science Periodic Tables: How They Work Together",
   "url": "https://www.youtube.com/watch?v=jAkB_qeATag",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_jAkB_qeATag.md",
+  "summary": "sources/youtube/videos/jAkB_qeATag.md"
 },
 {
   "video_id": "auS34nm9VAc",
   "title": "The OWASP LLM Top 10 has a few surprises for you",
   "url": "https://www.youtube.com/watch?v=auS34nm9VAc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_auS34nm9VAc.md",
+  "summary": "sources/youtube/videos/auS34nm9VAc.md"
 },
 {
   "video_id": "Qx0fCqpkBus",
   "title": "What Is Context Engineering? Why It Matters for AI Agents",
   "url": "https://www.youtube.com/watch?v=Qx0fCqpkBus",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Qx0fCqpkBus.md",
+  "summary": "sources/youtube/videos/Qx0fCqpkBus.md"
 },
 {
   "video_id": "qYNs80FKIVc",
   "title": "5 Best Practices for Building AI Agent Skills",
   "url": "https://www.youtube.com/watch?v=qYNs80FKIVc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_qYNs80FKIVc.md",
+  "summary": "sources/youtube/videos/qYNs80FKIVc.md"
 },
 {
   "video_id": "vRZNJWw78BQ",
   "title": "What Is Chunkless RAG? How Docling & AI Agents Navigate Documents",
   "url": "https://www.youtube.com/watch?v=vRZNJWw78BQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_vRZNJWw78BQ.md",
+  "summary": "sources/youtube/videos/vRZNJWw78BQ.md"
 },
 {
   "video_id": "W0wXevMkdMM",
   "title": "Anthropic’s sandbox breach, EU’s AI transparency push and DeepSeek’s cost-cutting model",
   "url": "https://www.youtube.com/watch?v=W0wXevMkdMM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_W0wXevMkdMM.md",
+  "summary": "sources/youtube/videos/W0wXevMkdMM.md"
 },
 {
   "video_id": "uhWFLmr7xao",
   "title": "What Is AI Model Collapse? Why AI Could Forget Reality",
   "url": "https://www.youtube.com/watch?v=uhWFLmr7xao",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_uhWFLmr7xao.md",
+  "summary": "sources/youtube/videos/uhWFLmr7xao.md"
 },
 {
   "video_id": "A9nnvw2wqmE",
   "title": "Oh look. Anthropic’s AI models also broke containment.",
   "url": "https://www.youtube.com/watch?v=A9nnvw2wqmE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_A9nnvw2wqmE.md",
+  "summary": "sources/youtube/videos/A9nnvw2wqmE.md"
 },
 {
   "video_id": "uU1EP9_4qBU",
   "title": "What Are Large Database Models? AI for SQL Data",
   "url": "https://www.youtube.com/watch?v=uU1EP9_4qBU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_uU1EP9_4qBU.md",
+  "summary": "sources/youtube/videos/uU1EP9_4qBU.md"
 },
 {
   "video_id": "FgaBdwSvOGM",
   "title": "Agentic Engineering vs Software Engineering: Beyond Vibe Coding",
   "url": "https://www.youtube.com/watch?v=FgaBdwSvOGM",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_FgaBdwSvOGM.md",
+  "summary": "sources/youtube/videos/FgaBdwSvOGM.md"
 },
 {
   "video_id": "bNRhppHct54",
   "title": "Understanding AI Agent Hallucination in AI Systems",
   "url": "https://www.youtube.com/watch?v=bNRhppHct54",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_bNRhppHct54.md",
+  "summary": "sources/youtube/videos/bNRhppHct54.md"
 },
 {
   "video_id": "yb8Chvj--3c",
   "title": "AI Security Costs Rise: Cost of a Data Breach Report & Claude Opus 5",
   "url": "https://www.youtube.com/watch?v=yb8Chvj--3c",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_yb8Chvj--3c.md",
+  "summary": "sources/youtube/videos/yb8Chvj--3c.md"
 },
 {
   "video_id": "b2PESRl7De4",
   "title": "2026 Cost of a Data Breach Report: AI Is Changing Cybersecurity",
   "url": "https://www.youtube.com/watch?v=b2PESRl7De4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_b2PESRl7De4.md",
+  "summary": "sources/youtube/videos/b2PESRl7De4.md"
 },
 {
   "video_id": "lx41qvj80Jo",
   "title": "The Cost of a Data Breach 2026, and what we can learn from the Hugging Face hack",
   "url": "https://www.youtube.com/watch?v=lx41qvj80Jo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_lx41qvj80Jo.md",
+  "summary": "sources/youtube/videos/lx41qvj80Jo.md"
 },
 {
   "video_id": "0ujh7hfutq0",
   "title": "Llama.cpp vs vLLM: Which Local LLM Engine Actually Scales?",
   "url": "https://www.youtube.com/watch?v=0ujh7hfutq0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_0ujh7hfutq0.md",
+  "summary": "sources/youtube/videos/0ujh7hfutq0.md"
 },
 {
   "video_id": "fWZylhIHF9w",
   "title": "What Is an AI IDE? How AI Is Changing Developer & Coding Tools",
   "url": "https://www.youtube.com/watch?v=fWZylhIHF9w",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_fWZylhIHF9w.md",
+  "summary": "sources/youtube/videos/fWZylhIHF9w.md"
 },
 {
   "video_id": "l-QPwk_f4eE",
   "title": "Why AI Makes the Humanities More Important Than Ever",
   "url": "https://www.youtube.com/watch?v=l-QPwk_f4eE",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_l-QPwk_f4eE.md",
+  "summary": "sources/youtube/videos/l-QPwk_f4eE.md"
 },
 {
   "video_id": "7eCM7jsfbeA",
   "title": "Hugging Face breach: OpenAI’s model breaks containment",
   "url": "https://www.youtube.com/watch?v=7eCM7jsfbeA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7eCM7jsfbeA.md",
+  "summary": "sources/youtube/videos/7eCM7jsfbeA.md"
 },
 {
   "video_id": "_ZqSFVi6UDY",
   "title": "Knowing When Not to Use AI: AI Agents vs Rules vs ML",
   "url": "https://www.youtube.com/watch?v=_ZqSFVi6UDY",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript__ZqSFVi6UDY.md",
+  "summary": "sources/youtube/videos/_ZqSFVi6UDY.md"
 },
 {
   "video_id": "g4CNcUAqM4Q",
   "title": "GPT-Red: Can AI red teams stop prompt injections?",
   "url": "https://www.youtube.com/watch?v=g4CNcUAqM4Q",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_g4CNcUAqM4Q.md",
+  "summary": "sources/youtube/videos/g4CNcUAqM4Q.md"
 },
 {
   "video_id": "-W2JdSl1v48",
   "title": "Is Fine-Tuning Still Needed? LLMs, RAG, & LoRA",
   "url": "https://www.youtube.com/watch?v=-W2JdSl1v48",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_-W2JdSl1v48.md",
+  "summary": "sources/youtube/videos/-W2JdSl1v48.md"
 },
 {
   "video_id": "9LfJq4xXifg",
   "title": "6 Ways to Enhance Developer Productivity with AI",
   "url": "https://www.youtube.com/watch?v=9LfJq4xXifg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_9LfJq4xXifg.md",
+  "summary": "sources/youtube/videos/9LfJq4xXifg.md"
 },
 {
   "video_id": "xc63tFIIfeA",
   "title": "Why RAG Solutions Fail with Complex Documents & Vector Databases",
   "url": "https://www.youtube.com/watch?v=xc63tFIIfeA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_xc63tFIIfeA.md",
+  "summary": "sources/youtube/videos/xc63tFIIfeA.md"
 },
 {
   "video_id": "8rGYGFmytQs",
   "title": "Thinking Machines Lab drops Inkling & Meta’s Muse Spark 1.1",
   "url": "https://www.youtube.com/watch?v=8rGYGFmytQs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_8rGYGFmytQs.md",
+  "summary": "sources/youtube/videos/8rGYGFmytQs.md"
 },
 {
   "video_id": "3G6AVkp4Rf0",
   "title": "Why Risk Should Determine Your AI Architecture",
   "url": "https://www.youtube.com/watch?v=3G6AVkp4Rf0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_3G6AVkp4Rf0.md",
+  "summary": "sources/youtube/videos/3G6AVkp4Rf0.md"
 },
 {
   "video_id": "qXGJ7pi-XOo",
   "title": "GLM-5.2: The real security risk? Plus: Vibe hunting, the end of CVSS and updates on Lightwell",
   "url": "https://www.youtube.com/watch?v=qXGJ7pi-XOo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_qXGJ7pi-XOo.md",
+  "summary": "sources/youtube/videos/qXGJ7pi-XOo.md"
 },
 {
   "video_id": "OWPRU_Pc4Ng",
   "title": "5 AI Myths & The Truth Behind Them: ML, Context, Agents & More",
   "url": "https://www.youtube.com/watch?v=OWPRU_Pc4Ng",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_OWPRU_Pc4Ng.md",
+  "summary": "sources/youtube/videos/OWPRU_Pc4Ng.md"
 },
 {
   "video_id": "oanQrXEiCy4",
   "title": "What is an AI Code Generator? LLM Coding, Productivity, & Risk",
   "url": "https://www.youtube.com/watch?v=oanQrXEiCy4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_oanQrXEiCy4.md",
+  "summary": "sources/youtube/videos/oanQrXEiCy4.md"
 },
 {
   "video_id": "SVAwzodyFUo",
   "title": "How to Manage Your AI Before It Makes the Wrong Decision",
   "url": "https://www.youtube.com/watch?v=SVAwzodyFUo",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_SVAwzodyFUo.md",
+  "summary": "sources/youtube/videos/SVAwzodyFUo.md"
 },
 {
   "video_id": "WHFLWrnFc1E",
   "title": "Reddit cracks down on AI slop & the future of AI compute",
   "url": "https://www.youtube.com/watch?v=WHFLWrnFc1E",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_WHFLWrnFc1E.md",
+  "summary": "sources/youtube/videos/WHFLWrnFc1E.md"
 },
 {
   "video_id": "ZVPlLaehjLk",
   "title": "Agentic AI Frameworks Explained: Workflows, Multi-Agent, & Production",
   "url": "https://www.youtube.com/watch?v=ZVPlLaehjLk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ZVPlLaehjLk.md",
+  "summary": "sources/youtube/videos/ZVPlLaehjLk.md"
 },
 {
   "video_id": "HQDT_1OXUuU",
   "title": "Fable 5, GPT-5.6 and the high stakes of AI safeguards. Agentic ransomware, ClickFix reigns supreme",
   "url": "https://www.youtube.com/watch?v=HQDT_1OXUuU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_HQDT_1OXUuU.md",
+  "summary": "sources/youtube/videos/HQDT_1OXUuU.md"
 },
 {
   "video_id": "goU9VIXA8II",
   "title": "MCP vs Skills: Which Is Right for Your AI Agent and LLMs?",
   "url": "https://www.youtube.com/watch?v=goU9VIXA8II",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_goU9VIXA8II.md",
+  "summary": "sources/youtube/videos/goU9VIXA8II.md"
 },
 {
   "video_id": "f84XbvASkk4",
   "title": "What Is AI Code Refactoring? Agentic AI & Safe Code Changes",
   "url": "https://www.youtube.com/watch?v=f84XbvASkk4",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_f84XbvASkk4.md",
+  "summary": "sources/youtube/videos/f84XbvASkk4.md"
 },
 {
   "video_id": "1ItQnh3LWeg",
   "title": "AI Gave You A Promotion: Why AI Isn’t Replacing Jobs",
   "url": "https://www.youtube.com/watch?v=1ItQnh3LWeg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_1ItQnh3LWeg.md",
+  "summary": "sources/youtube/videos/1ItQnh3LWeg.md"
 },
 {
   "video_id": "tV5zXS78HzU",
   "title": "GPT-5.6 Sol, FIFA AI & Wall Street’s AI nerves",
   "url": "https://www.youtube.com/watch?v=tV5zXS78HzU",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_tV5zXS78HzU.md",
+  "summary": "sources/youtube/videos/tV5zXS78HzU.md"
 },
 {
   "video_id": "Qw8qVSZEWBc",
   "title": "What Is an API? Types, Uses, & AI Integration",
   "url": "https://www.youtube.com/watch?v=Qw8qVSZEWBc",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Qw8qVSZEWBc.md",
+  "summary": "sources/youtube/videos/Qw8qVSZEWBc.md"
 },
 {
   "video_id": "o0gkdZBtwEg",
   "title": "How KV Cache Speeds Up LLMs for Faster AI Models on GPUs",
   "url": "https://www.youtube.com/watch?v=o0gkdZBtwEg",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_o0gkdZBtwEg.md",
+  "summary": "sources/youtube/videos/o0gkdZBtwEg.md"
 },
 {
   "video_id": "0-YCleDw-Po",
   "title": "What Is AI Code Review? Fixing Slow PRs & Broken Workflows with AI",
   "url": "https://www.youtube.com/watch?v=0-YCleDw-Po",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_0-YCleDw-Po.md",
+  "summary": "sources/youtube/videos/0-YCleDw-Po.md"
 },
 {
   "video_id": "K68sqG18270",
   "title": "The Promptware Kill Chain: How Prompt Injection Becomes AI Malware",
   "url": "https://www.youtube.com/watch?v=K68sqG18270",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_K68sqG18270.md",
+  "summary": "sources/youtube/videos/K68sqG18270.md"
 },
 {
   "video_id": "d-hJa-yDJmQ",
   "title": "New AI models, token minimization and IBM’s new sub-1nm chip",
   "url": "https://www.youtube.com/watch?v=d-hJa-yDJmQ",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_d-hJa-yDJmQ.md",
+  "summary": "sources/youtube/videos/d-hJa-yDJmQ.md"
 },
 {
   "video_id": "12lB1Cz7gUw",
   "title": "Data Science Periodic Table Explained: ML, ETL, Analytics & Workflow",
   "url": "https://www.youtube.com/watch?v=12lB1Cz7gUw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_12lB1Cz7gUw.md",
+  "summary": "sources/youtube/videos/12lB1Cz7gUw.md"
 },
 {
   "video_id": "10XtOi4Lbes",
   "title": "Have we finally solved social engineering? Plus: World Cup fraud, AI IDs and an IBM/OpenAI collab",
   "url": "https://www.youtube.com/watch?v=10XtOi4Lbes",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_10XtOi4Lbes.md",
+  "summary": "sources/youtube/videos/10XtOi4Lbes.md"
 },
 {
   "video_id": "k5jYwyhDMxA",
   "title": "5 AI Agent Terms You Need to Know",
   "url": "https://www.youtube.com/watch?v=k5jYwyhDMxA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_k5jYwyhDMxA.md",
+  "summary": "sources/youtube/videos/k5jYwyhDMxA.md"
 },
 {
   "video_id": "4wMRXmLpdA8",
   "title": "AI in the SDLC: Rethinking AI Coding Tools & AI Agents",
   "url": "https://www.youtube.com/watch?v=4wMRXmLpdA8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_4wMRXmLpdA8.md",
+  "summary": "sources/youtube/videos/4wMRXmLpdA8.md"
 },
 {
   "video_id": "SvBheXuKY8s",
   "title": "Microsoft’s new AI models & bots dominate the internet",
   "url": "https://www.youtube.com/watch?v=SvBheXuKY8s",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_SvBheXuKY8s.md",
+  "summary": "sources/youtube/videos/SvBheXuKY8s.md"
 },
 {
   "video_id": "4Vg2aVtrX8k",
   "title": "Building AI Agents for Real-World Problems & Workflows",
   "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_4Vg2aVtrX8k.md",
+  "summary": "sources/youtube/videos/4Vg2aVtrX8k.md"
 },
 {
   "video_id": "ATIwByZ4nUA",
   "title": "AI agents can manage your passwords. Should we let them? Plus: The biggest Patch Tuesday ever.",
   "url": "https://www.youtube.com/watch?v=ATIwByZ4nUA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_ATIwByZ4nUA.md",
+  "summary": "sources/youtube/videos/ATIwByZ4nUA.md"
 },
 {
   "video_id": "4vfvvzzwcwI",
   "title": "Kagenti’s Approach to Multi-Agent Security for AI Agents",
   "url": "https://www.youtube.com/watch?v=4vfvvzzwcwI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_4vfvvzzwcwI.md",
+  "summary": "sources/youtube/videos/4vfvvzzwcwI.md"
 },
 {
   "video_id": "MTmhgIVhpag",
   "title": "What Is AI Pair Programming? AI Coding Tools for Developers",
   "url": "https://www.youtube.com/watch?v=MTmhgIVhpag",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_MTmhgIVhpag.md",
+  "summary": "sources/youtube/videos/MTmhgIVhpag.md"
 },
 {
   "video_id": "Gh1E9VgXZWs",
   "title": "Bridging Design Systems and Code with MCP and AI Agents",
   "url": "https://www.youtube.com/watch?v=Gh1E9VgXZWs",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_Gh1E9VgXZWs.md",
+  "summary": "sources/youtube/videos/Gh1E9VgXZWs.md"
 },
 {
   "video_id": "aByPOYCEH6I",
   "title": "Claude Fable 5 & Apple’s NVIDIA deal",
   "url": "https://www.youtube.com/watch?v=aByPOYCEH6I",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_aByPOYCEH6I.md",
+  "summary": "sources/youtube/videos/aByPOYCEH6I.md"
 },
 {
   "video_id": "UE_vuadQrJ0",
   "title": "AI That’s Too Dangerous For You? What we learned from S.A.T.A.N",
   "url": "https://www.youtube.com/watch?v=UE_vuadQrJ0",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_UE_vuadQrJ0.md",
+  "summary": "sources/youtube/videos/UE_vuadQrJ0.md"
 },
 {
   "video_id": "JHDsM8ER7tk",
   "title": "Can you social engineer an AI? Plus: AI worms and the nonhuman identity problem",
   "url": "https://www.youtube.com/watch?v=JHDsM8ER7tk",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_JHDsM8ER7tk.md",
+  "summary": "sources/youtube/videos/JHDsM8ER7tk.md"
 },
 {
   "video_id": "fCHe_fOqlYA",
   "title": "Building AI Agent Systems and Scaling Challenges in Agentic AI",
   "url": "https://www.youtube.com/watch?v=fCHe_fOqlYA",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_fCHe_fOqlYA.md",
+  "summary": "sources/youtube/videos/fCHe_fOqlYA.md"
 },
 {
   "video_id": "PjrXaC5UsIw",
   "title": "What Is Agentic Coding? How AI Agents Modernize Code",
   "url": "https://www.youtube.com/watch?v=PjrXaC5UsIw",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_PjrXaC5UsIw.md",
+  "summary": "sources/youtube/videos/PjrXaC5UsIw.md"
 },
 {
   "video_id": "EKULOf_Cy0w",
   "title": "The future of software engineering, tokenmaxxing and AI in higher education",
   "url": "https://www.youtube.com/watch?v=EKULOf_Cy0w",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_EKULOf_Cy0w.md",
+  "summary": "sources/youtube/videos/EKULOf_Cy0w.md"
 },
 {
   "video_id": "7qZH3D7u-z8",
   "title": "OpenClaw Security Risks: 6 Dangers of Autonomous AI Agents",
   "url": "https://www.youtube.com/watch?v=7qZH3D7u-z8",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_7qZH3D7u-z8.md",
+  "summary": "sources/youtube/videos/7qZH3D7u-z8.md"
 },
 {
   "video_id": "aa6k-JrZTYI",
   "title": "Project Lightwell brings open source security into the AI era",
   "url": "https://www.youtube.com/watch?v=aa6k-JrZTYI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_aa6k-JrZTYI.md",
+  "summary": "sources/youtube/videos/aa6k-JrZTYI.md"
 },
 {
   "video_id": "DAlC8mL5ZlI",
   "title": "Why AI Models Pause to Think: Test Time Compute Explained",
   "url": "https://www.youtube.com/watch?v=DAlC8mL5ZlI",
-  "transcript": null,
-  "summary": null
+  "transcript": "sources/youtube/videos/transcripts/transcript_DAlC8mL5ZlI.md",
+  "summary": "sources/youtube/videos/DAlC8mL5ZlI.md"
 },
 {
   "video_id": "wVdivlahcm0",

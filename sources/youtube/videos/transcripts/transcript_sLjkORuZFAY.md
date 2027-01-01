@@ -1,0 +1,37 @@
+---
+title: "Create agents with a single prompt: How sub-agents work in AgentZero"
+channel: "Agent Zero"
+channel_id: "UCm4Sy7W36u_ZFOZWX9cd07w"
+published: 2026-02-27
+url: "https://www.youtube.com/watch?v=sLjkORuZFAY"
+language: en
+caption_source: auto
+method: yt-dlp
+---
+
+**Create agents with a single prompt: How sub-agents work in AgentZero**
+(by Agent Zero — full transcript)
+
+[00:02] Hey there. By far the most requested video so far was how to create sub agents on agent zero and how to manage them. So today I'm going to explain to you how subordinate agents work on agent zero and how you can create different subordinate agent profiles and also explain a little bit of the folder structure uh of agent zero internally and that will give you more clarity on how you can have global agent profiles and settings and project scoped ones as well. So to begin what are the supported agents? Those are separate sessions with their own context window that agent zero can start autonomously. It can delegates tasks to a subordinate agent that will spawn with a new context window and just work on that task without polluting your main context window of your chat with your agent. And by default, agent zero comes with a few uh subordinate profiles. Uh we have the hacker for security and pentesting. We have the
+
+[00:51] researcher for data analysis, the developer for writing code and reviewing code and the default profile which is for general tasks. So agent zero can even create a subordinate agent without a specific profile just to you know separate and organize the contexts of the current bigger task at hand. So you can think of it like a company right? So the top level agency row is like the CEO and it will delegate the tasks to specific uh employees within the company and each employee have their own skill set and expertise to match what was delegated to them. Okay. So how does it work? Uh under the hood agent zero has a built-in tool called call subordinate and this is the tool that it uses to delegate and start a new session or continue a session with a previous agent that it already delegated to. And you
+
+[01:38] can see here the format is pretty simple. It just calls the costboard tool and passes the profile and prompt message as a as arguments. And then it has the reset flag to define whether it will spawn with a fresh context or if it will inherit the current uh session context. Okay. So here in agent zero, your agents are saved in your / AO folder. If you go to files, you'll see it starts at the / AO directory right away, but that's in the root of your file system. There's a / AO folder. This is where agent zero is actually installed. And you can see we have this agents folder with the default profiles and an example for you to base your new agents upon. Right? So here in each profile, you see we have a agent.json,
+
+[02:27] JSON which is just some settings like which model it uses a underscore context.m MD which is a shortened version the definition of this agent. This is just so the main orchestrator agent knows when to use this one. So this context is supposed to be a shorter description of when to use this agent. So the main orchestrator can figure out you know if it should delegate to this one or to another one. Then we have the prompts folder where we can override any of the system prompts in this agent profile. Right? So we have agent.system.main uh roll.md. This is the main system prompt the role definition of who this agent is. But then you can override any of the other prompt files that we have like this one main.environment.md or main.tools.mmd
+
+[03:14] etc. So here in the root AO/ agents, these are the ones that come with agent zero, but I don't recommend you create your your custom agents here. Uh you should go to your user folder. So down below we have USR and here we also have an agents folder. So this user folder is the one that will persist across updates. So you don't risk losing your agent. You know, if you define it on the top level AO when you update it, your agent might get lost. So in your user agents is where you should define your global agents and we can also create sub agents on specific projects. So if we open one of the project you can see we have this hidden AO project folder and here you can see it reflects the same folders that we have at the root level.
+
+[04:03] So here you can add uh custom knowledge for this project. You can add custom skills for this project and also of course custom agents for this project. So if you're confused about what this uh AO folder is, this is just the directory where agent zero is installed. So when you're creating the container, you should uh map the AO/ user directory to somewhere you can persist. So when you're creating the docker container, you can go there and map, you know, uh any folder that you choose. I'm going to pick this one for instance and map it to uh AOSR.
+
+[04:37] So this will resist your user directory to your machine and also give you somewhere you know in your PC that you can open with VS code or modify however you want to create the agent prompts here. All right. So to create a new agent and this is my personal recommendation for most of the things that you can set up in the uh AO directory. You can just ask agent zero to do it for you. Right? And that's the beauty of having a agent that has access to its own file system. Right? It can modify itself and improve based on your instructions. So I just told my agent zero to create a new agent profile in my user agents directory and it will be a product owner agent that thinks like a PO and creates detailed specs for other agents including user stories and acceptance criteria. So I'm just going to tell it to look at the existing agent
+
+[05:24] profiles as well for reference. and I pointed it to the default agent profile directory so it can take a look and based on that create its own uh agent for the product owner. So I'm just going to send that. Okay. So it saw the agent structure figured out that all agents have an agent.json and that context markdown one. Right. So the plan looks correct. It will create the product owner directory with agent.json context.md and prompts folder with detailed role instructions. Okay. So, it finished creating the product owner agent profile for us. So, this is how easy it is to create a new sub agent.
+
+[06:00] You can just ask agent zero to do it for you. I'm just going to ask you to do a quick task by just saying hello to this new subordinate agent and it should use the call subordinate tool and it should work with the product owner profile. You can see using call subordinate and it's calling the product owner profile. And there it is. That's how you create custom agents in agent zero. And actually as a final tip, you can just do this for any configuration, any modification of agent zero itself that you want. You can just ask agent zero to guide you through it and to do it for you most of the time. For instance, that presentation that I showed at the beginning of the video, this I just asked agent zero to explain how subordinates work for me and create a presentation in WebGL, you know, to guide through it in a visual way. But yeah, I hope this video helped you out
+
+[06:47] and I'll see you on the next one. What?
+
+---
+
+Source: YouTube video by Agent Zero (<https://www.youtube.com/watch?v=sLjkORuZFAY>). Transcript from yt-dlp (auto).

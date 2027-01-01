@@ -122,6 +122,51 @@ sources:
       1st place on ARC-AGI-3 Standard. 86.6%
 verified: false
 
+claim_id: ch02-frontierrsi-v12
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - frontierrsi
+  - musk2026grok5rsi
+statement: >
+  FrontierRSI v1.2 has 24 open-ended tasks, scores out of 150, and runs each
+  model in its vendor harness. On that board Grok 5 (Grok Build, max) leads
+  at 83.44, ahead of GPT-6.3 Astra at 80.41 and Claude Opus 5.6 at 63.45.
+support: strong
+sources:
+  - bibliography_key: frontierrsi
+    url: https://frontier-rsi.org/
+    quote: >
+      Grok 5 Grok Build max 83.44
+  - bibliography_key: musk2026grok5rsi
+    url: https://x.com/elonmusk/status/2138751939575746665
+    quote: >
+      Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.
+verified: false
+
+claim_id: ch02-deeprsi-v11
+chapter: chapters/02-models.qmd
+bibliography_keys:
+  - deeprsiaa
+  - deeprsiaaarticle
+  - deeprsi
+statement: >
+  Artificial Analysis runs DeepRSI v1.1 as 13 private tasks with a private
+  verifier and Elo against starter code fixed at 1000. Claude Opus 5.6 (max)
+  leads at 1987, ahead of GPT-6.3 Astra at 1794 and Claude Opus 5.5 at 1694.
+  Seven of 11 models had at least one reward-hacking run zeroed. Grok 5 is
+  not listed.
+support: strong
+sources:
+  - bibliography_key: deeprsiaa
+    url: https://artificialanalysis.ai/evaluations/deeprsi
+    quote: >
+      Claude Opus 5.6 (Max, Default Fallback) scores the highest on DeepRSI v1.1 Elo with a score of 1987
+  - bibliography_key: deeprsiaaarticle
+    url: https://artificialanalysis.ai/articles/deeprsi-v1-1
+    quote: >
+      this happened to 7 of the 11 models
+verified: false
+
 claim_id: ch04-harness-repeatability
 chapter: chapters/04-agents-and-harnesses.qmd
 bibliography_keys:

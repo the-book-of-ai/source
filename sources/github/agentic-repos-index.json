@@ -56287,5 +56287,30 @@
     "labels": [
       "repository"
     ]
+  },
+  {
+    "full_name": "Companion-Inc/feynman",
+    "url": "https://github.com/Companion-Inc/feynman",
+    "description": "The open source AI research agent.",
+    "category": [
+      "agent-application",
+      "retrieval-rag"
+    ],
+    "stars": 11169,
+    "language": "TypeScript",
+    "license": "MIT",
+    "date_found": "2027-01-01",
+    "source_post_url": null,
+    "source_note": "submitted by David",
+    "summary": "Feynman is an open-source command-line AI research agent built on Pi, with separate researcher, verifier, reviewer, and writer agents. It searches scholarly sources such as arXiv, Semantic Scholar, OpenAlex, and PubMed, along with the web and local documents, and offers workflows for deep research, literature reviews, paper critiques, code audits, and replication planning. It supports local models and MCP integrations such as Zotero, and also provides a skills-only bundle for Codex and OpenCode.",
+    "novel": "Research and literature-review agents are common, so the core idea is not entirely unique; Feynman's distinction is the range of academic workflows in one CLI. It goes beyond producing reports to auditing a paper's claims against its public code, planning replications that run only after the user chooses an environment, and saving provenance files that list sources and what was verified.",
+    "strength": "Its main strength is a cohesive, MIT-licensed research workflow that combines broad scholarly search with citation verification and saved outputs. Anonymous usage telemetry is sent to PostHog by default and can be disabled.",
+    "issue_url": "https://github.com/the-book-of-ai/source/issues/2514",
+    "issue_note": "",
+    "repo_creation_date": "2026-03-19",
+    "labels": [
+      "repository",
+      "agent-application"
+    ]
   }
 ]
